@@ -1,0 +1,35 @@
+#!name=小黑盒净化
+#!date=2026-12-11 06:43
+#!icon=https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png
+#!desc=净化相关搜索、底部标签、置顶抽奖、热点横幅、频道栏、推荐刷新提示及首页推广帖子。热点保留全部频道；开启即净化。
+#!author=The Last of Us
+#!loon_version=3.5.1(983)
+
+[Argument]
+search = switch,true,tag=去除相关搜索
+tags = switch,true,tag=去除底部标签
+lottery = switch,true,tag=去除作者置顶抽奖推广
+banner = switch,true,tag=去除热点轮播横幅
+hot_tabs = switch,true,tag=精简热点频道栏（保留全部）
+home_topics = switch,true,tag=隐藏首页推荐频道图标栏
+notify = switch,true,tag=隐藏已推荐新内容提示
+
+feed_ads = switch,true,tag=去除首页推荐推广
+
+[Rewrite]
+response if ${search} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.body.text? | type) == \"string\" then .body.text |= ( . as $original | try (fromjson | if type == \"array\" then map(select(.simple_card?.title? != \"相关搜索\")) else . end | tojson) catch $original) else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
+response if ${tags} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.bbs_link_content.content_tags? | type) == \"array\" then .bbs_link_content.content_tags = [] else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
+response if ${lottery} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("if (.result.comment.comments? | type) == \"array\" then .result.comment.comments |= map(select((.comment[0]? | (.top_comment == 1 and .is_link_owner == 1 and ((.text // \"\") | (contains(\"openLink\") and test(\"抽奖|抽[0-9]+个CDKEY|赠送CDKEY|福利抽取\"; \"i\"))))) | not)) else . end")
+response if ${search} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/web\/view(\?|$)/i then response.json.jq("if (.result.link | type) == \"object\" then .result.link |= (if (.content | type) == \"array\" then .content |= map(select(.simple_card?.title? != \"相关搜索\")) else . end ) else . end")
+response if ${tags} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/web\/view(\?|$)/i then response.json.jq("if (.result.link | type) == \"object\" then .result.link |= (if (.content_tags | type) == \"array\" then .content_tags = [] else . end) else . end")
+response if ${search} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds(\?|$)/i then response.json.jq("def clean: (if (.body.text? | type) == \"string\" then .body.text |= ( . as $original | try (fromjson | if type == \"array\" then map(select(.simple_card?.title? != \"相关搜索\")) else . end | tojson) catch $original) else . end); if (.result.links | type) == \"array\" then .result.links |= map(if (.link_content.preload_detail? | type) == \"object\" then .link_content.preload_detail |= clean else . end) else . end")
+response if ${tags} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds(\?|$)/i then response.json.jq("def clean: (if (.bbs_link_content.content_tags? | type) == \"array\" then .bbs_link_content.content_tags = [] else . end); if (.result.links | type) == \"array\" then .result.links |= map(if (.link_content.preload_detail? | type) == \"object\" then .link_content.preload_detail |= clean else . end) else . end")
+response if ${banner} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/news(\?|$)/i then response.json.jq("if (.result.links | type) == \"array\" then .result.links |= map(select((.content_type == 23 and (.banners | type) == \"array\") | not)) else . end")
+response if ${hot_tabs} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/maxnews\/app\/setup\/favour\/?(?:\?|$)/i then response.json.jq("if (.result.options | type) == \"array\" and any(.result.options[]; any(.children[]?; .tag.key == \"-1\")) then .result.options |= map(if (.children | type) == \"array\" then .children |= map(select(.tag.key == \"-1\")) else . end) else . end")
+response if ${home_topics} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/banner\/?(?:\?|$)/i then response.json.jq("if (.result.topic_banner | type) == \"object\" then .result.topic_banner |= (.top_topics = [] | .subscribed_topics = []) else . end")
+response if ${notify} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/?(?:\?|$)/i then response.json.jq("if (.result | type) == \"object\" then del(.result.notify_msg) else . end")
+
+response if ${feed_ads} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/?(?:\?|$)/i then response.json.jq("if (.result.links? | type) == \"array\" then .result.links |= map(select((.feedback_config?.extra?.feed_type? == \"ad\") | not)) else . end")
+
+[MitM]
+hostname = api.xiaoheihe.cn
