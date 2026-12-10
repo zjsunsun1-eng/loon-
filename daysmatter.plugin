@@ -1,0 +1,16 @@
+#!name=倒数日去广告
+#!date=2026-12-11 06:43
+#!author=The Last of Us
+#!desc=倒数日净化：保留倒数事件、账户、同步、节假日及默认事件接口；清空网络推广、每日新闻、历史上的今天等附加内容。
+#!icon=https://pic.yupoo.com/fotomag/FtyZ0Nlq/VPc2T.png
+#!requirement=3.5.1(983)
+
+[Rewrite]
+response if ${url} ~= /^https:\/\/app-cdn\.2q10\.com\/app\/idays\/popups(?:\?|$)/ then response.json.jq(".page_popups = []")
+response if ${url} ~= /^https:\/\/app-cdn\.2q10\.com\/app\/idays\/honored(?:\?|$)/ then response.json.jq(".apps = [] | .grids = [] | .banner_popups = [] | .banner = [] | .badge = {} | .enable_dm_cam = false | .enable_idaily = false | .analytics = {}")
+response if ${url} ~= /^https:\/\/idays-cdn\.2q10\.com\/app\/idays\/app_ad(?:\?|$)/ then response.json.jq("false")
+response if ${url} ~= /^https:\/\/idays-cdn\.2q10\.com\/app\/idays\/on_this_day(?:\?|$)/ then response.json.jq("map_values([])")
+response if ${url} ~= /^https:\/\/idaily-cdn\.appcloudcdn\.com\/api\/list\/v3\/android_mini\/zh_hans\?(?:[^#]*&)?app_ver=52(?:&|$)/ then response.json.jq("[]")
+
+[MitM]
+hostname = app-cdn.2q10.com, idays-cdn.2q10.com, idaily-cdn.appcloudcdn.com
