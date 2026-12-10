@@ -1,0 +1,49 @@
+// Loon response script. Fail open; do not modify unrelated responses.
+(function () {
+  try {
+    const a = typeof $argument === 'object' && $argument ? $argument : {};
+    const on = k => a[k] === true || a[k] === 'true';
+    const url = $request.url || '';
+    const raw = $response.body;
+    if (typeof raw !== 'string' || !raw) return $done({});
+    const d = JSON.parse(raw);
+    if (!d || d.code !== 0) return $done({});
+    let changed = false;
+    if (/\/@\/lists\/getListElements\//i.test(url)) {
+      let req;
+      try { req = JSON.parse($request.body); } catch (_) { return $done({}); }
+      if (!req || !Array.isArray(d.listElements) || d.commentSetting || req.listName === '评论列表') return $done({});
+      if (on('related') && req.listName === '相关内容列表' && typeof req.contentUrl === 'string') {
+        changed = d.listElements.length > 0;
+        d.listElements = [];
+      } else if (/^\d+_头条列表$/.test(req.listName || '')) {
+        const old = d.listElements;
+        const filtered = old.filter(x => {
+          if (!x || typeof x !== 'object') return true;
+          if (on('ads') && Object.prototype.hasOwnProperty.call(x, 'adCategory') && x.adCategory != null && x.adCategory !== '') return false;
+          if (on('hot') && (x.title === '近期热销推荐' || (x.type === 'biaoTiLan' && x.title === '正在热销') || (x.type === 'game_topic_list' && x.blockPosition === 9))) return false;
+          return true;
+        });
+        // Keep a nonempty feed usable, including ad-only pages.
+        if (filtered.length && filtered.length !== old.length) { d.listElements = filtered; changed = true; }
+      }
+    } else if (/\/@\/postPage\/index\//i.test(url)) {
+      const p = d.post;
+      if (!p || typeof p !== 'object' || Array.isArray(p)) return $done({});
+      if (on('gamecard')) {
+        if (Object.prototype.hasOwnProperty.call(p,'gameInfo') && p.gameInfo != null) { delete p.gameInfo; changed = true; }
+        if (Array.isArray(p.widgetsName)) { const w = p.widgetsName.filter(x => x !== '游戏卡片'); if(w.length !== p.widgetsName.length) {p.widgetsName=w;changed=true;} }
+      }
+      if (typeof p.contentInHtml === 'string') {
+        let h = p.contentInHtml;
+        const tool = /https?:\/\/www\.gamersky\.com\/(?:tools\/map\/|zhuanti\/collectiontopic\/)/i;
+        if (on('buy')) h = h.replace(/<p\b[^>]*\bclass=["']appGameBuyCardIframe["'][^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, '');
+        if (on('collection')) h = h.replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, m => tool.test(m) && /全收集/.test(m) && /<a\b/i.test(m) ? '' : m);
+        if (on('qq')) h = h.replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, m => /欢迎加入《[^<>]+》交流群[：:]/.test(m) && /qm\.qq\.com/i.test(m) ? '' : m);
+        if (on('banner')) h = h.replace(/<a\b[^>]*>(?:(?!<\/a>)[\s\S])*<\/a>/gi, m => /\bclass=["']ImageButton["']/i.test(m) && (tool.test(m) || /https?:\/\/wap\.gamersky\.com\/zhuanti\/tga2026\//i.test(m) || /https?:\/\/app\.gamersky\.com\/zt\/post\/topicPage\.html\?topicId=92\b/i.test(m)) ? '' : m);
+        if (h !== p.contentInHtml) {p.contentInHtml=h;changed=true;}
+      }
+    }
+    return $done(changed ? {body: JSON.stringify(d)} : {});
+  } catch (_) { return $done({}); }
+})();
