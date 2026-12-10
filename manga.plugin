@@ -2,7 +2,7 @@
 #!author=The Last of Us
 #!icon=https://b-manga-clean.vercel.app/manga-icon.png
 #!desc=我的页面入口及福利中心净化，保留购买接口和畅读卡状态。
-#!date=2026-12-11 06:53
+#!date=2026-12-11 06:55
 #!loon_version=3.5.1(983)
 [Argument]
 activity = switch,true,tag=隐藏活动中心
@@ -14,7 +14,7 @@ community = switch,true,tag=隐藏绘星社
 welfare = switch,true,tag=隐藏福利中心
 mall = switch,true,tag=隐藏漫画商城
 club = switch,true,tag=隐藏超漫俱乐部
-home_marketing = switch,true,tag=隐藏首页活动角标（测试）
+home_marketing = switch,true,tag=隐藏首页活动角标
 [Rewrite]
 response if ${activity} == true && ${skin} == false && ${goods} == false && ${novel} == false && ${purchased} == false && ${community} == false && ${welfare} == false && ${mall} == false && ${club} == false && ${url} ~= /^https:\/\/manga\.bilibili\.com\/twirp\/user\.v1\.User\/UCenterConf(?:\?|$)/i then response.json.jq("if .code == 0 and (.data.confs | type) == \"array\" then . | .data.confs |= map(select(.title != \"活动中心\")) else . end")
 response if ${activity} == false && ${skin} == true && ${goods} == false && ${novel} == false && ${purchased} == false && ${community} == false && ${welfare} == false && ${mall} == false && ${club} == false && ${url} ~= /^https:\/\/manga\.bilibili\.com\/twirp\/user\.v1\.User\/UCenterConf(?:\?|$)/i then response.json.jq("if .code == 0 and (.data.confs | type) == \"array\" then . | .data.confs |= map(select(.title != \"个性装扮\")) else . end")
