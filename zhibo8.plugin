@@ -1,13 +1,13 @@
 #!name=直播吧净化
-#!date=2026-12-11 08:46
+#!date=2026-12-11 08:51
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.1(983)
 
 [Argument]
-follow_icons = switch,false,tag=隐藏关注页球队人物栏（实验）
-follow_feed = switch,false,tag=隐藏关注页资讯列表（实验）
+follow_icons = switch,true,tag=隐藏关注页球队人物栏
+follow_feed = switch,true,tag=隐藏关注页资讯列表
 newsads = switch,true,tag=去除新闻列表广告
 mainads = switch,true,tag=去除首页重点广告
 reward = switch,true,tag=去除直播礼物
