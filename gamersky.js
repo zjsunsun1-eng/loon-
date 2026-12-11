@@ -41,6 +41,13 @@
         if (on('collection')) h = h.replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, m => tool.test(m) && /全收集/.test(m) && /<a\b/i.test(m) ? '' : m);
         if (on('qq')) h = h.replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, m => /欢迎加入《[^<>]+》交流群[：:]/.test(m) && /qm\.qq\.com/i.test(m) ? '' : m);
         if (on('banner')) h = h.replace(/<a\b[^>]*>(?:(?!<\/a>)[\s\S])*<\/a>/gi, m => /\bclass=["']ImageButton["']/i.test(m) && (tool.test(m) || /https?:\/\/wap\.gamersky\.com\/zhuanti\/tga2026\//i.test(m) || /https?:\/\/app\.gamersky\.com\/zt\/post\/topicPage\.html\?topicId=92\b/i.test(m)) ? '' : m);
+        if (on('banner')) {
+          // Match only the exact editorial promotion copy and its campaign link.
+          const tga = /https?:\/\/(?:www|wap)\.gamersky\.com\/zhuanti\/(?:tga26ing|tga2026)\/(?:[?"']|$)/i;
+          h = h.replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*<\/p>/gi, m => tga.test(m) && /TGA颁奖全程追踪中<\/a>[！!]\s*颁奖直播、全部奖项、相关资讯看这里就够了[！!]\s*<\/p>/i.test(m) ? '' : m);
+          h = h.replace(/<a\b[^>]*>(?:(?!<\/a>)[\s\S])*<\/a>/gi, m => tga.test(m) && /\bclass=["']ImageButton["']/i.test(m) ? '' : m);
+          h = h.replace(/<a\b[^>]*>(?:(?!<\/a>)[\s\S])*<\/a>\s*<p\b[^>]*>\s*你来决定年度最佳[！!]\s*<\/p>/gi, m => tga.test(m) && /TGA2026游民分会场开启[！!]\s*<\/a>/i.test(m) ? '' : m);
+        }
         if (h !== p.contentInHtml) {p.contentInHtml=h;changed=true;}
       }
     }
