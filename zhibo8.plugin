@@ -1,5 +1,5 @@
 #!name=直播吧净化
-#!date=2026-12-11 19:22
+#!date=2026-12-11 19:26
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
@@ -104,6 +104,7 @@ DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
 response if ${compact_news_image} == true && ${url} ~= /^https:\/\/newsapi\.qiumibao\.com\/application\/app\/(?:\?|$)/i then response.json.jq("if type==\"array\" then map(if type==\"object\" then if .model==\"news\" and (.show_type==1 or .show_type==\"1\") and (.bigimg|type)==\"string\" and (.thumbnail|type)==\"string\" and .thumbnail!=\"\" then del(.show_type,.bigimg,.img_ratio) else . end else . end) else . end")
+response if ${compact_news_image} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/news\/gather\/\d{4}\/\d{2}\/\d{2}_news_v3\.htm(?:\?|$)/i then response.json.jq("if type==\"array\"
 request if ${newsads} == true && ${url} ~= /^http:\/\/118\.178\.168\.156:8091\/allOne\.php\?ad_name=news_list_ios(?:&|$)/i then reject_array(200)
 request if ${mainads} == true && ${url} ~= /^http:\/\/118\.178\.168\.156:8091\/allOne\.php\?ad_name=main_important_ios(?:&|$)/i then reject_array(200)
 request if ${newsads} == true && ${url} ~= /^http:\/\/47\.111\.8\.123:8091\/allOne\.php\?ad_name=news_list_ios(?:&|$)/i then reject_array(200)
