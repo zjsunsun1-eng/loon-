@@ -1,5 +1,5 @@
 #!name=小黑盒净化
-#!date=2026-12-11 12:37
+#!date=2026-12-11 12:45
 #!icon=https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png
 #!desc=净化相关搜索、底部标签、置顶抽奖、热点横幅、频道栏、推荐刷新提示及首页推广帖子。热点保留全部频道；开启即净化。
 #!author=The Last of Us
@@ -40,12 +40,14 @@ response if ${feed_ads} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs
 
 response if ${store_header} == true && ${store_shortcuts} == false && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"header\")) else . end")
 response if ${store_header} == false && ${store_shortcuts} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"mini_app_v2\" and .type!=\"mini_app_v3\")) else . end")
-response if ${store_header} == true && ${store_shortcuts} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"header\")) else . end | if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"mini_app_v2\" and .type!=\"mini_app_v3\")) else . end")
+response if ${store_header} == true && ${store_shortcuts} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= (map(select(.type!=\"header\" and .type!=\"mini_app_v2\" and .type!=\"mini_app_v3\")) | if any(.[]; .type!=\"space\") then .[(map(.type!=\"space\")|index(true)):] else . end) else . end")
 response if ${search_banner} == true && ${search_rank} == false && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end")
 response if ${search_banner} == false && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
 response if ${search_banner} == true && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end | if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
-response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/home_v2\/?(?:\?|$)/i then response.json.jq("if (.result.game_cards|type)==\"array\" then .result.game_cards=[] else . end")
+response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/home_v2\/?(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= (if (.game_cards|type)==\"array\" then .game_cards=[] else . end | if (.stats_orders|type)==\"array\" then .stats_orders=[] else . end | if (.game_card_setting|type)==\"object\" then .game_card_setting |= with_entries(.value=0) else . end) else . end")
 response if ${search_found} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/found(?:\?|$)/i then response.json.jq("if (.result.search_found.list|type)==\"array\" then .result.search_found.list=[] else . end")
+
+response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/game_servers\/?(?:\?|$)/i then response.json.jq("if (.result.bind_infos|type)==\"array\" then .result.bind_infos=[] else . end")
 
 [MitM]
 hostname = api.xiaoheihe.cn
