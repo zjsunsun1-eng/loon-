@@ -1,5 +1,6 @@
 #!name=虎扑净化
-#!date=2026-12-11 14:27
+#!date=2026-12-11 14:31
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
 #!loon_version=3.5.1(983)
