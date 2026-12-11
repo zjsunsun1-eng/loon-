@@ -1,5 +1,5 @@
 #!name=直播吧净化
-#!date=2026-12-11 08:09
+#!date=2026-12-11 08:31
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
@@ -204,6 +204,8 @@ response if ${follow_icons} == false && ${follow_feed} == true && ${url} ~= /^ht
 response if ${follow_icons} == true && ${follow_feed} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.follows | type) == \"array\" then .follows = [] else . end | if (.news | type) == \"array\" then .news = [] | .is_show = false | .refresh_tip = \"\" else . end else . end")
 
 response if ${follow_feed} == true && ${url} ~= /^https:\/\/headline\.qiumibao\.com\/recommend\/list(?:\?|$)/i then response.json.jq("if type == \"object\" and .title == \"我的头条\" and (.news | type) == \"array\" then .news = [] | .is_show = false | .refresh_tip = \"\" else . end")
+
+response if ${follow_feed} == true && ${url} ~= /^https:\/\/s\.qiumibao\.com\/json\/hot\/24hours_v4\.htm(?:\?|$)/i then response.json.jq("if type == \"object\" and .title == \"我的头条\" and (.news | type) == \"array\" then .news = [] | .video = [] | .is_show = false else . end")
 
 [MITM]
 hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com
