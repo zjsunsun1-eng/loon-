@@ -1,5 +1,5 @@
 #!name=虎扑净化
-#!date=2026-12-11 18:01
+#!date=2026-12-11 18:10
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
@@ -46,6 +46,8 @@ nba_news_ad = switch,true,tag=去除NBA资讯分页广告
 
 mine_vip = switch,true,tag=隐藏个人中心双会员卡片（测试）
 
+nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
+
 [Rewrite]
 # 群友投稿方案：仅模拟广告接口；关闭实验开关恢复原规则。
 response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
@@ -88,11 +90,13 @@ response if ${mine_apps} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.
 response if ${forum_ad} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
 response if ${global_ad_mock} == false && ${forum_banner} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/batch\?(?:[^#]*&)?pids=(?:16532|16533)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${forum_pinned} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicTopList|type)==\"array\" then .data.topicTopList |= map(select(.tid!=642772395 and .tid!=\"642772395\")) else . end")
-response if ${forum_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicResources|type)==\"array\" then .data.topicResources |= map(select(((.jumpUrl // \"\") | test(\"^https://h5game\\\\.hupu\\\\.com\\\\?(.*&)?(?:appid=cmzq|game_source=[^&]*banner)(?:&|$)|^huputiyu://webview/openencodeurl\\\\?.*url=https%3A%2F%2Factivity-static\\\\.hupu\\\\.com%2Fcolorbox-activities%2F\";\"i\")) | not)) else . end")
+response if ${forum_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicResources|type)==\"array\" then .data.topicResources=[] else . end")
 
 response if ${global_ad_mock} == false && ${nba_news_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:14828|14831|14836|16351)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 
 response if ${mine_vip} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplapi\/user\/v1\/more(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= del(.vipInfo,.redVipInfo) else . end")
+
+response if ${nba_native_promo} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/basketballapi\/news\/(?:recommendNewsCommonList|newsCommonList)(?:\?|$)/i then response.json.jq("if (.result.newsCommonItems|type)==\"array\" then .result.newsCommonItems |= map(select((.data // {}) as $d | (($d.newsContentType==\"LINK\") and ((($d.linkUrl // \"\") | contains(\"activity-static.hupu.com%2Fshaper%2Fpublished%2F\")) or (($d.linkUrl // \"\") | startswith(\"huputiyu://score/wiki?itemId=628289\")) or (($d.image // \"\") | contains(\"/colorbox-ai-activity/\")))) | not)) else . end")
 
 [MITM]
 hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com
