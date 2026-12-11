@@ -1,5 +1,5 @@
 #!name=虎扑净化
-#!date=2026-12-11 15:21
+#!date=2026-12-11 15:24
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
@@ -20,7 +20,10 @@ football_shortcuts = switch,true,tag=隐藏国际足球冠军经理及游戏入�
 sport_match_ad = switch,true,tag=隐藏NBA及足球比分下方推广
 football_news_ad = switch,true,tag=去除国际足球资讯广告
 
+splash_fast = switch,true,tag=优化开屏广告白屏（测试）
+
 [Rewrite]
+response if ${splash_fast} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=999(?:&|$)/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
 response if ${feed_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:1001|999|5001|16348|16729|1002|1003|1009|5002|16163|16349|16350)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${reply_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:16751|16016|14621)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${deep_talk} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("def hide: if (.deepTalk|type)==\"object\" then .deepTalk |= (.needShow=false | .replyAiShow=false | .guideName=\"\" | .replyGuideName=\"\" | .iconName=\"\") else . end; if type==\"object\" then hide | if (.data|type)==\"object\" then .data |= hide else . end else . end")
