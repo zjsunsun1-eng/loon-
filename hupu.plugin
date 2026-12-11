@@ -1,5 +1,5 @@
 #!name=虎扑净化
-#!date=2026-12-11 16:49
+#!date=2026-12-11 16:58
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
@@ -41,6 +41,8 @@ mine_apps = switch,true,tag=隐藏个人中心我的应用
 forum_pinned = switch,true,tag=隐藏已识别的专区置顶游戏推广
 
 nba_news_ad = switch,true,tag=去除NBA资讯分页广告
+
+mine_vip = switch,true,tag=隐藏个人中心双会员卡片（测试）
 
 [Rewrite]
 response if ${splash_fast} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=999(?:&|$)/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
@@ -174,6 +176,8 @@ response if ${forum_pinned} == false && ${forum_banner} == true && ${url} ~= /^h
 response if ${forum_pinned} == true && ${forum_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicTopList|type)==\"array\" then .data.topicTopList |= map(select(.tid!=642772395 and .tid!=\"642772395\")) else . end | if (.data.topicResources|type)==\"array\" then .data.topicResources |= map(select(((.jumpUrl // \"\") | test(\"^https://h5game\\\\.hupu\\\\.com\\\\?.*(?:game_source=[^&]*banner)(?:&|$)\";\"i\")) | not)) else . end")
 
 response if ${nba_news_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:14828|14831|14836|16351)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+
+response if ${mine_vip} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplapi\/user\/v1\/more(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= del(.vipInfo,.redVipInfo) else . end")
 
 [MITM]
 hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com
