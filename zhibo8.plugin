@@ -1,5 +1,5 @@
 #!name=直播吧净化
-#!date=2026-12-11 10:02
+#!date=2026-12-11 08:51
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
@@ -96,17 +96,6 @@ home20 = switch,true,tag=首页·隐藏羽毛球
 home21 = switch,true,tag=首页·隐藏亚冠精英
 home22 = switch,true,tag=首页·隐藏中甲
 home23 = switch,true,tag=首页·隐藏中乙
-
-recommend_clean = switch,true,tag=推荐页只保留新闻和视频
-config_promo = switch,false,tag=隐藏额外启动推广配置（测试）
-guess_notice = switch,true,tag=拦截竞猜通知
-guess_pop = switch,true,tag=拦截竞猜弹窗
-guess_ep_pop = switch,true,tag=拦截赛事竞猜弹窗
-guess_banner = switch,true,tag=拦截竞猜横幅
-guess_rcd = switch,true,tag=隐藏竞猜推荐横幅
-prematch_guide = switch,true,tag=隐藏赛前分析竞猜引导
-guess_menu = switch,true,tag=隐藏竞猜菜单横幅
-football_ep = switch,true,tag=隐藏足球直播页竞猜模块
 
 [Rule]
 DOMAIN,ggck.qiumibao.com,REJECT
@@ -218,17 +207,5 @@ response if ${follow_icons} == true && ${follow_feed} == true && ${url} ~= /^htt
 
 response if ${follow_feed} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.api.special | type) == \"array\" then .all_sections.match_sections.api.special |= map(if ((.label | type) == \"array\" and (.label | index(\"关注\")) != null) and (.urls.headline.url == \"https://info-api.qiumibao.com/follow/list\") then .urls.headline.spare_enable = false else . end) else . end")
 
-# 参考用户提供的第三方净化规则，按现有独立开关结构整合
-response if ${recommend_clean} == true && ${url} ~= /^https:\/\/headline\.qiumibao\.com\/recommend\/list(?:\?|$)/i then response.json.jq("if (.news|type)==\"array\" then .news |= map(select(.model==\"news\" or .model==\"video\")) else . end")
-response if ${config_promo} == true && ${url} ~= /^https:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/i then response.json.jq("if type==\"object\" then del(.mall,.reward,.pgame,.liveshop,.live_activity_push) else . end")
-request if ${guess_notice} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/c\/notice(?:\?|$)/i then reject_dict(200)
-request if ${guess_pop} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/c\/pop(?:\?|$)/i then reject_dict(200)
-request if ${guess_ep_pop} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/ep\/pop(?:\?|$)/i then reject_dict(200)
-request if ${guess_banner} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/c\/banner(?:\?|$)/i then reject_dict(200)
-response if ${guess_rcd} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/n\/rcd(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then del(.data.banner) else . end")
-response if ${prematch_guide} == true && ${url} ~= /^https:\/\/pre-match\.qiumibao\.com\/pre_match_data\/v\d\/\d+-\d+-\d+\/\d+_fund\.htm(?:\?|$)/i then response.json.jq("if (.data|type)==\"array\" then .data |= map(select(.type!=\"guide\")) else . end")
-response if ${guess_menu} == true && ${url} ~= /^https:\/\/guess\.qiumibao\.com\/api\/c\/menu(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then del(.data.banner) else . end")
-response if ${football_ep} == true && ${url} ~= /^https:\/\/s\.qiumibao\.com\/m\/ios\/json\/zhibo\/zuqiu\/\d+\/match\d+vl\.htm(?:\?|$)/i then response.json.jq("if type==\"object\" then del(.ep_v2,.ep_live) else . end")
-
 [MITM]
-hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, guess.qiumibao.com, pre-match.qiumibao.com
+hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com
