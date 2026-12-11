@@ -1,9 +1,9 @@
 #!name=小黑盒净化
-#!date=2026-12-11 13:09
+#!date=2026-12-11 18:17
 #!icon=https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png
 #!desc=净化相关搜索、底部标签、置顶抽奖、热点横幅、频道栏、推荐刷新提示及首页推广帖子。热点保留全部频道；开启即净化。
 #!author=The Last of Us
-#!loon_version=3.5.1(983)
+#!loon_version=3.5.4(1028)
 
 [Argument]
 search = switch,true,tag=去除相关搜索
@@ -48,15 +48,13 @@ response if ${notify} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/
 
 response if ${feed_ads} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/?(?:\?|$)/i then response.json.jq("if (.result.links? | type) == \"array\" then .result.links |= map(select((.feedback_config?.extra?.feed_type? == \"ad\") | not)) else . end")
 
-response if ${search_banner} == true && ${search_rank} == false && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end")
-response if ${search_banner} == false && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
-response if ${search_banner} == true && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end | if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
+response if ${search_banner} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end")
+response if ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
+
 response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/home_v2\/?(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= (if (.game_cards|type)==\"array\" then .game_cards=[] else . end | if (.stats_orders|type)==\"array\" then .stats_orders=[] else . end | if (.game_card_setting|type)==\"object\" then .game_card_setting |= with_entries(.value=0) else . end) else . end")
 response if ${search_found} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/found(?:\?|$)/i then response.json.jq("if (.result.search_found.list|type)==\"array\" then .result.search_found.list=[] else . end")
 
 response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/game_servers\/?(?:\?|$)/i then response.json.jq("if (.result.bind_infos|type)==\"array\" then .result.bind_infos=[] else . end")
-
-
 
 [Script]
 response if ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i && ${response.status} == 200 && (${store_header} == true || ${store_shortcuts} == true || ${store_single} == true || ${store_recommend} == true || ${store_upcoming} == true || ${store_more} == true || ${store_steam} == true || ${store_hot} == true || ${store_wall} == true || ${store_other} == true) then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/heybox_store.js", {${store_header}, ${store_shortcuts}, ${store_single}, ${store_recommend}, ${store_upcoming}, ${store_more}, ${store_steam}, ${store_hot}, ${store_wall}, ${store_other}}) with requires_body=true, timeout=5, tag="小黑盒游戏库净化"
