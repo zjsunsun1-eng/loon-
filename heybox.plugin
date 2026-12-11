@@ -1,5 +1,5 @@
 #!name=小黑盒净化
-#!date=2026-12-11 06:43
+#!date=2026-12-11 12:37
 #!icon=https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png
 #!desc=净化相关搜索、底部标签、置顶抽奖、热点横幅、频道栏、推荐刷新提示及首页推广帖子。热点保留全部频道；开启即净化。
 #!author=The Last of Us
@@ -16,6 +16,13 @@ notify = switch,true,tag=隐藏已推荐新内容提示
 
 feed_ads = switch,true,tag=去除首页推荐推广
 
+store_header = switch,true,tag=隐藏游戏库顶部轮播推广
+store_shortcuts = switch,true,tag=隐藏游戏库顶部快捷入口
+profile_cards = switch,true,tag=隐藏个人页游戏横排卡片
+search_banner = switch,true,tag=隐藏搜索页轮播广告
+search_found = switch,true,tag=隐藏搜索发现
+search_rank = switch,true,tag=隐藏搜索页热榜
+
 [Rewrite]
 response if ${search} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.body.text? | type) == \"string\" then .body.text |= ( . as $original | try (fromjson | if type == \"array\" then map(select(.simple_card?.title? != \"相关搜索\")) else . end | tojson) catch $original) else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
 response if ${tags} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.bbs_link_content.content_tags? | type) == \"array\" then .bbs_link_content.content_tags = [] else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
@@ -30,6 +37,15 @@ response if ${home_topics} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/
 response if ${notify} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/?(?:\?|$)/i then response.json.jq("if (.result | type) == \"object\" then del(.result.notify_msg) else . end")
 
 response if ${feed_ads} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds\/?(?:\?|$)/i then response.json.jq("if (.result.links? | type) == \"array\" then .result.links |= map(select((.feedback_config?.extra?.feed_type? == \"ad\") | not)) else . end")
+
+response if ${store_header} == true && ${store_shortcuts} == false && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"header\")) else . end")
+response if ${store_header} == false && ${store_shortcuts} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"mini_app_v2\" and .type!=\"mini_app_v3\")) else . end")
+response if ${store_header} == true && ${store_shortcuts} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/game\/all_recommend\/v2(?:\?|$)/i then response.json.jq("if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"header\")) else . end | if (.result.all_list|type)==\"array\" then .result.all_list |= map(select(.type!=\"mini_app_v2\" and .type!=\"mini_app_v3\")) else . end")
+response if ${search_banner} == true && ${search_rank} == false && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end")
+response if ${search_banner} == false && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
+response if ${search_banner} == true && ${search_rank} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/welcome_page\/v2(?:\?|$)/i then response.json.jq("if (.result.ads_banner|type)==\"array\" then .result.ads_banner=[] else . end | if (.result.Lists|type)==\"array\" then .result.Lists=[] else . end")
+response if ${profile_cards} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/account\/home_v2\/?(?:\?|$)/i then response.json.jq("if (.result.game_cards|type)==\"array\" then .result.game_cards=[] else . end")
+response if ${search_found} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/api\/search\/found(?:\?|$)/i then response.json.jq("if (.result.search_found.list|type)==\"array\" then .result.search_found.list=[] else . end")
 
 [MitM]
 hostname = api.xiaoheihe.cn
