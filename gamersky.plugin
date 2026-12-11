@@ -1,7 +1,7 @@
 #!name=游民星空净化
-#!date=2026-12-11 12:32
+#!date=2026-12-11 18:17
 #!desc = 开屏广告、正在热销、文章游戏卡片、相关推荐、购买卡片、推广横幅、全收集工具及QQ群推广净化；远程 JS 自动加载；异常数据直接放行；保留列表压缩兼容；按明确广告标识过滤头条；弹窗保留正常响应结构；异常数据放行
-#!loon_version = 3.5.1(983)
+#!loon_version=3.5.4(1028)
 #!author=The Last of Us
 #!icon = https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/07e2de268684c4520a8771cf0f3e26e619316eec5
 
