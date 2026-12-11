@@ -1,9 +1,9 @@
 #!name = 印象笔记净化
-#!date=2026-12-11 06:43
+#!date=2026-12-11 18:18
 #!author=The Last of Us
 #!icon=https://loon-sunsun.vercel.app/yinxiang-icon.png
 #!desc = 去除首页会员推广横幅；试验隐藏我的页面推广红点。不修改笔记、账号、会员权益和同步。远程 JS 自动加载。
-#!loon_version = 3.5.1(983)
+#!loon_version=3.5.4(1028)
 #!system = iOS,iPadOS
 #!tag = 去广告
 
