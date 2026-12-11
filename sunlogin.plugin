@@ -1,11 +1,13 @@
 #!name=向日葵红包提醒净化
-#!date=2026-12-11 06:43
+#!date=2026-12-11 18:18
 #!author=The Last of Us
 #!icon=https://images-eds-ssl.xboxlive.com/image?format=source&url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxinnoSST5Nl1suiNh_Kvxn8y0aNx5Z7wie5qvors_G5R3Q2p8zLCmPgHifEfgPahP1soQG6MAn2xkERaYOGvRGM-
 #!desc=清空设备列表红包提示数据，保留其他服务字段
 
+#!loon_version=3.5.4(1028)
+
 [Rewrite]
-^https://slapi\.oray\.net/service/used(?:\?|$) response-body-json-replace datas.expire_content "{\"service_content\":[],\"coupons\":{\"coupon_count\":0,\"notify\":0,\"expire_notify\":0,\"content\":{},\"highlight\":{},\"coupons\":[]}}"
+response if ${url} ~= /^https:\/\/slapi\.oray\.net\/service\/used(?:\?|$)/i then response.json.jq("if (.datas|type)==\"object\" then .datas.expire_content = {\"service_content\":[],\"coupons\":{\"coupon_count\":0,\"notify\":0,\"expire_notify\":0,\"content\":{},\"highlight\":{},\"coupons\":[]}} else . end")
 
 [MITM]
 hostname = slapi.oray.net
