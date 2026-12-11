@@ -1,9 +1,9 @@
 #!name=倒数日去广告
-#!date=2026-12-11 06:43
+#!date=2026-12-11 18:18
 #!author=The Last of Us
 #!desc=倒数日净化：保留倒数事件、账户、同步、节假日及默认事件接口；清空网络推广、每日新闻、历史上的今天等附加内容。
 #!icon=https://pic.yupoo.com/fotomag/FtyZ0Nlq/VPc2T.png
-#!requirement=3.5.1(983)
+#!loon_version=3.5.4(1028)
 
 [Rewrite]
 response if ${url} ~= /^https:\/\/app-cdn\.2q10\.com\/app\/idays\/popups(?:\?|$)/ then response.json.jq(".page_popups = []")
