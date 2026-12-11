@@ -1,0 +1,6 @@
+#!name=虎扑图片缩小测试
+#!desc=仅测试推荐流单张普通图片尺寸，不修改原图链接、亮回复或帖子正文。
+[Script]
+http-response ^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[^/]+\/buffer\/hotList(?:\?|$) script-path=https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/test/hupu-image-size.js, requires-body=true, timeout=10, tag=虎扑图片缩小
+[MITM]
+hostname = games.mobileapi.hupu.com
