@@ -1,5 +1,5 @@
 #!name=游民星空净化
-#!date=2026-12-11 06:39
+#!date=2026-12-11 12:22
 #!desc = 开屏广告、正在热销、文章游戏卡片、相关推荐、购买卡片、推广横幅、全收集工具及QQ群推广净化；远程 JS 自动加载；异常数据直接放行；保留列表压缩兼容；按明确广告标识过滤头条；弹窗保留正常响应结构；异常数据放行
 #!loon_version = 3.5.1(983)
 #!author=The Last of Us
@@ -17,6 +17,8 @@ buy = switch,true,tag=去除购买卡片
 collection = switch,true,tag=去除全收集工具推广
 qq = switch,true,tag=去除QQ群推广
 
+post_ad = switch,true,tag=去除文章底部及关联广告
+
 [Rule]
 DOMAIN,ad.gamersky.com,REJECT
 DOMAIN,ads.gamersky.com,REJECT
@@ -31,6 +33,7 @@ request if ${ads} == true && ${url} ~= /^https?:\/\/app\.gamersky\.com\/app\/ad\
 request if ${ads} == true && ${url} ~= /^https?:\/\/app\.gamersky\.com\/v2\/advert\//i then reject(200)
 response if ${ads} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAppPopupAd(?:[\/?]|$)/i then response.json.jq(`if type == "object" and has("info") then .info = null else . end`)
 request if ${ads} == true && ${url} ~= /^https?:\/\/(?:router[0-9]*|app)\.gamersky\.com\/v1\/statisticAd(?:[\/?]|$)/i then reject_dict(200)
+response if ${post_ad} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAdInPostPage(?:[\/?]|$)/i then response.json.jq(`if type == "object" then (if has("bottomAdInfo") then .bottomAdInfo = null else . end) | (if has("relatedAdInfo") then .relatedAdInfo = null else . end) else . end`)
 [Script]
 response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/lists\/getListElements\//i && ${response.status} == 200 && (${related} == true || ${hot} == true || ${ads} == true) then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/gamersky.js", {${related}, ${hot}, ${ads}}) with requires_body=true, timeout=5, tag="游民列表净化"
 response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/postPage\/index\//i && ${response.status} == 200 && (${gamecard} == true || ${banner} == true || ${buy} == true || ${collection} == true || ${qq} == true) then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/gamersky.js", {${gamecard}, ${banner}, ${buy}, ${collection}, ${qq}}) with requires_body=true, timeout=5, tag="游民文章净化"
