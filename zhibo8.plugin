@@ -1,9 +1,9 @@
 #!name=直播吧净化
-#!date=2026-12-11 08:51
+#!date=2026-12-11 18:17
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
-#!loon_version=3.5.1(983)
+#!loon_version=3.5.4(1028)
 
 [Argument]
 follow_icons = switch,true,tag=隐藏关注页球队人物栏
@@ -199,11 +199,8 @@ response if ${home21} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/c
 response if ${home22} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.labels | type) == \"object\" then .all_sections.match_sections.labels |= (reduce [\"show\",\"blacks_disable\"][] as $k (. ; if (.[$k] | type) == \"array\" then .[$k] |= map(select(. != \"中甲\")) else . end) | if (.init | type) == \"array\" then .init |= map(select(.label != \"中甲\")) else . end) else . end")
 response if ${home23} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.labels | type) == \"object\" then .all_sections.match_sections.labels |= (reduce [\"show\",\"blacks_disable\"][] as $k (. ; if (.[$k] | type) == \"array\" then .[$k] |= map(select(. != \"中乙\")) else . end) | if (.init | type) == \"array\" then .init |= map(select(.label != \"中乙\")) else . end) else . end")
 
-response if ${follow_icons} == true && ${follow_feed} == false && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.follows | type) == \"array\" then .follows = [] else . end else . end")
-response if ${follow_icons} == false && ${follow_feed} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.news | type) == \"array\" then .news = [] | .is_show = false | .refresh_tip = \"\" else . end else . end")
-response if ${follow_icons} == true && ${follow_feed} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.follows | type) == \"array\" then .follows = [] else . end | if (.news | type) == \"array\" then .news = [] | .is_show = false | .refresh_tip = \"\" else . end else . end")
-
-
+response if ${follow_icons} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.follows | type) == \"array\" then .follows = [] else . end else . end")
+response if ${follow_feed} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.com\/follow\/list(?:\?|$)/i then response.json.jq("if type == \"object\" then . | if (.news | type) == \"array\" then .news = [] | .is_show = false | .refresh_tip = \"\" else . end else . end")
 
 response if ${follow_feed} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.api.special | type) == \"array\" then .all_sections.match_sections.api.special |= map(if ((.label | type) == \"array\" and (.label | index(\"关注\")) != null) and (.urls.headline.url == \"https://info-api.qiumibao.com/follow/list\") then .urls.headline.spare_enable = false else . end) else . end")
 
