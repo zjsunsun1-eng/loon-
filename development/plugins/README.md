@@ -1,0 +1,17 @@
+# 独立插件维护档案索引
+
+先读 ../AGENTS.md，按目标应用选择档案。每个文件单独维护；不把另一插件的接口或测试经验当成当前 APP 事实。
+
+| 正式插件 | 开关数（初建源码） | 档案 |
+|---|---:|---|
+| 虎扑 | 34 | [hupu.md](hupu.md) |
+| 直播吧 | 91 | [zhibo8.md](zhibo8.md) |
+| 游民星空 | 11 | [gamersky.md](gamersky.md) |
+| 小黑盒 | 22 | [heybox.md](heybox.md) |
+| IT之家 | 5 | [ithome.md](ithome.md) |
+| 向日葵 | 0 | [sunlogin.md](sunlogin.md) |
+| 倒数日 | 0 | [daysmatter.md](daysmatter.md) |
+| 印象笔记 | 2 | [yinxiang.md](yinxiang.md) |
+| 哔哩哔哩漫画 | 24 | [manga.md](manga.md) |
+
+历史研究：[淘宝](taobao.md) · [淘宝闪购](taobao-flash.md) · [参考插件及其他项目](other.md)。这些不代表已独立上线。新插件开工先建独立记录。原始代码索引见 ../SOURCE_INDEX.md。
