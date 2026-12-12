@@ -1,0 +1,8 @@
+#!name=哔哩哔哩漫画横幅测试
+#!author=The Last of Us
+#!desc=仅净化 GetCardMockBanner 推广返回，不修改其他接口
+#!icon=https://b-manga-clean.vercel.app/manga-icon.png
+[Script]
+http-response ^https:\/\/manga\.bilibili\.com\/twirp\/card\.v1\.Card\/GetCardMockBanner(?:\?|$) script-path=https://manga-banner-test.vercel.app/banner.js, requires-body=true, tag=横幅净化
+[MitM]
+hostname=manga.bilibili.com
