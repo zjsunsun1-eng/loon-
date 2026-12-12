@@ -1,0 +1,39 @@
+# 游民星空净化 · 独立开发记录
+
+初建 2026-12-12。证据等级见 ../AGENTS.md 与 ../MEMORY.md。A=直接源码/脱敏结构/提交；B=真机反馈；C=历史摘要；缺失明确标记。当前 GitHub 基线：7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e。
+
+## 源码与版本（A）
+- [gamersky.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/gamersky.plugin) · blob `4035fcda7d44a1c9d47b28260e8bcc25905d2f6d`
+- [gamersky.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/gamersky.js)
+- 生产订阅：https://loon-sunsun.vercel.app/gamersky.plugin
+- #!name=游民星空净化
+- #!date=2026-12-11 18:17
+- #!desc = 开屏广告、正在热销、文章游戏卡片、相关推荐、购买卡片、推广横幅、全收集工具及QQ群推广净化；远程 JS 自动加载；异常数据直接放行；保留列表压缩兼容；按明确广告标识过滤头条；弹窗保留正常响应结构；异常数据放行
+- #!loon_version=3.5.4(1028)
+
+## 当前仓库开关（A，11个）
+| 键 | 默认 | 说明 |
+|---|---|---|
+| feed_compat | true | 列表压缩兼容（刷新修复） |
+| splash | true | 去除开屏广告 |
+| ads | true | 去除广告接口 |
+| related | true | 去除文章相关推荐 |
+| hot | true | 去除正在热销 |
+| gamecard | true | 去除文章游戏卡片 |
+| banner | true | 去除推广横幅 |
+| buy | true | 去除购买卡片 |
+| collection | true | 去除全收集工具推广 |
+| qq | true | 去除QQ群推广 |
+| post_ad | true | 去除文章底部及关联广告 |
+
+## 目标与恢复历史
+去正在热销、相关推荐、想玩游戏/购买卡片、文章横幅、全收集地图/工具站/专题/Q群推广、分享/点赞/弹窗；保留评论、正常列表、右侧游戏刷新。早期本地JS成功过部分功能；本地中文脚本路径曾显示空白、首次相关推荐/想玩、分享栏仍在（B/C），路径问题是推测。后转远程 JS，合并中文名 游民星空去广告合集 → 游民星空净化。用户确认首页生效、右侧游戏正常刷新；不是所有早期目标都确认成功。旧文件曾名 游民星空净化.js、游民星空去广告合集.plugin，精确历史版本需补证。
+12-11 1ea7b443eee7 原生文章底部/关联广告；5a466e277d86 TGA精确推广块；076a4a25a878 更新时间；后3.5.4基线。保留 feed_compat 刷新兼容。
+## 代码机制（A）
+router*.gamersky.com/@/lists/getListElements/：解析请求 listName/contentUrl；code=0，listElements，commentSetting；评论列表/异常放行；相关内容列表清空；头条按 adCategory、近期热销推荐、biaoTiLan标题正在热销、game_topic_list/blockPosition=9。过滤后空 feed 时保留原列表，避免刷新卡死。
+postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInHtml 仅匹配 appGameBuyCardIframe、全收集链接、QQ群推广、ImageButton 特定专题/TGA横幅与确切文案；不全局删图片。adSystem/ad/getAdAtLaunchView、getAppPopupAd、getAdInPostPage、app/config 精确 JSON 修改；完整字段参考源码。
+## 未完成与回归
+分享栏/点赞历史首轮未成功，后续确切测试缺失；出现新的广告才重抓包。重点测试首页连续刷新、右侧游戏、评论及正常文章内图片、购买流程。历史本地JS空白时检查脚本路径、MITM、启用脚本及实际命中。
+
+## 维护说明
+完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
