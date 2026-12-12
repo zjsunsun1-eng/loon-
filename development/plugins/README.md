@@ -15,3 +15,8 @@
 | 哔哩哔哩漫画 | 24 | [manga.md](manga.md) |
 
 历史研究：[淘宝](taobao.md) · [淘宝闪购](taobao-flash.md) · [参考插件及其他项目](other.md)。这些不代表已独立上线。新插件开工先建独立记录。原始代码索引见 ../SOURCE_INDEX.md。
+
+## 虎扑历史源码专档
+- [双会员推广七轮试验](hupu-vip-test-history.md)
+- [搜索、专区、视频频道试验](hupu-navigation-test-history.md)
+- [图片布局试验](hupu-image-test-history.md)
