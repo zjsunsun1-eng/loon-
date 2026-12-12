@@ -1,0 +1,9 @@
+#!name=测试版
+#!desc=哔哩哔哩漫画首页轮播横幅独立测试，仅清空 Comic/Banner 数据，保留其他功能。
+#!author=ChatGPT
+
+[Script]
+http-response ^https:\/\/manga\.bilibili\.com\/twirp\/comic\.v1\.Comic\/Banner(?:\?|$) script-path=https://loon-sunsun.vercel.app/bilibili_manga_banner.js, requires-body=true, timeout=10, tag=漫画横幅
+
+[MitM]
+hostname = manga.bilibili.com
