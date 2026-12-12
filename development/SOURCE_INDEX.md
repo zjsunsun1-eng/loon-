@@ -1,0 +1,38 @@
+# 源码、JS 与发布基线索引
+
+初建 2026-12-12。权威 GitHub 源码基线 commit `7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e`，主服务器 Vercel 部署 `dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K`。档案中链接固定 commit，完整源码/规则/开关/图标引用由 Git 历史长期保存，不在说明文档重复粘贴。未来每次变更追加新版本与对应 commit。下面为本次实际读取后的比较结果；UID 与 Git blob SHA 是不同标识体系，不直接比较。
+
+## 主生产项目：18个文件
+稳定域名 https://loon-sunsun.vercel.app/ 。实际对比所有8个正式插件及5个正式JS：4个插件完全一致，4个差别仅在 JS URL（GitHub raw vs Vercel），5个JS完全一致。不得直接把 GitHub plugin 覆盖到线上导致改用 raw；恢复生产时按此映射或已验证 Vercel 快照。
+
+| 文件 | GitHub 基线 | 线上关系 / Vercel UID |
+|---|---|---|
+| [daysmatter.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/daysmatter.plugin) | `fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd` | 完全相同；`884912409dc9be9fd7a3ef26900e9f461895f584` |
+| [gamersky.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/gamersky.plugin) | `4035fcda7d44a1c9d47b28260e8bcc25905d2f6d` | 仅2处JS URL替换；`0e4948798865a9193550bdf39725e19db670918b` |
+| [heybox.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/heybox.plugin) | `6b86bd3c2bcd0536aebb8f55303623ab6aa246cb` | 仅1处JS URL替换；`ee0f61d05faa7dbcb1418a1e13ed1b4b3f548e03` |
+| [hupu.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/hupu.plugin) | `5d3e3f4e5738adef5f2e278a134d11195d9f4624` | 完全相同；`63d0aaedefb9288ac2e6a1ce6d917d28b8f9b6f0` |
+| [ithome.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/ithome.plugin) | `b32aaf7204a600d8205b87dd8d3b56a00f0bac7c` | 完全相同；`60017d8e4c9d4c93694baf149b26bb866bcb2a9b` |
+| [sunlogin.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/sunlogin.plugin) | `31ba2bbb12568fbae9bf84269461fa85afb0128f` | 完全相同；`1fe341f4a765af1b80c003f9a3b80050642fab0d` |
+| [yinxiang.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/yinxiang.plugin) | `bd08a0f0dc14191a5a5777247bdd80a3e57888d3` | 仅1处JS URL替换；`90a2a47bffc12f9110e5f76c761318063de616f5` |
+| [zhibo8.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8.plugin) | `fc844fca1011e7829d2358cf764ff540522d5317` | 仅1处JS URL替换；`06b628c0c17da8ae3cb02f35b2a9da3efb70f5d8` |
+| [gamersky.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/gamersky.js) | `00025b5e551bbbc978219ea08048b09db343c0e3` | 完全相同；`43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a` |
+| [heybox_store.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/heybox_store.js) | `95f08e2dd1f6a070cde0fb25a6f926e8beb99a92` | 完全相同；`d484ce679599cbe6b5a580569a96c8c7d92aa41e` |
+| [hupu_nav_request.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/hupu_nav_request.js) | `714858f4327ff5613440ef73cb4e8d56d2ab98ac` | 完全相同；`9746ef2e2d444c0fff43984fc8b0872fcf94c65f` |
+| [yinxiang_promo.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/yinxiang_promo.js) | `6e3687847019d474e253f1ffb8689d2055584f54` | 完全相同；`53bedb5e3e60a73d6452e58ba0790dc743ec3adf` |
+| [zhibo8_compact.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8_compact.js) | `e2e55e457269d0e2e2c3589809e57332b98973ce` | 完全相同；`37f575dfd3f85471ac26799971b48fd08a0ee843` |
+| bilibili_manga_test.plugin | 基线根路径404；[线上源码归档](snapshots/2026-12-12/primary/bilibili_manga_test.plugin) | 200；00dd71ed6de4e5fa87c3871611d9aca545f97c9d |
+| bilibili_manga_banner.js | 基线根路径404；[线上源码归档](snapshots/2026-12-12/primary/bilibili_manga_banner.js) | 200；bec382ce3060f43b395efb7edf3c0af7434d1a85 |
+| index.html | 基线根路径404；[线上源码归档](snapshots/2026-12-12/primary/index.html) | 200；b060d6bc29cbae972c183961ec4ba81eb49a0984 |
+| hupu-icon.jpg | 线上图标，未重复上传二进制 | 86a51dffb48c5644017e555fecbdcfe2b8ba4b17 |
+| yinxiang-icon.png | 线上图标，未重复上传二进制 | 9790399358aef20b0f3fe680cc844a5886351690 |
+
+### 生产版本重建映射（仅用于授权部署，不在本次执行）
+游民星空、小黑盒、印象笔记、直播吧的正式线上引用分别为 https://loon-sunsun.vercel.app/gamersky.js、heybox_store.js、yinxiang_promo.js、zhibo8_compact.js；GitHub 对应位置是 https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/ 加同名JS。仅替换上述实际匹配位置可重建本次线上版本；其他规则、时间戳、开关完全一致。虎扑已使用主服务器 JS 版本参数，勿改。此映射已通过实际源代码逐行对比确认。
+
+## 漫画独立项目（后续复核补充，A）
+- 正式订阅 https://b-manga-clean.vercel.app/manga.plugin ，HTTP200，内容与 [仓库 manga.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/manga.plugin) 完全一致（blob 1f95229a71a24739b928f69bccaf22b2a327a2fd，24开关，12-11 18:17）。Vercel dpl_FSXaSLLjk7cPPsmUQ4NV81Ajubwr READY；manga.plugin UID 7ce1a726071d9a2d6af83bd4e26c422063ce2cc6，index.html UID 50f3fe4480499d82d4697cff5f88c9aaddc5b29f，manga-icon.png UID 6d2b3cd1376bcf8b5a03993b22ab9483834a77ae。
+- 另一横幅测试 https://manga-banner-test.vercel.app/banner.plugin 与 banner.js，HTTP200，dpl_CMH18WKLizy97EKsVzP2q6Fr19GD READY。匹配 /twirp/card.v1.Card/GetCardMockBanner，code=0 且 data 是对象时置 {}；见 [plugin](snapshots/2026-12-12/manga-banner-test/banner.plugin) 和 [JS](snapshots/2026-12-12/manga-banner-test/banner.js)。主项目 Comic/Banner 则清 data 数组，两接口不同，不可混用。真机结果仍未找回。
+- 图标及公开现有资源保留 URL/UID，不复制大文件或私有原始素材。现有项目/订阅不因档案而变更。
+
+## 历史测试源码
+GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.plugin) 和 [JS V2](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.js)。后续轮次若未保存源码则标缺失，不能自行伪造旧文件。历史提交索引参见 GIT_HISTORY.md，各独立插件文件保存真实技术过程。原始 HAR、IPA、图片截图不上传。
