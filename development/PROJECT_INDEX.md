@@ -1,0 +1,20 @@
+# 项目和源码索引
+
+| 项目 | 正式源码或入口 | 技术记录 |
+|---|---|---|
+| 虎扑 | hupu.plugin、hupu_nav_request.js | [虎扑](plugins/hupu.md)，会员七轮、导航、图片的历史源码 |
+| 直播吧 | zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md) |
+| 游民星空 | gamersky.plugin、gamersky.js | [游民星空](plugins/gamersky.md) |
+| 小黑盒 | heybox.plugin、heybox_store.js | [小黑盒 Loon](plugins/heybox.md)，[外屏布局](OTHER_PROJECTS.md) |
+| IT之家 | ithome.plugin | [IT之家](plugins/ithome.md) |
+| 向日葵 | sunlogin.plugin | [向日葵](plugins/sunlogin.md) |
+| 倒数日 | daysmatter.plugin | [倒数日](plugins/daysmatter.md) |
+| 印象笔记 | yinxiang.plugin、yinxiang_promo.js | [印象笔记](plugins/yinxiang.md) |
+| 哔哩哔哩漫画 | manga.plugin，横幅试验见 snapshots | [漫画净化](plugins/manga.md)，[漫画提取器](OTHER_PROJECTS.md) |
+| 淘宝、淘宝闪购 | 未确认正式源码，私有快照有待核对的历史试验包 | [淘宝](plugins/taobao.md) · [淘宝闪购](plugins/taobao-flash.md) |
+| 通用过滤镜像和第三方参考 | 公开参考链接及历史观察 | [其他](plugins/other.md) · [经验](MEMORY.md) |
+| Safari GPT 网页翻译 | 私有迁移包中按原名保留已找到的脚本和版本 ZIP | [版本及进度](OTHER_PROJECTS.md) |
+| 小黑盒、游民星空、漫画 IPA 诊断 | 私有迁移包含小黑盒静态布局分析辅助源码。成品及完整构建源码缺失 | [非 Loon 项目](OTHER_PROJECTS.md) |
+| 跨聊天交接模拟 | development/tests/handoff-sync.md | [当前交接](HANDOFF.md) |
+
+实际现行文件的 blob、公开订阅 URL 和部署 UID 见 [SOURCE_INDEX.md](SOURCE_INDEX.md)。生产开关以 [SWITCHES.tsv](SWITCHES.tsv) 所标 Git 快照和当前源码为准。完整维护记录以 [Git 历史](GIT_HISTORY.md) 和仓库为准。

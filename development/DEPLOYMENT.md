@@ -20,3 +20,6 @@
 
 ## 已知回滚点
 虎扑 08:12 dpl_4mKj2JAXgpFeaamk3AmQtmVSmqg8；08:22 dpl_HVbPGwyUaXkCTJcpP8KfCmqmnPVo；08:44 dpl_FY6wR3hH2JzuvopjFMYEMyrJZwyS；11:24 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K。旧版 12-11 18:10 dpl_EhrwfSvamwgLmEmPue6U2oWJsvHR（历史记录）。核对前不要直接回滚。档案建立只提交 GitHub 文档，不触发主动 Vercel 部署。
+
+## 本地迁移说明
+2026-12-12 经项目列表重新确认主项目 loon-sunsun、漫画 b-manga-clean 与独立测试项目存在。上述部署 ID 来自原档案的历史核对；迁移不重新发布，线上状态以每次实际查询为准。原仓库和生产包 JS 引用存在已知差异，按 SOURCE_INDEX.md 核对。私有归档与 development/ 均不进入部署目录。

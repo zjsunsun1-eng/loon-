@@ -22,3 +22,6 @@
 
 ## 当前开发交接入口
 每次恢复未完成的测试版本，先直接读取 [HANDOFF.md](HANDOFF.md)。2026-12-12 即时交接模拟测试的第一版记录已经写入 [tests/handoff-sync.md](tests/handoff-sync.md)，等待新聊天读取并制作第二版候选；仅模拟、不部署。原先未被索引导致新聊天报告未找到，具体原因尚未独立确认。
+
+## Codex 本地交接补充
+迁移入口为仓库根 AGENTS.md，项目总览见 [PROJECT_INDEX.md](PROJECT_INDEX.md)。Loon 未验证事项继续按上表推进。非 Loon 工作，包括小黑盒外屏裁切、漫画缓存新版兼容和 Safari 翻译，见 [OTHER_PROJECTS.md](OTHER_PROJECTS.md)。迁移没有产生新的真机结果。旧模拟测试仍按 HANDOFF.md 执行。
