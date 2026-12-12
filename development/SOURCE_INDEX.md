@@ -36,3 +36,6 @@
 
 ## 历史测试源码
 GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.plugin) 和 [JS V2](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.js)。后续轮次若未保存源码则标缺失，不能自行伪造旧文件。历史提交索引参见 GIT_HISTORY.md，各独立插件文件保存真实技术过程。原始 HAR、IPA、图片截图不上传。
+
+### 本次进一步恢复的 Vercel 历史代码
+[虎扑会员七轮源码](plugins/hupu-vip-test-history.md)：7部署/8份文件；[搜索、专区、视频导航源码](plugins/hupu-navigation-test-history.md)：7部署/10份文件；[图片布局源码](plugins/hupu-image-test-history.md)：5部署/10份文件。合计19次历史部署、28份实际源码（包含各次重复版本，非28个不同脚本），全部记录部署 ID、文件 UID 和原始文本；没有读取失败的文件。原始测试结果按 hupu.md 的证据等级理解。
