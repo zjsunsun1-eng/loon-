@@ -1,5 +1,5 @@
 #!name=虎扑净化
-#!date=2026-12-11 18:10
+#!date=2026-12-12 08:12
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
@@ -30,6 +30,7 @@ article_tags = switch,true,tag=隐藏文章底部关联标签（测试）
 sport_recent = switch,true,tag=隐藏查看近期热门比赛
 forum_ad = switch,true,tag=去除话题区帖子列表广告
 search_hot = switch,true,tag=隐藏搜索热门词
+search_hint = switch,true,tag=隐藏大家都在搜及默认搜索词
 search_banner = switch,true,tag=隐藏搜索推广横幅
 
 forum_banner = switch,true,tag=隐藏话题区顶部横幅
@@ -49,6 +50,7 @@ mine_vip = switch,true,tag=隐藏个人中心双会员卡片（测试）
 nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
 
 [Rewrite]
+response if ${search_hint} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[^/]+\/search\/v2\/hintkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" and (.result.list|type)==\"array\" then .result.list=[] else . end")
 # 群友投稿方案：仅模拟广告接口；关闭实验开关恢复原规则。
 response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
 response if ${global_ad_mock} == false && ${splash_fast} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=999(?:&|$)/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
