@@ -1,11 +1,13 @@
 #!name=虎扑净化
-#!date=2026-12-12 08:22
+#!date=2026-12-12 08:44
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
-#!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
+#!desc=净化首页及帖子广告、问AI及问深聊入口；默认交换热榜和视频位置，可选隐藏视频频道。
 #!loon_version=3.5.4(1028)
 
 [Argument]
+hide_video = switch,false,tag=隐藏视频频道
+swap_video = switch,true,tag=交换热榜与视频位置（关闭隐藏后生效）
 topic_bg = switch,true,tag=隐藏专区背景大图
 topic_admin = switch,true,tag=隐藏招募版主及专区信息入口
 topic_team = switch,true,tag=隐藏球队资料
@@ -53,6 +55,8 @@ mine_vip = switch,true,tag=隐藏个人中心双会员卡片（测试）
 nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
 
 [Rewrite]
+response if ${hide_video} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\?/i then response.json.jq("if (.result.topNav.navs|type)==\"array\" then .result.topNav.navs |= map(select(.en != \"videofeed\")) else . end")
+response if ${hide_video} == false && ${swap_video} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\?/i then response.json.jq("if (.result.topNav.navs|type)==\"array\" then .result.topNav.navs |= ((map(.en)|index(\"hotRank\")) as $a | (map(.en)|index(\"videofeed\")) as $b | if $a != null and $b != null then .[$a] as $h | .[$b] as $v | .[$a]=$v | .[$b]=$h else . end) else . end")
 response if ${topic_bg} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.logo=\"\" else . end")
 response if ${topic_team} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.link=null | .data.topic.team_link=null else . end")
 response if ${topic_admin} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsadmin\/v1\/data\/listAdmins(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data.adminApplicable=0 | .data.adminList=[] | .data.title=\"\" else . end")
@@ -105,6 +109,9 @@ response if ${global_ad_mock} == false && ${nba_news_ad} == true && ${url} ~= /^
 response if ${mine_vip} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplapi\/user\/v1\/more(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= del(.vipInfo,.redVipInfo) else . end")
 
 response if ${nba_native_promo} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/basketballapi\/news\/(?:recommendNewsCommonList|newsCommonList)(?:\?|$)/i then response.json.jq("if (.result.newsCommonItems|type)==\"array\" then .result.newsCommonItems |= map(select((.data // {}) as $d | (($d.newsContentType==\"LINK\") and ((($d.linkUrl // \"\") | contains(\"activity-static.hupu.com%2Fshaper%2Fpublished%2F\")) or (($d.linkUrl // \"\") | startswith(\"huputiyu://score/wiki?itemId=628289\")) or (($d.image // \"\") | contains(\"/colorbox-ai-activity/\")))) | not)) else . end")
+
+[Script]
+http-request ^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\? script-path=https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844, requires-body=false, timeout=10, tag=强制请求完整频道配置
 
 [MITM]
 hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com
