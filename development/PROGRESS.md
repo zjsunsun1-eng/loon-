@@ -25,3 +25,7 @@
 
 ## Codex 本地交接补充
 迁移入口为仓库根 AGENTS.md，项目总览见 [PROJECT_INDEX.md](PROJECT_INDEX.md)。Loon 未验证事项继续按上表推进。非 Loon 工作，包括小黑盒外屏裁切、漫画缓存新版兼容和 Safari 翻译，见 [OTHER_PROJECTS.md](OTHER_PROJECTS.md)。迁移没有产生新的真机结果。旧模拟测试仍按 HANDOFF.md 执行。
+
+### 2026-12-12 · [GPT 翻译会话 0.33](plugins/gpt-session/README.md)
+
+独立本地辅助模块，模拟验证通过，待 iPhone 加密读写及刷新恢复测试。未更改正式订阅。
