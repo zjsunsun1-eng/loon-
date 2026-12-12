@@ -1,0 +1,79 @@
+# 虎扑净化 · 独立开发记录
+
+初建 2026-12-12。证据等级见 ../AGENTS.md 与 ../MEMORY.md。A=直接源码/脱敏结构/提交；B=真机反馈；C=历史摘要；缺失明确标记。当前 GitHub 基线：7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e。
+
+## 源码与版本（A）
+- [hupu.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/hupu.plugin) · blob `5d3e3f4e5738adef5f2e278a134d11195d9f4624`
+- [hupu_nav_request.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/hupu_nav_request.js)
+- [hupu-icon.jpg](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/hupu-icon.jpg)
+- [test/hupu-image-size.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.plugin)
+- [test/hupu-image-size.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/test/hupu-image-size.js)
+- 生产订阅：https://loon-sunsun.vercel.app/hupu.plugin
+- #!name=虎扑净化
+- #!date=2026-12-12 11:24
+- #!desc=净化首页及帖子广告、问AI及问深聊入口；默认交换热榜和视频位置，可选隐藏视频频道。
+- #!loon_version=3.5.4(1028)
+
+## 当前仓库开关（A，34个）
+| 键 | 默认 | 说明 |
+|---|---|---|
+| hide_video | false | 隐藏视频频道 |
+| swap_video | true | 交换热榜与视频位置（关闭隐藏后生效） |
+| topic_bg | true | 隐藏专区背景大图 |
+| topic_admin | true | 隐藏招募版主及专区信息入口 |
+| topic_team | true | 隐藏球队资料 |
+| global_ad_mock | true | 全局广告快速拦截（实验） |
+| feed_ad | true | 去除首页信息流广告 |
+| reply_ad | true | 去除帖子回复广告 |
+| deep_talk | true | 隐藏问AI及问深聊 |
+| red_badge | true | 隐藏底部红色数字提醒 |
+| nba_banner | true | 隐藏NBA页面轮播横幅 |
+| football_banner | true | 隐藏国际足球轮播横幅 |
+| nba_shortcuts | true | 隐藏NBA的AI工坊及游戏入口 |
+| football_shortcuts | true | 隐藏国际足球冠军经理及游戏入口 |
+| sport_match_ad | true | 隐藏NBA及足球比分下方推广 |
+| football_news_ad | true | 去除国际足球资讯广告 |
+| splash_fast | true | 优化开屏广告白屏（测试） |
+| article_banner | true | 隐藏文章内已识别的推广图片 |
+| article_tags | true | 隐藏文章底部关联标签（测试） |
+| sport_recent | true | 隐藏查看近期热门比赛 |
+| forum_ad | true | 去除话题区帖子列表广告 |
+| search_hot | true | 隐藏搜索热门词 |
+| search_hint | true | 隐藏大家都在搜及默认搜索词 |
+| search_banner | true | 隐藏搜索推广横幅 |
+| forum_banner | true | 隐藏话题区顶部横幅 |
+| search_rank | true | 隐藏搜索热榜内容（测试） |
+| mine_message | true | 隐藏个人中心消息栏 |
+| mine_subscribe | true | 隐藏个人中心播客及评分插眼 |
+| mine_grids | true | 隐藏个人中心关注浏览点亮收藏 |
+| mine_promo | true | 隐藏个人中心推广卡片 |
+| mine_apps | true | 隐藏个人中心我的应用 |
+| forum_pinned | true | 隐藏已识别的专区置顶游戏推广 |
+| nba_news_ad | true | 去除NBA资讯分页广告 |
+| nba_native_promo | true | 隐藏NBA资讯娱乐推荐及AI工坊推广 |
+
+## 需求与维护基线
+个人中心、首页、帖子、搜索、专区、NBA/足球频道、广告、问AI/问深聊及角标净化；正常文章、评论、消息、关注、频道管理与视频播放不得误伤。当前 8.2.77 研究；11:24 正式版34个开关，Vercel dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K，Git 7ac5f79dcf25。全局广告快速 mock 默认开（实验），hide_video=false、swap_video=true；优先隐藏。其他开关按实际代码。
+## 已解决/重要迭代
+- 12-11：源代码提交覆盖广告位、赛事导航、帖子、搜索、个人中心；逐项真机原始反馈并不齐全。全局 mock goblin.../interfaceAd/getOther/ 返回 HTTP200 {"ad_code":-41,"show_type":0,"ads":[]}，保留旧 pid 规则作为关闭全局开关的回退。1178/1179/1180/1181/1187 无闪屏样本、1197 极短闪（历史聊天）；用户后续表示不闪，因果未证实。不要因归档重写规则。
+- 12-12 08:04/08:12 搜索提示：/search/v2/hintkeylist -> result.list=[]；真机成功，29→30，15130d974fb1。早期 JS 测试转原生 jq，正常搜索保留。
+- 08:18/08:21/08:22 专区：/topics/{id} data.topic.logo=""，realLogo保留，team_link/link=null；/bbsadmin/v1/data/listAdmins data.adminApplicable=0、title=""。首版背景和球队资料去掉，招募变查看版主；补 adminList=[] 后两个专区真机成功，30→33，4ba0de36557f。无需全域封禁图片。
+- 08:28 视频第一轮 video_support=0 未隐藏；08:35 原生请求改写未观察到命中。HAR1207 282条、1208 204条，topNavVersion=1646，navs=[]。08:37 改请求 JS，把 /bpldeviceapi/device/v1/nav/detail 的 topNavVersion 改0；1209 214条，完整列表38项。08:40 独立两开关；1210 929条，完整列表38、隐藏后37、热榜视频交换顺序均观察到。result.topNav.navs[].en=hotRank/videofeed/buffer/nba/fifa；只按 en 处理，不改正常帖子视频。用户明确两功能都成功，08:44 合并33→35，默认交换开、隐藏关。cd690b1f4efd / 29407af63df3。正式 JS 使用主服务器 URL 与版本参数；两个开关都开时隐藏优先。
+## 双会员推广（暂搁置，禁止重复试验）
+目标：去个人中心两个红单/虎扑会员推广原生卡片及占位，不触及会员身份、权益或购买。
+- 1212/1213：themis.hupu.com/ab 中 CLIENT.content[] 的 k/v：vipswitch_ios/vipswitch_v38，原始为字符串1，09:06改0，无效。
+- 09:10：离线会员页面缓存请求诊断；1214 621条；网页及 JS 是点击后的页面，未证明控制入口，无效。
+- 1215（266条，关闭净化）：games.../bplapi/user/v1/more，result.vipInfo 和 redVipInfo 两次完整存在。共同字段 hasVip、expiredTime、iconText、schema、textInfo；vipInfo 还含 vipCardType/vipCardBack/vipCardNightBack/vipCode/vipColor/vipIcon/vipNightColor/vipNightIcon；redVipInfo 含 cardIcon；账号字段不归档。原正式 mine_vip 删除对象已存在，无效。关闭此开关再单测。
+- 09:23 第3版 null，1217 291条，3次两对象为null，UI仍在。09:32 第4版 {}，1218 186条，两次均{}，仍在。09:35 第5版 全局配置0+{}，1219 294条，仍在。1220 353条，APP清缓存后仍在。1215(1) 是旧文件重复上传，不能当作新测试。
+- 10:08 第6版：保留对象，追加 isShow=false；1221 170条，两个对象确实有 false；用户截图文案变化，卡片仍在。说明修改数据不等于控制布局。10:32 第7版：再次删除两个对象+全局开关0；1222 96条，删除成功，UI仍在。此轮重复思路，未来避免。
+- IPA 8.2.77：此前工具实际读得 HCMinePageMembershipCardsView、HCMinePageVipCard、HCUserVipInfo、enableVIPEntrance、enableVIPEntranceOptimize、shouldShowVIPEntrance、updateVipEntranceView 字符串存在；isAvailable 强制赋值、父容器创建条件、其他 Swift 字段/内置文案为旧助手静态分析结论（C，缺反汇编及交叉引用原证据），不可当确证。当前只能说网络数据可改，尚未找到可控制整个原生容器的远程字段。若完全本地渲染，Loon 无法直接操作 UIKit/Swift 视图。未来 APP/Loon 更新可重新调查，勿猜字段；不修改 IPA。
+- 11:24 删除正式 mine_vip 开关及对应删除 vipInfo/redVipInfo 的规则，35→34，其他17线上文件保持，GitHub同步。会员测试订阅停用，不合并任何失败规则。
+## 图片缩放（搁置）
+1186/1188–1195 等测试；buffer/hotList result.data[].data，type=mt，pics、total_pics、light_replies。V1 缩放最长边180无效；V2 360×180 有主观变小反馈但缺受控证明；V3 300×100 无进一步改善；V4 多图及回复无效（回复可能没命中）；V5 CDN resize=180只模糊不变占位；V6 HTML img max120无效，恢复清晰度。旧 V2 源码在 test/。未找到可靠字号参数。不要影响正常图片清晰度。原始 V3–V6 代码未完整恢复；真机摘要 C/B。
+## 测试订阅（已合并/停用，非生产）
+hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test.vercel.app/hupu-topic.plugin；hupu-video-tab-test.vercel.app/hupu-video-tab.plugin；hupu-image-size-test.vercel.app/hupu-image-size.plugin；hupu-vip-card-test.vercel.app/hupu-vip-card.plugin（失败停用）。当前可用性须核对。
+## 回归清单
+冷启动闪白、正常关注/频道管理、搜索与历史、赛事、连续分页、普通评论/视频、正常消息、个人中心、专区关注、图片清晰度。实际开关说明中标测试的仍需对应真机证据。
+
+## 维护说明
+完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
