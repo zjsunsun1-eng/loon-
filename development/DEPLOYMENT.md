@@ -8,7 +8,7 @@
 - GitHub：zjsunsun1-eng/loon-，公开仓库，main；源码版本以 Git commit/文件 blob 为准。
 - Vercel 主项目：loon-sunsun，公开稳定域名 https://loon-sunsun.vercel.app/ 。当前部署 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K；2026-12-12 11:24 虎扑版。项目/团队 ID 可通过已授权 Vercel 工具查取，不保存认证凭据。
 - 主服务器18个文件；原路径不变：bilibili_manga_banner.js、bilibili_manga_test.plugin、daysmatter.plugin、gamersky.js、gamersky.plugin、heybox.plugin、heybox_store.js、hupu-icon.jpg、hupu.plugin、hupu_nav_request.js、index.html、ithome.plugin、sunlogin.plugin、yinxiang-icon.png、yinxiang.plugin、yinxiang_promo.js、zhibo8.plugin、zhibo8_compact.js。
-- 正式独立订阅：域名根路径 + daysmatter.plugin、gamersky.plugin、heybox.plugin、hupu.plugin、ithome.plugin、sunlogin.plugin、yinxiang.plugin、zhibo8.plugin。漫画另有 bilibili_manga_test.plugin 测试，仓库 manga.plugin 与线上正式订阅关系需核对，不能假定同一。
+- 正式独立订阅：域名根路径 + daysmatter.plugin、gamersky.plugin、heybox.plugin、hupu.plugin、ithome.plugin、sunlogin.plugin、yinxiang.plugin、zhibo8.plugin。漫画正式订阅 https://b-manga-clean.vercel.app/manga.plugin ，与仓库 manga.plugin 完全一致，部署 dpl_FSXaSLLjk7cPPsmUQ4NV81Ajubwr；主项目 bilibili_manga_test.plugin 与独立 https://manga-banner-test.vercel.app/banner.plugin 均为横幅试验，后者部署 dpl_CMH18WKLizy97EKsVzP2q6Fr19GD。详见 SOURCE_INDEX.md。
 - 测试域名：hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test.vercel.app/hupu-topic.plugin；hupu-video-tab-test.vercel.app/hupu-video-tab.plugin；hupu-image-size-test.vercel.app/hupu-image-size.plugin；hupu-vip-card-test.vercel.app/hupu-vip-card.plugin。前3已合并相关成功规则；后2停止测试。当前仍可访问性需实时核对。
 
 ## 安全部署及回滚
