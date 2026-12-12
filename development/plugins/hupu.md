@@ -69,7 +69,7 @@
 - IPA 8.2.77：此前工具实际读得 HCMinePageMembershipCardsView、HCMinePageVipCard、HCUserVipInfo、enableVIPEntrance、enableVIPEntranceOptimize、shouldShowVIPEntrance、updateVipEntranceView 字符串存在；isAvailable 强制赋值、父容器创建条件、其他 Swift 字段/内置文案为旧助手静态分析结论（C，缺反汇编及交叉引用原证据），不可当确证。当前只能说网络数据可改，尚未找到可控制整个原生容器的远程字段。若完全本地渲染，Loon 无法直接操作 UIKit/Swift 视图。未来 APP/Loon 更新可重新调查，勿猜字段；不修改 IPA。
 - 11:24 删除正式 mine_vip 开关及对应删除 vipInfo/redVipInfo 的规则，35→34，其他17线上文件保持，GitHub同步。会员测试订阅停用，不合并任何失败规则。
 ## 图片缩放（搁置）
-1186/1188–1195 等测试；buffer/hotList result.data[].data，type=mt，pics、total_pics、light_replies。V1 缩放最长边180无效；V2 360×180 有主观变小反馈但缺受控证明；V3 300×100 无进一步改善；V4 多图及回复无效（回复可能没命中）；V5 CDN resize=180只模糊不变占位；V6 HTML img max120无效，恢复清晰度。旧 V2 源码在 test/。未找到可靠字号参数。不要影响正常图片清晰度。原始 V3–V6 代码未完整恢复；真机摘要 C/B。
+1186/1188–1195 等测试；buffer/hotList result.data[].data，type=mt，pics、total_pics、light_replies。V1 缩放最长边180无效；V2 360×180 有主观变小反馈但缺受控证明；V3 300×100 无进一步改善；V4 多图及回复无效（回复可能没命中）；V5 CDN resize=180只模糊不变占位；V6 HTML img max120无效，恢复清晰度。旧 V2 源码在 test/。未找到可靠字号参数。不要影响正常图片清晰度。初次摘要未取得 V3–V6 代码；后续已从 Vercel 5个历史部署恢复10份源码，另有 GitHub V2，见下面历史档案；旧聊天六轮试验与5个部署的精确映射仍待复核。真机摘要 C/B。
 ## 测试订阅（已合并/停用，非生产）
 hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test.vercel.app/hupu-topic.plugin；hupu-video-tab-test.vercel.app/hupu-video-tab.plugin；hupu-image-size-test.vercel.app/hupu-image-size.plugin；hupu-vip-card-test.vercel.app/hupu-vip-card.plugin（失败停用）。当前可用性须核对。
 ## 回归清单
@@ -77,3 +77,9 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 
 ## 维护说明
 完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
+
+## 恢复的历史源码（A）
+- [双会员七轮测试](hupu-vip-test-history.md)：7次部署、8份实际文件。
+- [搜索、专区、视频频道测试](hupu-navigation-test-history.md)：7次部署、10份实际文件。
+- [图片布局试验](hupu-image-test-history.md)：5次部署、10份实际文件。
+以上均为历史档案而非可直接安装的正式版，不重新部署失败方案。
