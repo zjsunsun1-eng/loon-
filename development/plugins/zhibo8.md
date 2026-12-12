@@ -1,0 +1,121 @@
+# 直播吧净化 · 独立开发记录
+
+初建 2026-12-12。证据等级见 ../AGENTS.md 与 ../MEMORY.md。A=直接源码/脱敏结构/提交；B=真机反馈；C=历史摘要；缺失明确标记。当前 GitHub 基线：7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e。
+
+## 源码与版本（A）
+- [zhibo8.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8.plugin) · blob `fc844fca1011e7829d2358cf764ff540522d5317`
+- [zhibo8_compact.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8_compact.js)
+- 生产订阅：https://loon-sunsun.vercel.app/zhibo8.plugin
+- #!name=直播吧净化
+- #!date=2026-12-11 19:29
+- #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
+- #!loon_version=3.5.4(1028)
+
+## 当前仓库开关（A，91个）
+| 键 | 默认 | 说明 |
+|---|---|---|
+| compact_news_image | true | 资讯大图改为普通小图（测试） |
+| follow_icons | true | 隐藏关注页球队人物栏 |
+| follow_feed | true | 隐藏关注页资讯列表 |
+| newsads | true | 去除新闻列表广告 |
+| mainads | true | 去除首页重点广告 |
+| reward | true | 去除直播礼物 |
+| tags | true | 去除新闻标签及话题 |
+| activities | true | 去除赛事快捷入口 |
+| audio | true | 去除语音直播入口 |
+| topnotice | true | 去除直播置顶提示 |
+| livepromo | true | 去除文字直播推广 |
+| expert | true | 隐藏专家栏目 |
+| predict | true | 隐藏预测栏目 |
+| vip | true | 隐藏会员栏目 |
+| prize | true | 隐藏奖金栏目 |
+| hotrank | true | 隐藏战报热榜 |
+| playertags | true | 隐藏战报球员标签 |
+| ratingguide | true | 隐藏评分提示 |
+| words | true | 隐藏热门搜索 |
+| ranks | true | 隐藏搜索页全部热榜 |
+| page_vip | true | 隐藏个人中心会员横幅 |
+| games | true | 隐藏个人中心游戏中心 |
+| discover | true | 隐藏个人中心发现 |
+| related | true | 隐藏文章相关推荐 |
+| page_tags | true | 隐藏文章球队球员标签 |
+| commentrank | true | 隐藏热评榜标签（试验） |
+| homegame | true | 隐藏首页游戏栏目 |
+| splash | true | 优化后台返回开屏广告 |
+| splash_theme | true | 净化启动主题及弹窗（白闪测试） |
+| replay | true | 隐藏赛事录像栏目 |
+| overview | false | 隐藏赛事赛况栏目 |
+| matchcomment | false | 隐藏赛事评论栏目 |
+| matchrating | false | 隐藏赛事评分栏目 |
+| matchdata | false | 隐藏赛事数据栏目 |
+| matchreport | false | 隐藏赛事战报栏目 |
+| highlights | false | 隐藏赛事集锦栏目 |
+| matchlive | false | 隐藏赛事直播栏目 |
+| matchlineup | true | 隐藏赛事首发栏目 |
+| matchgif | true | 隐藏赛事动图栏目 |
+| matchintel | true | 隐藏赛事情报栏目 |
+| news2 | false | 资讯·隐藏热门 |
+| news3 | false | 资讯·隐藏足球 |
+| news4 | false | 资讯·隐藏NBA |
+| news5 | true | 资讯·隐藏电竞 |
+| news6 | true | 资讯·隐藏中国足球 |
+| news7 | true | 资讯·隐藏中国篮球 |
+| news8 | true | 资讯·隐藏英超 |
+| news9 | true | 资讯·隐藏西甲 |
+| news10 | true | 资讯·隐藏德甲 |
+| news11 | true | 资讯·隐藏意甲 |
+| news12 | true | 资讯·隐藏欧冠 |
+| news13 | true | 资讯·隐藏亚冠精英 |
+| news14 | true | 资讯·隐藏彩经 |
+| news15 | true | 资讯·隐藏法甲 |
+| news16 | true | 资讯·隐藏网球 |
+| news17 | true | 资讯·隐藏斯诺克 |
+| news18 | true | 资讯·隐藏乒乓球 |
+| news19 | true | 资讯·隐藏羽毛球 |
+| news20 | true | 资讯·隐藏中甲 |
+| news21 | true | 资讯·隐藏76人 |
+| news22 | true | 资讯·隐藏湖人 |
+| news23 | true | 资讯·隐藏勇士 |
+| news24 | true | 资讯·隐藏火箭 |
+| news25 | true | 资讯·隐藏骑士 |
+| news26 | true | 资讯·隐藏F1 |
+| news27 | true | 资讯·隐藏开拓者 |
+| news28 | true | 资讯·隐藏精华 |
+| news29 | true | 资讯·隐藏综合 |
+| news30 | true | 资讯·隐藏专题 |
+| home2 | true | 首页·隐藏全部 |
+| home3 | false | 首页·隐藏完赛 |
+| home4 | true | 首页·隐藏专家 |
+| home5 | true | 首页·隐藏全民 |
+| home6 | false | 首页·隐藏足球 |
+| home7 | false | 首页·隐藏NBA |
+| home8 | true | 首页·隐藏电竞 |
+| home9 | true | 首页·隐藏中国足球 |
+| home10 | true | 首页·隐藏中国篮球 |
+| home11 | true | 首页·隐藏西甲 |
+| home12 | true | 首页·隐藏英超 |
+| home13 | true | 首页·隐藏意甲 |
+| home14 | true | 首页·隐藏欧冠 |
+| home15 | true | 首页·隐藏德甲 |
+| home16 | true | 首页·隐藏法甲 |
+| home17 | true | 首页·隐藏网球 |
+| home18 | true | 首页·隐藏斯诺克 |
+| home19 | true | 首页·隐藏乒乓球 |
+| home20 | true | 首页·隐藏羽毛球 |
+| home21 | true | 首页·隐藏亚冠精英 |
+| home22 | true | 首页·隐藏中甲 |
+| home23 | true | 首页·隐藏中乙 |
+
+## 需求与历史
+顶部频道自定义隐藏；战报/专家/预测/会员/奖金；游戏商城、录像、社区、签到、热门搜索与猜你想搜、弹窗、请作者喝咖啡、开屏广告等净化。保留搜索历史、三横线排序、正常赛事/资讯/直播。用户要求先自定义频道排序再隐藏；要重新排序时先关闭隐藏。历史曾用频道1号/2号等标法，当前源码实际命名/默认值优先。不要将旧名称硬套新版。
+12-07 早期三插件合并、8开关（C，缺原版）；后续扩展；白闪曾参考作者规则解决，作者/具体差异缺失。早期 allOne.php 广告请求（曾见 47.111.8.123、118.178.168.156:8091）及 ggck.qiumibao.com redirect，历史使用 reject-200；实际正式规则以源码为准。
+12-11 关注页：9f02ba8255d3 隐藏队伍/资讯；ba565b288c59、23a9422a2145 fallback；e89a5fcbc149 实验默认关闭；9ee2e184b0ea 仅关注页禁 fallback 并恢复共享推荐；1baa4f5e850f 完成已测试开关。7ddbf160dc4c 合入用户规则后，452e93da7aea 恢复已测试08:51版、移除10:02第三方新增，避免过度过滤。过去90/100开关说法是历史摘要，当前按实际源码计数。
+## 重要成功：最新资讯大图→右侧小图
+12-11 9567c6f2b56f 新开关；b3f0de63d297 扩展 gather；23de9a70ef2d 加 JS；4937ed98a36b latest gather 使用 response script，NBA jq 保留。真机反馈成功（B）。zhibo8_compact.js：仅数组、item.model === "news"、String(show_type)==="1"、bigimg 为字符串、thumbnail有效时 delete show_type/bigimg/img_ratio；保持 thumbnail/标题/文章元数据；异常原样放行。不能粗暴删除所有图片或将 CDN 缩图视为布局调整。
+## 主要接口及回归
+headline.qiumibao.com、a.qiumibao.com、rn.qiumibao.com、search.qiumibao.com、s.qiumibao.com、nc.qiumibao.com、api.qiumibao.com、dingshi2.qiumibao.com、rating.qiumibao.com、info-api.qiumibao.com、newsapi.qiumibao.com；早期 guess/pre-match 主机记录，当前 MITM 以实际源码为准。
+newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_reward=false；nc.../native/ios/json/...htm ai_label/news_content tag；api.../application/saishi/index.php data.activities=[]；s.../m/ios/json/zhibo/...htm audio/audio_v2/channel；dingshi2文字直播精准过滤；赛事会员/预测开关、频道、搜索及各种匹配参见完整源码。重要回归：关注页、最新/各体育频道、赛事直播/评分/集锦、搜索历史、正常视频、后台返回白闪、频道管理；未逐项恢复的真机测试不要标成功。
+曾有7.0.4在iOS 27.3 beta3灵动岛通知消失而7.0.0正常（用户反馈），这是 APP 兼容问题，未证明由 Loon 造成。
+
+## 维护说明
+完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
