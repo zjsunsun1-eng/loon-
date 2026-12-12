@@ -1,0 +1,28 @@
+# Loon 永久开发档案
+
+初建：2026-12-12（北京时间）。基线：[7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e](https://github.com/zjsunsun1-eng/loon-/commit/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e)。档案不参与插件运行。
+
+证据等级：A＝本次直接读取的源码、提交、脱敏抓包结构或部署元数据；B＝用户明确真机反馈/原聊天可见记录；C＝恢复的历史摘要或此前助手结论，待原始证据复核；H＝假设；缺失＝没有足够记录。部署成功不等于真机成功。
+
+## 接口索引（仅脱敏路径/字段，不含账号请求头、完整查询串）
+| 应用/接口 | 数据结构及操作 |
+|---|---|
+| 虎扑 games.mobileapi.hupu.com/.../search/v2/hintkeylist | result.list=[]，1205等捕获为空，之前10项 |
+| 虎扑 bbs.mobileapi.hupu.com/.../topics/{id} | data.topic.logo 清空；realLogo保留；link/team_link=null |
+| 虎扑 bbs.mobileapi.hupu.com/.../bbsadmin/v1/data/listAdmins | data.adminApplicable=0, adminList=[], title=''；1205看到三字段 |
+| 虎扑 games.mobileapi.hupu.com/.../bpldeviceapi/device/v1/nav/detail | topNavVersion=0；result.topNav.navs[].en：hotRank、videofeed、buffer、nba、fifa 等；1207/1208为空，1209=38，1210隐藏=37/互换=38 |
+| 虎扑 games.mobileapi.hupu.com/.../bplapi/user/v1/more | result.vipInfo、redVipInfo；原始1215对象含 hasVip、iconText、textInfo、schema 等；删除/null/{}、附加 isShow 均不能隐藏容器 |
+| 虎扑 themis.hupu.com/ab | CLIENT.content[] 的 k/v；vipswitch_ios、vipswitch_v38 原始为字符串'1'，改'0'无效 |
+| 虎扑 bbs.mobileapi.hupu.com/.../bbsallapi/lego/data | data.pageInfo.name 前缀 我的页_；data.cards[].code：infobox、subscribe、grids、advertisement、multiIcon |
+| 虎扑 goblin.hupu.com/.../interfaceAd/getOther/v3 | 正式全局快速 mock HTTP200，ad_code=-41,show_type=0,ads=[]；保留 slot fallback，详见 hupu.plugin |
+| 虎扑 games.mobileapi.hupu.com/.../buffer/hotList | result.data[].data 的 pics、total_pics、light_replies；图片尺寸字段不等于客户端占位 |
+| 游民星空 router*.gamersky.com/@/lists/getListElements/ | 请求 listName、contentUrl；响应 code=0/listElements/commentSetting。评论放行；相关内容列表清空；头条按 adCategory、biaoTiLan/正在热销、game_topic_list/blockPosition=9 过滤 |
+| 游民星空 router*.gamersky.com/@/postPage/index/ | post.gameInfo、widgetsName、contentInHtml；精准 HTML 片段/链接过滤购买、全收集、QQ群、TGA推广 |
+| 小黑盒 api.xiaoheihe.cn/game/all_recommend/v2 | result.all_list，type=title/name/space/header/mini_app_v2/v3/middle_game_card_video/game_card_single_with_tab；offset 分页 |
+| 印象笔记 app.yinxiang.com | Thrift RPC getMarketingPromotionCardV4、getMarketingPromotionActivityListV3、getMarketingPromotionActivityEntry；按精确响应结构、保留序列号 |
+| 直播吧 headline.qiumibao.com 等 | 资讯数组 item.model=news/show_type/bigimg/thumbnail/img_ratio；详细接口以 zhibo8.plugin 为准；早期广告 allOne.php 与 redirect 规则见插件历史 |
+| 倒数日 dmtr/users/mine、dmtr/inbox/{id}、m/dmtr/inbox/entries/{id} | 历史抓包二进制，未定位未读字段，不能封整个同步接口 |
+| 其余应用 | 对应独立档案和不可变源码索引，规则为实际执行的权威来源 |
+
+## 重要证据清单
+直接复核 HAR 时已做 base64 解码（如有），仅提取结构和计数，不上传原始数据。1205=201请求；1206=141；1207=282；1208=204；1209=214；1210=929；1212=370；1213=268；1214=621；1215=266；1217=291；1218=186；1219=294；1220=353；1221=170；1222=96。1215两会员对象存在两次；1217三个响应均null；1218两次均{}；1219/1220均{}；1221两个 isShow=false；1222对象缺失。具体全部请求列表和敏感内容不归档。
