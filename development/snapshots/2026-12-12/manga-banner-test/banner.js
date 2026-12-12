@@ -1,0 +1,1 @@
+try { var o=JSON.parse($response.body); if(o.code===0 && o.data && typeof o.data==="object"){o.data={}; $done({body:JSON.stringify(o)});}else{$done({});}}catch(e){$done({});}
