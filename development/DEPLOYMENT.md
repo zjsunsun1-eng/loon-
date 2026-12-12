@@ -1,0 +1,22 @@
+# Loon 永久开发档案
+
+初建：2026-12-12（北京时间）。基线：[7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e](https://github.com/zjsunsun1-eng/loon-/commit/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e)。档案不参与插件运行。
+
+证据等级：A＝本次直接读取的源码、提交、脱敏抓包结构或部署元数据；B＝用户明确真机反馈/原聊天可见记录；C＝恢复的历史摘要或此前助手结论，待原始证据复核；H＝假设；缺失＝没有足够记录。部署成功不等于真机成功。
+
+## 当前生产基线（A）
+- GitHub：zjsunsun1-eng/loon-，公开仓库，main；源码版本以 Git commit/文件 blob 为准。
+- Vercel 主项目：loon-sunsun，公开稳定域名 https://loon-sunsun.vercel.app/ 。当前部署 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K；2026-12-12 11:24 虎扑版。项目/团队 ID 可通过已授权 Vercel 工具查取，不保存认证凭据。
+- 主服务器18个文件；原路径不变：bilibili_manga_banner.js、bilibili_manga_test.plugin、daysmatter.plugin、gamersky.js、gamersky.plugin、heybox.plugin、heybox_store.js、hupu-icon.jpg、hupu.plugin、hupu_nav_request.js、index.html、ithome.plugin、sunlogin.plugin、yinxiang-icon.png、yinxiang.plugin、yinxiang_promo.js、zhibo8.plugin、zhibo8_compact.js。
+- 正式独立订阅：域名根路径 + daysmatter.plugin、gamersky.plugin、heybox.plugin、hupu.plugin、ithome.plugin、sunlogin.plugin、yinxiang.plugin、zhibo8.plugin。漫画另有 bilibili_manga_test.plugin 测试，仓库 manga.plugin 与线上正式订阅关系需核对，不能假定同一。
+- 测试域名：hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test.vercel.app/hupu-topic.plugin；hupu-video-tab-test.vercel.app/hupu-video-tab.plugin；hupu-image-size-test.vercel.app/hupu-image-size.plugin；hupu-vip-card-test.vercel.app/hupu-vip-card.plugin。前3已合并相关成功规则；后2停止测试。当前仍可访问性需实时核对。
+
+## 安全部署及回滚
+1. get_project 确认目标、当前生产部署；list_deployment_files 取完整文件清单和 uid。正式更新前获取所有线上文件，不能只用 GitHub 备份重建（已有不一致）。区分 repo 根路径与 Vercel 清单 src/ 前缀，按实际项目上传路径，不复制 development/ 进去。
+2. 文本用 web_fetch_vercel_url，解析工具 JSON 包装再取 text；确认200、全文及预期长度/版本。历史 get_deployment_file_contents 可能截断较大内容；图片确认完整 base64 或复用已有文件 sha/size，不能用截断内容。确保所有原文件逐字节保留，单独新增/修改授权范围。
+3. create_deployment target=production 对正确项目；独立试验用测试项目。更新时间北京时间分钟；脚本 URL 加 ?v=YYYYMMDDHHmm；如部署配置支持，测试资源 no-store。部署后 get_deployment READY，再 fetch 稳定域名（必要时 cache bust），核对实际 #!date、规则和脚本内容。比较 old/new 全树 uid，仅授权文件有变化。
+4. GitHub 同步实际正式源码（若两边已有差异先记录并核对，绝不静默覆盖）；同步档案。失败时明确线上与备份状态，勿伪称成功。
+5. 回滚：先核实旧部署 READY/完整文件及用户要求，Vercel 支持回滚或重新部署已验证的旧文件。注意平台的 rollback 可能改变自动分配，核对官方文档。整项目回滚会撤销其他插件后来更新，优先只恢复目标插件及匹配 JS，保持其他文件。GitHub 用新提交恢复指定历史版本，不强推删历史。核验线上再告知用户更新 Loon。
+
+## 已知回滚点
+虎扑 08:12 dpl_4mKj2JAXgpFeaamk3AmQtmVSmqg8；08:22 dpl_HVbPGwyUaXkCTJcpP8KfCmqmnPVo；08:44 dpl_FY6wR3hH2JzuvopjFMYEMyrJZwyS；11:24 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K。旧版 12-11 18:10 dpl_EhrwfSvamwgLmEmPue6U2oWJsvHR（历史记录）。核对前不要直接回滚。档案建立只提交 GitHub 文档，不触发主动 Vercel 部署。
