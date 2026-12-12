@@ -1,11 +1,14 @@
 #!name=虎扑净化
-#!date=2026-12-12 08:12
+#!date=2026-12-12 08:22
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；保留视频频道，正常内容放行。
 #!loon_version=3.5.4(1028)
 
 [Argument]
+topic_bg = switch,true,tag=隐藏专区背景大图
+topic_admin = switch,true,tag=隐藏招募版主及专区信息入口
+topic_team = switch,true,tag=隐藏球队资料
 global_ad_mock = switch,true,tag=全局广告快速拦截（实验）
 
 feed_ad = switch,true,tag=去除首页信息流广告
@@ -50,6 +53,9 @@ mine_vip = switch,true,tag=隐藏个人中心双会员卡片（测试）
 nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
 
 [Rewrite]
+response if ${topic_bg} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.logo=\"\" else . end")
+response if ${topic_team} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.link=null | .data.topic.team_link=null else . end")
+response if ${topic_admin} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsadmin\/v1\/data\/listAdmins(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data.adminApplicable=0 | .data.adminList=[] | .data.title=\"\" else . end")
 response if ${search_hint} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[^/]+\/search\/v2\/hintkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" and (.result.list|type)==\"array\" then .result.list=[] else . end")
 # 群友投稿方案：仅模拟广告接口；关闭实验开关恢复原规则。
 response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
