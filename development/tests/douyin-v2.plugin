@@ -1,0 +1,17 @@
+#!name=抖音直播推广测试
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.png
+#!desc=第二轮：实验性扩大游戏推广入口禁止条件；保留V1独立开关，不拦截直播流。
+#!loon_version=3.5.4(1028)
+
+[Argument]
+game_entrance = switch,true,tag=隐藏游戏推广入口（实验）
+game_tag = switch,true,tag=关闭游戏推广卡片标签（测试）
+game_atmosphere = switch,true,tag=关闭游戏推广氛围内容（测试）
+
+[Rewrite]
+response if ${game_entrance} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if (.data.gamecp_setting_filter_config.filter_rules.is_ad.rule_value == [1]) and (.data.gamecp_setting_filter_config.filter_config.gamecp_entrance_forbid_config.rules == [[\"not_douyin_game\"],[\"is_ad\"]]) then .data.gamecp_setting_filter_config.filter_rules.is_ad.rule_value = [0,1] else . end")
+response if ${game_tag} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if .data.gamecp_explain_card_tag_status_enable == true then .data.gamecp_explain_card_tag_status_enable = false else . end")
+response if ${game_atmosphere} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if .data.gamecp_promote_card_ui_style_config.atmosphere_view_enable == 1 then .data.gamecp_promote_card_ui_style_config.atmosphere_view_enable = 0 else . end")
+
+[MitM]
+hostname = webcast.amemv.com
