@@ -20,3 +20,5 @@
 - [双会员推广七轮试验](hupu-vip-test-history.md)
 - [搜索、专区、视频频道试验](hupu-navigation-test-history.md)
 - [图片布局试验](hupu-image-test-history.md)
+
+- [抖音净化（首轮研究，待补抓包）](douyin.md)
