@@ -24,3 +24,5 @@
 
 ### 抖音1236突破
 UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepage/combine POST Zstandard 请求，取得真实频道ID；webcast/setting 已取得游戏入口过滤规则，语义仍待确认。详见 [douyin.md](plugins/douyin.md)。未发布测试版。
+
+- 抖音独立测试V1：关闭 gamecp_explain_card_tag_status_enable (true→false) 与 gamecp_promote_card_ui_style_config.atmosphere_view_enable (1→0)，两个默认开启的独立开关，仅匹配 webcast.amemv.com/webcast/setting/；保留其余字段，未验证真机或整个卡片隐藏，不修改频道请求。订阅 https://douyin-clean-test.vercel.app/douyin.plugin，部署 dpl_AijVLbNMjFpedVYndQJh2QhrkVKg，READY/HTTP200；源码 development/tests/douyin-v1.plugin，提交 0344a64657e465a2c90100097d145dcb4a51c9f9。待用户重启抖音观察卡片及直播播放。其他正式插件未动。
