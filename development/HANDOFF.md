@@ -21,3 +21,6 @@
 
 ### 抖音第二轮抓包
 1232/1233 实际读取，仍缺业务接口；待核对抓包记录范围、MITM、QUIC设置。详见 [douyin.md](plugins/douyin.md)。未部署。
+
+### 抖音1236突破
+UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepage/combine POST Zstandard 请求，取得真实频道ID；webcast/setting 已取得游戏入口过滤规则，语义仍待确认。详见 [douyin.md](plugins/douyin.md)。未发布测试版。
