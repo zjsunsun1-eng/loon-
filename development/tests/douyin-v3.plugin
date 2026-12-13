@@ -1,0 +1,21 @@
+#!name=抖音直播推广测试
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.png
+#!desc=第三轮：精准删除进房响应中已识别的小游戏推广卡片；保留V1/V2独立开关，异常放行。
+#!loon_version=3.5.4(1028)
+
+[Argument]
+game_card = switch,true,tag=隐藏直播小游戏推广卡片（第三轮）
+game_entrance = switch,true,tag=隐藏游戏推广入口（实验）
+game_tag = switch,true,tag=关闭游戏推广卡片标签（测试）
+game_atmosphere = switch,true,tag=关闭游戏推广氛围内容（测试）
+
+[Rewrite]
+response if ${game_entrance} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if (.data.gamecp_setting_filter_config.filter_rules.is_ad.rule_value == [1]) and (.data.gamecp_setting_filter_config.filter_config.gamecp_entrance_forbid_config.rules == [[\"not_douyin_game\"],[\"is_ad\"]]) then .data.gamecp_setting_filter_config.filter_rules.is_ad.rule_value = [0,1] else . end")
+response if ${game_tag} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if .data.gamecp_explain_card_tag_status_enable == true then .data.gamecp_explain_card_tag_status_enable = false else . end")
+response if ${game_atmosphere} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/setting\/(?:\?|$)/i then response.json.jq("if .data.gamecp_promote_card_ui_style_config.atmosphere_view_enable == 1 then .data.gamecp_promote_card_ui_style_config.atmosphere_view_enable = 0 else . end")
+
+[Script]
+response if ${game_card} == true && ${url} ~= /^https:\/\/webcast\.amemv\.com\/webcast\/room\/enter_backend\/(?:\?|$)/i then script("https://douyin-clean-test.vercel.app/douyin_card.js?v=3") with tag="小游戏推广卡片", requires_body=true, binary_body_mode=true, timeout=10
+
+[MitM]
+hostname = webcast.amemv.com
