@@ -26,3 +26,5 @@
 
 ## 重要证据清单
 直接复核 HAR 时已做 base64 解码（如有），仅提取结构和计数，不上传原始数据。1205=201请求；1206=141；1207=282；1208=204；1209=214；1210=929；1212=370；1213=268；1214=621；1215=266；1217=291；1218=186；1219=294；1220=353；1221=170；1222=96。1215两会员对象存在两次；1217三个响应均null；1218两次均{}；1219/1220均{}；1221两个 isShow=false；1222对象缺失。具体全部请求列表和敏感内容不归档。
+
+- 抖音 aweme.snssdk.com/aweme/homepage/combine/：POST Zstandard压缩JSON，home_tab.{data_hash,user_tabs,showing_tabs,tabs}，各主页项sub_channels含频道ID；响应home_tab.data.tab_data_hash_v2缓存命中。webcast.amemv.com/webcast/setting/：data.gamecp_setting_filter_config.filter_rules 与 filter_config.gamecp_entrance_forbid_config.rules；语义待验证。详见插件档案。
