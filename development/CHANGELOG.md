@@ -47,3 +47,5 @@
 - 抖音 HAR 1232/1233：3/15条，仍无目标业务响应，进入抓包诊断阶段；无规则改动。
 
 - 2026-12-13 抖音 HAR1236：实际读取306请求并解压频道POST，确认缓存命中及频道ID；找到直播游戏入口过滤配置，暂未确认隐藏效果，未部署。
+
+- 抖音独立测试V1：关闭 gamecp_explain_card_tag_status_enable (true→false) 与 gamecp_promote_card_ui_style_config.atmosphere_view_enable (1→0)，两个默认开启的独立开关，仅匹配 webcast.amemv.com/webcast/setting/；保留其余字段，未验证真机或整个卡片隐藏，不修改频道请求。订阅 https://douyin-clean-test.vercel.app/douyin.plugin，部署 dpl_AijVLbNMjFpedVYndQJh2QhrkVKg，READY/HTTP200；源码 development/tests/douyin-v1.plugin，提交 0344a64657e465a2c90100097d145dcb4a51c9f9。待用户重启抖音观察卡片及直播播放。其他正式插件未动。
