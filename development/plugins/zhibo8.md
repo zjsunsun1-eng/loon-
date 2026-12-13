@@ -119,3 +119,5 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 维护说明
 完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
+
+- 2026-12-13 22:11（北京时间）直播吧新闻底部球队球员标签漏网修复。HAR1263实际读取2,142,006字节/69请求；s.qiumibao.com/news/native/ios/json/nba/...native.htm HTTP200，根级 ai_label 数组8项与截图完全对应（76人、勇士、马刺、库里、詹姆斯、文班亚马、皮尔斯、乔丹）。原 page_tags 仅匹配 nc.qiumibao.com/native/ios/json/；补充 s 主机的 /news/native/ios/json/ 路径，同一开关默认开启，清空已存在 ai_label，不改变正文、hot_words、评论、点赞分享。用户明确要求更新既有订阅，未另增开关。正式订阅 https://loon-sunsun.vercel.app/zhibo8.plugin，部署 dpl_5qphTbFsJBRuXrgAL7mbVbmvFLux READY/HTTP200、线上源码核对成功，18个文件仅 zhibo8.plugin UID改变；GitHub blob d397418975c9f7c2bf9b297c9b239830fac4f5c0，旧回滚点 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K。仍待真机确认标签栏及空白是否消失。
