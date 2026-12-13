@@ -48,3 +48,5 @@
 - 2026-12-13 晚：用户反馈V4期间直播游戏推广重新出现，确认MitM及插件均开启；此前抓包播放错误在关闭MitM后消失，精确故障域名未定位，UDP443并非唯一因素。按用户明确要求将独立测试订阅回滚至原V3部署 dpl_FazPefhvGQURsqEKRFhV6VS1geFn；线上 plugin/JS HTTP200且与历史GitHub源码完全一致。V3四个默认开关、原图标及JS均恢复，V4保留备份 dpl_52Mnq8M2Yr38tiRotQnTNatX6avZ。待用户同一直播间重新测试；此前V3成功不代表稳定去除。未更改其他插件或全局MitM设置。
 
 - 2026-12-13 晚补充：用户确认同一直播间恢复V3后仍有推广；Wi-Fi及5G普通请求记录均搜不到 enter/enter_backend；关闭插件时推广也曾不显示。此前V3界面消失仅是观察结果，不能认定规则造成，撤回稳定成功判定。需在广告实际出现时做开关对照并检查JS命中/删除日志及响应，区分动态下发、缓存与解密问题。当前不修改部署。
+
+- 2026-12-13 22:11（北京时间）直播吧新闻底部球队球员标签漏网修复。HAR1263实际读取2,142,006字节/69请求；s.qiumibao.com/news/native/ios/json/nba/...native.htm HTTP200，根级 ai_label 数组8项与截图完全对应（76人、勇士、马刺、库里、詹姆斯、文班亚马、皮尔斯、乔丹）。原 page_tags 仅匹配 nc.qiumibao.com/native/ios/json/；补充 s 主机的 /news/native/ios/json/ 路径，同一开关默认开启，清空已存在 ai_label，不改变正文、hot_words、评论、点赞分享。用户明确要求更新既有订阅，未另增开关。正式订阅 https://loon-sunsun.vercel.app/zhibo8.plugin，部署 dpl_5qphTbFsJBRuXrgAL7mbVbmvFLux READY/HTTP200、线上源码核对成功，18个文件仅 zhibo8.plugin UID改变；GitHub blob d397418975c9f7c2bf9b297c9b239830fac4f5c0，旧回滚点 dpl_5UW4SpTc458aFmXYd9cC5nPdsG5K。仍待真机确认标签栏及空白是否消失。
