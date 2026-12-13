@@ -12,3 +12,6 @@
 
 ## HAR 1232/1233（第二轮，A）
 实际解析：1232 7361字节、3请求（QQ SDK get_sdk_config 两次、无关插件更新一次）；1233 21593422字节、15请求（12条 thirdgame FLV，包括IP形式及CDN域名、1条DNS、1条插件更新、1条QQ SDK）。均无可见抖音核心业务配置/推广接口。优先诊断Loon记录过滤、HTTPS解密和QUIC，先核对用户当前设置；不要阻断直播流。本轮无新规则或部署。
+
+## HAR 1236（第三轮，A/B）
+用户此前多次开启抓包出现视频报错、业务接口缺失，临时 [General] disable-udp-ports = 443 后反馈正常。实际读取1236，共306请求。支持QUIC回退假设，未作严格多变量隔离。POST aweme.snssdk.com/aweme/homepage/combine/ 请求体为base64封装的Zstandard（magic 28b52ffd），实际用libzstd解压成功。home_tab.data_hash与响应 home_tab.data.tab_data_hash_v2 相同，响应 status_msg=已有相同数据。请求 home_tab.user_tabs、showing_tabs、tabs 各含 homepage_home.sub_channels，标识 homepage_hangout、homepage_mediumvideo、homepage_pad_hot、homepage_nearby、homepage_groupon、homepage_mall、homepage_tablive、homepage_follow、homepage_hot_container（内有 homepage_hot、homepage_square）。其它底部tab保留。没有完整服务端返回schema，不能直接编造响应。请求体压缩且可能受签名约束，不能直接按普通JSON改写。webcast.amemv.com/webcast/setting/ JSON data.gamecp_setting_filter_config.filter_rules 包含 not_douyin_game:{rule_key:biz_type,rule_value:[1,2]}、is_ad:{rule_key:is_ad,rule_value:[1]}；filter_config.gamecp_entrance_forbid_config.rules=[[not_douyin_game],[is_ad]]。实际布尔逻辑和覆盖范围尚未确认。gamecp_reserve_explain_card_timer_config.is_open_timer_introduce_card=false；live_component_system_para.stage_game 两目标组件均0，不能凭0/1猜测。进房为protobuf，websocket 101。下一步优先定位可安全匹配的游戏组件数据及完整频道配置；不阻断视频、支付或进房。未部署。
