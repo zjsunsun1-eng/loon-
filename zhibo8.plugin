@@ -1,5 +1,5 @@
 #!name=直播吧净化
-#!date=2026-12-11 19:29
+#!date=2026-12-13 22:11
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
@@ -134,6 +134,7 @@ response if ${games} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/found\/
 response if ${discover} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/found\/(?:\?|$)/ then response.json.jq("if type==\"array\" then map(select(.title != \"发现\")) else . end")
 response if ${related} == true && ${url} ~= /^https?:\/\/rn\.qiumibao\.com\/news\/relation\.php(?:\?|$)/ then response.json.jq("if (.data|type)==\"array\" then .data=[] else . end")
 response if ${page_tags} == true && ${url} ~= /^https?:\/\/nc\.qiumibao\.com\/native\/ios\/json\/[^?]+\.htm(?:\?|$)/ then response.json.jq("if has(\"ai_label\") then .ai_label=[] else . end")
+response if ${page_tags} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/news\/native\/ios\/json\/[^?]+\.htm(?:\?|$)/ then response.json.jq("if has(\"ai_label\") then .ai_label=[] else . end")
 response if ${commentrank} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.ab_mode|type)==\"object\" then .ab_mode.news_page_ranking_tag=0 else . end")
 response if ${homegame} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.labels|type)==\"object\" then .all_sections.match_sections.labels |= (reduce [\"show\",\"blacks_disable\"][] as $k (.; if (.[$k]|type)==\"array\" then .[$k] |= map(select(. != \"游戏\")) else . end) | if (.init|type)==\"array\" then .init |= map(select(.label != \"游戏\")) else . end) else . end")
 response if ${splash} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("with_entries(select(.key != \"advert\" and .key != \"advert_config\"))")
