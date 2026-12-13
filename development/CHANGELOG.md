@@ -59,3 +59,5 @@
 - HAR1239 实际读取 68,143,309 bytes /395请求。用户确认V3游戏推广卡片消失。4次 enter_backend HTTP200，其中两份非帧响应23199字节，另两份帧响应56492/56493字节，各含 backend_cardinfo_request 一次；四份均未发现 UTF8“立即玩”。两次 setting tag=false、atmosphere=0、is_ad=[0,1]。V3整体真机成功，但不能仅凭此证明JS单独有效。V4精简验证版移除V1/V2三个配置开关及Rewrite，保留V3 JS原样及图标、订阅地址、单个默认开启开关。源码 development/tests/douyin-v4.plugin，提交 9a4f64f29c672e3c02833d9f33ed4ef75df8e3c8，部署 dpl_52Mnq8M2Yr38tiRotQnTNatX6avZ，READY，线上两文件一致=true。V3成功回滚点 dpl_FazPefhvGQURsqEKRFhV6VS1geFn。待V4真机确认，失败可恢复V3；频道隐藏仍未解决。
 
 - 2026-12-13 晚：用户反馈V4期间直播游戏推广重新出现，确认MitM及插件均开启；此前抓包播放错误在关闭MitM后消失，精确故障域名未定位，UDP443并非唯一因素。按用户明确要求将独立测试订阅回滚至原V3部署 dpl_FazPefhvGQURsqEKRFhV6VS1geFn；线上 plugin/JS HTTP200且与历史GitHub源码完全一致。V3四个默认开关、原图标及JS均恢复，V4保留备份 dpl_52Mnq8M2Yr38tiRotQnTNatX6avZ。待用户同一直播间重新测试；此前V3成功不代表稳定去除。未更改其他插件或全局MitM设置。
+
+- 2026-12-13 晚补充：用户确认同一直播间恢复V3后仍有推广；Wi-Fi及5G普通请求记录均搜不到 enter/enter_backend；关闭插件时推广也曾不显示。此前V3界面消失仅是观察结果，不能认定规则造成，撤回稳定成功判定。需在广告实际出现时做开关对照并检查JS命中/删除日志及响应，区分动态下发、缓存与解密问题。当前不修改部署。
