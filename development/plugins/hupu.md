@@ -83,3 +83,5 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 - [搜索、专区、视频频道测试](hupu-navigation-test-history.md)：7次部署、10份实际文件。
 - [图片布局试验](hupu-image-test-history.md)：5次部署、10份实际文件。
 以上均为历史档案而非可直接安装的正式版，不重新部署失败方案。
+
+- 2026-12-14 14:48 北京时间：HAR1285 实际读取69条请求；GET bbs.mobileapi.hupu.com/3/8.2.77/bbsevaluateapi/evaluate/info，sceneCode=reply、outBizType=thread，响应 code=1、success=true、data=null。用户要求直接部署可关闭的默认开启实验开关（仅浏览帖子），新增 reply_atmosphere 为第一位，35开关；精确匹配上述路径和两个查询参数，成功响应已有 data 时置 null，不修改评分提交及正常评论列表。未捕获评价卡片实际出现时的数据，效果待真机验证。Vercel dpl_9ndK741jF2r7tjMYia9VPyxnx7Mo READY/HTTP200，18个文件仅 hupu.plugin 改变；GitHub commit b8a0111a5d2635c8f51052fed82e064acd4621fd，blob 6f12f1c940a34f224a3ee0db4b2e26a506c98cce；回滚点 dpl_5qphTbFsJBRuXrgAL7mbVbmvFLux。
