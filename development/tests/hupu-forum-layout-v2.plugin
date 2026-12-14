@@ -1,0 +1,16 @@
+#!name=虎扑专区整栏测试
+#!desc=V2保留默认帖子栏目，实验隐藏其他栏目及发布入口；异常关闭对应开关。
+#!date=2026-12-14 15:30
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+forum_tabs = switch,true,tag=隐藏专区整栏（实验）
+forum_publish = switch,true,tag=隐藏立即发布
+
+[Rewrite]
+response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then (.data.tab | map(select(.ename==\"all\" or .tab_type==0))) as $a | (.data.tab | map(select(.ename==\"lastest\" or .tab_type==2))) as $b | if ($a|length)>0 then .data.tab=[$a[0]] elif ($b|length)>0 then .data.tab=[$b[0]] else . end else . end")
+response if ${forum_publish} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then if (.data.topic.show_publish_button|type)==\"boolean\" then .data.topic.show_publish_button=false else . end | if .data.topic.publish==1 then .data.topic.publish=0 else . end else . end")
+
+[MITM]
+hostname = bbs.mobileapi.hupu.com
