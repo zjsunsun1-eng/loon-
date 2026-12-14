@@ -27,3 +27,5 @@
 日期北京时间；插件/版本；App/Loon版本；证据级别；抓包编号（无原包）；需求/预期；实际接口和字段；修改摘要/commit/部署；原始及改后数据形态；真机反馈；正常功能回归；状态（成功/失败/待验证/搁置）；原因（证据/假设）；下一步与回滚点。禁止把未发生测试写成成功。
 
 - 抖音抓包诊断：1231/1232/1233缺核心业务，用户多次报错；临时全局禁UDP443后1236捕获306条且播放正常。记录为用户实测改善，不推广为所有APP必然有效。压缩请求先检查magic，Zstandard使用支持的解压工具；未知二进制/签名不得盲目重写。
+
+- 2026-12-14 17:08 北京时间：HAR1306 实际读取 2,657,701 bytes/111请求。曼城 /topics/192 HTTP200，tab 四项 lastest(2),newest(1),24hoursHots(4),digsh(3)，tagShowDefaultTab=lastest，tagShowDefaultPosition=2，topicZones=[]；三次帖子列表请求 tab_type=3/4/2，耗时78/103/69ms。抓包开启时快，未确定关闭抓包慢的原因。V4新增曼城专用默认开启开关，只删除榜单与精华、保留两种排序和默认字段；其他专区沿用V3，两正则互斥，不改发布按钮或列表。实际HAR jq回放验证仅tab改变，保留两项；真机未验证，整栏隐藏仍未实现。源码 development/tests/hupu-forum-layout-v4.plugin commit e2489568e08b58a70c65b1c26c35f2c5db5e19b1 blob ec2dca471d49fe1b88692049a77ec0a5d65ac898；部署 dpl_5yK5RLsHAZgZKEAfq2emcrqsciUm READY/HTTP200，在线源码一致；原订阅 https://hupu-forum-layout-test.vercel.app/forum.plugin，回滚V3 dpl_8vJqR9TnwGeNCuGkekRgWro5jFt3。正式35开关插件未改。待确认榜单/精华、全部与排序栏显示和正常刷新。原HAR不上传。
