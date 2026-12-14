@@ -1,0 +1,16 @@
+#!name=虎扑专区整栏测试
+#!desc=实验隐藏专区栏目及发布按钮；若列表异常关闭栏目开关。原正式插件保持不变。
+#!date=2026-12-14
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+forum_tabs = switch,true,tag=隐藏专区整栏（实验）
+forum_publish = switch,true,tag=隐藏立即发布
+
+[Rewrite]
+response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then .data.tab=[] else . end")
+response if ${forum_publish} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then if (.data.topic.show_publish_button|type)==\"boolean\" then .data.topic.show_publish_button=false else . end else . end")
+
+[MITM]
+hostname = bbs.mobileapi.hupu.com
