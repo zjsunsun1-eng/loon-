@@ -10,7 +10,7 @@ forum_tabs = switch,true,tag=隐藏专区额外栏目（实验）
 man_city_tabs = switch,true,tag=曼城隐藏24小时榜及精华（实验）
 
 [Rewrite]
-response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then (.data.tab | map(select(.ename==\"all\" and .tab_type==0))) as $a | if ($a|length)==1 and .data.tagShowDefaultTab==\"all\" then .data.tab=$a | if (.data.topicZones|type)==\"array\" then .data.topicZones=[] else . end else . end else . end")
+response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/(?!192(?:\?|$))\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then (.data.tab | map(select(.ename==\"all\" and .tab_type==0))) as $a | if ($a|length)==1 and .data.tagShowDefaultTab==\"all\" then .data.tab=$a | if (.data.topicZones|type)==\"array\" then .data.topicZones=[] else . end else . end else . end")
 
 response if ${man_city_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/192(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" and .data.tagShowDefaultTab==\"lastest\" then (.data.tab|map(select((.ename==\"lastest\" and .tab_type==2) or (.ename==\"newest\" and .tab_type==1)))) as $a | if ($a|length)==2 then .data.tab=$a else . end else . end")
 
