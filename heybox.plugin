@@ -1,11 +1,12 @@
 #!name=小黑盒净化
-#!date=2026-12-11 18:17
+#!date=2026-12-15 14:22
 #!icon=https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png
 #!desc=净化相关搜索、底部标签、置顶抽奖、热点横幅、频道栏、推荐刷新提示及首页推广帖子。热点保留全部频道；开启即净化。
 #!author=The Last of Us
 #!loon_version=3.5.4(1028)
 
 [Argument]
+activity_card = switch,true,tag=隐藏文章底部活动标签
 search = switch,true,tag=去除相关搜索
 tags = switch,true,tag=去除底部标签
 lottery = switch,true,tag=去除作者置顶抽奖推广
@@ -34,6 +35,8 @@ store_other = switch,true,tag=隐藏其他游戏库栏目
 store_single = switch,true,tag=隐藏游戏库单张大图卡片
 
 [Rewrite]
+response if ${activity_card} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(?:\?|$)/i then response.json.jq("def clean: if (.body.text? | type)==\"string\" then .body.text |= (. as $original | try (fromjson | if type==\"array\" then . as $old | map(select(if type==\"object\" then (.type==\"simple_card\" and .simple_card?.title?==\"活动\") | not else true end)) | if .==$old then $original else tojson end else $original end) catch $original) else . end; if .status==\"ok\" and (.result.link|type)==\"object\" then .result.link |= clean else . end")
+response if ${activity_card} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/feeds(?:\?|$)/i then response.json.jq("def clean: if (.body.text? | type)==\"string\" then .body.text |= (. as $original | try (fromjson | if type==\"array\" then . as $old | map(select(if type==\"object\" then (.type==\"simple_card\" and .simple_card?.title?==\"活动\") | not else true end)) | if .==$old then $original else tojson end else $original end) catch $original) else . end; if .status==\"ok\" and (.result.links|type)==\"array\" then .result.links |= map(if (.link_content.preload_detail?|type)==\"object\" then .link_content.preload_detail |= clean else . end) else . end")
 response if ${search} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.body.text? | type) == \"string\" then .body.text |= ( . as $original | try (fromjson | if type == \"array\" then map(select(.simple_card?.title? != \"相关搜索\")) else . end | tojson) catch $original) else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
 response if ${tags} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("def clean: (if (.bbs_link_content.content_tags? | type) == \"array\" then .bbs_link_content.content_tags = [] else . end); if (.result.link | type) == \"object\" then .result.link |= clean else . end")
 response if ${lottery} == true && ${url} ~= /^https:\/\/api\.xiaoheihe\.cn\/bbs\/app\/link\/tree\/v2(\?|$)/i then response.json.jq("if (.result.comment.comments? | type) == \"array\" then .result.comment.comments |= map(select((.comment[0]? | (.top_comment == 1 and .is_link_owner == 1 and ((.text // \"\") | (contains(\"openLink\") and test(\"抽奖|抽[0-9]+个CDKEY|赠送CDKEY|福利抽取|Roll爆笑|完成即送游戏\"; \"i\"))))) | not)) else . end")
