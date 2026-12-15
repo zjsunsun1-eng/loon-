@@ -1,0 +1,14 @@
+#!name=虎扑球员标签净化测试
+#!desc=仅去除文章底部球员及球队关联卡片，保留正文链接及其他卡片；可与正式净化或稳定性测试版配合。
+#!date=2026-12-15 13:20
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+player_cards = switch,true,tag=隐藏文章底部球员及球队标签
+
+[Rewrite]
+response if ${player_cards} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/refactor\/\d+(?:\?|$)/i then response.json.jq("if (.code==\"200\" or .code==200) and .success==true and (.data.cardList|type)==\"array\" then .data.cardList |= map(select(if type==\"object\" then (.cardType!=30 and .cardType!=31) else true end)) else . end")
+
+[MITM]
+hostname = bbs.mobileapi.hupu.com
