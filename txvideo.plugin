@@ -1,20 +1,19 @@
 #!name=腾讯视频净化
-#!desc=V4：保留V2页面净化，实验性拦截已识别的广告视频素材；不修改会员权限或播放接口。
-#!date=2026-12-15 19:57
+#!author=TG@ZenMoFiShi
+#!desc=ZenMoFiShi 原方案 Loon 兼容移植实验版；开屏、播放前、暂停广告及栏目/个人中心净化。不使用旧版自研规则；保留青少年保护。
+#!date=2026-12-15
 #!loon_version=3.5.4(1028)
 
-[Argument]
-ad_media = switch,true,tag=去除开屏及播放前广告素材（实验）
-waterfall = switch,true,tag=去除瀑布流残留广告（实验）
-feed = switch,true,tag=去除首页信息流广告
-carousel = switch,true,tag=去除首页轮播广告
-detail = switch,true,tag=去除播放详情页广告
-
-[Rewrite]
-request if ${ad_media} == true && ${url} ~= /^http:\/\/(?:(?:\d{1,3}\.){3}\d{1,3}|apd-ugcvlive\.apdcdn\.tc\.qq\.com)\/vmind\.qqvideo\.tc\.qq\.com\/[^\/?]+\/svp_1050\/gzc_1000173_[a-zA-Z0-9]+\.f\d+\.mp4(?:\?|$)/i then reject(404)
+[Rule]
+DOMAIN,iacc.stgw.qq.com,REJECT
+DOMAIN,tacc.video.qq.com,REJECT
 
 [Script]
-response if ${url} ~= /^https:\/\/i\.video\.qq\.com\/$/i && ${response.status} == 200 && (${feed} == true || ${carousel} == true || ${detail} == true || ${waterfall} == true) then script("https://loon-sunsun.vercel.app/txvideo.js?v=20261215v2", {${feed}, ${carousel}, ${detail}, ${waterfall}}) with requires_body=true, binary_body_mode=true, timeout=10, tag="腾讯视频广告模块净化"
+http-request ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://loon-sunsun.vercel.app/txvideo-zen-adapter.js,requires-body=true,binary-body-mode=true,timeout=15,tag=腾讯视频原方案请求
+http-response ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://loon-sunsun.vercel.app/txvideo-zen-adapter.js,requires-body=true,binary-body-mode=true,timeout=15,tag=腾讯视频原方案响应
+http-response ^https?:\/\/iacc\.qq\.com\/(?:\?.*)?$ script-path=https://loon-sunsun.vercel.app/txvideo-zen-adapter.js,requires-body=true,binary-body-mode=true,timeout=15,tag=腾讯视频原方案JCE
+http-response ^https?:\/\/config\.ab\.qq\.com\/tab\/GetTabRemoteConfig(?:\?.*)?$ script-path=https://loon-sunsun.vercel.app/txvideo-zen-adapter.js,requires-body=true,binary-body-mode=true,timeout=15,tag=腾讯视频原方案远程配置
+http-response ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ script-path=https://loon-sunsun.vercel.app/txvideo-zen-adapter.js,requires-body=true,binary-body-mode=false,timeout=15,tag=腾讯视频原方案栏目配置
 
 [MITM]
-hostname = i.video.qq.com
+hostname = i.video.qq.com, iacc.qq.com, config.ab.qq.com, rdelivery.qq.com
