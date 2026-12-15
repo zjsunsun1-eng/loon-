@@ -1,15 +1,16 @@
 #!name=腾讯视频净化
-#!desc=实验版：精确移除首页信息流、轮播及详情页广告模块；不修改会员权限、播放接口或开屏。
-#!date=2026-12-15
+#!desc=实验版：精确移除首页信息流、瀑布流、轮播及详情页广告模块；不修改会员权限、播放接口或开屏。
+#!date=2026-12-15 19:34
 #!loon_version=3.5.4(1028)
 
 [Argument]
+waterfall = switch,true,tag=去除瀑布流残留广告（实验）
 feed = switch,true,tag=去除首页信息流广告
 carousel = switch,true,tag=去除首页轮播广告
 detail = switch,true,tag=去除播放详情页广告
 
 [Script]
-response if ${url} ~= /^https:\/\/i\.video\.qq\.com\/$/i && ${response.status} == 200 && (${feed} == true || ${carousel} == true || ${detail} == true) then script("https://loon-sunsun.vercel.app/txvideo.js?v=20261215v1", {${feed}, ${carousel}, ${detail}}) with requires_body=true, binary_body_mode=true, timeout=10, tag="腾讯视频广告模块净化"
+response if ${url} ~= /^https:\/\/i\.video\.qq\.com\/$/i && ${response.status} == 200 && (${feed} == true || ${carousel} == true || ${detail} == true || ${waterfall} == true) then script("https://loon-sunsun.vercel.app/txvideo.js?v=20261215v2", {${feed}, ${carousel}, ${detail}, ${waterfall}}) with requires_body=true, binary_body_mode=true, timeout=10, tag="腾讯视频广告模块净化"
 
 [MITM]
 hostname = i.video.qq.com
