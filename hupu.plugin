@@ -1,11 +1,12 @@
 #!name=虎扑净化
-#!date=2026-12-14 17:20
+#!date=2026-12-15 13:25
 #!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；默认交换热榜和视频位置，可选隐藏视频频道。
 #!loon_version=3.5.4(1028)
 
 [Argument]
+wet_list_passthrough = switch,true,tag=湿乎乎帖子列表原样放行（稳定性测试）
 forum_tabs = switch,true,tag=隐藏专区额外栏目（实验）
 man_city_tabs = switch,true,tag=曼城隐藏24小时榜及精华（实验）
 wet_forum_tabs = switch,true,tag=湿乎乎隐藏24小时榜及精华（实验）
@@ -90,6 +91,7 @@ response if ${global_ad_mock} == false && ${football_news_ad} == true && ${url} 
 response if ${deep_talk} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("def hide: if (.deepTalk|type)==\"object\" then .deepTalk |= (.needShow=false | .replyAiShow=false | .guideName=\"\" | .replyGuideName=\"\" | .iconName=\"\") else . end; if type==\"object\" then hide | if (.data|type)==\"object\" then .data |= hide else . end else . end")
 response if ${article_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("def cleanhtml: gsub(\"<div>\\\\s*<center\\\\b[^>]*(?:f7948b67b402ee26d132484da509e7a9|fe593cbb51e5299302b961d307659fdf)[^>]*>\\\\s*</center>\\\\s*</div>\";\"\") | gsub(\"<p>\\\\s*<img\\\\b[^>]*(?:f7948b67b402ee26d132484da509e7a9|fe593cbb51e5299302b961d307659fdf)[^>]*>\\\\s*</p>\";\"\"); if (.data.moduleConfigList.content.moduleContent.content|type)==\"string\" then .data.moduleConfigList.content.moduleContent.content |= cleanhtml else . end | if (.offline_data.data.content|type)==\"string\" then .offline_data.data.content |= cleanhtml else . end")
 response if ${article_tags} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("if (.tagInfoList|type)==\"array\" then .tagInfoList=[] else . end | if (.data.tagInfoList|type)==\"array\" then .data.tagInfoList=[] else . end | if (.offline_data.data.tagInfoList|type)==\"array\" then .offline_data.data.tagInfoList=[] else . end")
+response if ${article_tags} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/refactor\/\d+(?:\?|$)/i then response.json.jq("if (.code==\"200\" or .code==200) and .success==true and (.data.cardList|type)==\"array\" then .data.cardList |= map(select(if type==\"object\" then (.cardType!=30 and .cardType!=31) else true end)) else . end")
 
 response if ${global_ad_mock} == false && ${forum_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:14823|16519|16520|16452|16453|16393|16394|14004|14016|14005|14006|14007|14008|14017|14018|14019|14020)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${search_hot} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/search\/v2\/hotkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= (if (.list|type)==\"array\" then .list=[] else . end) else . end")
@@ -106,7 +108,8 @@ response if ${mine_grids} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\
 response if ${mine_promo} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"advertisement\")) else . end")
 response if ${mine_apps} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"multiIcon\")) else . end")
 
-response if ${forum_ad} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
+response if ${forum_ad} == true && ${wet_list_passthrough} == false && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
+response if ${forum_ad} == true && ${wet_list_passthrough} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?(?!(?:[^#]*&)?topic_id=177(?:&|$))|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
 response if ${global_ad_mock} == false && ${forum_banner} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/batch\?(?:[^#]*&)?pids=(?:16532|16533)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${forum_pinned} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicTopList|type)==\"array\" then .data.topicTopList |= map(select(.tid!=642772395 and .tid!=\"642772395\")) else . end")
 response if ${forum_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicResources|type)==\"array\" then .data.topicResources=[] else . end")
