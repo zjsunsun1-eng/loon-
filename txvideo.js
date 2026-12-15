@@ -14,8 +14,14 @@ function clean(b,opt){
  if(opt.carousel&&eq(one(a,2),'carousel_focus'))return patch(m,4,x=>patch(x,2,y=>patch(y,1,z=>{let k=read(z);return eq(one(k,2),'_ad_insert_mix_block')&&has(z,'ad_info')&&has(z,'pgdt.gtimg.cn')?null:z})));return m}
  if(b.length<16||b[0]!==9||b[1]!==48||b[2]||b[3]||b[10]||b[11]||b[12]||b[13]||b[14]||b[15])return b;
  let d=new DataView(b.buffer,b.byteOffset,b.byteLength),h=16+d.getUint16(8);if(d.getUint32(4)!==b.length||h>=b.length)return b;
- read(b.subarray(16,h));let body=b.subarray(h);let out=patch(body,1,m=>{let a=read(m),id=one(a,1);if(eq(id,'normal'))return patch(m,2,x=>patch(x,1,module));if(opt.detail&&eq(id,'outerPaster')&&ad(m)&&has(m,'ad_type'))return null;return m});
+ read(b.subarray(16,h));let body=b.subarray(h);let out=patch(body,1,m=>{let a=read(m),id=one(a,1);if(eq(id,'normal'))return patch(m,2,x=>patch(x,1,module));if(opt.detail&&eq(id,'outerPaster')&&ad(m)&&has(m,'ad_type'))return null;
+ if(opt.waterfall&&id&&eq(one(a,6),'waterfall_feeds_module_mergeid')&&a.length===5&&a.every((x,i)=>x.t===2&&x.f===[1,2,3,5,6][i])){
+  let section=one(a,2),k=read(section),list=one(k,5),name=one(k,4);
+  if(k.length===6&&eq(one(k,11),'waterfall_feeds_section_mergeid')&&name&&name.length===id.length+8&&id.every((x,i)=>x===name[i])&&eq(name.subarray(id.length),'_section')&&list){
+   let blocks=read(list);if(blocks.length===1&&blocks[0].f===1&&blocks[0].t===2){let card=read(blocks[0].v),any=one(card,4);if(any){let fields=read(any);if(eq(one(fields,1),'type.googleapis.com/com.tencent.qqlive.protocol.pb.AdFeedInfo')&&ad(any)&&has(any,'ad_type'))return null;}}
+  }
+ }return m});
  if(out===body||same(out,body)||!out.length)return b;read(out);let z=cat([b.subarray(0,h),out]);new DataView(z.buffer).setUint32(4,z.length);return z;
 }
 if(typeof module!=='undefined'&&module.exports)module.exports=clean;
-else try{let a=$argument||{},on=k=>a[k]===true||a[k]==='true';let b=$response.body;if(b instanceof ArrayBuffer)b=new Uint8Array(b);if(!/^https:\/\/i\.video\.qq\.com\/$/.test($request.url)||$response.status!==200||!(b instanceof Uint8Array))$done({});else{let z=clean(b,{feed:on('feed'),carousel:on('carousel'),detail:on('detail')});if(z===b)$done({});else $done({body:z})}}catch(e){$done({})}
+else try{let a=$argument||{},on=k=>a[k]===true||a[k]==='true';let b=$response.body;if(b instanceof ArrayBuffer)b=new Uint8Array(b);if(!/^https:\/\/i\.video\.qq\.com\/$/.test($request.url)||$response.status!==200||!(b instanceof Uint8Array))$done({});else{let z=clean(b,{feed:on('feed'),carousel:on('carousel'),detail:on('detail'),waterfall:on('waterfall')});if(z===b)$done({});else $done({body:z})}}catch(e){$done({})}
