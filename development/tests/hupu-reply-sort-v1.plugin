@@ -1,0 +1,14 @@
+#!name=虎扑回复排序栏测试
+#!desc=仅测试现有canScoreSort字段是否影响回复排序栏。整栏隐藏尚未确认；不改默认排序、回复数量及分页。
+#!date=2026-12-15 16:49
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+reply_sort_bar = switch,true,tag=隐藏回复排序栏（实验）
+
+[Rewrite]
+response if ${reply_sort_bar} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/\d+(?:\?|$)/i then response.json.jq("if type==\"object\" and .canScoreSort==1 and (.defOrder|type)==\"string\" and (.offline_data.data|type)==\"object\" then .canScoreSort=0 else . end")
+
+[MITM]
+hostname = bbs.mobileapi.hupu.com
