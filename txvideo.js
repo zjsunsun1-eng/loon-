@@ -12,18 +12,6 @@ function clean(b,opt){
  const ad=x=>has(x,'\x0a\x08business\x12\x02ad')&&has(x,'pgdt.gtimg.cn');
  function module(m){let a=read(m),u=one(a,10);if(opt.feed&&u&&a.length===1&&has(u,'type.googleapis.com/com.tencent.qqlive.protocol.pb.Module')&&has(u,'\x0a\x06mod_id\x12\x0amod_adfeed')&&ad(u)&&has(u,'ad_card_type'))return null;
  if(opt.carousel&&eq(one(a,2),'carousel_focus'))return patch(m,4,x=>patch(x,2,y=>patch(y,1,z=>{let k=read(z);return eq(one(k,2),'_ad_insert_mix_block')&&has(z,'ad_info')&&has(z,'pgdt.gtimg.cn')?null:z})));return m}
- // Separate trailer-ad response variant; never relax the legacy parser for other modules.
- if(opt.trailer&&b.length>=16&&b[0]===9&&b[1]===48&&!b[2]&&!b[3]&&b[14]===1&&b[15]===0){
-  let d=new DataView(b.buffer,b.byteOffset,b.byteLength),h=16+d.getUint16(8);
-  if(d.getUint32(4)===b.length&&h<b.length&&has(b.subarray(16,h),'qqlive_rsp_head')&&has(b.subarray(16,h),'trpc.ovb_galaxy.gateway.http_trpc')&&has(b.subarray(h),'mod_trailer_ad')){
-   read(b.subarray(16,h));let body=b.subarray(h),fields=read(body),m=one(fields,1);
-   if(m&&fields.every(x=>(x.t===2&&[1,2,5].includes(x.f))||(x.f===3&&x.t===0&&x.v.length===1&&x.v[0]===1))&&one(fields,5)){
-    let a=read(m);if(a.length===2&&eq(one(a,1),'mod_trailer_ad')&&one(a,2)&&has(m,'mod_trailer_item')&&has(m,'type.googleapis.com/com.tencent.qqlive.protocol.pb.AdFeedImagePoster')&&ad(m)&&has(m,'ad_type')){
-     let out=patch(body,1,()=>null);if(out.length){read(out);let z=cat([b.subarray(0,h),out]);new DataView(z.buffer).setUint32(4,z.length);return z;}
-    }
-   }
-  }
- }
  if(b.length<16||b[0]!==9||b[1]!==48||b[2]||b[3]||b[10]||b[11]||b[12]||b[13]||b[14]||b[15])return b;
  let d=new DataView(b.buffer,b.byteOffset,b.byteLength),h=16+d.getUint16(8);if(d.getUint32(4)!==b.length||h>=b.length)return b;
  read(b.subarray(16,h));let body=b.subarray(h);let out=patch(body,1,m=>{let a=read(m),id=one(a,1);if(eq(id,'normal'))return patch(m,2,x=>patch(x,1,module));if(opt.detail&&eq(id,'outerPaster')&&ad(m)&&has(m,'ad_type'))return null;
@@ -36,4 +24,4 @@ function clean(b,opt){
  if(out===body||same(out,body)||!out.length)return b;read(out);let z=cat([b.subarray(0,h),out]);new DataView(z.buffer).setUint32(4,z.length);return z;
 }
 if(typeof module!=='undefined'&&module.exports)module.exports=clean;
-else try{let a=$argument||{},on=k=>a[k]===true||a[k]==='true';let b=$response.body;if(b instanceof ArrayBuffer)b=new Uint8Array(b);if(!/^https:\/\/i\.video\.qq\.com\/$/.test($request.url)||$response.status!==200||!(b instanceof Uint8Array))$done({});else{let z=clean(b,{feed:on('feed'),carousel:on('carousel'),detail:on('detail'),waterfall:on('waterfall'),trailer:on('trailer')});if(z===b)$done({});else $done({body:z})}}catch(e){$done({})}
+else try{let a=$argument||{},on=k=>a[k]===true||a[k]==='true';let b=$response.body;if(b instanceof ArrayBuffer)b=new Uint8Array(b);if(!/^https:\/\/i\.video\.qq\.com\/$/.test($request.url)||$response.status!==200||!(b instanceof Uint8Array))$done({});else{let z=clean(b,{feed:on('feed'),carousel:on('carousel'),detail:on('detail'),waterfall:on('waterfall')});if(z===b)$done({});else $done({body:z})}}catch(e){$done({})}
