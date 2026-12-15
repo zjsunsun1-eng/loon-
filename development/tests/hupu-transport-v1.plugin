@@ -1,0 +1,8 @@
+#!name=虎扑网络兼容测试
+#!desc=仅对虎扑论坛API的QUIC连接尝试回退至TCP；不修改正文、不更改全局UDP。关闭插件即撤销。
+#!date=2026-12-15 13:10
+#!icon=https://loon-sunsun.vercel.app/hupu-icon.jpg
+#!loon_version=3.5.4(1028)
+
+[Rule]
+AND,((DOMAIN,bbs.mobileapi.hupu.com),(PROTOCOL,QUIC)),REJECT
