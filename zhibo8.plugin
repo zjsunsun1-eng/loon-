@@ -1,11 +1,12 @@
 #!name=直播吧净化
-#!date=2026-12-13 22:11
+#!date=2026-12-16 09:05
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
+fangroup = switch,true,tag=去除直播间球迷群推广（测试）
 compact_news_image = switch,true,tag=资讯大图改为普通小图（测试）
 follow_icons = switch,true,tag=隐藏关注页球队人物栏
 follow_feed = switch,true,tag=隐藏关注页资讯列表
@@ -103,6 +104,7 @@ DOMAIN,ggck.qiumibao.com,REJECT
 DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
+response if ${fangroup} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then ((.live_pid|tostring) == \"-9\" and .user_chn == \"直播\" and ((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and contains(\"type=mini_program_type&\") and contains(\"%2Fpages%2Fcontact%2Fcontact\") and contains(\"type%3Dsiyu\")) else false end)) | not else true end)) else . end")
 response if ${compact_news_image} == true && ${url} ~= /^https:\/\/newsapi\.qiumibao\.com\/application\/app\/(?:\?|$)/i then response.json.jq("if type==\"array\" then map(if type==\"object\" then if .model==\"news\" and (.show_type==1 or .show_type==\"1\") and (.bigimg|type)==\"string\" and (.thumbnail|type)==\"string\" and .thumbnail!=\"\" then del(.show_type,.bigimg,.img_ratio) else . end else . end) else . end")
 
 request if ${newsads} == true && ${url} ~= /^http:\/\/118\.178\.168\.156:8091\/allOne\.php\?ad_name=news_list_ios(?:&|$)/i then reject_array(200)
@@ -209,7 +211,7 @@ response if ${follow_feed} == true && ${url} ~= /^https:\/\/info-api\.qiumibao\.
 response if ${follow_feed} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ then response.json.jq("if (.all_sections.match_sections.api.special | type) == \"array\" then .all_sections.match_sections.api.special |= map(if ((.label | type) == \"array\" and (.label | index(\"关注\")) != null) and (.urls.headline.url == \"https://info-api.qiumibao.com/follow/list\") then .urls.headline.spare_enable = false else . end) else . end")
 
 [Script]
-response if ${compact_news_image} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/news\/gather\/\d{4}\/\d{2}\/\d{2}_news_v3\.htm(?:\?|$)/i && ${response.status} == 200 then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/zhibo8_compact.js") with requires_body=true, timeout=10, tag="直播吧最新资讯小图"
+response if ${compact_news_image} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/news\/gather\/\d{4}\/\d{2}\/\d{2}_news_v3\.htm(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/zhibo8_compact.js") with requires_body=true, timeout=10, tag="直播吧最新资讯小图"
 
 [MITM]
 hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com
