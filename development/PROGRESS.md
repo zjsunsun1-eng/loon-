@@ -119,3 +119,6 @@
 - 任何尚未完成的任务都必须在 HANDOFF.md 与 PROGRESS.md 留下可恢复记录，不因压缩上下文而丢失；当前聊天可持续使用，不把 GitHub 档案等同于聊天自动记忆。
 
 - 2026-12-18 21:34 北京时间：旧规则未覆盖虎扑文章底部的足球球员卡片。对用户授权抓包仅读取实际回放的三个 refactor JSON；目标 data.cardList 两张是 cardType=23，已用数字 bizId、布尔 isNational、原生 webview 路由和显示字段限缩。复用原 article_tags 开关，旧30/31规则保留。实包 2→0、0→0、0→0，完整对象比较仅目标卡片数组变化；合成验证未知、非目标卡片和失败响应原样。不写抓包原文或识别参数。源码 61beed62c28d7d0c7e5147c220155374a049eb5e；本地 .plugin 已交付，真机未验证。Vercel POST 返回 api-deployments-free-per-day（retry-after 86400），未替换当时生产部署 dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9；其他文件不变。原订阅 https://loon-sunsun.vercel.app/hupu.plugin ，限流窗口后仅一次正式核查/尝试。
+
+### 2026-12-19 · [微信公众号界面精简](plugins/wechat.md)
+已实际读取微信抓包；未抓到文章正文，也未定位可单独改写原生「订阅精选」的明文数据。无规则、无部署。
