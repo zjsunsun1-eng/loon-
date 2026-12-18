@@ -162,3 +162,6 @@
 
 ## 2026-12-19｜当前最高优先级：Dot 的 Loon 专项能力校准
 用户要求让 Dot 在 Loon 插件领域跟上现有开发经验。已建立 [LOON_DOT_PLAYBOOK.md](LOON_DOT_PLAYBOOK.md) 与 [DIAGNOSTICS.md](DIAGNOSTICS.md)，并将其纳入 [AGENTS.md](AGENTS.md)。下一步由 Dot 按 [HANDOFF.md](HANDOFF.md) 的当前任务完成离线历史案例校准和诊断工具验证。此阶段禁止改现有插件、禁止 Vercel 部署；目前只是建立执行规范，尚未证明 Dot 已掌握或完成训练。
+
+## 2026-12-19｜专项校准第一轮：离线通过
+已提交 [五案校准与回归记录](calibration/README.md)：固定规则源码、合成回归 15/15、两处篡改对照均被检出。只涉及开发档案和离线工具，不改插件，不部署。下一步在真实新反馈上按检查表复核执行链，不能把本轮离线结果当成新的真机成功。

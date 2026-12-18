@@ -151,3 +151,6 @@
 - 新增 [LOON_DOT_PLAYBOOK.md](LOON_DOT_PLAYBOOK.md)：强制开工读取、HAR/规则执行诊断、Rewrite/Script 冲突、规则安全边界、测试金字塔、失败复盘和 Dot 交接协议。
 - 新增 [DIAGNOSTICS.md](DIAGNOSTICS.md)：请求链路、规则执行链、数据/UI 验证、两轮失败复盘检查表。
 - 更新 AGENTS、HANDOFF、PROGRESS、MEMORY。当前仅文档和交接任务，无插件源码变化、无 Vercel 部署；Dot 尚未执行第一阶段校准。
+
+## 2026-12-19｜专项校准第一轮：离线通过
+新增只读离线诊断工具、源码绑定合成回归及五案记录；没有修改插件运行文件、地址、默认值或部署配置。
