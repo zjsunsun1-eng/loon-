@@ -156,3 +156,19 @@ UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepag
 ## 2026-12-19 07:16 北京｜微博 V3：解决 Rewrite 与 Script 冲突
 
 用户反馈此前微博详情广告仍在，要求独立复核。重新读取 HAR1358（5,549,823 bytes，65 请求），零基 11/32/60 原始与改写后响应各三份：已有去热搜 Rewrite 删除 itemid=top_searching，三次 _loon.rewrite 均含该规则、_loon.script 均为空、modifiedResponse=true。广告仍在 pageHeader.data.items，原始5项、改写后4项，均含一张目标广告。Loon [官方 Script 文档](https://nsloon.app/docs/Script/script_v2/) 明确响应正文 Rewrite 命中会禁止 Response Script；[Rewrite 文档](https://nsloon.app/docs/Rewrite/rewrite_v2/) 说明匹配 Rewrite 可依序执行。因此旧 JS 即使离线正确也可能完全不执行；这不是证明 V2 已在该次抓包安装。改为原生 response.json.jq，沿用 V2 两种严格广告结构与同一开关 detail_ad 默认 true，MITM api.weibo.cn、最低 3.5.4(1028)、官方图标均保持，不触及评论接口。未知结构兜底原语义；旧 JS 文件保留但不再调用。jq 1.7 本地实包 6/6（原始+改写各3份）精准去一张，其余结构及大数语义相同；与既有去热搜 Rewrite 两种顺序 3/3 一致、幂等、负例6/6，65请求URL仅3条命中。Loon 自身 jq 实现和 UI 尚待真机确认，不承诺成功；图标旧版已验证、本轮直链重新访问受限，原样保留。源测试分支 test/weibo-detail-ad-20261219 commit 449dd9887c2cbe0032102b96f6d0cb254690f4fe blob 3aa3074d55ea5f5e856ad5515d67df7c80ed1603，经 GitHub 回读匹配；Vercel dpl_Cuq3xaiDn7w8yK9B9NxAGpjXyZnr READY，正式域名指向正确，独立订阅 https://loon-sunsun.vercel.app/weibo-detail-ad.plugin HTTP200 与源码完全一致；21文件仅目标插件 UID 变化，其他20文件含旧JS不变。单次部署，未碰 GPT Translate。回滚：关独立开关或恢复 dpl_DRozadyoqQMggLx99PcUqR7w2MPM（仅在无后续生产变化时全部署回滚）。待刷新原订阅、原微博插件保持开启、重新打开详情页，观察广告、热搜、评论和正文；若仍失败，检查新 HAR 的 _loon.rewrite 和 _loonOriginal，而非重复修改 JS。原包不入仓。
+
+
+## 2026-12-19｜Dot Loon 专项能力校准（当前优先任务）
+
+- 用户明确要求：开始校准 Dot，使其在 Loon 插件开发中能够继承并实际应用既有经验；目标是跟上项目历史经验，不要求其覆盖所有领域。不是模型权重微调，不承诺达到 GPT-6.2 中模式能力。
+- 必读：[专项执行手册](LOON_DOT_PLAYBOOK.md)、[诊断检查表](DIAGNOSTICS.md)、[开发规范](AGENTS.md)、[进度](PROGRESS.md)、[历史经验](MEMORY.md)、[测试标准](TESTING.md)、[部署标准](DEPLOYMENT.md)。
+- 第一阶段任务：只做离线校准，不改任何现有插件源码，不部署 Vercel，不消耗部署额度。逐项建立历史案例卡和可重复的诊断测试：
+  1. 微博：解释同一响应已有 Rewrite 命中、HAR 中 `_loon.script` 为空时，为什么不能继续盲改 JS；提出原生 jq 与现有 Rewrite 的组合验证。
+  2. 直播吧：说明 `live_pid=-9` 为什么不能单独当广告标志；复现严格多字段识别，目标删除 1 条、正常消息不误删。
+  3. 虎扑：区分湿乎乎 topic_id=177 列表放行和 cardType=30/31 标签过滤；写出作用范围与负例。
+  4. 腾讯视频：识别用户已明确要求删除的失败项目，禁止恢复/部署。
+  5. 从虎扑会员卡片/回复排序栏等失败记录中选一例，给出停止重复试验与最小区分实验。
+- 每个案例交付：原始证据位置、根因/判断及证据等级、正确方案、负例/回归测试、曾失败的方案、尚未证明的部分。不能只复述摘要；要从 GitHub 目标档案和实际源码交叉核对。
+- 第二阶段：实现本地/离线诊断工具或测试脚本（只提交工具源码和脱敏 fixture；不提交原 HAR/敏感数据），至少检测请求路径匹配、Rewrite/Script 执行记录差异、JSON 目标结构、开关关闭 fail-open、非目标数据保留。工具必须有正反测试。
+- 第三阶段：提交校准报告，列出通过/失败/待补证据；将新发现回写专项手册、诊断清单、TESTING、MEMORY、CHANGELOG、PROGRESS。每次写回后 fetch 核验。
+- 当前状态：任务已建立，等待 Dot 按用户“继续”执行。未开始 Dot 实际校准；无插件改动、无 Vercel 部署。
