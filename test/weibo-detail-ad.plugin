@@ -1,14 +1,14 @@
 #!name=微博详情广告净化（测试）
-#!date=2026-12-19 07:04
+#!date=2026-12-19 07:15
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
-#!desc=仅处理微博详情页已实包验证的两种广告卡。不改评论、推荐、正文或其他页面。
+#!desc=原生 Rewrite 去除正文与评论之间广告卡，兼容现有去热搜 Rewrite，不改正文或评论。
 #!loon_version=3.5.4(1028)
 
 [Argument]
 detail_ad = switch,true,tag=去掉正文与评论间广告（实验）
 
-[Script]
-response if ${detail_ad} == true && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-detail-ad.js?v=202612190704") with requires_body=true, timeout=5, tag="微博详情广告净化"
+[Rewrite]
+response if ${detail_ad} == true && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.pageHeader.data.items | type) == \"array\" then .pageHeader.data.items |= map(select((.data.is_ad_card == 1 and .data.is_detail == true and (.data.promotion | type) == \"object\" and ((.category == \"card\" and .data.card_type == 222 and (.data.feedback_button | type) == \"object\") or (.category == \"wboxcard\" and .data.card_type == 236 and (.data.wboxParam.cardData.ad_video | type) == \"object\"))) | not)) else . end) catch $root")
 
 [MITM]
 hostname = api.weibo.cn
