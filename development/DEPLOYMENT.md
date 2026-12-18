@@ -89,3 +89,10 @@
 
 - 用户指定 Vercel、不要 GitHub 订阅。[微博独立测试订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 与同域脚本已验证 HTTP 200、全文匹配源 e798bf85。Vercel dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz READY，原生产回滚点 dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o。
 - 只新增微博两个公开测试文件，现有 19 个地址均 HTTP 200、长度/内容 SHA-1 与原样一致，服务文件 UID 不变（清单目录前缀规范化对比）。未触及 GPT Translate。仅确认分发，广告是否隐藏仍待真机。
+
+
+## 2026-12-19 06:49 北京｜Loon 订阅交付统一使用 Vercel
+
+- 按用户重申，发给用户导入 Loon 的链接，无论测试版还是正式版，一律发可公开下载且已回读验证的 Vercel 地址，不发 GitHub Raw 充当订阅；GitHub 继续保留源码、测试、变更档案和回滚依据。
+- 开工先看对应插件的历史档案和上一版线上地址；现有正式订阅原址不变。实验用独立路径或已隔离的测试项目，核对插件及其脚本 URL 的 HTTP 200 和全文，不影响其他插件。Vercel 未就绪或额度不足就说明，不擅自换 GitHub 订阅。
+- 仅适用于 Loon 插件，不恢复 GPT Translate 的 Vercel 部署。此条为文档更新，不触发部署。
