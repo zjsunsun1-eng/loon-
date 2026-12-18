@@ -83,3 +83,9 @@
 - 2026-12-16 09:05：用户要求直播间微信球迷群引流推广净化，独立开关置顶默认开启。HAR1350实际177请求，零基112条（第113条）page_10/20.json，live_pid=-9并非广告专用（正常直播也使用），故严格匹配user_chn=直播、text_url为m.zhibo8.com/appurl、mini_program_type、编码contact路径及type=siyu。新增fangroup开关和单条jq规则，覆盖page_N及lit_page_N；原有livepromo不动。实际jq回放4个列表24条，仅删除目标1条，其余23条对象完整保留；真机待测。发现GitHub与线上仅小图脚本URL不同，保留线上Vercel URL并同步仓库。commit d9e487badd60718f3090c1f75bb4920d2a439a8d，blob 3210cf9ccad73b2259338110b17e22603d41d875，正式部署 dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9 READY，HTTP200全文一致，其他18文件UID不变。回滚点 dpl_35xTHC9qQmFFwnTETevVwJcPsxAC。原HAR不上传。
 
 - 2026-12-19 06:23 北京时间：用户授权当即尝试一次，Vercel 正式部署 `dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o` READY，原域名已指向此部署，虎扑正文 HTTP 200 且与 GitHub `61beed62` 完全一致（19,753 字节，SHA-256 `0f5ee1e5a2c5810526d25120feb2324b4ece9b83a4fb2ab84979226289ea2c66`）。其余 18 文件逐一 HTTP 200，大小及 SHA-1 与发布前一致。原订阅 https://loon-sunsun.vercel.app/hupu.plugin 不变；回滚点 `dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9`。未改 GPT Translate。实包回放通过，用户真机效果待确认。
+
+
+## 2026-12-19 06:47 北京｜微博测试订阅改用 Vercel
+
+- 用户指定 Vercel、不要 GitHub 订阅。[微博独立测试订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 与同域脚本已验证 HTTP 200、全文匹配源 e798bf85。Vercel dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz READY，原生产回滚点 dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o。
+- 只新增微博两个公开测试文件，现有 19 个地址均 HTTP 200、长度/内容 SHA-1 与原样一致，服务文件 UID 不变（清单目录前缀规范化对比）。未触及 GPT Translate。仅确认分发，广告是否隐藏仍待真机。

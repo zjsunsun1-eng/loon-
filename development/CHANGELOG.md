@@ -122,3 +122,9 @@
 ## 2026-12-19 06:37（北京）｜微博详情页广告
 
 - [微博详情页广告开发记录](plugins/weibo-detail-ad.md)：独立候选 49a42f80，模拟 9/9，缺该页真实响应，未上线。
+
+
+## 2026-12-19 06:47 北京｜微博测试订阅改用 Vercel
+
+- 用户指定 Vercel、不要 GitHub 订阅。[微博独立测试订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 与同域脚本已验证 HTTP 200、全文匹配源 e798bf85。Vercel dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz READY，原生产回滚点 dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o。
+- 只新增微博两个公开测试文件，现有 19 个地址均 HTTP 200、长度/内容 SHA-1 与原样一致，服务文件 UID 不变（清单目录前缀规范化对比）。未触及 GPT Translate。仅确认分发，广告是否隐藏仍待真机。
