@@ -42,3 +42,6 @@ A：当前仓库多数正式源码标记 #!loon_version=3.5.4(1028)，原生 res
 - 按用户重申，发给用户导入 Loon 的链接，无论测试版还是正式版，一律发可公开下载且已回读验证的 Vercel 地址，不发 GitHub Raw 充当订阅；GitHub 继续保留源码、测试、变更档案和回滚依据。
 - 开工先看对应插件的历史档案和上一版线上地址；现有正式订阅原址不变。实验用独立路径或已隔离的测试项目，核对插件及其脚本 URL 的 HTTP 200 和全文，不影响其他插件。Vercel 未就绪或额度不足就说明，不擅自换 GitHub 订阅。
 - 仅适用于 Loon 插件，不恢复 GPT Translate 的 Vercel 部署。此条为文档更新，不触发部署。
+
+
+- 2026-12-19 微博：HAR1358 三个详情请求均有既有去热搜正文 Rewrite、script=[]，广告仍留。Loon 官方文档确认 Response Body Rewrite 命中会禁用 Response Script；不能片面依据离线JS回放判断真实执行。先比较 HAR 的 _loon.rewrite、_loon.script、_loonOriginal 与改写后响应，必要时改用可按序叠加的原生 jq Rewrite。V3本地两种执行顺序回放一致，尚待真机；详见 [微博档案](plugins/weibo-detail-ad.md)。
