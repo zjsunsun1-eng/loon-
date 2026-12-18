@@ -67,3 +67,9 @@
 - 2026-12-15：用户反馈原作者方案移植及另一作者方案均未见效果，要求删除腾讯视频净化，终止当前开发。不能据此断言所有广告协议已失效。正式部署 dpl_35xTHC9qQmFFwnTETevVwJcPsxAC READY，域名指向正确；txvideo.plugin、txvideo.js、txvideo-zen-adapter.js 均已移除，实测HTTP404；其他19文件UID完全一致，虎扑/小黑盒HTTP200。GitHub main 删除上述三个运行文件，删除commit分别6f3d024232bae857e61ced1f2cf0720e6b3136bc、e79483c06d72ab2dd059c63366558a342d906e73、9dcd36c69112816ac9016b551efed6b24c695ec8。保留历史提交、开发档案及旧部署供将来明确授权后参考，禁止自动恢复、继续测试或重新发布。手机本地插件需用户删除，未远程操作手机。
 
 - 2026-12-16 09:05：用户要求直播间微信球迷群引流推广净化，独立开关置顶默认开启。HAR1350实际177请求，零基112条（第113条）page_10/20.json，live_pid=-9并非广告专用（正常直播也使用），故严格匹配user_chn=直播、text_url为m.zhibo8.com/appurl、mini_program_type、编码contact路径及type=siyu。新增fangroup开关和单条jq规则，覆盖page_N及lit_page_N；原有livepromo不动。实际jq回放4个列表24条，仅删除目标1条，其余23条对象完整保留；真机待测。发现GitHub与线上仅小图脚本URL不同，保留线上Vercel URL并同步仓库。commit d9e487badd60718f3090c1f75bb4920d2a439a8d，blob 3210cf9ccad73b2259338110b17e22603d41d875，正式部署 dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9 READY，HTTP200全文一致，其他18文件UID不变。回滚点 dpl_35xTHC9qQmFFwnTETevVwJcPsxAC。原HAR不上传。
+
+
+## 2026-12-19 06:58 北京｜微博独立测试版真机未通过
+
+- 用户真机截图显示正文下方、转发/评论/点赞栏上方的「广告」卡仍在（素材与初次截图不同，同位置）。现有 Vercel 测试版源 `ead851ad`、部署 `dpl_73mEHcY8shNNYGPXkwX6MdXtuhCm`。此前 9/9 是模拟结果，仅证明脚本在样本条件下工作，不证明实际命中。没有本次广告出现时的 HAR 或脚本命中日志，无法判断是其他来源、字段不符、缓存还是规则竞争。
+- 保留失败记录，不合并正式版，不扩大到整域/整个评论接口，不仅凭创意文案判定，不重复发布同一规则。下一步仅需从打开微博详情前到广告出现的一次最小抓包，核对该轮实际广告结构与规则命中；保留分享、正文及评论，不上传原包或敏感信息到公共仓库。无部署改动。
