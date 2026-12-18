@@ -45,3 +45,9 @@ A：当前仓库多数正式源码标记 #!loon_version=3.5.4(1028)，原生 res
 
 
 - 2026-12-19 微博：HAR1358 三个详情请求均有既有去热搜正文 Rewrite、script=[]，广告仍留。Loon 官方文档确认 Response Body Rewrite 命中会禁用 Response Script；不能片面依据离线JS回放判断真实执行。先比较 HAR 的 _loon.rewrite、_loon.script、_loonOriginal 与改写后响应，必要时改用可按序叠加的原生 jq Rewrite。V3本地两种执行顺序回放一致，尚待真机；详见 [微博档案](plugins/weibo-detail-ad.md)。
+
+
+## 2026-12-19 · Dot 的 Loon 专项经验校准
+- 用户要求优先让 Dot 在 Loon 插件开发中继承现有经验。项目执行手册：[LOON_DOT_PLAYBOOK.md](LOON_DOT_PLAYBOOK.md)，快速诊断表：[DIAGNOSTICS.md](DIAGNOSTICS.md)。这是流程、知识库与离线测试校准，不是模型微调。
+- 必学关键案例：微博响应 Rewrite/Response Script 冲突（先证实脚本是否执行）；直播吧群推广必须多字段组合识别（live_pid=-9 不足以判广告）；虎扑湿乎乎 topic_id=177 的列表放行与 cardType=30/31 标签过滤是两个不同问题；腾讯视频净化已被用户要求删除，不得恢复；虎扑会员卡片/原生排序栏失败方案不可无证据重试。
+- Dot 校准完成标准：离线案例分析有原档案/源码证据、正负例测试和限制说明；诊断工具有可复现测试；结果经独立核验。不得仅凭“已读取/已训练”宣称通过。
