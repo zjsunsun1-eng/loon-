@@ -96,3 +96,8 @@
 - 按用户重申，发给用户导入 Loon 的链接，无论测试版还是正式版，一律发可公开下载且已回读验证的 Vercel 地址，不发 GitHub Raw 充当订阅；GitHub 继续保留源码、测试、变更档案和回滚依据。
 - 开工先看对应插件的历史档案和上一版线上地址；现有正式订阅原址不变。实验用独立路径或已隔离的测试项目，核对插件及其脚本 URL 的 HTTP 200 和全文，不影响其他插件。Vercel 未就绪或额度不足就说明，不擅自换 GitHub 订阅。
 - 仅适用于 Loon 插件，不恢复 GPT Translate 的 Vercel 部署。此条为文档更新，不触发部署。
+
+
+## 2026-12-19 06:50 北京｜微博测试版补图标
+
+源 ead851ad。只加 App Store 微博（350962117，SINA Corporation）的 Apple CDN 512×512 JPEG 官方图标及更新时间，不改脚本、规则、订阅地址。Vercel dpl_73mEHcY8shNNYGPXkwX6MdXtuhCm READY，回滚点 dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz；21 个地址实读 HTTP 200/原文或哈希一致，清单仅微博插件 UID 变化。已通知刷新原 Vercel 测试订阅；真机图标与去广告效果仍待反馈。

@@ -128,3 +128,13 @@ UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepag
 
 - 用户指定 Vercel、不要 GitHub 订阅。[微博独立测试订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 与同域脚本已验证 HTTP 200、全文匹配源 e798bf85。Vercel dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz READY，原生产回滚点 dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o。
 - 只新增微博两个公开测试文件，现有 19 个地址均 HTTP 200、长度/内容 SHA-1 与原样一致，服务文件 UID 不变（清单目录前缀规范化对比）。未触及 GPT Translate。仅确认分发，广告是否隐藏仍待真机。
+
+
+## 2026-12-19 06:50 北京｜微博测试版补图标
+
+源 ead851ad。只加 App Store 微博（350962117，SINA Corporation）的 Apple CDN 512×512 JPEG 官方图标及更新时间，不改脚本、规则、订阅地址。Vercel dpl_73mEHcY8shNNYGPXkwX6MdXtuhCm READY，回滚点 dpl_GVxQKCPQA85a87jtd73UZ9aHaeJz；21 个地址实读 HTTP 200/原文或哈希一致，清单仅微博插件 UID 变化。已通知刷新原 Vercel 测试订阅；真机图标与去广告效果仍待反馈。
+
+
+## 2026-12-19 06:50 北京｜历史档案复读
+
+按 GitHub 快照 `90fae3c2` 完整获取 36 份正文档案并核对 blob 和字节数，另核开关表；逐插件和测试档案 22 份另作独立复查。关键经验：空增量先取全再筛；改中数据不等于界面成功（虎扑会员七轮）；保护成功功能（直播吧资讯小图与球迷群规则、游民右栏刷新）；不复活已退役的腾讯视频；复用实际线上文件 UID 再逐字回读，不靠全量仓库重建。历史档缺失的抓包与未证实结论保持标注。
