@@ -117,3 +117,8 @@ UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepag
 已实际读取微信抓包；未抓到文章正文，也未定位可单独改写原生「订阅精选」的明文数据。无规则、无部署。
 
 - 2026-12-19 06:23 北京时间：用户授权当即尝试一次，Vercel 正式部署 `dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o` READY，原域名已指向此部署，虎扑正文 HTTP 200 且与 GitHub `61beed62` 完全一致（19,753 字节，SHA-256 `0f5ee1e5a2c5810526d25120feb2324b4ece9b83a4fb2ab84979226289ea2c66`）。其余 18 文件逐一 HTTP 200，大小及 SHA-1 与发布前一致。原订阅 https://loon-sunsun.vercel.app/hupu.plugin 不变；回滚点 `dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9`。未改 GPT Translate。实包回放通过，用户真机效果待确认。
+
+
+## 2026-12-19 06:37（北京）｜微博详情页广告
+
+- [微博详情页广告开发记录](plugins/weibo-detail-ad.md)：独立候选 49a42f80，模拟 9/9，缺该页真实响应，未上线。
