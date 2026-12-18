@@ -1,0 +1,13 @@
+#!name=微博详情广告净化（测试）
+#!date=2026-12-19 06:37
+#!desc=仅试验去掉微博详情页明确标为广告的模块。不改评论、推荐、正文或其他页面。
+#!loon_version=3.5.4(1028)
+
+[Argument]
+detail_ad = switch,true,tag=去掉正文与评论间广告（实验）
+
+[Script]
+response if ${detail_ad} == true && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail(?:\?|$)/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/refs/heads/test/weibo-detail-ad-20261219/test/weibo-detail-ad.js") with requires_body=true, timeout=5, tag="微博详情广告净化"
+
+[MITM]
+hostname = api.weibo.cn
