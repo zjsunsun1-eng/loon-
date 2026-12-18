@@ -1,5 +1,6 @@
 #!name=微博详情广告净化（测试）
-#!date=2026-12-19 06:47
+#!date=2026-12-19 06:50
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 #!desc=仅试验去掉微博详情页明确标为广告的模块。不改评论、推荐、正文或其他页面。
 #!loon_version=3.5.4(1028)
 
