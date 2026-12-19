@@ -1,0 +1,485 @@
+[
+  {
+    "id": "weibo-versions",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [],
+      "exchangeId": "weibo-versions"
+    },
+    "shape": {
+      "exchangeId": "weibo-versions",
+      "modifiedResponse": true,
+      "mode": "full",
+      "targetBefore": true,
+      "targetAfter": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "wrong-exchange",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [],
+      "exchangeId": "different"
+    },
+    "shape": {
+      "exchangeId": "different",
+      "modifiedResponse": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "unknown-version",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": null,
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [],
+      "exchangeId": "unknown-version"
+    },
+    "shape": {
+      "exchangeId": "unknown-version",
+      "modifiedResponse": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "disabled-script",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": false
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [],
+      "exchangeId": "disabled-script"
+    },
+    "shape": {
+      "exchangeId": "disabled-script",
+      "modifiedResponse": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "capture-not-decrypted",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [],
+      "exchangeId": "capture-not-decrypted"
+    },
+    "shape": {
+      "exchangeId": "capture-not-decrypted",
+      "modifiedResponse": true
+    },
+    "mitm": false
+  },
+  {
+    "id": "304-not-body",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 304
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": null,
+    "shape": null,
+    "mitm": true
+  },
+  {
+    "id": "near-path",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail2?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": null,
+    "shape": null,
+    "mitm": true
+  },
+  {
+    "id": "sports-fangroup",
+    "request": {
+      "url": "https://dingshi2.qiumibao.com/livetext/data/cache/livetext/12/34/lit_page_10/20.json",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "hupu": {
+        "blob": "206da5fa087ff3ba83e04984749bada50984bb6e",
+        "switches": {
+          "forum_ad": true,
+          "wet_list_passthrough": true,
+          "article_tags": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": null,
+    "shape": {
+      "exchangeId": "sports-fangroup",
+      "mode": "delta",
+      "empty": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "sports-177",
+    "request": {
+      "url": "https://bbs.mobileapi.hupu.com/3/8.2.77/topics/getTopicThreads?page=1&topic_id=177",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "hupu": {
+        "blob": "206da5fa087ff3ba83e04984749bada50984bb6e",
+        "switches": {
+          "forum_ad": true,
+          "wet_list_passthrough": true,
+          "article_tags": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": null,
+    "shape": null,
+    "mitm": true
+  },
+  {
+    "id": "sports-1770",
+    "request": {
+      "url": "https://bbs.mobileapi.hupu.com/3/8.2.77/topics/getTopicThreads?topic_id=1770",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "hupu": {
+        "blob": "206da5fa087ff3ba83e04984749bada50984bb6e",
+        "switches": {
+          "forum_ad": true,
+          "wet_list_passthrough": true,
+          "article_tags": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": null,
+    "shape": {
+      "exchangeId": "sports-1770",
+      "duplicates": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "sports-legacy-nav",
+    "request": {
+      "url": "https://games.mobileapi.hupu.com/3/8.2.77/bpldeviceapi/device/v1/nav/detail?mode=1",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "hupu": {
+        "blob": "206da5fa087ff3ba83e04984749bada50984bb6e",
+        "switches": {
+          "forum_ad": true,
+          "wet_list_passthrough": true,
+          "article_tags": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "exchangeId": "sports-legacy-nav",
+      "rewrite": [],
+      "scripts": [
+        "hupu:123"
+      ]
+    },
+    "shape": null,
+    "mitm": true
+  },
+  {
+    "id": "script-log-no-actual-ui",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "exchangeId": "script-log-no-actual-ui",
+      "rewrite": [],
+      "scripts": [
+        "weibo-v2:11"
+      ]
+    },
+    "shape": null,
+    "mitm": true
+  },
+  {
+    "id": "inconsistent-same-log",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      },
+      "weibo-v3": {
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        },
+        "enabled": true
+      }
+    },
+    "logs": {
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [
+        "weibo-v2:11"
+      ],
+      "exchangeId": "inconsistent-same-log"
+    },
+    "shape": {
+      "exchangeId": "inconsistent-same-log",
+      "modifiedResponse": true
+    },
+    "mitm": true
+  },
+  {
+    "id": "sports-news",
+    "request": {
+      "url": "https://s.qiumibao.com/json/news/gather/2099/01/01_news_v3.htm",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "hupu": {
+        "blob": "206da5fa087ff3ba83e04984749bada50984bb6e",
+        "switches": {
+          "forum_ad": true,
+          "wet_list_passthrough": true,
+          "article_tags": true
+        },
+        "enabled": true
+      },
+      "zhibo8": {
+        "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+        "switches": {
+          "fangroup": true,
+          "compact_news_image": true
+        },
+        "enabled": true
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "sports-news",
+      "rewrite": [],
+      "scripts": [
+        "zhibo8:214"
+      ]
+    },
+    "shape": {
+      "exchangeId": "sports-news",
+      "targetBefore": true,
+      "targetAfter": false,
+      "precisionVerified": false
+    }
+  }
+]

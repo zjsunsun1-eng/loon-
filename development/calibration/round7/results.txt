@@ -1,0 +1,128 @@
+Node v24.24.0
+Round 7 verified pinned-source cases
+✔ actual sections: Argument, Rewrite, modern response Script, legacy request Script and MITM (0.870448ms)
+✔ same response actual body log with explicit empty script log supports competition (0.617073ms)
+✔ other exchange logs are not adopted; static overlap alone is potential (0.18266ms)
+✔ unknown version cannot become a proven conflict (0.19597ms)
+✔ disabled switch and unrelated URL do not become eligible from defaults (0.177352ms)
+✔ decryption and cache gates precede claimed execution (0.177763ms)
+✔ sports pins separate exact live-text and wet-forum requests (4.243519ms)
+✔ legacy navigation log is not mistaken for response script or removal (0.225504ms)
+✔ script execution log without paired output only proves recording, contradictory logs stay unknown (0.258252ms)
+✔ unknown feature syntax reported; one isolated header rule and legacy reject explicitly classified (1.342436ms)
+✔ competing response scripts surfaced as order risk, not selected by guessed priority (0.131354ms)
+✔ actual LiveBar news script and unrelated Hupu do not share runtime evidence (0.180337ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16.778626
+weibo-v3 rules 1 unsupported 0
+weibo-v2 rules 1 unsupported 0
+zhibo8 rules 103 unsupported 1
+hupu rules 49 unsupported 1
+Per-exchange summaries (full row evidence via audit.cjs CLI)
+weibo-versions	body-conflict-supported	isolate-same-response-body-rewrite
+wrong-exchange	potential-competition	verify-actual-body-rewrite-and-script-logs-on-same-exchange
+unknown-version	insufficient	obtain-same-exchange-logs-and-effective-switches
+disabled-script	insufficient	obtain-same-exchange-logs-and-effective-switches
+capture-not-decrypted	not-decrypted	check-host-and-mitm-without-expanding-scope
+304-not-body	no-fresh-body	capture-fresh-full-response-with-cache-evidence
+near-path	no-static-candidate	check-effective-plugin-and-exact-url
+sports-fangroup	empty-delta-only	capture-fresh-full-response-with-cursor
+sports-177	insufficient	obtain-same-exchange-logs-and-effective-switches
+sports-1770	ambiguous-body	verify-raw-keys-and-fail-open
+sports-legacy-nav	insufficient	obtain-same-exchange-logs-and-effective-switches
+script-log-no-actual-ui	script-recorded	obtain-paired-original-and-rewritten-structure
+inconsistent-same-log	inconsistent-logs	check-event-provenance-and-effective-rule-order
+sports-news	script-recorded	compare-paired-body-and-ui
+Mutation provenance (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation header (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation version (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Historical regressions
+Node v24.24.0
+Original answer (must fail review reproductions)
+ℹ tests 13
+ℹ pass 8
+ℹ fail 5
+✖ reviewer case 1: feed compact-only is disabled, not a body conflict (3.103942ms)
+✖ reviewer case 2: null does not abort a valid later exchange (0.273204ms)
+Remediation
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+Mutation feed (expected failure)
+ℹ tests 13
+ℹ pass 10
+ℹ fail 3
+Mutation null (expected failure)
+ℹ tests 13
+ℹ pass 11
+ℹ fail 2
+Mutation unknown (expected failure)
+ℹ tests 13
+ℹ pass 12
+ℹ fail 1
+Original Round 6 tests, against patched candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Historical tests (including original Round 6 record for comparison)
+ℹ fail 14
+ℹ pass 0
+ℹ tests 14
+Candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Historical regressions
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+Candidate
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+Historical rounds (round4 runner also checks rounds1/2)
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0

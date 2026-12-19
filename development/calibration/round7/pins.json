@@ -1,0 +1,30 @@
+[
+  {
+    "id": "weibo-v3",
+    "file": "weibo-v3.plugin",
+    "originalPath": "test/weibo-detail-ad.plugin",
+    "ref": "449dd9887c2cbe0032102b96f6d0cb254690f4fe",
+    "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603"
+  },
+  {
+    "id": "weibo-v2",
+    "file": "weibo-v2.plugin",
+    "originalPath": "test/weibo-detail-ad.plugin",
+    "ref": "03e7e6d1a10e67d0de2485ff127862f681101a08",
+    "blob": "a092829e5189c7c4edb542641997ed8cb00483cb"
+  },
+  {
+    "id": "zhibo8",
+    "file": "zhibo8.plugin",
+    "originalPath": "zhibo8.plugin",
+    "ref": "9e7af7cd87dd22398638bd9f5407fa849747e644",
+    "blob": "3210cf9ccad73b2259338110b17e22603d41d875"
+  },
+  {
+    "id": "hupu",
+    "file": "hupu.plugin",
+    "originalPath": "hupu.plugin",
+    "ref": "61beed62c28d7d0c7e5147c220155374a049eb5e",
+    "blob": "206da5fa087ff3ba83e04984749bada50984bb6e"
+  }
+]
