@@ -1,0 +1,44 @@
+Runtime: v24.24.0
+jq-1.7
+Baseline (must fail)
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+✖ W1 switches true:true (5.653031ms)
+✖ W2 switches true:true (7.751917ms)
+✖ W3 editorial and unknown-only fixtures retain all items (17.486959ms)
+✖ W3 malformed JSON and nearby non-GET scope fail open (0.162282ms)
+✖ W3 remove just proven object, retain drift, editorial navigation and raw integer tokens (4.171715ms)
+✖ W4 no cross-response attribution; unresolved traces produce minimum evidence plan (0.481207ms)
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Mutation W1 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W2 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W3 (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W3-id (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W4 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0

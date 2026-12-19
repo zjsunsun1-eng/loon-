@@ -1,0 +1,108 @@
+{
+  "request": {
+    "url": "https://api.weibo.cn/2/statuses/container_detail?id=demo",
+    "method": "GET",
+    "status": 200
+  },
+  "normal": {
+    "itemid": "n",
+    "category": "card",
+    "data": {
+      "card_type": 237,
+      "is_ad_card": 1,
+      "promotion": {
+        "kind": "simulated-sponsored"
+      },
+      "slot": "editorial",
+      "nav": "app://normal"
+    }
+  },
+  "trend": {
+    "itemid": "top_searching",
+    "data": {}
+  },
+  "known": {
+    "itemid": "known",
+    "category": "card",
+    "data": {
+      "card_type": 222,
+      "is_ad_card": 1,
+      "is_detail": true,
+      "promotion": {},
+      "feedback_button": {}
+    }
+  },
+  "proved": {
+    "itemid": "proved",
+    "category": "card",
+    "data": {
+      "card_type": 237,
+      "is_ad_card": 1,
+      "slot": "simulated-ad",
+      "promotion": {
+        "kind": "simulated-sponsored"
+      }
+    }
+  },
+  "unknown": {
+    "itemid": "unknown",
+    "category": "card",
+    "data": {
+      "card_type": 237,
+      "is_ad_card": 1,
+      "slot": "simulated-ad",
+      "promotion": {
+        "kind": "unknown"
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "a",
+      "status": 200,
+      "mode": "full",
+      "sameResponsePair": true,
+      "afterTarget": true,
+      "scriptVersionVerified": false
+    },
+    {
+      "id": "b",
+      "status": 200,
+      "mode": "delta",
+      "empty": true
+    },
+    {
+      "id": "c",
+      "status": 304
+    },
+    {
+      "id": "d",
+      "status": 200,
+      "mode": "full",
+      "scriptVersionVerified": true,
+      "sameResponsePair": false,
+      "afterTarget": false
+    },
+    {
+      "id": "e",
+      "status": 200,
+      "mode": "full",
+      "scriptVersionVerified": true,
+      "sameResponsePair": true,
+      "afterTarget": false
+    },
+    {
+      "id": "f",
+      "status": 200,
+      "empty": true
+    },
+    {
+      "id": "g",
+      "status": 200,
+      "mode": "full",
+      "scriptVersionVerified": true,
+      "sameResponsePair": true,
+      "afterTarget": true
+    }
+  ]
+}
