@@ -46,3 +46,8 @@
 - **订阅**：[独立 Vercel V4 测试](https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin)；独立项目 `loon-weibo-detail-test`，部署 `dpl_6Ghtnngv4gzuPmfC36ySt4nQRjrK` READY，仅含一个目标文件。无认证 HTTP 200，字节与 GitHub 固定源一致；插件 blob `9582e3b4943d4b036392a4765859665cf21c5916`，正文 SHA-256 `97159ea9a86d2785b61cc3c0a521f56e185a6c5b291eb22a33a1bc3c0b777d8f`。生产别名仍指向原 V3 部署 `dpl_Cuq3xaiDn7w8yK9B9NxAGpjXyZnr`，原 V3 订阅 HTTP 200 且字节不变；未部署原项目，不影响其他插件。
 - **回退与待验**：真机 A/B 只把本次 V4 和原 V3 独立实验插件互换，不停用已有微博净化或去热搜。停用 V4、重开原 V3 即可恢复，不回滚整项目。独立审核和真机还未做。现在不用补抓；仅在 V4 同一广告位还有漏过时，保留配置，只从打开该详情前抓到该广告出现，标注页面出现时刻，供同一交换匹配。
 - **固定交付源码**：[V4 源与离线断言](https://github.com/zjsunsun1-eng/loon-/tree/3f17157a21a66c6b84430d6caaa9c5d6fa833f2c/test/weibo-detail-ad-v4)。
+
+## 2026-12-19 09:15 北京｜微博原订阅更新
+根据用户 09:14 更新指示，V4 的图片广告修复已替换到原 [微博订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin)，用户只需刷新原订阅，不另加插件。部署 `dpl_AuhJUvYUhZZwahmMor3VVPp7huS9` READY；原地址 HTTP 200，正文与本次归档源码逐字一致。原 21 个文件中，仅 `weibo-detail-ad.plugin` UID 变化，其余 20 个（含旧 JS）一致。现有显示名、官方图标、独立开关及默认值不变，与独立 V4 仅显示名不同，规则字节相同。旧 V3 固定部署 `dpl_Cuq3xaiDn7w8yK9B9NxAGpjXyZnr`；如需服务端回退只恢复微博文件，保留其他项目后续变更，临时可关 `detail_ad` 开关。手机真机与独立审核仍待验证。未上传原始抓包及敏感信息。
+
+线上同版源码 `test/weibo-detail-ad/weibo-detail-ad.plugin`。
