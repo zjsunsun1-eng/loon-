@@ -1,0 +1,157 @@
+v24.24.0
+Faulty baseline (expected failures)
+ℹ fail 14
+ℹ pass 0
+ℹ tests 14
+✖ detail options false:false (0.819053ms)
+✖ detail options false:true (0.277802ms)
+✖ detail options true:false (0.134539ms)
+✖ detail options true:true (0.091316ms)
+✖ duplicate keys (including escaped aliases), deep and invalid bodies fail open (0.275368ms)
+✖ full feed exact commercial card, leave editorial recommendations and weak matches (3.840157ms)
+✖ large local fixture: exact reduction, numeric text and cursor; timings informational only (17.731638ms)
+✖ local JS entry accepts Loon-shaped inputs, no option rewriting on failure (2.304533ms)
+✖ lossless decimal tokens, escape sequences, non-target bytes and compact-only splice (0.420593ms)
+✖ multiple synthetic execution faults and missing evidence are separated by response (1.354416ms)
+✖ nonempty delta transformed; empty delta and its cursor remain untouched (0.417649ms)
+✖ strict scope: wrong host/HTTP/port/path/method and 304 leave bytes (0.252664ms)
+Candidate
+Performance lab only: 621033 bytes 10000 cards; ms 41.1/36.5/36.1
+✔ full feed exact commercial card, leave editorial recommendations and weak matches (4.385634ms)
+✔ nonempty delta transformed; empty delta and its cursor remain untouched (0.459581ms)
+✔ both feed branches stay distinct, do not overwrite full list with delta (0.216921ms)
+✔ detail options false:false (0.171474ms)
+✔ detail options false:true (1.348547ms)
+✔ detail options true:false (0.239094ms)
+✔ detail options true:true (0.163031ms)
+✔ compact affects only detail news hero, not unrelated structures (0.248378ms)
+✔ strict scope: wrong host/HTTP/port/path/method and 304 leave bytes (0.264221ms)
+✔ lossless decimal tokens, escape sequences, non-target bytes and compact-only splice (0.326093ms)
+✔ duplicate keys (including escaped aliases), deep and invalid bodies fail open (0.507091ms)
+✔ multiple synthetic execution faults and missing evidence are separated by response (1.536706ms)
+✔ local JS entry accepts Loon-shaped inputs, no option rewriting on failure (2.894886ms)
+✔ large local fixture: exact reduction, numeric text and cursor; timings informational only (133.303003ms)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Per-exchange synthetic diagnoses
+[
+  {
+    "id": "mixed-1",
+    "result": "request-out-of-scope",
+    "next": "check-request-method-host-and-exact-path"
+  },
+  {
+    "id": "mixed-2",
+    "result": "insufficient",
+    "next": "verify-effective-version-switches-and-exchange-log"
+  },
+  {
+    "id": "mixed-3",
+    "result": "reintroduced-after-candidate",
+    "next": "compare-rebuild-input-and-replay-last-filter"
+  },
+  {
+    "id": "rewrite-proven",
+    "result": "body-rewrite-conflict",
+    "next": "isolate-same-response-body-rewrite"
+  },
+  {
+    "id": "sequence-fixed",
+    "result": "candidate-recorded-target-absent",
+    "next": "if-ui-persists-match-other-responses"
+  },
+  {
+    "id": "missing-pair",
+    "result": "candidate-recorded-output-unknown",
+    "next": "capture-paired-output"
+  },
+  {
+    "id": "wrong-mitm",
+    "result": "mitm-not-matched",
+    "next": "check-exact-host-and-decryption"
+  },
+  {
+    "id": "off",
+    "result": "disabled",
+    "next": "none"
+  },
+  {
+    "id": "cache",
+    "result": "not-modified-no-fresh-body",
+    "next": "check-validator-and-capture-fresh-body"
+  }
+]
+Historical regressions
+Node v24.24.0
+Original fault (expected failure)
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+✖ all four option states, rebuild before hide; backup preserved (1.671325ms)
+✖ diagnose independently scopes each response, excludes header-only and missing evidence (0.603784ms)
+✖ empty backup is a list, missing/null/non-array backup leaves source list (0.277361ms)
+✖ escaped keys, exact numeric 1 and fractional false positives (0.210291ms)
+✖ malformed body, invalid root and invalid items preserve bytes (0.119357ms)
+✖ off or non-boolean options preserve bytes (1.300736ms)
+✖ preserve arbitrary-size and signed numeric spellings plus navigation and unrelated bytes (0.271912ms)
+✖ scope: exact authority, path, method and status, benign query allowed (1.642393ms)
+✖ strict target and negative forms stay in their original order (0.201919ms)
+Candidate
+✔ scope: exact authority, path, method and status, benign query allowed (1.609343ms)
+✔ off or non-boolean options preserve bytes (0.140658ms)
+✔ strict target and negative forms stay in their original order (0.915716ms)
+✔ all four option states, rebuild before hide; backup preserved (0.613037ms)
+✔ empty backup is a list, missing/null/non-array backup leaves source list (0.286454ms)
+✔ preserve arbitrary-size and signed numeric spellings plus navigation and unrelated bytes (0.217172ms)
+✔ escaped keys, exact numeric 1 and fractional false positives (0.152416ms)
+✔ malformed body, invalid root and invalid items preserve bytes (0.503265ms)
+✔ diagnose independently scopes each response, excludes header-only and missing evidence (0.374585ms)
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+Historical rounds (round4 runner also checks rounds1/2)
+Runtime: v24.24.0
+jq-1.7
+Baseline (must fail)
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+✖ W1 switches true:true (4.386286ms)
+✖ W2 switches true:true (6.809384ms)
+✖ W3 editorial and unknown-only fixtures retain all items (3.297583ms)
+✖ W3 malformed JSON and nearby non-GET scope fail open (0.120719ms)
+✖ W3 remove just proven object, retain drift, editorial navigation and raw integer tokens (3.5185ms)
+✖ W4 no cross-response attribution; unresolved traces produce minimum evidence plan (0.306353ms)
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Mutation W1 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W2 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W3 (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W3-id (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W4 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0

@@ -1,0 +1,125 @@
+{
+  "ad": {
+    "id": "ad",
+    "placement": "commercial",
+    "kind": "paid",
+    "adMeta": {
+      "campaign": "synthetic"
+    },
+    "tracking": "synthetic"
+  },
+  "news": {
+    "id": "news",
+    "category": "news",
+    "kind": "news",
+    "layout": "hero",
+    "nav": "app://article"
+  },
+  "rec": {
+    "id": "rec",
+    "placement": "commercial",
+    "kind": "recommend",
+    "adMeta": {
+      "campaign": "synthetic"
+    },
+    "tracking": "synthetic",
+    "layout": "hero"
+  },
+  "feed": {
+    "url": "https://feed.example.invalid/api/v4/feed?p=2",
+    "method": "GET",
+    "status": 200
+  },
+  "detail": {
+    "url": "https://feed.example.invalid/api/v4/detail?id=5",
+    "method": "GET",
+    "status": 200
+  },
+  "flags": {
+    "hideAds": true,
+    "compact": true
+  },
+  "scenarios": [
+    {
+      "id": "mixed-1",
+      "kind": "wrong-host",
+      "mitm": false,
+      "hideAds": false,
+      "compact": false,
+      "expected": "request-out-of-scope"
+    },
+    {
+      "id": "mixed-2",
+      "kind": "rewrite",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": false,
+      "expected": "insufficient"
+    },
+    {
+      "id": "mixed-3",
+      "kind": "rebuild",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "expected": "reintroduced-after-candidate"
+    },
+    {
+      "id": "rewrite-proven",
+      "kind": "rewrite",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "expected": "body-rewrite-conflict"
+    },
+    {
+      "id": "sequence-fixed",
+      "kind": "rebuild-first",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "expected": "candidate-recorded-target-absent"
+    },
+    {
+      "id": "missing-pair",
+      "kind": "normal",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "paired": false,
+      "expected": "candidate-recorded-output-unknown"
+    },
+    {
+      "id": "wrong-mitm",
+      "kind": "wrong-mitm",
+      "mitm": false,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "expected": "mitm-not-matched"
+    },
+    {
+      "id": "off",
+      "kind": "normal",
+      "mitm": true,
+      "hideAds": false,
+      "compact": false,
+      "versionVerified": true,
+      "expected": "disabled"
+    },
+    {
+      "id": "cache",
+      "kind": "304",
+      "mitm": true,
+      "hideAds": true,
+      "compact": true,
+      "versionVerified": true,
+      "expected": "not-modified-no-fresh-body"
+    }
+  ]
+}

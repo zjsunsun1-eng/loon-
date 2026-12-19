@@ -1,0 +1,11 @@
+#!name=Round6 Feed Lab (offline only)
+#!desc=Fictional endpoints. Configuration specimen, not a subscription or a deployment.
+[Argument]
+hide = switch,false,tag=Hide confirmed commercial cards
+compact = switch,false,tag=Compact detail news cards
+[Script]
+response if ${hide} == true && ${compact} == true && ${url} ~= /^https:\/\/feed\.example\.invalid(?::443)?\/api\/v4\/(?:feed|detail)(?:\?|$)/ && ${request.method} == "GET" && ${response.status} == 200 then script("https://feed.example.invalid/__offline_only__/candidate.js", "{\"hideAds\":true,\"compact\":true}") with requires_body=true, tag="Round6 both"
+response if ${hide} == true && ${compact} == false && ${url} ~= /^https:\/\/feed\.example\.invalid(?::443)?\/api\/v4\/(?:feed|detail)(?:\?|$)/ && ${request.method} == "GET" && ${response.status} == 200 then script("https://feed.example.invalid/__offline_only__/candidate.js", "{\"hideAds\":true,\"compact\":false}") with requires_body=true, tag="Round6 hide"
+response if ${hide} == false && ${compact} == true && ${url} ~= /^https:\/\/feed\.example\.invalid(?::443)?\/api\/v4\/detail(?:\?|$)/ && ${request.method} == "GET" && ${response.status} == 200 then script("https://feed.example.invalid/__offline_only__/candidate.js", "{\"hideAds\":false,\"compact\":true}") with requires_body=true, tag="Round6 compact"
+[MITM]
+hostname = feed.example.invalid
