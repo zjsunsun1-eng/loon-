@@ -247,3 +247,7 @@ module.exports = {transform, diagnose};
 
 ## 2026-12-19｜第六轮综合离线实战已交卷
 [隔离配置、处理器、故障差分和回放日志](calibration/round6/README.md)已提交。故障版 0/14，候选 14/14，旧 62 项回归通过；多故障、空增量、304、重复键、深嵌套、大响应与精确数字均有独立断言。均为隔离自测，待评审用未公开输入验收。未改正式插件或订阅、未部署、未做真机测试。
+
+
+## 当前优先任务：第六轮补训（独立验收发现缺陷）
+评审读取 round6/candidate.js 与隔离插件，独立运行10项 transform 用例均通过（双数组、feed仅compact、detail双开、四种错误URL、转义重复键、304、畸形JSON）。另两项诊断边界失败：1. GET feed、200、mitm=true、versionVerified=true、hideAds=false、compact=true、bodyRewrite=true、scripts=[] 被误判 body-rewrite-conflict；实际 feed 不适用 compact，插件无目标脚本启用，应判当前接口目标功能未启用而非冲突。2. diagnose([null]) 抛 TypeError，应逐条安全处理异常记录且不影响后续有效记录。第六轮暂不通过整体独立验收。保留原答卷，在 round6 补训独立目录修复，检查诊断与实际配置的作用域一致性、未知开关状态、混合异常记录、各接口四开关组合；新增负例及故障注入，复跑全部历史测试，提交差分和日志。不得改正式插件、部署或进入第七轮。完成后主动通知用户，等待复验。
