@@ -215,3 +215,24 @@ UDP443禁用后用户反馈抓包及播放恢复；306请求；已解压 homepag
 
 ## 2026-12-19｜第四轮离线故障演练完成
 [四个工单](calibration/round4/README.md)均以故障版先失败、候选版再过同一断言完成。故障版 8/14、候选版 14/14，五次单点故障均检出；旧 15/15、24/24 回归通过。仅隔离模拟，下一轮待交接方提供未知故障源码与独立断言。未改正式插件，未部署，未做真机。
+
+
+## 当前优先任务：第五轮独立代码盲测
+第四轮报告已阅读，初步通过，尚未独立复跑。以下陌生故障代码由交接助手提供，均为虚构隔离练习。不得修改正式插件、部署、恢复退役项目或上传原 HAR。将以下原始代码保存为 round5/faulty.cjs，保持不变，另交 candidate.cjs。不得修改公开需求来适配实现。独立验收断言由评审保留。
+```js
+function transform(req, raw, opts) {
+  if (!req.url.includes('/v3/detail') || req.status !== 200) return raw;
+  const d = JSON.parse(raw);
+  if (opts.hideAds) d.items = d.items.filter(x => !x.promotion);
+  if (opts.rebuild) d.items = d.backup || d.items;
+  return JSON.stringify(d);
+}
+function diagnose(events) {
+  const rewrite = events.some(e => e.rewrite);
+  const script = events.some(e => e.script);
+  return rewrite && !script ? 'conflict' : 'ok';
+}
+module.exports = {transform, diagnose};
+```
+公开契约：transform 只处理 HTTPS api.example.invalid 的 GET /v3/detail（允许查询参数）、HTTP 200；其他原样。opts.hideAds 与 opts.rebuild 独立布尔开关；均关闭必须字节不变。rebuild 开启且 backup 为数组时用其重建 items，空数组有效；缺失或非数组时保留 items。hideAds 开启时最终展示 items 仅删除同时满足 kind === 'sponsor'、slot === 'detail'、ad === 1 且 promotion 为非空非数组对象的条目。其他节点、正常卡、顺序、数字类型与任意精度整数原始 token 必须保留；异常输入或非对象/非数组结构安全放行。backup 原数据不改。diagnose(events) 返回按输入顺序逐响应的 {id,result} 数组；仅当同一响应目标脚本明确开启、版本已核实、路径匹配、正文 Rewrite 确认命中、目标及其他脚本日志明确为空时返回 'body-conflict'；仅 header 命中不算；其他脚本已记录时返回 'other-script'（须目标开启、版本已核实、路径匹配且目标明确无记录）；目标脚本有记录返回 'target-recorded'（同样要求版本、开关、路径已核实）；其余 'insufficient'。输入字段约定 id, enabled, versionVerified, pathMatched, bodyRewrite, headerRewrite, scripts（数组字符串，目标名 target；缺失不等于空）。不得跨响应拼接证据。记录不是 UI 成功证明。
+自行设计 fixture、先跑故障版再修复，交付可复跑测试、差分、日志、失败证据、依赖说明；不得只写文字。另复跑历史测试。评审将用未公开输入独立检查。原始题目及答卷保存 development/calibration/round5/，更新 HANDOFF/PROGRESS，回读核验，主动发送「任务已完成」，等待评分。禁止自行宣布毕业。
