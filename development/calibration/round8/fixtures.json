@@ -1,0 +1,201 @@
+[
+  {
+    "id": "v2-history-envelope",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "enabled": true,
+        "blob": null,
+        "switches": {
+          "detail_ad": true
+        }
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "v2-history-envelope",
+      "rewrite": [
+        "external-trending:1"
+      ],
+      "scripts": []
+    },
+    "shape": {
+      "exchangeId": "v2-history-envelope",
+      "mode": "full",
+      "targetBefore": true,
+      "targetAfter": true,
+      "modifiedResponse": true
+    }
+  },
+  {
+    "id": "v3-offline-envelope",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v3": {
+        "enabled": true,
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        }
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "v3-offline-envelope",
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": []
+    },
+    "shape": {
+      "exchangeId": "v3-offline-envelope",
+      "mode": "full",
+      "targetBefore": true,
+      "targetAfter": false,
+      "modifiedResponse": true,
+      "precisionVerified": true
+    }
+  },
+  {
+    "id": "synthetic-pinned-conflict",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "enabled": true,
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        }
+      },
+      "weibo-v3": {
+        "enabled": true,
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        }
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "synthetic-pinned-conflict",
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": []
+    },
+    "shape": {
+      "exchangeId": "synthetic-pinned-conflict",
+      "modifiedResponse": true
+    }
+  },
+  {
+    "id": "unknown-profile",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "unknown": {
+        "enabled": true
+      }
+    },
+    "mitm": true
+  },
+  {
+    "id": "missing-inventory",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "mitm": true
+  },
+  {
+    "id": "crossed-log",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v2": {
+        "enabled": true,
+        "blob": "a092829e5189c7c4edb542641997ed8cb00483cb",
+        "switches": {
+          "detail_ad": true
+        }
+      },
+      "weibo-v3": {
+        "enabled": true,
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        }
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "other",
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": []
+    },
+    "shape": {
+      "exchangeId": "crossed-log",
+      "modifiedResponse": true
+    }
+  },
+  {
+    "id": "malformed-log",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200
+    },
+    "profiles": {
+      "weibo-v3": {
+        "enabled": true,
+        "blob": "3aa3074d55ea5f5e856ad5515d67df7c80ed1603",
+        "switches": {
+          "detail_ad": true
+        }
+      }
+    },
+    "mitm": true,
+    "logs": {
+      "exchangeId": "malformed-log",
+      "rewrite": [
+        "weibo-v3:11"
+      ],
+      "scripts": [
+        null
+      ]
+    }
+  },
+  {
+    "id": "unsafe-fields",
+    "request": {
+      "url": "https://api.weibo.cn/2/statuses/container_detail?id=offline",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "Cookie": "fixture-only-value"
+      }
+    },
+    "mitm": true
+  }
+]

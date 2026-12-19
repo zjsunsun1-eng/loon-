@@ -1,0 +1,137 @@
+v24.24.0
+Round 8 entry and fixed replay
+✔ historical envelope does not pretend V2 version or external rule was verified (1.293942ms)
+✔ offline V3 summary shows output evidence but not script or phone confirmation (0.413612ms)
+✔ pinned synthetic conflict vs mismatched exchange remains distinct (0.158665ms)
+✔ unknown and omitted configuration cannot become negative matches (0.107019ms)
+✔ bad log and unsafe raw fields do not leak or stop other exchanges (0.772181ms)
+✔ minimal pinned V3 replay: protect both functions and original big integer tokens (35.285382ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 47.988226
+Read-only workflow summaries (no body or raw request printed)
+0	v2-history-envelope	insufficient	confirm-active-configuration-and-pinned-versions
+1	v3-offline-envelope	insufficient	obtain-same-exchange-logs-and-effective-switches
+2	synthetic-pinned-conflict	body-conflict-supported	isolate-same-response-body-rewrite
+3	unknown-profile	insufficient	confirm-active-configuration-and-pinned-versions
+4	missing-inventory	insufficient	confirm-active-configuration-and-pinned-versions
+5	crossed-log	potential-competition	verify-actual-body-rewrite-and-script-logs-on-same-exchange
+6	-	redaction-required	provide-only-safe-schema-fields
+7	-	redaction-required	provide-only-safe-schema-fields
+Previous reviewed exercises
+v24.24.0
+Reviewer reproductions (old answer)
+ℹ tests 10
+ℹ pass 2
+ℹ fail 8
+✖ reviewer absent or blank IDs never bind shape or log evidence (0.450786ms)
+✖ reviewer omitted profiles differs from explicitly empty profiles (0.226004ms)
+✖ reviewer unknown profile ID is missing configuration coverage (1.892536ms)
+Remediated
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+Mutation id (expected failure)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+Mutation coverage (expected failure)
+ℹ tests 10
+ℹ pass 5
+ℹ fail 5
+Mutation disabled (expected failure)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+Round 7 previous cases on remediated audit
+ℹ tests 12
+ℹ pass 12
+ℹ fail 0
+Historical runs
+Round 7 verified pinned-source cases
+ℹ tests 12
+ℹ pass 12
+ℹ fail 0
+Mutation provenance (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation header (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation version (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+ℹ tests 13
+ℹ pass 8
+ℹ fail 5
+Remediation
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+Mutation feed (expected failure)
+ℹ tests 13
+ℹ pass 10
+ℹ fail 3
+Mutation null (expected failure)
+ℹ tests 13
+ℹ pass 11
+ℹ fail 2
+Mutation unknown (expected failure)
+ℹ tests 13
+ℹ pass 12
+ℹ fail 1
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ fail 14
+ℹ pass 0
+ℹ tests 14
+Candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+Candidate
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0
