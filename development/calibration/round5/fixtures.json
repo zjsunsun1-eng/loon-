@@ -1,0 +1,30 @@
+{
+  "req": {
+    "url": "https://api.example.invalid/v3/detail?cursor=x",
+    "method": "GET",
+    "status": 200
+  },
+  "known": {
+    "id": "ad",
+    "kind": "sponsor",
+    "slot": "detail",
+    "ad": 1,
+    "promotion": {
+      "code": "demo"
+    }
+  },
+  "ordinary": {
+    "id": "editorial",
+    "kind": "recommend",
+    "slot": "detail",
+    "ad": 1,
+    "promotion": {
+      "code": "demo"
+    }
+  },
+  "meta": {
+    "enabled": true,
+    "versionVerified": true,
+    "pathMatched": true
+  }
+}

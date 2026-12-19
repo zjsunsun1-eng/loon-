@@ -1,0 +1,72 @@
+Node v24.24.0
+Original fault (expected failure)
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+✖ all four option states, rebuild before hide; backup preserved (2.035435ms)
+✖ diagnose independently scopes each response, excludes header-only and missing evidence (0.712224ms)
+✖ empty backup is a list, missing/null/non-array backup leaves source list (0.344094ms)
+✖ escaped keys, exact numeric 1 and fractional false positives (0.209438ms)
+✖ malformed body, invalid root and invalid items preserve bytes (0.310365ms)
+✖ off or non-boolean options preserve bytes (0.316844ms)
+✖ preserve arbitrary-size and signed numeric spellings plus navigation and unrelated bytes (0.607321ms)
+✖ scope: exact authority, path, method and status, benign query allowed (3.188296ms)
+✖ strict target and negative forms stay in their original order (0.315382ms)
+Candidate
+✔ scope: exact authority, path, method and status, benign query allowed (2.053893ms)
+✔ off or non-boolean options preserve bytes (0.27955ms)
+✔ strict target and negative forms stay in their original order (1.398351ms)
+✔ all four option states, rebuild before hide; backup preserved (0.812812ms)
+✔ empty backup is a list, missing/null/non-array backup leaves source list (0.356443ms)
+✔ preserve arbitrary-size and signed numeric spellings plus navigation and unrelated bytes (0.220673ms)
+✔ escaped keys, exact numeric 1 and fractional false positives (0.168618ms)
+✔ malformed body, invalid root and invalid items preserve bytes (0.549326ms)
+✔ diagnose independently scopes each response, excludes header-only and missing evidence (0.563086ms)
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+Historical rounds (round4 runner also checks rounds1/2)
+Runtime: v24.24.0
+jq-1.7
+Baseline (must fail)
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+✖ W1 switches true:true (5.103023ms)
+✖ W2 switches true:true (8.551791ms)
+✖ W3 editorial and unknown-only fixtures retain all items (3.770213ms)
+✖ W3 malformed JSON and nearby non-GET scope fail open (0.122772ms)
+✖ W3 remove just proven object, retain drift, editorial navigation and raw integer tokens (4.382959ms)
+✖ W4 no cross-response attribution; unresolved traces produce minimum evidence plan (0.310669ms)
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Mutation W1 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W2 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Mutation W3 (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W3-id (must fail)
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+Mutation W4 (must fail)
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0
