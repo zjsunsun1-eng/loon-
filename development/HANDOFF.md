@@ -266,3 +266,6 @@ module.exports = {transform, diagnose};
 
 ## 当前优先任务：第七轮补训
 独立评审读取 audit.cjs、pins.json、fixtures.json，并按四个固定 commit 获取实际插件，四份 blob 均匹配，规则计数 1+1+103+49=154。实际执行7组诊断：基线、跨交换日志、全部禁用、缺URL四组符合预期；三组缺证边界失败：未知 profile ID（profiles:{missing:{enabled:true}}）及缺失 profiles 均错误输出 no-static-candidate，应该标记配置覆盖不足，不能断言无候选；缺 exchange id 且 shape 也缺 exchangeId 时，undefined===undefined 被当成同交换，duplicates:true 导致 ambiguous-body，应拒绝未绑定结构证据。修复并检查所有证据绑定必须有有效非空交换ID、未知/缺失配置及空配置的区别、禁用未知规则、缺请求字段、版本不匹配与日志矛盾；不将缺证当否定结论。新增独立负例和故障注入，保留原答卷，round7/remediation/ 提交候选、差分、日志，复跑全部历史；不改正式插件、不部署、不要求抓包。第七轮暂不通过，等待复验后再安排下一轮。主动通知任务已完成。
+
+## 2026-12-19｜第七轮补训已交卷，待独立复验
+[补训代码、差分和运行日志](calibration/round7/remediation/README.md)已提交。缺失/未知配置与明确空配置分开；日志和结构均需有效同交换 ID；禁用未知规则、缺字段、版本不符和矛盾日志均有负例。旧答卷在 10 项新增回归只过 2 项，补训 10/10；三次故障注入均检出，旧 101 项全部通过。原答卷与实际插件不动，未部署、未抓包、未测真机。待独立复验，不进入下一轮。

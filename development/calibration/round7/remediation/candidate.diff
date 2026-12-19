@@ -1,0 +1,104 @@
+--- a/round7/audit.cjs
++++ b/round7/remediation/audit.cjs
+@@ -1,6 +1,6 @@
+ 'use strict';
+ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+-const pins=require('./pins.json');
++const pins=require('../pins.json');
+ const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+ const allowed=new Set(['request.method','response.status']);
+ 
+@@ -94,8 +94,8 @@
+  return out;
+ }
+ function match(rule,req,opts,version){
+- if(!rule.clauses)return 'unknown';
+  if(opts?.enabled===false)return 'inactive';
++ if(!rule.clauses)return 'unknown';
+  let pending=opts?.enabled!==true||opts?.blob!==version.blob;
+  for(const t of rule.clauses){
+   if(t.regex){
+@@ -111,31 +111,46 @@
+ }
+ function diagnose(c,versions){
+  if(!obj(c))return {id:null,conclusion:'insufficient',next:'obtain-exchange-record'};
+- const r=obj(c.request)?c.request:{},log=obj(c.logs)&&typeof c.id==='string'&&c.logs.exchangeId===c.id?c.logs:null;
+- const shape=obj(c.shape)&&c.shape.exchangeId===c.id?c.shape:null;
++ const r=obj(c.request)?c.request:{};
++ const exchangeValid=typeof c.id==='string'&&c.id.trim().length>0;
++ const log=exchangeValid&&obj(c.logs)&&c.logs.exchangeId===c.id?c.logs:null;
++ const shape=exchangeValid&&obj(c.shape)&&c.shape.exchangeId===c.id?c.shape:null;
+  const structural=shape?{mode:['full','delta'].includes(shape.mode)?shape.mode:'unknown',
+    targetBefore:typeof shape.targetBefore==='boolean'?shape.targetBefore:null,
+    targetAfter:typeof shape.targetAfter==='boolean'?shape.targetAfter:null,
+    modifiedResponse:typeof shape.modifiedResponse==='boolean'?shape.modifiedResponse:null}:null;
+  const usable=xs=>Array.isArray(xs)&&[...xs].every(x=>typeof x==='string');
+  const rew=usable(log?.rewrite)?log.rewrite:null,scr=usable(log?.scripts)?log.scripts:null;
+- let host;try{host=new URL(r.url).hostname;}catch{}
+- const rows=[],mitm=[];
+- for(const [key,opts] of Object.entries(obj(c.profiles)?c.profiles:{})){
+-  const v=versions[key];
++ let host;try{const url=new URL(r.url);if(['http:','https:'].includes(url.protocol))host=url.hostname;}catch{}
++ const requestKnown=!!host&&typeof r.method==='string'&&r.method.trim().length>0&&Number.isInteger(r.status)&&r.status>=100&&r.status<=599;
++ const supplied=obj(c.profiles),entries=supplied?Object.entries(c.profiles):[];
++ const coverage={state:!supplied?'missing':!entries.length?'explicit-empty':'complete',unverified:[],disabled:[]};
++ const rows=[],mitm=[];let contradictoryLog=false;
++ for(const [key,opts] of entries){
++  const v=Object.hasOwn(versions,key)?versions[key]:null;
++  if(obj(opts)&&opts.enabled===false){
++   coverage.disabled.push(key);
++   if(v&&opts.blob===v.blob&&v.rules.some(rule=>(rule.section==='Script'?scr:rew)?.includes(key+':'+rule.ln)))contradictoryLog=true;
++   continue;
++  }
++  if(!v||!obj(opts)||opts.enabled!==true||opts.blob!==v.blob)coverage.unverified.push(key);
+   if(!v){mitm.push({id:key,configured:'unknown'});continue;}
+   mitm.push({id:key,configured:!host?'unknown':v.hosts.includes(host)?'listed':v.issues.some(x=>x.section==='MITM')?'unknown':'not-listed'});
+   for(const rule of v.rules){
+    const ref=key+':'+rule.ln,state=match(rule,r,opts,v);
+-   if(!['no-match','inactive'].includes(state)||rew?.includes(ref)||scr?.includes(ref))
+-    rows.push({ref,kind:rule.kind,state,logged:rule.section==='Script'?(scr?.includes(ref)??null):(rew?.includes(ref)??null)});
++   const logged=(rule.section==='Script'?scr:rew)?.includes(ref)??null;
++   if(state==='no-match'&&logged===true&&opts?.enabled===true&&opts.blob===v.blob)contradictoryLog=true;
++   if(!['no-match','inactive'].includes(state)||logged===true)rows.push({ref,kind:rule.kind,state,logged});
+   }
+  }
++ if(coverage.unverified.length)coverage.state='partial';
+  const potential=k=>rows.filter(x=>x.kind===k&&x.state==='potential');
+  const body=potential('response-rewrite-body'), rs=rows.filter(x=>/^response-script-/.test(x.kind)&&x.state==='potential');
+  const knownBodyLogged=body.some(x=>x.logged===true),knownScriptLogged=rs.some(x=>x.logged===true);
+  const conflictingObservations=knownBodyLogged&&knownScriptLogged;
+  const risks=[];
++ if(['missing','partial'].includes(coverage.state))risks.push('plugin-configuration-coverage-incomplete');
++ if(contradictoryLog)risks.push('recorded-rule-inconsistent-with-verified-configuration');
+  if(rows.some(x=>x.state==='unknown'))risks.push('unsupported-or-unverified-rule');
+  if(rs.length>1)risks.push('multiple-eligible-response-scripts-check-effective-order');
+  if(potential('request-script-header').length||potential('request-script-body').length)risks.push('preserve-request-navigation-and-headers');
+@@ -143,21 +158,25 @@
+  if(shape?.duplicates===true)risks.push('duplicate-keys-no-rewrite');
+  if(shape?.precisionVerified!==true)risks.push('verify-raw-numeric-tokens-and-navigation');
+  let conclusion='insufficient',next='obtain-same-exchange-logs-and-effective-switches';
+- if(r.status===304){conclusion='no-fresh-body';next='capture-fresh-full-response-with-cache-evidence';}
++ if(!exchangeValid){conclusion='insufficient';next='attach-valid-exchange-id';}
++ else if(!requestKnown){conclusion='insufficient';next='obtain-request-method-url-and-status';}
++ else if(r.status===304){conclusion='no-fresh-body';next='capture-fresh-full-response-with-cache-evidence';}
+  else if(c.mitm===false){conclusion='not-decrypted';next='check-host-and-mitm-without-expanding-scope';}
+  else if(shape?.duplicates===true){conclusion='ambiguous-body';next='verify-raw-keys-and-fail-open';}
+  else if(shape?.mode==='delta'&&shape?.empty===true){conclusion='empty-delta-only';next='capture-fresh-full-response-with-cursor';}
+- else if(c.mitm===true&&conflictingObservations){conclusion='inconsistent-logs';next='check-event-provenance-and-effective-rule-order';}
++ else if(c.mitm===true&&(conflictingObservations||contradictoryLog)){conclusion='inconsistent-logs';next='check-event-provenance-and-effective-rule-order';}
+  else if(c.mitm===true&&knownBodyLogged&&rs.length&&scr?.length===0&&shape?.modifiedResponse===true){
+   conclusion='body-conflict-supported';next='isolate-same-response-body-rewrite';
+  }else if(c.mitm===true&&knownScriptLogged){
+   conclusion='script-recorded';next=structural?.targetAfter===null||!structural?'obtain-paired-original-and-rewritten-structure':'compare-paired-body-and-ui';
+  }else if(c.mitm===true&&body.length&&rs.length){
+   conclusion='potential-competition';next='verify-actual-body-rewrite-and-script-logs-on-same-exchange';
++ }else if(['missing','partial'].includes(coverage.state)){
++  conclusion='insufficient';next='confirm-active-configuration-and-pinned-versions';
+  }else if(!rows.some(x=>x.state==='potential')&&!rows.some(x=>x.state==='unknown')){
+   conclusion='no-static-candidate';next='check-effective-plugin-and-exact-url';
+  }
+- return {id:c.id??null,conclusion,next,mitm,rows,risks,structural};
++ return {id:c.id??null,conclusion,next,mitm,rows,risks,structural,coverage};
+ }
+ module.exports={parse,match,diagnose,inventory};
+ if(require.main===module){

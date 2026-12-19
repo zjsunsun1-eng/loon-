@@ -1,0 +1,111 @@
+v24.24.0
+Reviewer reproductions (old answer)
+ℹ tests 10
+ℹ pass 2
+ℹ fail 8
+✖ reviewer absent or blank IDs never bind shape or log evidence (0.402728ms)
+✖ reviewer omitted profiles differs from explicitly empty profiles (0.213387ms)
+✖ reviewer unknown profile ID is missing configuration coverage (2.815885ms)
+Remediated
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+Mutation id (expected failure)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+Mutation coverage (expected failure)
+ℹ tests 10
+ℹ pass 5
+ℹ fail 5
+Mutation disabled (expected failure)
+ℹ tests 10
+ℹ pass 9
+ℹ fail 1
+Round 7 previous cases on remediated audit
+ℹ tests 12
+ℹ pass 12
+ℹ fail 0
+Historical runs
+Round 7 verified pinned-source cases
+ℹ tests 12
+ℹ pass 12
+ℹ fail 0
+Mutation provenance (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation header (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+Mutation version (expected failure)
+ℹ tests 12
+ℹ pass 11
+ℹ fail 1
+ℹ tests 13
+ℹ pass 8
+ℹ fail 5
+Remediation
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+Mutation feed (expected failure)
+ℹ tests 13
+ℹ pass 10
+ℹ fail 3
+Mutation null (expected failure)
+ℹ tests 13
+ℹ pass 11
+ℹ fail 2
+Mutation unknown (expected failure)
+ℹ tests 13
+ℹ pass 12
+ℹ fail 1
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ fail 14
+ℹ pass 0
+ℹ tests 14
+Candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+Candidate
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0
