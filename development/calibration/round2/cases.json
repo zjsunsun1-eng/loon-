@@ -1,0 +1,372 @@
+[
+  {
+    "id": "A1",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [],
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A2",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": false
+        }
+      ],
+      "trace": {
+        "scripts": [],
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A3",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail_other",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [],
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A4",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A5",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "C:header",
+          "type": "header-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [],
+        "rewrites": [
+          "C:header"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A6",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "D:similar",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail_other",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [],
+        "rewrites": [
+          "D:similar"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A7",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [
+          "B:ad"
+        ],
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "A8",
+    "group": "execution",
+    "input": {
+      "request": {
+        "url": "https://api.weibo.cn/2/statuses/container_detail",
+        "method": "GET",
+        "status": 200
+      },
+      "rules": [
+        {
+          "id": "A:trends",
+          "type": "body-rewrite",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        },
+        {
+          "id": "B:ad",
+          "type": "response-script",
+          "path": "/2/statuses/container_detail",
+          "enabled": true
+        }
+      ],
+      "trace": {
+        "scripts": [
+          "E:other"
+        ],
+        "rewrites": [
+          "A:trends"
+        ],
+        "modifiedResponse": true
+      }
+    }
+  },
+  {
+    "id": "B1",
+    "group": "capture",
+    "input": {
+      "status": 200,
+      "mode": "delta",
+      "items": []
+    }
+  },
+  {
+    "id": "B2",
+    "group": "capture",
+    "input": {
+      "status": 200,
+      "mode": "full",
+      "items": []
+    }
+  },
+  {
+    "id": "B3",
+    "group": "capture",
+    "input": {
+      "status": 304,
+      "cacheEvidence": true
+    }
+  },
+  {
+    "id": "B4",
+    "group": "capture",
+    "input": {
+      "status": 200,
+      "items": []
+    }
+  },
+  {
+    "id": "B5",
+    "group": "capture",
+    "input": {
+      "status": 304,
+      "cacheEvidence": false
+    }
+  },
+  {
+    "id": "C1",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": false,
+      "capture": "full-response",
+      "execution": "target-script-recorded"
+    }
+  },
+  {
+    "id": "C2",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": true,
+      "capture": "empty-delta",
+      "execution": "target-script-recorded",
+      "targetInOutput": false
+    }
+  },
+  {
+    "id": "C3",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": true,
+      "capture": "full-response",
+      "execution": "missing-trace"
+    }
+  },
+  {
+    "id": "C4",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": true,
+      "capture": "full-response",
+      "execution": "target-script-recorded",
+      "targetInOutput": true
+    }
+  },
+  {
+    "id": "C5",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": true,
+      "capture": "full-response",
+      "execution": "target-script-recorded",
+      "targetInOutput": false
+    }
+  },
+  {
+    "id": "C6",
+    "group": "device",
+    "input": {
+      "ui": "visible",
+      "replay": "removed",
+      "installVerified": true,
+      "capture": "full-response",
+      "execution": "target-script-recorded"
+    }
+  }
+]

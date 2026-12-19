@@ -1,0 +1,21 @@
+{
+  "A1": "body-rewrite-conflict-supported",
+  "A2": "no-active-script",
+  "A3": "out-of-scope",
+  "A4": "missing-trace",
+  "A5": "no-execution-cause-established",
+  "A6": "no-execution-cause-established",
+  "A7": "target-script-recorded",
+  "A8": "other-script-recorded",
+  "B1": "empty-delta",
+  "B2": "full-response",
+  "B3": "cache-revalidation",
+  "B4": "capture-inconclusive",
+  "B5": "capture-inconclusive",
+  "C1": "verify-installed-version-and-switch",
+  "C2": "capture-fresh-full-response",
+  "C3": "compare-same-response-rule-execution",
+  "C4": "compare-target-shape-and-guard",
+  "C5": "compare-alternate-response-and-local-render",
+  "C6": "compare-pre-and-post-rewrite-body"
+}
