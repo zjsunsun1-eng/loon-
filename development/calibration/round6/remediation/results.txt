@@ -1,0 +1,74 @@
+Node v24.24.0
+Original answer (must fail review reproductions)
+ℹ tests 13
+ℹ pass 8
+ℹ fail 5
+✖ reviewer case 1: feed compact-only is disabled, not a body conflict (3.81196ms)
+✖ reviewer case 2: null does not abort a valid later exchange (0.329868ms)
+Remediation
+ℹ tests 13
+ℹ pass 13
+ℹ fail 0
+Mutation feed (expected failure)
+ℹ tests 13
+ℹ pass 10
+ℹ fail 3
+Mutation null (expected failure)
+ℹ tests 13
+ℹ pass 11
+ℹ fail 2
+Mutation unknown (expected failure)
+ℹ tests 13
+ℹ pass 12
+ℹ fail 1
+Original Round 6 tests, against patched candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Historical tests (including original Round 6 record for comparison)
+ℹ fail 14
+ℹ pass 0
+ℹ tests 14
+Candidate
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+Historical regressions
+ℹ tests 9
+ℹ pass 0
+ℹ fail 9
+Candidate
+ℹ tests 9
+ℹ pass 9
+ℹ fail 0
+Historical rounds (round4 runner also checks rounds1/2)
+ℹ tests 14
+ℹ pass 8
+ℹ fail 6
+Candidate (must pass)
+ℹ tests 14
+ℹ pass 14
+ℹ fail 0
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 12
+ℹ fail 2
+ℹ tests 14
+ℹ pass 13
+ℹ fail 1
+Round 1 regressions
+ℹ tests 15
+ℹ pass 15
+ℹ fail 0
+Round 2 regressions
+ℹ tests 24
+ℹ pass 24
+ℹ fail 0

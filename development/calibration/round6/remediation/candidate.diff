@@ -1,0 +1,29 @@
+--- a/round6/candidate.js
++++ b/round6/remediation/candidate.js
+@@ -102,13 +102,23 @@
+ function diagnose(items){
+  if(!Array.isArray(items))return [];
+  return items.map(e=>{
+-  const {id}=e;
++  if(!e||typeof e!=='object'||Array.isArray(e)){
++   return {id:null,result:'insufficient',next:'obtain-valid-exchange-record'};
++  }
++  const id=e.id??null;
++  const scope=route(e);
++  const knownSwitches=typeof e.hideAds==='boolean'&&typeof e.compact==='boolean';
++  const definitelyDisabled=e.hideAds===false&&(scope==='/api/v4/feed'||e.compact===false);
+   let result, next;
+-  if(!route(e)){result='request-out-of-scope';next='check-request-method-host-and-exact-path';}
++  if(typeof e.url!=='string'||typeof e.method!=='string'){
++   result='insufficient';next='obtain-method-and-url-for-exchange';
++  }
++  else if(!scope){result='request-out-of-scope';next='check-request-method-host-and-exact-path';}
+   else if(e.status===304){result='not-modified-no-fresh-body';next='check-validator-and-capture-fresh-body';}
+   else if(e.status!==200){result='not-success';next='capture-successful-response';}
++  else if(definitelyDisabled){result='disabled';next='none';}
++  else if(!knownSwitches){result='insufficient';next='verify-effective-switches-for-this-interface';}
+   else if(e.mitm===false){result='mitm-not-matched';next='check-exact-host-and-decryption';}
+-  else if(e.hideAds===false&&e.compact===false){result='disabled';next='none';}
+   else if(e.mitm!==true||e.versionVerified!==true||
+           !Array.isArray(e.scripts)||!e.scripts.every(s=>typeof s==='string')||
+           (e.hideAds!==true&&e.compact!==true)){
