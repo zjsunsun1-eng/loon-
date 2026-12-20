@@ -27,3 +27,18 @@ assert.equal(transform('https://evil.invalid/2/profile/me',200,blob,null,true),b
 assert.equal(transform(url,200,blob,'{broken',true),blob);
 assert.equal(transform(url,200,'{"items":[}',null,true),'{"items":[}');
 console.log('WEIBO_PROFILE_COMPAT_CONTROL_TESTS_OK');
+
+const shortcut={itemId:'100505_-_top8',items:['我的相册','赞/收藏','浏览记录','草稿箱','我的钱包','微博购订单','创作中心','个性皮肤'].map(content=>({content:{content}}))};
+const recent={itemId:'100505_-_recentlyuser',header:{title:{content:'我最近看过的人'}},items:[{}],footer:{data:{}}};
+const tasks={display:0,data:{card_type:1,wboxScheme:'test',wboxMinSDKVersion:1,wboxMinRuntimeVersion:1,wboxParam:{card_list:[{cards:[]}],channels:['用户任务','微博购','短剧','稀缺装扮'].map(tab_nam=>({tab_nam}))}}};
+const manage={itemId:'100505_-_manage',title:'manage'};
+const fakeTasks=structuredClone(tasks);fakeTasks.data.wboxParam.channels[0].tab_nam='其他';
+const fakeShortcut=structuredClone(shortcut);fakeShortcut.items[0].content.content='其他';
+const subj=JSON.stringify({items:[mine,shortcut,recent,tasks,manage,fakeTasks,fakeShortcut,unknown,wallet]});
+const keep=JSON.parse(transform(url,200,subj,cf,true,false)).items;
+assert.equal(keep.length,8);
+const gone=transform(url,200,subj,cf,true,true);
+assert.deepEqual(JSON.parse(gone).items,[keep[0],manage,fakeTasks,fakeShortcut,unknown]);
+assert.equal(transform(url,200,gone,cf,true,true),gone);
+assert.equal(transform(url,200,JSON.stringify({items:[shortcut,recent,tasks]}),cf,true,true),JSON.stringify({items:[shortcut,recent,tasks]}));
+console.log('WEIBO_CIRCLED_CONTROLS_OK');
