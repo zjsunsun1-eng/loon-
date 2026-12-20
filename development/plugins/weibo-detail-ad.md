@@ -60,3 +60,7 @@
 - 正文详情 `container_detail` 的热文指数为 `detailInfo.status.tag_struct` 中双重 `hot_rank_darwin` 强标记，正文与评论之间分享横栏对应 `pageHeader.data.items` 的 exact `detail/share`。新增独立开关 `detail_extras` 默认开；既有 `detail_ad`、原规则、最低 Loon 3.5.4(1028)、官方图标、MITM 和订阅均不变。正文、普通标签、评论、转评赞与排序不动；不对实际可见的其他端内元素作无证据承诺。
 - 实包回放 6 份：详情删两处、推荐流删一处、评论区删两处；三份控制响应不变。保留受影响流及评论序列内其他 27 项（含正常评论头/排序）；正反例、原 V4 与新增规则双顺序/幂等、16 位以上整数原样、开关和源结构规则验证通过；均为 jq 1.7 离线，不是 iPhone 真机结果。
 - 详情更新由独立预览 `dpl_C4svzsT9PwKFZh1RyrKqt5ZADXro` 验证 HTTP 200/全文，生产 `dpl_BhatHobZfLm9AwK77wKipHXiDniH` READY，别名指向已核对；部署清单 21 项仅微博 plugin UID 改为 `f955ab383c551f73936a83bcdbb9b2f2d8e57fef`，其余 20 项 UID 沿用。原订阅 [Vercel](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 不变，源码 SHA-256 `d32130e4f4a76405067b74da074b78db5e4d62405c2e3b0f2da812ddef635300`。紧急只关 `detail_extras`；服务器仅恢复本文件至先前 `dpl_9x1tj725j44HnewhZ2sNXkhj5w9J` 的对应文件，不回滚其他插件。待真机确认热文指数与横栏消失且转评赞可用。
+
+## 2026-12-20 21:10 北京｜微博「我」页净化：待核实包
+
+截图显示「我的钱包」推广区、推荐超话和多张活动卡，目标限「我」页；保留账号、设置、底部导航和实际必要功能。公开脚本的 `/profile/me` 路由和 `items` 结构仅为线索，未证明此版本三个模块的键或原有 Rewrite/Script 归属；不能整页拒绝、删除所有 items 或仅凭文案匹配。当前附件为截图；抓包收件箱有一份临近时段新加密档案，读取权限/原文未确认，不能认定其 App 或已分析；旧微博详情样本不能代替该页。下步：还原并核查被授权的实际 HAR，先对比请求与原始/改写后正文、旧规则执行记录，再精确过滤模块，未知结构原样。正式订阅及其他页面未改。
