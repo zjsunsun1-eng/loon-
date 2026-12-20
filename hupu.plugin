@@ -1,11 +1,12 @@
 #!name=虎扑净化
-#!date=2026-12-20 09:44
+#!date=2026-12-20 10:09
 #!icon=https://loon-sunsun.vercel.app/hupu-icon-clean.png
 #!author=The Last of Us
 #!desc=净化首页及帖子广告、问AI及问深聊入口；默认交换热榜和视频位置，可选隐藏视频频道。
 #!loon_version=3.5.4(1028)
 
 [Argument]
+home_ai_workshop = switch,true,tag=隐藏首页推荐AI工坊小程序（实验）
 wet_list_passthrough = switch,true,tag=湿乎乎帖子列表原样放行（稳定性测试）
 forum_tabs = switch,true,tag=隐藏专区额外栏目（实验）
 man_city_tabs = switch,true,tag=曼城隐藏24小时榜及精华（实验）
@@ -59,6 +60,7 @@ nba_news_ad = switch,true,tag=去除NBA资讯分页广告
 nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
 
 [Rewrite]
+response if ${home_ai_workshop} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/buffer\/hotList(?:[?#]|$)/i then response.json.jq("def workshop: if type!=\"object\" or .type!=\"aigameforge\" or (.data|type)!=\"object\" then false else .data.type==\"aigameforge\" and (.data.game_bar|type)==\"object\" and (.data.game_bar.title|type)==\"string\" and (.data.game_bar.button_title|type)==\"string\" and (.schema_url|type)==\"string\" and (.schema_url|ascii_downcase|test(\"^huputiyu://webview/openencodeurl[?](?:[^&#]*&)*url=https%3a%2f%2factivity-static[.]hupu[.]com%2fshaper%2fpublished%2f\")) end; if type==\"object\" and (.result|type)==\"object\" then if .result.ad_page_id==\"home.recommend.topic\" and (.result.data|type)==\"array\" then .result.data |= map(select(workshop | not)) else . end else . end")
 response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/(?!(?:192|177)(?:\?|$))\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then (.data.tab | map(select(.ename==\"all\" and .tab_type==0))) as $a | if ($a|length)==1 and .data.tagShowDefaultTab==\"all\" then .data.tab=$a | if (.data.topicZones|type)==\"array\" then .data.topicZones=[] else . end else . end else . end")
 response if ${man_city_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/192(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" and .data.tagShowDefaultTab==\"lastest\" then (.data.tab|map(select((.ename==\"lastest\" and .tab_type==2) or (.ename==\"newest\" and .tab_type==1)))) as $a | if ($a|length)==2 then .data.tab=$a else . end else . end")
 response if ${wet_forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/177(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" and .data.tagShowDefaultTab==\"lastest\" then (.data.tab|map(select((.ename==\"lastest\" and .tab_type==2) or (.ename==\"newest\" and .tab_type==1)))) as $a | if ($a|length)==2 then .data.tab=$a else . end else . end")
