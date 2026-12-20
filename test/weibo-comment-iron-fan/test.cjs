@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {transform}=require('./weibo-comment-iron-fan.js');
+const url='https://api.weibo.cn/2/statuses/container_detail_comment?offline=1';
+const row={category:'detail',type:'comment_header_tip',data:{tip_type:3,tip_biz_type:0,tip_msg:'查看我的铁粉关系查看详情',tip_scheme:'sinaweibo://cardlist?fixture=1'}};
+const safe={...row,data:{...row.data,tip_type:4}};
+const ordinary={category:'comment',data:{text:'查看我的铁粉关系'}};
+const sample=JSON.stringify({items:[row,safe,ordinary,{type:'trend'},{commentAdType:1},{type:'reply',commentAdType:0}],key:'BIG'}).replace('"BIG"','9223372036854775807');
+const out=transform(url,200,sample,true);
+assert.deepEqual(JSON.parse(out).items,[safe,ordinary,{type:'reply',commentAdType:0}]);
+assert.ok(out.includes('9223372036854775807'));
+assert.equal(transform(url,200,out,true),out);
+assert.equal(transform(url,200,sample,false),sample);
+assert.equal(transform(url,500,sample,true),sample);
+assert.equal(transform(url.replace('detail_comment','detail_mix'),200,sample,true),sample);
+assert.equal(transform(url.replace('api.weibo.cn','example.com'),200,sample,true),sample);
+console.log('FAN_STATIC_CONTRACT_OK');

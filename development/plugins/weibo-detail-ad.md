@@ -101,3 +101,11 @@
 - 新开关 `weibo_profile_more` 默认开启，现有测试总开关和已有用户配置不改。下载地址保持 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 。关闭新开关即可恢复横条；服务器回滚仅恢复上一部署 `dpl_4zkjt5Tara1aPffABTr1QvfTuvAw` 的两个测试文件。
 - 模拟与真实 HAR 回放 50680426295/156384495050：两种前次圈选设置下各只去掉一个横条；关新开关两组逐字节与上一版一致，账号与剩余项目保留。当前不视为 iPhone 真机确证。
 - 候选源 94ea927d5f2b3c2b97a8d1c4b5aa236cbd3f5948，预览 dpl_HGagQh5HVh9jN5w81QwHnihaH7QD；公开测试订阅所在部署 dpl_6EtiaY7jw1iXeh8YM477iDQ7wcC6 已 READY，23 个文件仅测试订阅与 JS 变化。新 UID 分别 `4c14b5cd1fb7e3e85da06bf4112f489dab78a58c` 与 `3a82b1f6bca43a35496d520c82b1a7e201622484`；原微博详情、虎扑和其他订阅未修改。
+
+## 2026-12-21 05:39 北京｜评论区铁粉关系横条兼容测试
+
+- 最新已授权单份原始 HAR 通过字节数与摘要完整性校验，共 69 条请求、30 条微博。三条 `api.weibo.cn/2/statuses/container_detail_comment` HTTP 200 均包含 `detail/comment_header_tip`，同时命中旧脚本标签「微博评论区广告」。抓包仅验证标签，安装源未直接暴露；公开 fmz200 的 `Loon/plugin/split/partW/WeiBo.lpx` 同标签同路由，`weibo_ads.js` 固定 blob `d3d271685eb9c0be69c792546d9b493009278940` 作兼容基准。不替换旧订阅或其他路由。
+- 精确匹配横条类别、tip 业务字段、固定文案前缀和专属 scheme 类型；保留旧脚本对 trend 与 commentAdType 的过滤。响应仅限原路由，失败放行，超长整数保留。新独立测试订阅默认开启，置于旧微博评论广告脚本上方；关闭测试即可恢复旧处理。评论满意度问卷、推荐通知条不在本次范围。
+- 测试 50683433240/156393995347：最新 3 个实包分别 11→10、10→9、10→9，真实及注入广告共 6 组对照仅额外去掉铁粉条；排序及其他字段保留，开关/路由、幂等和大整数离线通过。未上 iPhone 真机。无原始 HAR、账户、会话或请求参数写入公开仓。
+- 候选 4f850cae8343f2db5dda2b9fe560f0615c9f343e，Vercel dpl_7uWNBvdrCdQJuYJTQKowemHXWQD5 READY，同现网原 23 个文件 UID 完全相同，只新增 `weibo-comment-iron-fan.plugin` 与 `weibo-comment-iron-fan.js`。上一部署 dpl_6EtiaY7jw1iXeh8YM477iDQ7wcC6 保留；仅关闭该测试订阅或还原这两个新增文件，其他不回滚。
+
