@@ -42,3 +42,15 @@ assert.deepEqual(JSON.parse(gone).items,[keep[0],manage,fakeTasks,fakeShortcut,u
 assert.equal(transform(url,200,gone,cf,true,true),gone);
 assert.equal(transform(url,200,JSON.stringify({items:[shortcut,recent,tasks]}),cf,true,true),JSON.stringify({items:[shortcut,recent,tasks]}));
 console.log('WEIBO_CIRCLED_CONTROLS_OK');
+
+const more={itemId:'100505_-_manage',type:'cardEditor',title:{type:'text',content:'更多功能'},images:[{type:'icon'}],click:{type:'group',modules:[{type:'scheme'}]}};
+const other={...more,title:{type:'text',content:'管理'}};
+const weak={...more,itemId:'other'};
+const mix=JSON.stringify({items:[mine,shortcut,recent,tasks,more,other,weak]});
+const previous=transform(url,200,mix,cf,true,true,false);
+const removed=transform(url,200,mix,cf,true,true,true);
+assert.ok(require('util').isDeepStrictEqual(JSON.parse(removed).items,JSON.parse(previous).items.filter(x=>x.title?.content!=='更多功能'||x.itemId==='other')));
+assert.equal(transform(url,200,removed,cf,true,true,true),removed);
+assert.equal(transform('https://api.weibo.cn/2/profile/other',200,mix,cf,true,true,true),mix);
+assert.equal(transform(url,200,JSON.stringify({items:[more]}),cf,true,true,true),JSON.stringify({items:[more]}));
+console.log('WEIBO_MORE_CONTROL_OK');

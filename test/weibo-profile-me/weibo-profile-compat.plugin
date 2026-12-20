@@ -1,5 +1,5 @@
 #!name=微博「我」页净化（兼容测试）
-#!desc=只接管 api.weibo.cn 的「我」页响应；保留旧个人页行为，附加移除已确认推广；可选隐藏快捷入口、最近看过的人和任务区。应位于已有同路由脚本之前。
+#!desc=只接管 api.weibo.cn 的「我」页响应；保留旧个人页行为，附加移除已确认推广；可选隐藏快捷入口、最近看过的人和任务区；默认隐藏「更多功能」。应位于已有同路由脚本之前。
 #!author=孙孙
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
 #!loon_version=3.5.4(1028)
@@ -9,8 +9,10 @@ weibo_profile_promo = switch,false,tag=移除「我」页推广（独立测试�
 
 weibo_profile_circled = switch,false,tag=隐藏快捷入口、最近看过的人和任务区（需打开上方开关）
 
+weibo_profile_more = switch,true,tag=隐藏「更多功能」
+
 [Script]
-response if ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-profile-compat.js", {${weibo_profile_promo}, ${weibo_profile_circled}}) with enable=${weibo_profile_promo}, tag="微博「我」页兼容测试", timeout=10, requires_body=true
+response if ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-profile-compat.js", {${weibo_profile_promo}, ${weibo_profile_circled}, ${weibo_profile_more}}) with enable=${weibo_profile_promo}, tag="微博「我」页兼容测试", timeout=10, requires_body=true
 
 [Mitm]
 hostname = api.weibo.cn
