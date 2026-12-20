@@ -51,3 +51,12 @@
 根据用户 09:14 更新指示，V4 的图片广告修复已替换到原 [微博订阅](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin)，用户只需刷新原订阅，不另加插件。部署 `dpl_AuhJUvYUhZZwahmMor3VVPp7huS9` READY；原地址 HTTP 200，正文与本次归档源码逐字一致。原 21 个文件中，仅 `weibo-detail-ad.plugin` UID 变化，其余 20 个（含旧 JS）一致。现有显示名、官方图标、独立开关及默认值不变，与独立 V4 仅显示名不同，规则字节相同。旧 V3 固定部署 `dpl_Cuq3xaiDn7w8yK9B9NxAGpjXyZnr`；如需服务端回退只恢复微博文件，保留其他项目后续变更，临时可关 `detail_ad` 开关。手机真机与独立审核仍待验证。未上传原始抓包及敏感信息。
 
 线上同版源码 `test/weibo-detail-ad/weibo-detail-ad.plugin`。
+
+
+## 2026-12-20 11:07 北京｜微博三张截图：单份实包分流修复
+
+- 读取 10:52 实际微博 HAR，37,324,226 字节，48 片，387 条请求。仅保留脱敏结构和汇总；不归档请求、响应原文、身份或密钥。
+- 推荐流 `container_timeline_hot` 的一条通知引导为 `cell/title`，含原生 `notifyguidev2` 跳转和独立按钮。评论接口 `container_detail_comment` 的一条铁粉条是 `detail/comment_header_tip` 搭配专属字段；满意度卡是 `card/236` 且有 `comment_list` 场景和五档问卷。已提供仅供离线验证的 jq 过滤器；应用不能并行运行两条响应正文脚本，而且新的正文 Rewrite 可阻断旧脚本。抓包确认这两个路由已有独立旧 Script 实际改写，只有改写后响应、无原始对照。仅凭标签不能保证其来源和配置与公共版本相同，**没有在这两个路由把离线规则上线**。下一步先核对用户当前微博净化订阅或规则版本，在隔离副本集成，回归旧广告后再发。无需重传这份抓包。
+- 正文详情 `container_detail` 的热文指数为 `detailInfo.status.tag_struct` 中双重 `hot_rank_darwin` 强标记，正文与评论之间分享横栏对应 `pageHeader.data.items` 的 exact `detail/share`。新增独立开关 `detail_extras` 默认开；既有 `detail_ad`、原规则、最低 Loon 3.5.4(1028)、官方图标、MITM 和订阅均不变。正文、普通标签、评论、转评赞与排序不动；不对实际可见的其他端内元素作无证据承诺。
+- 实包回放 6 份：详情删两处、推荐流删一处、评论区删两处；三份控制响应不变。保留受影响流及评论序列内其他 27 项（含正常评论头/排序）；正反例、原 V4 与新增规则双顺序/幂等、16 位以上整数原样、开关和源结构规则验证通过；均为 jq 1.7 离线，不是 iPhone 真机结果。
+- 详情更新由独立预览 `dpl_C4svzsT9PwKFZh1RyrKqt5ZADXro` 验证 HTTP 200/全文，生产 `dpl_BhatHobZfLm9AwK77wKipHXiDniH` READY，别名指向已核对；部署清单 21 项仅微博 plugin UID 改为 `f955ab383c551f73936a83bcdbb9b2f2d8e57fef`，其余 20 项 UID 沿用。原订阅 [Vercel](https://loon-sunsun.vercel.app/weibo-detail-ad.plugin) 不变，源码 SHA-256 `d32130e4f4a76405067b74da074b78db5e4d62405c2e3b0f2da812ddef635300`。紧急只关 `detail_extras`；服务器仅恢复本文件至先前 `dpl_9x1tj725j44HnewhZ2sNXkhj5w9J` 的对应文件，不回滚其他插件。待真机确认热文指数与横栏消失且转评赞可用。

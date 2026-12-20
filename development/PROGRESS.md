@@ -226,3 +226,8 @@
 ### 2026-12-20 10:11 北京｜Vercel 正式原址验收
 - 源码 `5306004ef4ad57aa46e3f7205f9b6be31582db43`、插件 blob `e94a7a2bd41d3ed70baab1d504448f4b702e1688`；预览 `dpl_3ghVcXajjTCLdbgGJDcZgKb2xfU4`、生产 `dpl_9x1tj725j44HnewhZ2sNXkhj5w9J` 均 READY；[正式原订阅](https://loon-sunsun.vercel.app/hupu.plugin) 实读 HTTP 200，与源码全文及 SHA-256 `824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3` 一致。其余 20 文件 UID 与正式 HTTP 内容均相同，原图标、兼容版本与 39 个旧开关保持；新置顶实验开关默认开启。其他插件与 GPT Translate 未改。
 - 旧生产基线 `dpl_AZBudyiFNjzLJTjsHgTttKwCcGG5`。可先关本次独立开关；以后其它插件变更时只回滚虎扑文件。新过滤待手机刷新推荐真机确认；普通帖点击问题仍需同一失败帖对照，不将实包 34 条已发出请求均成功当成全部真机点击正常。
+
+
+## 2026-12-20 11:07 北京｜微博圈选模块
+
+单份微博 HAR 已核；详情热文指数、分享横栏独立开关已上线，原订阅不变，回放通过、等待手机复测。推荐流开通知、评论满意度及铁粉横条已实包定位，因同路由已有脚本改写暂不上线；继续先核对实际脚本版本并兼容合并，不抢旧净化。[微博开发档案](plugins/weibo-detail-ad.md)。
