@@ -13,6 +13,34 @@ function target(card) {
   return (Array.isArray(card.items) && (t==="我的钱包" || (t==="超话社区" && id(card)==="100505_-_chaohua"))) ||
     (Object.prototype.hasOwnProperty.call(card,"body") && card.header?.desc!=null && PROMOS.has(t));
 }
+const SHORTCUTS=["我的相册","赞/收藏","浏览记录","草稿箱","我的钱包","微博购订单","创作中心","个性皮肤"];
+const TABS=["用户任务","微博购","短剧","稀缺装扮"];
+function sameLabels(values,expected) {
+  return values.length===expected.length && new Set(values).size===expected.length && expected.every(x=>values.includes(x));
+}
+function intField(x) {
+  return Number.isInteger(x) || (x!==null && typeof x==="object" &&
+    Object.keys(x).length===1 && typeof x.__loon_exact_decimal_v1__==="string" &&
+    /^-?\d+$/.test(x.__loon_exact_decimal_v1__));
+}
+function circledTarget(card) {
+  if(!card || typeof card!=="object")return false;
+  switch(id(card)){
+    case "profileme_mine":
+    case "100505_-_manage":return false;
+    case "100505_-_top8":{
+      return Array.isArray(card.items) && sameLabels(card.items.map(x=>typeof x?.content?.content==="string"?x.content.content.trim().replace(/／/g,"/"):""),SHORTCUTS);
+    }
+    case "100505_-_recentlyuser":
+      return titles(card)==="我最近看过的人" && Array.isArray(card.items);
+  }
+  const d=card.data,param=d?.wboxParam;
+  return intField(card.display) && intField(d?.card_type) &&
+    typeof d?.wboxScheme==="string" && d.wboxScheme.length>0 &&
+    intField(d.wboxMinSDKVersion) && intField(d.wboxMinRuntimeVersion) &&
+    Array.isArray(param?.card_list) && param.card_list.length>0 &&
+    Array.isArray(param.channels) && sameLabels(param.channels.map(x=>typeof x?.tab_nam==="string"?x.tab_nam.trim():""),TABS);
+}
 function skin(card,icons) {
   if(!Array.isArray(icons)||!Array.isArray(card.items))return;
   let n=0;
@@ -50,7 +78,7 @@ function legacy(record,cfg) {
   }
   record.items=out;
 }
-function transform(url,status,body,stored,enabled) {
+function transform(url,status,body,stored,enabled,hideCircled=false) {
   if(status!==200 || !/^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/.test(url) || typeof body!=="string" || body.length>2*1024*1024) return body;
   const marker="__loon_exact_decimal_v1__";
   if(body.includes(marker)||body.includes("\\u")) {
@@ -66,7 +94,7 @@ function transform(url,status,body,stored,enabled) {
     let cfg=defaults;
     if(stored){cfg=JSON.parse(stored);if(!cfg||typeof cfg!=="object"||Array.isArray(cfg))return body;}
     legacy(data,cfg);
-    if(enabled)data.items=data.items.filter(x=>!target(x));
+    if(enabled || hideCircled)data.items=data.items.filter(x=>!(enabled&&target(x))&&!(hideCircled&&circledTarget(x)));
     return JSON.stringify(data).replace(literal,"$1");
   } catch { return body; }
 }
@@ -75,10 +103,12 @@ if(typeof $done!=="function")return;
 try{
   const opts=typeof $argument==="object"&&$argument!==null?$argument:{};
   const val=opts.weibo_profile_promo;
+  const blocks=opts.weibo_profile_circled;
+  const hideCircled=blocks===true||blocks==="true"||blocks==="1"||blocks===1;
   const enabled=val===true||val==="true"||val==="1"||val===1;
   const response=$response;
   const out=transform($request.url,Number(response.status??response.statusCode),response.body,
-    typeof $persistentStore==="undefined"?null:$persistentStore.read("mainConfig"),enabled);
+    typeof $persistentStore==="undefined"?null:$persistentStore.read("mainConfig"),enabled,hideCircled);
   $done(out===response.body?{}:{body:out});
 } catch {$done({});}
 })(globalThis);

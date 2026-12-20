@@ -87,3 +87,10 @@
 同路径的三条原始抓包均记录旧响应脚本标签「微博去广告以及去除各部分推广模块」。公开 zmqcherish 与 fmz200 同标签脚本都在两份完整原包上因 `itemId` 缺失触发 `.match` TypeError（4/4）；手机实际安装来源未从标签单独断言。仅对上游测试夹具补缺失 ID 守卫后，候选关闭新过滤的旧行为对照 4/4 同结构；候选开启后两份 13→5，保留顺序与其他字段，另测 64 位 ID、异常响应、路由隔离和关开幂等。受控网络隔离回放 50637475428 的日志以构建任务 156249890374 为准；原始 HAR 不写插件仓。
 
 测试订阅 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 默认关闭。只接管 HTTPS api.weibo.cn/2/profile/me 的 HTTP 200，不叠加 Rewrite。安装后置于旧微博规则之前，开测试开关；关开关/删测试订阅即可回到旧规则。原有微博详情订阅与其他文件未更改。Vercel 首次直接部署路径重复前缀，马上回滚原 `dpl_BhatHobZfLm9AwK77wKipHXiDniH`；重建后先核对旧 21 个 UID，全部相同且仅新增两文件，再把 `dpl_HhMpzhvqek3AJ4h8V2LVm8x9UxRn` 推广。生产 HTTP 已实际读取测试订阅 851 B／SHA-1 `afdf8fe25df219fa4efae009aae28dec54d8575b`、脚本 4364 B／SHA-1 `df64c8a4f8ea24ba44e3038eacaca9c6053a7f8b`；旧微博与虎扑订阅 HTTP 的 SHA-1 均与原版本相符，整体可回滚至上述原部署。真机排序、开关及显示效果待验。
+
+## 2026-12-21 05:03 北京｜微博「我」页圈选三块
+
+- 读用户已上传的原始单文件 HAR，有 115 条请求，微博 90 条；4 条 `/2/profile/me` HTTP 200 中只有一份带本人账户哨兵。新目标不是上一轮钱包推广大卡。
+- 仅在 exact host/path、HTTP 200 且 `profileme_mine` 存在时工作。实际八快捷项目为 `100505_-_top8` 并校验八个标签；最近浏览为 `100505_-_recentlyuser` 且标题和列表形状吻合，桌面组件引导位于该模块底部；任务区需要 WBox 专用结构及四个已知标签，未知变体默认放行。不删除账户区、管理入口或客户端原生导航。已有推广过滤、正式微博详情订阅和其他插件不变。
+- 候选 `f199302bc8608c0d9004c255fd730d68bb308b5e`；模拟和真实 HAR 离线 50679487297 / 156381568584 通过：完整页 5→2，账号及管理项目和其他顶层字段原样保留，增量 3/3 放行、关闭新增开关 4/4 逐字节一致、幂等。未记录原始数据、请求参数或账户信息。不是 Loon 真机结果。
+- 预览 `dpl_HR15JUJWBScw9J2iBJQa2mKfrmG1`，正式别名所指 `dpl_4zkjt5Tara1aPffABTr1QvfTuvAw` READY，23 个文件中仅兼容测试 plugin/JS 更新。公开直读 50679615381 / 156381964369：测试订阅、脚本、旧微博详情、虎扑及官方图标均 HTTP 200；测试订阅 SHA-1 `3dff1da1e37113735f72a66af303ede3748e8ca1`、脚本 `b20ee013c24a4308a8201e4533935ac2a43f7020`。URL https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 保持，更新后需开启原有推广开关及新开关。关闭新增开关可立即回到上一版行为；若须恢复文件，仅恢复上一部署 `dpl_HhMpzhvqek3AJ4h8V2LVm8x9UxRn` 的对应两文件。
