@@ -1,0 +1,13 @@
+#!name=微博评论区铁粉横条（兼容测试）
+#!desc=仅在微博评论主列表去掉铁粉关系横条；保留同路由旧评论广告过滤。放在旧「微博评论区广告」规则之前。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+weibo_iron_fan = switch,true,tag=隐藏评论区「查看我的铁粉关系」
+
+[Script]
+response if ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail_comment(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-comment-iron-fan.js", {${weibo_iron_fan}}) with enable=${weibo_iron_fan}, tag="微博铁粉横条兼容测试", timeout=10, requires_body=true
+
+[Mitm]
+hostname = api.weibo.cn
