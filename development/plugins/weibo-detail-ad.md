@@ -80,3 +80,10 @@
 
 
 原始 HAR 离线回放补充：现有 `profile-me.jq` 对两份完整响应各削减 13→5，保留受保护节点及其余顶层字段；空增量 0→0。三份 `/2/profile/me` 的 `_loon` 均有一个 Script 记录、零个 Rewrite 记录，证实存在同路由脚本处理线索，但短计数不揭示脚本来源与真实执行先后。不能直接叠加 Response Body Rewrite，否则可能影响旧脚本；正式订阅保持原样。未做 Loon 真机验收。
+
+
+## 2026-12-20 22:32 北京｜「我」页独立兼容测试版
+
+同路径的三条原始抓包均记录旧响应脚本标签「微博去广告以及去除各部分推广模块」。公开 zmqcherish 与 fmz200 同标签脚本都在两份完整原包上因 `itemId` 缺失触发 `.match` TypeError（4/4）；手机实际安装来源未从标签单独断言。仅对上游测试夹具补缺失 ID 守卫后，候选关闭新过滤的旧行为对照 4/4 同结构；候选开启后两份 13→5，保留顺序与其他字段，另测 64 位 ID、异常响应、路由隔离和关开幂等。受控网络隔离回放 50637475428 的日志以构建任务 156249890374 为准；原始 HAR 不写插件仓。
+
+测试订阅 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 默认关闭。只接管 HTTPS api.weibo.cn/2/profile/me 的 HTTP 200，不叠加 Rewrite。安装后置于旧微博规则之前，开测试开关；关开关/删测试订阅即可回到旧规则。原有微博详情订阅与其他文件未更改。Vercel 首次直接部署路径重复前缀，马上回滚原 `dpl_BhatHobZfLm9AwK77wKipHXiDniH`；重建后先核对旧 21 个 UID，全部相同且仅新增两文件，再把 `dpl_HhMpzhvqek3AJ4h8V2LVm8x9UxRn` 推广。生产 HTTP 已实际读取测试订阅 851 B／SHA-1 `afdf8fe25df219fa4efae009aae28dec54d8575b`、脚本 4364 B／SHA-1 `df64c8a4f8ea24ba44e3038eacaca9c6053a7f8b`；旧微博与虎扑订阅 HTTP 的 SHA-1 均与原版本相符，整体可回滚至上述原部署。真机排序、开关及显示效果待验。
