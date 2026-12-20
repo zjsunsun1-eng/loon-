@@ -110,3 +110,5 @@
 - 候选 4f850cae8343f2db5dda2b9fe560f0615c9f343e，Vercel dpl_7uWNBvdrCdQJuYJTQKowemHXWQD5 READY，同现网原 23 个文件 UID 完全相同，只新增 `weibo-comment-iron-fan.plugin` 与 `weibo-comment-iron-fan.js`。上一部署 dpl_6EtiaY7jw1iXeh8YM477iDQ7wcC6 保留；仅关闭该测试订阅或还原这两个新增文件，其他不回滚。
 
 - 2026-12-21 05:43 北京：微博「我」页测试订阅按直播吧净化同款 `#!date` 与 `#!author=The Last of Us` 展示版本日期及署名。仅改插件头，脚本、现有开关、订阅 URL 与其他 24 个文件不变。线上 dpl_7TW8ezjSbm8nexLP98jogQKH8euv READY；该文件 UID `246530a8ef5a2923934b0fd32161d337550b6bb7`，可只恢复上一部署 dpl_7uWNBvdrCdQJuYJTQKowemHXWQD5 的单个插件文件。
+
+- 2026-12-21 05:47 北京真机反馈：第二份授权原始 HAR 完整性通过，87 请求中两份评论列表仍匹配旧「微博评论区广告」，没有新兼容脚本记录。离线同条件 22→21、10→9，仅移除目标行。私库验证运行 50684342205/156396852115；未发布新规则，先确认测试插件启用及最终命中顺序。
