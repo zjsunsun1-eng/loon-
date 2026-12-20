@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "display_name": "微博净化",
+  "version_date_beijing": "2026-12-21 05:55",
+  "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+  "production_deployment": "dpl_6yStanspZNJRJZcX5eJw4ge1RtAT",
+  "rollback_deployment": "dpl_B5JBBXYJ6yy6wvdhgtUyGhGovD7W",
+  "published_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+  "published_readback": {
+    "run": 50685138274,
+    "job": 156399382003,
+    "asset_count": 25,
+    "non_target_unchanged": 24
+  },
+  "files": [
+    {
+      "backup": "current/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "6da55cb19bede4e6310cec970374accd54bc1cfa",
+      "bytes": 3523,
+      "sha1": "2abb8396798aefc095f71c696f1db4819e50f194",
+      "vercel_uid": "2abb8396798aefc095f71c696f1db4819e50f194",
+      "verified": true
+    },
+    {
+      "backup": "current/weibo-profile-compat.js",
+      "source": "test/weibo-profile-me/profile-compat.js",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "f09ce4e2eeecd0acafc6b558c8db94c0beb8e33d",
+      "bytes": 6603,
+      "sha1": "3a82b1f6bca43a35496d520c82b1a7e201622484",
+      "vercel_uid": "3a82b1f6bca43a35496d520c82b1a7e201622484",
+      "verified": true
+    },
+    {
+      "backup": "current/weibo-comment-iron-fan.js",
+      "source": "test/weibo-comment-iron-fan/weibo-comment-iron-fan.js",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "99bf3de89771f2c0bc7d911a7f147cb4a7b53be9",
+      "bytes": 2166,
+      "sha1": "e0066b525a41e83723b88601a01277b7972f5334",
+      "vercel_uid": "e0066b525a41e83723b88601a01277b7972f5334",
+      "verified": true
+    },
+    {
+      "backup": "previous/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "source_commit": "bd9246b78da76b4f1f4805c935cd1a091901cccf",
+      "git_blob": "8a0a70b0a63e59d03480988d633ef61b26b6ca7b",
+      "bytes": 1612,
+      "sha1": "8bfd07ff5d0c5dc7686ff517ab25a56846d8b92e",
+      "vercel_uid": "8bfd07ff5d0c5dc7686ff517ab25a56846d8b92e",
+      "verified": true
+    },
+    {
+      "backup": "previous/weibo-detail-ad.plugin",
+      "source": "test/weibo-detail-ad/weibo-detail-ad.plugin",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "f4bacf6c7897f4dcca8a8d76b0cd9a41c85a74e8",
+      "bytes": 2486,
+      "sha1": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+      "vercel_uid": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+      "verified": true
+    },
+    {
+      "backup": "previous/weibo-comment-iron-fan.plugin",
+      "source": "test/weibo-comment-iron-fan/weibo-comment-iron-fan.plugin",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "5e01615171346581d55472cc429f5b4fc16f7ce1",
+      "bytes": 851,
+      "sha1": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+      "vercel_uid": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+      "verified": true
+    },
+    {
+      "backup": "backup-tests/test-profile-compat.cjs",
+      "source": "test/weibo-profile-me/test-profile-compat.cjs",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "76146146a01053e37a8e8c9c7f46ba781bfdabf9",
+      "bytes": 4424,
+      "sha1": "a4495135b6bd19ad1f22cf0a98faf11bc6b8ee98",
+      "vercel_uid": null,
+      "verified": true
+    },
+    {
+      "backup": "backup-tests/test-iron-fan.cjs",
+      "source": "test/weibo-comment-iron-fan/test.cjs",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "95195d0d1567320fb99bd13a1915940ed40e1028",
+      "bytes": 1215,
+      "sha1": "98d197c05505e58d299cf9864dc5685da70b45f0",
+      "vercel_uid": null,
+      "verified": true
+    }
+  ]
+}

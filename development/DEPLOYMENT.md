@@ -128,3 +128,7 @@
 ### 2026-12-20 10:11 北京｜Vercel 正式原址验收
 - 源码 `5306004ef4ad57aa46e3f7205f9b6be31582db43`、插件 blob `e94a7a2bd41d3ed70baab1d504448f4b702e1688`；预览 `dpl_3ghVcXajjTCLdbgGJDcZgKb2xfU4`、生产 `dpl_9x1tj725j44HnewhZ2sNXkhj5w9J` 均 READY；[正式原订阅](https://loon-sunsun.vercel.app/hupu.plugin) 实读 HTTP 200，与源码全文及 SHA-256 `824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3` 一致。其余 20 文件 UID 与正式 HTTP 内容均相同，原图标、兼容版本与 39 个旧开关保持；新置顶实验开关默认开启。其他插件与 GPT Translate 未改。
 - 旧生产基线 `dpl_AZBudyiFNjzLJTjsHgTttKwCcGG5`。可先关本次独立开关；以后其它插件变更时只回滚虎扑文件。新过滤待手机刷新推荐真机确认；普通帖点击问题仍需同一失败帖对照，不将实包 34 条已发出请求均成功当成全部真机点击正常。
+
+## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
+
+当前 05:55 的生产基线 `dpl_6yStanspZNJRJZcX5eJw4ge1RtAT`；原 URL https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 。HTTP 200 及现行头、Vercel 字节 UID 已对照。上一 `dpl_B5JBBXYJ6yy6wvdhgtUyGhGovD7W` 仅主插件不同；回滚只换一个文件，不回滚其他 App。已冻结[回滚索引与快照](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。本次未部署。

@@ -18,3 +18,7 @@
 | 跨聊天交接模拟 | development/tests/handoff-sync.md | [当前交接](HANDOFF.md) |
 
 实际现行文件的 blob、公开订阅 URL 和部署 UID 见 [SOURCE_INDEX.md](SOURCE_INDEX.md)。生产开关以 [SWITCHES.tsv](SWITCHES.tsv) 所标 Git 快照和当前源码为准。完整维护记录以 [Git 历史](GIT_HISTORY.md) 和仓库为准。
+
+## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
+
+微博净化现行订阅、源码与验证状态：[微博净化接手与回滚](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。

@@ -39,3 +39,7 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 ### 本次进一步恢复的 Vercel 历史代码
 [虎扑会员七轮源码](plugins/hupu-vip-test-history.md)：7部署/8份文件；[搜索、专区、视频导航源码](plugins/hupu-navigation-test-history.md)：7部署/10份文件；[图片布局源码](plugins/hupu-image-test-history.md)：5部署/10份文件。合计19次历史部署、28份实际源码（包含各次重复版本，非28个不同脚本），全部记录部署 ID、文件 UID 和原始文本；没有读取失败的文件。原始测试结果按 hupu.md 的证据等级理解。
+
+## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
+
+微博净化：正式地址不变，源码基线 `54c2957a6307dfee53208f156ac0c36bfd0850dd`，现行 3 个运行文件和旧插件、合成测试共 8 个精确字节副本，详见[源码清单](snapshots/2026-12-21/weibo-cleanup-0555/MANIFEST.json)与 [微博净化接手与回滚](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。

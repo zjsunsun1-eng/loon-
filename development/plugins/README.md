@@ -32,3 +32,7 @@
 ## 跨插件专项能力校准
 - [Dot Loon 专项执行手册](../LOON_DOT_PLAYBOOK.md)
 - [通用诊断检查表](../DIAGNOSTICS.md)
+
+## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
+
+微博净化现行接手入口：[微博净化接手与回滚](../snapshots/2026-12-21/weibo-cleanup-0555/README.md)，历史单独见[微博详情档案](weibo-detail-ad.md)。

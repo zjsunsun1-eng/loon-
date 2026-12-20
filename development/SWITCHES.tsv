@@ -188,3 +188,9 @@ Git基线	文件	插件日期	最低Loon版本	开关键	默认值	标签
 8747a048038491bec2df46adbdab27694503a13b	zhibo8.plugin	2026-12-11 19:29	3.5.4(1028)	home21	true	首页·隐藏亚冠精英
 8747a048038491bec2df46adbdab27694503a13b	zhibo8.plugin	2026-12-11 19:29	3.5.4(1028)	home22	true	首页·隐藏中甲
 8747a048038491bec2df46adbdab27694503a13b	zhibo8.plugin	2026-12-11 19:29	3.5.4(1028)	home23	true	首页·隐藏中乙
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	weibo_profile_promo	false	移除「我」页推广（独立测试）
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	weibo_profile_circled	false	隐藏快捷入口、最近看过的人和任务区（需打开上方开关）
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	weibo_profile_more	true	隐藏「更多功能」
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	weibo_iron_fan	true	隐藏评论区「查看我的铁粉关系」
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	detail_extras	true	隐藏详情热文指数和分享横栏（实验）
+54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	detail_ad	true	去掉正文与评论间广告（实验）
