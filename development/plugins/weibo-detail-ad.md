@@ -109,3 +109,4 @@
 - 测试 50683433240/156393995347：最新 3 个实包分别 11→10、10→9、10→9，真实及注入广告共 6 组对照仅额外去掉铁粉条；排序及其他字段保留，开关/路由、幂等和大整数离线通过。未上 iPhone 真机。无原始 HAR、账户、会话或请求参数写入公开仓。
 - 候选 4f850cae8343f2db5dda2b9fe560f0615c9f343e，Vercel dpl_7uWNBvdrCdQJuYJTQKowemHXWQD5 READY，同现网原 23 个文件 UID 完全相同，只新增 `weibo-comment-iron-fan.plugin` 与 `weibo-comment-iron-fan.js`。上一部署 dpl_6EtiaY7jw1iXeh8YM477iDQ7wcC6 保留；仅关闭该测试订阅或还原这两个新增文件，其他不回滚。
 
+- 2026-12-21 05:43 北京：微博「我」页测试订阅按直播吧净化同款 `#!date` 与 `#!author=The Last of Us` 展示版本日期及署名。仅改插件头，脚本、现有开关、订阅 URL 与其他 24 个文件不变。线上 dpl_7TW8ezjSbm8nexLP98jogQKH8euv READY；该文件 UID `246530a8ef5a2923934b0fd32161d337550b6bb7`，可只恢复上一部署 dpl_7uWNBvdrCdQJuYJTQKowemHXWQD5 的单个插件文件。
