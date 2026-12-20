@@ -123,3 +123,6 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 - 2026-12-18 21:34 北京时间：旧规则未覆盖虎扑文章底部的足球球员卡片。对用户授权抓包仅读取实际回放的三个 refactor JSON；目标 data.cardList 两张是 cardType=23，已用数字 bizId、布尔 isNational、原生 webview 路由和显示字段限缩。复用原 article_tags 开关，旧30/31规则保留。实包 2→0、0→0、0→0，完整对象比较仅目标卡片数组变化；合成验证未知、非目标卡片和失败响应原样。不写抓包原文或识别参数。源码 61beed62c28d7d0c7e5147c220155374a049eb5e；本地 .plugin 已交付，真机未验证。Vercel POST 返回 api-deployments-free-per-day（retry-after 86400），未替换当时生产部署 dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9；其他文件不变。原订阅 https://loon-sunsun.vercel.app/hupu.plugin ，限流窗口后仅一次正式核查/尝试。
 
 - 2026-12-19 06:23 北京时间：用户授权当即尝试一次，Vercel 正式部署 `dpl_2ao9Ve2mvxmwxfQvARWazUZ9Ds1o` READY，原域名已指向此部署，虎扑正文 HTTP 200 且与 GitHub `61beed62` 完全一致（19,753 字节，SHA-256 `0f5ee1e5a2c5810526d25120feb2324b4ece9b83a4fb2ab84979226289ea2c66`）。其余 18 文件逐一 HTTP 200，大小及 SHA-1 与发布前一致。原订阅 https://loon-sunsun.vercel.app/hupu.plugin 不变；回滚点 `dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9`。未改 GPT Translate。实包回放通过，用户真机效果待确认。
+
+## 2026-12-20 09:44 北京｜虎扑新闻底部足球球队卡片
+- 真机截图确认漏网。[诊断与回归档](hupu-team-cards-2026-12-20.md)：现网只过滤既有 23/30/31；同一新闻公开网页详情显示独立的球队卡 `cardType=24`。本次只在既有 refactor 响应与 article_tags 开关下按球队卡结构过滤，不基于标题/球队名单。六篇公开页面字段回放与合成回归通过；无对应 App HAR，待真机。部署状态另记录。
