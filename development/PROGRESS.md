@@ -206,3 +206,8 @@
 - 源码 `7fce2d06a3611ddd5eb69d25380107af956843b3`、blob `fb540f62c134ccc9768776222f0a2194ede3da3f`。预览 `dpl_8yns51D7QED62H2JQTM2HazjsH2t` 与生产 `dpl_AZBudyiFNjzLJTjsHgTttKwCcGG5` 均 READY；正式域名实际指向生产。
 - [原虎扑 Vercel 订阅](https://loon-sunsun.vercel.app/hupu.plugin) HTTP 200，20234 bytes，SHA-256 `415c8f5508e5db596555977ba3d30fe8ca4f61d295c07cdf38b24c069dbfb5aa`，全文与源码一致。其余 20 个文件 UID 未变，正式域名逐一 GET 与旧字节长度及 SHA-1 一致；保留原 256×256 PNG 图标 HTTP 200、39 个开关默认值及最低兼容版本。回滚前基线 `dpl_AuhJUvYUhZZwahmMor3VVPp7huS9`；日后其它插件已变化时只回滚虎扑文件。
 - 公开网页真实字段＋模拟 App 外层 jq 回放通过，尚无这次 App HAR 或最新真机验收。用户可刷新原订阅，再重新打开该新闻。未触及其他插件或 GPT Translate。
+
+### 2026-12-20 09:49 北京｜用户真机通过
+- 用户确认原新闻文末的足球球队卡片已经去掉。确认范围是本次复现的目标标签，不扩称所有虎扑新闻或其它功能已真机复验。
+- 本轮输入为用户截图、虎扑同篇公开网页的数据和真机文字反馈，未收到或读取该新闻的 App HAR。后续只有实际解析且辨认出目标 App 的 HAR，才回执「收到，已读取虎扑 App 的抓包」。
+- 本条仅补文档，不修改规则或重新部署。
