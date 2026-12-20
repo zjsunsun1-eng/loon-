@@ -124,3 +124,7 @@
 - 源码 `7fce2d06a3611ddd5eb69d25380107af956843b3`、blob `fb540f62c134ccc9768776222f0a2194ede3da3f`。预览 `dpl_8yns51D7QED62H2JQTM2HazjsH2t` 与生产 `dpl_AZBudyiFNjzLJTjsHgTttKwCcGG5` 均 READY；正式域名实际指向生产。
 - [原虎扑 Vercel 订阅](https://loon-sunsun.vercel.app/hupu.plugin) HTTP 200，20234 bytes，SHA-256 `415c8f5508e5db596555977ba3d30fe8ca4f61d295c07cdf38b24c069dbfb5aa`，全文与源码一致。其余 20 个文件 UID 未变，正式域名逐一 GET 与旧字节长度及 SHA-1 一致；保留原 256×256 PNG 图标 HTTP 200、39 个开关默认值及最低兼容版本。回滚前基线 `dpl_AuhJUvYUhZZwahmMor3VVPp7huS9`；日后其它插件已变化时只回滚虎扑文件。
 - 公开网页真实字段＋模拟 App 外层 jq 回放通过，尚无这次 App HAR 或最新真机验收。用户可刷新原订阅，再重新打开该新闻。未触及其他插件或 GPT Translate。
+
+### 2026-12-20 10:11 北京｜Vercel 正式原址验收
+- 源码 `5306004ef4ad57aa46e3f7205f9b6be31582db43`、插件 blob `e94a7a2bd41d3ed70baab1d504448f4b702e1688`；预览 `dpl_3ghVcXajjTCLdbgGJDcZgKb2xfU4`、生产 `dpl_9x1tj725j44HnewhZ2sNXkhj5w9J` 均 READY；[正式原订阅](https://loon-sunsun.vercel.app/hupu.plugin) 实读 HTTP 200，与源码全文及 SHA-256 `824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3` 一致。其余 20 文件 UID 与正式 HTTP 内容均相同，原图标、兼容版本与 39 个旧开关保持；新置顶实验开关默认开启。其他插件与 GPT Translate 未改。
+- 旧生产基线 `dpl_AZBudyiFNjzLJTjsHgTttKwCcGG5`。可先关本次独立开关；以后其它插件变更时只回滚虎扑文件。新过滤待手机刷新推荐真机确认；普通帖点击问题仍需同一失败帖对照，不将实包 34 条已发出请求均成功当成全部真机点击正常。
