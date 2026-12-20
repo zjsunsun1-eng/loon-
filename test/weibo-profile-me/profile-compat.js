@@ -1,0 +1,84 @@
+/* Weibo profile-only compatibility adapter. Original implementation; no imports or network. */
+(function(root){
+"use strict";
+const KEEP = new Set(["profileme_mine","100505_-_top8","100505_-_recentlyuser","100505_-_manage"]);
+const LEGACY_REMOVE = new Set(["mine_attent_title","100505_-_meattent_pic","100505_-_newusertask","100505_-_vipkaitong","100505_-_hongbao2022","100505_-_adphoto","100505_-_hongrenjie2022","100505_-_weibonight2023","100505_-_advideo"]);
+const PROMOS = new Set(["2026微博之夜","2026 微博之夜","微博年度推荐","跨年电影愿","任务中心","双旦礼遇季","电竞暖冬宠粉季"]);
+const defaults = {removeHomeVip:true,removeHomeCreatorTask:true};
+function titles(card) { return typeof card.header?.title?.content === "string" ? card.header.title.content.trim() : ""; }
+function id(card) { return card.itemId ?? card.itemid; }
+function target(card) {
+  if (!card || typeof card !== "object" || KEEP.has(id(card))) return false;
+  const t=titles(card);
+  return (Array.isArray(card.items) && (t==="我的钱包" || (t==="超话社区" && id(card)==="100505_-_chaohua"))) ||
+    (Object.prototype.hasOwnProperty.call(card,"body") && card.header?.desc!=null && PROMOS.has(t));
+}
+function skin(card,icons) {
+  if(!Array.isArray(icons)||!Array.isArray(card.items))return;
+  let n=0;
+  for(const x of card.items){
+    if(!x?.image?.style || typeof x.image.style!=="object")continue;
+    const icon=icons[n++];
+    if(typeof icon!=="string" || !icon)continue;
+    x.image.style.darkMode="alpha";x.image.iconUrl=icon;
+    if(x.dot)x.dot=[];
+  }
+}
+function legacy(record,cfg) {
+  const out=[];
+  for(const card of record.items){
+    if(!card || typeof card!=="object"){out.push(card);continue;}
+    const k=id(card);
+    switch(k){
+      case "profileme_mine":{
+        if(cfg.removeHomeVip && card.header?.vipView)card.header.vipView=null;
+        if(Array.isArray(card.items)){
+          const row=card.items.find(x=>x?.itemId==="mainnums_friends");
+          const click=row?.click?.modules?.[0];
+          if(typeof click?.scheme==="string")click.scheme=click.scheme.replace("231093_-_selfrecomm","231093_-_selffollowed");
+        }
+        out.push(card);continue;
+      }
+      case "100505_-_top8":skin(card,cfg.profileSkin1);out.push(card);continue;
+      case "100505_-_newcreator":
+        if(card.type==="grid"){skin(card,cfg.profileSkin2);out.push(card);}
+        else if(!cfg.removeHomeCreatorTask)out.push(card);
+        continue;
+    }
+    if(LEGACY_REMOVE.has(k)||((typeof k==="string")&&/100505_-_meattent_-\d+/.test(k)))continue;
+    out.push(card);
+  }
+  record.items=out;
+}
+function transform(url,status,body,stored,enabled) {
+  if(status!==200 || !/^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/.test(url) || typeof body!=="string" || body.length>2*1024*1024) return body;
+  const marker="__loon_exact_decimal_v1__";
+  if(body.includes(marker)||body.includes("\\u")) {
+    try { JSON.parse(body, (key,value)=>{if(key===marker)throw new Error("Reserved key");return value;}); }
+    catch {return body;}
+  }
+  const lex=/"(?:\\[\s\S]|[^"\\])*"|-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[Ee][+\-]?\d+)?/g;
+  try {
+    const literal=new RegExp('\\{"'+marker+'":"(-?(?:0|[1-9]\\d*)(?:\\.\\d+)?(?:[Ee][+\\-]?\\d+)?)"\\}','g');
+    const raw=body.replace(lex,t=>t[0]==='"'?t:'{"'+marker+'":"'+t+'"}');
+    const data=JSON.parse(raw);
+    if(!data||!Array.isArray(data.items)||!data.items.some(x=>x&&id(x)==="profileme_mine"))return body;
+    let cfg=defaults;
+    if(stored){cfg=JSON.parse(stored);if(!cfg||typeof cfg!=="object"||Array.isArray(cfg))return body;}
+    legacy(data,cfg);
+    if(enabled)data.items=data.items.filter(x=>!target(x));
+    return JSON.stringify(data).replace(literal,"$1");
+  } catch { return body; }
+}
+if(typeof module!=="undefined"&&module.exports){module.exports={transform};return;}
+if(typeof $done!=="function")return;
+try{
+  const opts=typeof $argument==="object"&&$argument!==null?$argument:{};
+  const val=opts.weibo_profile_promo;
+  const enabled=val===true||val==="true"||val==="1"||val===1;
+  const response=$response;
+  const out=transform($request.url,Number(response.status??response.statusCode),response.body,
+    typeof $persistentStore==="undefined"?null:$persistentStore.read("mainConfig"),enabled);
+  $done(out===response.body?{}:{body:out});
+} catch {$done({});}
+})(globalThis);
