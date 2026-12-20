@@ -18,6 +18,11 @@ const TABS=["用户任务","微博购","短剧","稀缺装扮"];
 function sameLabels(values,expected) {
   return values.length===expected.length && new Set(values).size===expected.length && expected.every(x=>values.includes(x));
 }
+function intField(x) {
+  return Number.isInteger(x) || (x!==null && typeof x==="object" &&
+    Object.keys(x).length===1 && typeof x.__loon_exact_decimal_v1__==="string" &&
+    /^-?\d+$/.test(x.__loon_exact_decimal_v1__));
+}
 function circledTarget(card) {
   if(!card || typeof card!=="object")return false;
   switch(id(card)){
@@ -30,9 +35,9 @@ function circledTarget(card) {
       return titles(card)==="我最近看过的人" && Array.isArray(card.items);
   }
   const d=card.data,param=d?.wboxParam;
-  return Number.isInteger(card.display) && Number.isInteger(d?.card_type) &&
+  return intField(card.display) && intField(d?.card_type) &&
     typeof d?.wboxScheme==="string" && d.wboxScheme.length>0 &&
-    Number.isInteger(d.wboxMinSDKVersion) && Number.isInteger(d.wboxMinRuntimeVersion) &&
+    intField(d.wboxMinSDKVersion) && intField(d.wboxMinRuntimeVersion) &&
     Array.isArray(param?.card_list) && param.card_list.length>0 &&
     Array.isArray(param.channels) && sameLabels(param.channels.map(x=>typeof x?.tab_nam==="string"?x.tab_nam.trim():""),TABS);
 }
