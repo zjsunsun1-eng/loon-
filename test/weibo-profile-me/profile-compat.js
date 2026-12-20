@@ -41,6 +41,12 @@ function circledTarget(card) {
     Array.isArray(param?.card_list) && param.card_list.length>0 &&
     Array.isArray(param.channels) && sameLabels(param.channels.map(x=>typeof x?.tab_nam==="string"?x.tab_nam.trim():""),TABS);
 }
+function moreTarget(card) {
+  return card?.itemId==="100505_-_manage" && card.type==="cardEditor" &&
+    card.title?.type==="text" && card.title.content?.trim?.()==="更多功能" &&
+    Array.isArray(card.images) && card.click?.type==="group" &&
+    Array.isArray(card.click.modules) && card.click.modules.some(x=>x?.type==="scheme");
+}
 function skin(card,icons) {
   if(!Array.isArray(icons)||!Array.isArray(card.items))return;
   let n=0;
@@ -78,7 +84,7 @@ function legacy(record,cfg) {
   }
   record.items=out;
 }
-function transform(url,status,body,stored,enabled,hideCircled=false) {
+function transform(url,status,body,stored,enabled,hideCircled=false,hideMore=false) {
   if(status!==200 || !/^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/.test(url) || typeof body!=="string" || body.length>2*1024*1024) return body;
   const marker="__loon_exact_decimal_v1__";
   if(body.includes(marker)||body.includes("\\u")) {
@@ -94,7 +100,7 @@ function transform(url,status,body,stored,enabled,hideCircled=false) {
     let cfg=defaults;
     if(stored){cfg=JSON.parse(stored);if(!cfg||typeof cfg!=="object"||Array.isArray(cfg))return body;}
     legacy(data,cfg);
-    if(enabled || hideCircled)data.items=data.items.filter(x=>!(enabled&&target(x))&&!(hideCircled&&circledTarget(x)));
+    if(enabled || hideCircled || hideMore)data.items=data.items.filter(x=>!(enabled&&target(x))&&!(hideCircled&&circledTarget(x))&&!(hideMore&&moreTarget(x)));
     return JSON.stringify(data).replace(literal,"$1");
   } catch { return body; }
 }
@@ -104,11 +110,13 @@ try{
   const opts=typeof $argument==="object"&&$argument!==null?$argument:{};
   const val=opts.weibo_profile_promo;
   const blocks=opts.weibo_profile_circled;
+  const more=opts.weibo_profile_more;
+  const hideMore=more===true||more==="true"||more==="1"||more===1;
   const hideCircled=blocks===true||blocks==="true"||blocks==="1"||blocks===1;
   const enabled=val===true||val==="true"||val==="1"||val===1;
   const response=$response;
   const out=transform($request.url,Number(response.status??response.statusCode),response.body,
-    typeof $persistentStore==="undefined"?null:$persistentStore.read("mainConfig"),enabled,hideCircled);
+    typeof $persistentStore==="undefined"?null:$persistentStore.read("mainConfig"),enabled,hideCircled,hideMore);
   $done(out===response.body?{}:{body:out});
 } catch {$done({});}
 })(globalThis);

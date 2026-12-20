@@ -94,3 +94,10 @@
 - 仅在 exact host/path、HTTP 200 且 `profileme_mine` 存在时工作。实际八快捷项目为 `100505_-_top8` 并校验八个标签；最近浏览为 `100505_-_recentlyuser` 且标题和列表形状吻合，桌面组件引导位于该模块底部；任务区需要 WBox 专用结构及四个已知标签，未知变体默认放行。不删除账户区、管理入口或客户端原生导航。已有推广过滤、正式微博详情订阅和其他插件不变。
 - 候选 `f199302bc8608c0d9004c255fd730d68bb308b5e`；模拟和真实 HAR 离线 50679487297 / 156381568584 通过：完整页 5→2，账号及管理项目和其他顶层字段原样保留，增量 3/3 放行、关闭新增开关 4/4 逐字节一致、幂等。未记录原始数据、请求参数或账户信息。不是 Loon 真机结果。
 - 预览 `dpl_HR15JUJWBScw9J2iBJQa2mKfrmG1`，正式别名所指 `dpl_4zkjt5Tara1aPffABTr1QvfTuvAw` READY，23 个文件中仅兼容测试 plugin/JS 更新。公开直读 50679615381 / 156381964369：测试订阅、脚本、旧微博详情、虎扑及官方图标均 HTTP 200；测试订阅 SHA-1 `3dff1da1e37113735f72a66af303ede3748e8ca1`、脚本 `b20ee013c24a4308a8201e4533935ac2a43f7020`。URL https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 保持，更新后需开启原有推广开关及新开关。关闭新增开关可立即回到上一版行为；若须恢复文件，仅恢复上一部署 `dpl_HhMpzhvqek3AJ4h8V2LVm8x9UxRn` 的对应两文件。
+
+## 2026-12-21 05:11 北京｜微博「我」页更多功能横条
+
+- 读取最新原始 HAR，7,932,554 字节、52 条请求，服务端摘要校验一致。完整个人页一份，发现单独的 `100505_-_manage`；类型 `cardEditor`，`title.type=text`、`title.content=更多功能`，图标列表及 group/scheme 跳转相符。其他管理卡同名或异形不删，账户哨兵、同一路由/状态限制沿用。
+- 新开关 `weibo_profile_more` 默认开启，现有测试总开关和已有用户配置不改。下载地址保持 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 。关闭新开关即可恢复横条；服务器回滚仅恢复上一部署 `dpl_4zkjt5Tara1aPffABTr1QvfTuvAw` 的两个测试文件。
+- 模拟与真实 HAR 回放 50680426295/156384495050：两种前次圈选设置下各只去掉一个横条；关新开关两组逐字节与上一版一致，账号与剩余项目保留。当前不视为 iPhone 真机确证。
+- 候选源 94ea927d5f2b3c2b97a8d1c4b5aa236cbd3f5948，预览 dpl_HGagQh5HVh9jN5w81QwHnihaH7QD；公开测试订阅所在部署 dpl_6EtiaY7jw1iXeh8YM477iDQ7wcC6 已 READY，23 个文件仅测试订阅与 JS 变化。新 UID 分别 `4c14b5cd1fb7e3e85da06bf4112f489dab78a58c` 与 `3a82b1f6bca43a35496d520c82b1a7e201622484`；原微博详情、虎扑和其他订阅未修改。
