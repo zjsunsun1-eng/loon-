@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "captures": {
+    "new_exchanges": 240,
+    "previous_exchanges": 386,
+    "private_raw_archived": false
+  },
+  "tested": {
+    "jq": "1.8.1",
+    "new_and_previous_rewrite_responses": 22,
+    "main_comment_responses": 16,
+    "comment_switch_cases": 512,
+    "additional_comment_detected": 1
+  },
+  "matched_new_capture": {
+    "related_current": 1,
+    "related_original": 1,
+    "feed_current": 2,
+    "feed_original": 2,
+    "author_purchase_current": 1
+  },
+  "scope": "Card10 promotional WBox, quick comment placeholder variant, link-only author storefront promotion with explicit confirmation from same author. UI unknown until actual device confirmation.",
+  "rollback": {
+    "source": "fee52e068085af62f10b5383d4b06806f8256218",
+    "deployment": "dpl_ARWWT3k6fUkpMGfVsWFQBcUdGfS8"
+  }
+}
