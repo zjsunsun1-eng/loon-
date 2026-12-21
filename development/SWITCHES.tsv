@@ -194,3 +194,7 @@ Git基线	文件	插件日期	最低Loon版本	开关键	默认值	标签
 54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	weibo_iron_fan	true	隐藏评论区「查看我的铁粉关系」
 54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	detail_extras	true	隐藏详情热文指数和分享横栏（实验）
 54c2957a6307dfee53208f156ac0c36bfd0850dd	weibo-profile-compat.plugin	2026-12-21 05:55	3.5.4(1028)	detail_ad	true	去掉正文与评论间广告（实验）
+ddfcbde1f9fd10c409bd789f5a7f3d5e50b509ad	weibo-profile-compat.plugin	2026-12-22 07:05	3.5.4(1028)	weibo_post_hot_search	true	隐藏帖子下方热搜讨论标签（实验）
+ddfcbde1f9fd10c409bd789f5a7f3d5e50b509ad	weibo-profile-compat.plugin	2026-12-22 07:05	3.5.4(1028)	weibo_post_hot_rank	true	隐藏帖子下方热文指数（热文／爆文）（实验）
+ddfcbde1f9fd10c409bd789f5a7f3d5e50b509ad	weibo-profile-compat.plugin	2026-12-22 07:05	3.5.4(1028)	weibo_post_store	true	隐藏帖子下方作者橱窗（实验）
+ddfcbde1f9fd10c409bd789f5a7f3d5e50b509ad	weibo-profile-compat.plugin	2026-12-22 07:05	3.5.4(1028)	weibo_robot_summary	true	隐藏评论列表中的罗伯特总结卡片（实验）
