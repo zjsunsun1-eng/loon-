@@ -132,3 +132,8 @@
 ## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
 
 当前 05:55 的生产基线 `dpl_6yStanspZNJRJZcX5eJw4ge1RtAT`；原 URL https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 。HTTP 200 及现行头、Vercel 字节 UID 已对照。上一 `dpl_B5JBBXYJ6yy6wvdhgtUyGhGovD7W` 仅主插件不同；回滚只换一个文件，不回滚其他 App。已冻结[回滚索引与快照](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。本次未部署。
+
+## 2026-12-22 04:44 北京｜微博净化评论文字与二级广告
+
+04:44 修正版源码 85e03a7cf539f8681a3f5f2be6ffec184afe6b95，正式 dpl_HQAyWanec66xXmuF92BXgtRzjN9R READY，已 promote；原址 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，26个部署文件，24个非目标文件原字节一致；28个HTTP200线上逐字节回读（含两个脚本版本参数）通过。官方图标HTTP200；原6开关与默认值保持，新置顶开关 weibo_block_tip、weibo_reply_ad 默认开启；作者/最低版本/非目标规则不变。回滚 dpl_6yStanspZNJRJZcX5eJw4ge1RtAT，04:36失败部署 dpl_42WT4a3fYELmvaUE19Dew18aZiwN 不再使用。
+- 04:36 已实测失败并回滚，04:44 发布前逐一核对16+历史文件（实际25基线）；两处目标变更为主插件与新增JS。只回滚目标文件，若其他应用有后续发布不得回滚整个项目。[04:44 最新接手与回滚快照](snapshots/2026-12-22/weibo-cleanup-0444/README.md)

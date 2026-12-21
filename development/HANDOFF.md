@@ -343,3 +343,9 @@ module.exports = {transform, diagnose};
 ## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
 
 现行微博净化交接入口：[微博净化接手与回滚](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。05:55 一条现有订阅承接我页、铁粉和详情；已保存完整入口及两脚本。当前唯一缺口为组合版真机逐项确认；05:47 铁粉真机为旧脚本先命中，优先核最终顺序，不改过滤条件。
+
+## 2026-12-22 04:44 北京｜微博净化评论文字与二级广告
+
+[04:44 最新接手与回滚快照](snapshots/2026-12-22/weibo-cleanup-0444/README.md)。当前唯一订阅日期04:44（北京时间），04:44 修正版源码 85e03a7cf539f8681a3f5f2be6ffec184afe6b95，正式 dpl_HQAyWanec66xXmuF92BXgtRzjN9R READY，已 promote；原址 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，26个部署文件，24个非目标文件原字节一致；28个HTTP200线上逐字节回读（含两个脚本版本参数）通过。官方图标HTTP200；原6开关与默认值保持，新置顶开关 weibo_block_tip、weibo_reply_ad 默认开启；作者/最低版本/非目标规则不变。回滚 dpl_6yStanspZNJRJZcX5eJw4ge1RtAT，04:36失败部署 dpl_42WT4a3fYELmvaUE19Dew18aZiwN 不再使用。
+
+04:36 版回放通过但 04:42 用户真机反馈广告仍在、评论不能正常使用（具体客户端机制尚未确认）；已回滚上一正常05:55正式版本，废弃删除提示组件和二级回复同路由 JS 的做法。抓包确认二级回复已存在正文 jq 和旧脚本记录；旧 jq 会补加 ad_from_comment，因此该字段不能用作必要条件。 最新版本已验证分发，尚待真机评论和广告测试。如异常先分别关闭相应实验开关或恢复上一版，禁止恢复04:36。

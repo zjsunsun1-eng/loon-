@@ -1,0 +1,67 @@
+{
+  "version": "2026-12-22 04:44",
+  "source_commit": "85e03a7cf539f8681a3f5f2be6ffec184afe6b95",
+  "production_deployment": "dpl_HQAyWanec66xXmuF92BXgtRzjN9R",
+  "rollback_deployment": "dpl_6yStanspZNJRJZcX5eJw4ge1RtAT",
+  "failed_deployment": "dpl_42WT4a3fYELmvaUE19Dew18aZiwN",
+  "status": "published_readback_verified_pending_real_device",
+  "online": {
+    "unique_files": 26,
+    "unchanged": 24,
+    "http_exact_reads": 28
+  },
+  "files": [
+    {
+      "backup": "current/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "git_blob": "a452513d4663778c4f2d78110f356ea5b11cef79",
+      "bytes": 4375,
+      "sha1": "e3922c79baee3850d666b0febf849051f7c96e33",
+      "sha256": "319bcaa36e1ca6656d1caed7056b01f356ca582aec40f36f4dff6597a13a623e"
+    },
+    {
+      "backup": "current/weibo-comments-compat.js",
+      "source": "test/weibo-comments-compat/weibo-comments-compat.js",
+      "git_blob": "7b85e6d1f0634a9b6f13694f632cff268414957d",
+      "bytes": 3153,
+      "sha1": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+      "sha256": "7e7b82f2c3b79e25222e1299a0e00de27efdb79fc43a89ee865f67f8b4d6d9a0"
+    },
+    {
+      "backup": "current/reply-ad.jq",
+      "source": "test/weibo-comments-compat/reply-ad.jq",
+      "git_blob": "baa7a96ee3a32a0bd83767e4fd576d83927d5f59"
+    },
+    {
+      "backup": "backup-tests/test.cjs",
+      "source": "test/weibo-comments-compat/test.cjs",
+      "git_blob": "e8f0b8cafd37b841217c9fbcfa9ecb3ea5346985"
+    },
+    {
+      "backup": "current/weibo-profile-compat.js",
+      "source": "test/weibo-profile-me/profile-compat.js",
+      "git_blob": "f09ce4e2eeecd0acafc6b558c8db94c0beb8e33d",
+      "bytes": 6603,
+      "sha1": "3a82b1f6bca43a35496d520c82b1a7e201622484",
+      "sha256": "435ebe2405f7388667250934506d53f21c58ef56d87b0f4fe6ee8a5d83cd1542"
+    },
+    {
+      "backup": "previous/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "6da55cb19bede4e6310cec970374accd54bc1cfa",
+      "bytes": 3523,
+      "sha1": "2abb8396798aefc095f71c696f1db4819e50f194",
+      "sha256": "cfb9413dd7ad0165ba7e78fa45f706910ee266af4637618d919980ed2e238875"
+    },
+    {
+      "backup": "previous/weibo-comment-iron-fan.js",
+      "source": "test/weibo-comment-iron-fan/weibo-comment-iron-fan.js",
+      "source_commit": "54c2957a6307dfee53208f156ac0c36bfd0850dd",
+      "git_blob": "99bf3de89771f2c0bc7d911a7f147cb4a7b53be9",
+      "bytes": 2166,
+      "sha1": "e0066b525a41e83723b88601a01277b7972f5334",
+      "sha256": "6c4c064afa7f979c8952ae6639f7a00aa70118aa6abc23fc2519bb08e4b6c264"
+    }
+  ]
+}

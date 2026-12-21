@@ -47,3 +47,7 @@
 ## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
 
 05:55 合并版仍分别匹配 HTTPS 响应 `api.weibo.cn` 下的 `/2/profile/me`（我页脚本）、`/2/statuses/container_detail_comment`（评论铁粉脚本）、`/2/statuses/container_detail`（两个 jq Rewrite），均按 HTTP 200 门控；实际规则不限定 HTTP 方法，不把此文档当作新增过滤条件。[微博净化接手与回滚](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。
+
+## 2026-12-22 04:44 北京｜微博净化评论文字与二级广告
+
+微博 api.weibo.cn/2/statuses/container_detail_comment：仅当 detail/comment_header_tip、tip_type=0和tip_biz_type=0、固定警告字序同时匹配时将 tip_msg 置空；保留 tip_state、组件及分页。微博 /2/comments/build_comments：datas 顶层项 item_category=trend/type=1/commentAdType=1/commentAdSubType=1/adType=广告，data.item_category=status/is_ad=1/promotion 和 ad_object 为对象，全满足才删除；旧正文 jq 路径有优先级冲突，使用原生 jq 多条顺序执行。ad_from_comment 在原始数据缺失、由其他 rewrite 添加，不作必要字段。无扩大MITM。
