@@ -1,0 +1,18 @@
+{
+  "source": "08bd4a8ce42b7116aed06db5b98d5c24cf786e51",
+  "production": "dpl_HfWFk9tftLvHfk62RDRjT7AUTVhj",
+  "rollback": "dpl_GR49BWmYL1epBYEhMPUmCfZUiMpY",
+  "status": "published_http_verified_pending_device",
+  "files": [
+    {
+      "path": "current/weibo-profile-compat.plugin",
+      "git_blob": "ae6c2bba137aba63beaddc39f8de36cff001bb42",
+      "sha256": "60eb32a600c3f72aa501ef8b3db6a3d7050486295f18b7768b316922534be076"
+    },
+    {
+      "path": "current/weibo-comments-banner.js",
+      "git_blob": "a44b381a3493fd0898a839ebdaef82432bf2de4f",
+      "sha256": "f5c4f02e5ca28de026f1af20da59c8f02e01a5c12256976c722963ddab12d4b8"
+    }
+  ]
+}
