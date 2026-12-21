@@ -51,3 +51,7 @@
 ## 2026-12-22 04:44 北京｜微博净化评论文字与二级广告
 
 微博 api.weibo.cn/2/statuses/container_detail_comment：仅当 detail/comment_header_tip、tip_type=0和tip_biz_type=0、固定警告字序同时匹配时将 tip_msg 置空；保留 tip_state、组件及分页。微博 /2/comments/build_comments：datas 顶层项 item_category=trend/type=1/commentAdType=1/commentAdSubType=1/adType=广告，data.item_category=status/is_ad=1/promotion 和 ad_object 为对象，全满足才删除；旧正文 jq 路径有优先级冲突，使用原生 jq 多条顺序执行。ad_from_comment 在原始数据缺失、由其他 rewrite 添加，不作必要字段。无扩大MITM。
+
+## 2026-12-22 04:52 北京｜微博净化独立荐读卡片
+
+/2/comments/build_comments 新增独立「荐读」精准规则，仅 adType 与04:44原生普通广告不同，所有其他结构条件原样，禁止按普通用户名字或文本过滤。04:48 上传的实际 HAR 完整性校验通过，82条请求；4份有datas的回复原始响应共9个普通广告、1个荐读，04:44真机改写后9张普通广告已消失，仅荐读剩余。71个普通回复原顺序与内容保留，唯一变化为原有外部 jq 补加 ad_from_comment；未发现 ID 数值或其它字段变更。另一份无datas、只有comments的增量完全不变。主评论一份20条正常评论对象逐一完全相同，仅按既有规则过滤铁粉/广告，本包未捕获30天提示；用户04:53解释该提示已去掉，发送评论仍待单独真机确认。

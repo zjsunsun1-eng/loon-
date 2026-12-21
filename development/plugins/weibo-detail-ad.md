@@ -129,3 +129,10 @@
 
 04:44 修正版源码 85e03a7cf539f8681a3f5f2be6ffec184afe6b95，正式 dpl_HQAyWanec66xXmuF92BXgtRzjN9R READY，已 promote；原址 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，26个部署文件，24个非目标文件原字节一致；28个HTTP200线上逐字节回读（含两个脚本版本参数）通过。官方图标HTTP200；原6开关与默认值保持，新置顶开关 weibo_block_tip、weibo_reply_ad 默认开启；作者/最低版本/非目标规则不变。回滚 dpl_6yStanspZNJRJZcX5eJw4ge1RtAT，04:36失败部署 dpl_42WT4a3fYELmvaUE19Dew18aZiwN 不再使用。
 - [04:44最新回滚与源码](../snapshots/2026-12-22/weibo-cleanup-0444/README.md)，[04:36失败版本](../snapshots/2026-12-22/weibo-cleanup-0436/README.md)。
+
+## 2026-12-22 04:52 北京｜微博净化独立荐读卡片
+
+04:48 上传的实际 HAR 完整性校验通过，82条请求；4份有datas的回复原始响应共9个普通广告、1个荐读，04:44真机改写后9张普通广告已消失，仅荐读剩余。71个普通回复原顺序与内容保留，唯一变化为原有外部 jq 补加 ad_from_comment；未发现 ID 数值或其它字段变更。另一份无datas、只有comments的增量完全不变。主评论一份20条正常评论对象逐一完全相同，仅按既有规则过滤铁粉/广告，本包未捕获30天提示；用户04:53解释该提示已去掉，发送评论仍待单独真机确认。
+新开关 weibo_reply_rec（默认开启，置顶），沿同一路由独立原生 jq，严格匹配与普通广告相同的多重结构，唯一不同 adType 精确等于「荐读」；不改先前8个开关、主评论 JS、其它规则和MITM。最新5份回复的原始/改写后10响应×4种开关组合，40/40，两个规则顺序互换结果一致；普通广告9张、荐读1张（不双计原始/改写后），其余数据不变。
+源码 bdf02411c6497e1e9cc01e8dcba1b534b77d06c4，生产 dpl_GR49BWmYL1epBYEhMPUmCfZUiMpY READY，原订阅 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，04:52版，26文件仅主插件 UID 变化，25个其余文件未变；28次正式HTTP回读、目标全文与GitHub源码一致。回滚 dpl_HQAyWanec66xXmuF92BXgtRzjN9R。04:52荐读真机待确认。
+[04:52快照](../snapshots/2026-12-22/weibo-cleanup-0452/README.md)。

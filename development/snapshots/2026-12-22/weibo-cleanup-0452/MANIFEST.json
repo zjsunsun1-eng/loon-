@@ -1,0 +1,62 @@
+{
+  "version": "2026-12-22 04:52",
+  "source_commit": "bdf02411c6497e1e9cc01e8dcba1b534b77d06c4",
+  "production_deployment": "dpl_GR49BWmYL1epBYEhMPUmCfZUiMpY",
+  "rollback_deployment": "dpl_HQAyWanec66xXmuF92BXgtRzjN9R",
+  "status": "published_readback_verified_pending_recommended_card_device_validation",
+  "online": {
+    "unique_files": 26,
+    "unchanged": 25,
+    "http_exact_reads": 28
+  },
+  "files": [
+    {
+      "backup": "current/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "git_blob": "1a1c7eaadacf04ec212bbba601a5c8458a6d0f3a",
+      "bytes": 5033,
+      "sha1": "4f5e002663fea9fe4c33b457fd29902c0dcc7fe8",
+      "sha256": "b9a36a4fb78018fbc2f7f8a010347eb7a109031d42c8e2afe70434284416206c"
+    },
+    {
+      "backup": "current/reply-recommended.jq",
+      "source": "test/weibo-comments-compat/reply-recommended.jq",
+      "git_blob": "8ac5b6bed888fc24f3059b62de8991dda66f87e3"
+    },
+    {
+      "backup": "current/weibo-comments-compat.js",
+      "source": "test/weibo-comments-compat/weibo-comments-compat.js",
+      "git_blob": "7b85e6d1f0634a9b6f13694f632cff268414957d",
+      "bytes": 3153,
+      "sha1": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+      "sha256": "7e7b82f2c3b79e25222e1299a0e00de27efdb79fc43a89ee865f67f8b4d6d9a0"
+    },
+    {
+      "backup": "current/reply-ad.jq",
+      "source": "test/weibo-comments-compat/reply-ad.jq",
+      "git_blob": "baa7a96ee3a32a0bd83767e4fd576d83927d5f59"
+    },
+    {
+      "backup": "backup-tests/test.cjs",
+      "source": "test/weibo-comments-compat/test.cjs",
+      "git_blob": "e8f0b8cafd37b841217c9fbcfa9ecb3ea5346985"
+    },
+    {
+      "backup": "current/weibo-profile-compat.js",
+      "source": "test/weibo-profile-me/profile-compat.js",
+      "git_blob": "f09ce4e2eeecd0acafc6b558c8db94c0beb8e33d",
+      "bytes": 6603,
+      "sha1": "3a82b1f6bca43a35496d520c82b1a7e201622484",
+      "sha256": "435ebe2405f7388667250934506d53f21c58ef56d87b0f4fe6ee8a5d83cd1542"
+    },
+    {
+      "backup": "previous/weibo-profile-compat.plugin",
+      "source": "test/weibo-profile-me/weibo-profile-compat.plugin",
+      "git_blob": "a452513d4663778c4f2d78110f356ea5b11cef79",
+      "bytes": 4375,
+      "sha1": "e3922c79baee3850d666b0febf849051f7c96e33",
+      "sha256": "319bcaa36e1ca6656d1caed7056b01f356ca582aec40f36f4dff6597a13a623e",
+      "source_commit": "85e03a7cf539f8681a3f5f2be6ffec184afe6b95"
+    }
+  ]
+}

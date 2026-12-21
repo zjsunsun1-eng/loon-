@@ -137,3 +137,8 @@
 
 04:44 修正版源码 85e03a7cf539f8681a3f5f2be6ffec184afe6b95，正式 dpl_HQAyWanec66xXmuF92BXgtRzjN9R READY，已 promote；原址 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，26个部署文件，24个非目标文件原字节一致；28个HTTP200线上逐字节回读（含两个脚本版本参数）通过。官方图标HTTP200；原6开关与默认值保持，新置顶开关 weibo_block_tip、weibo_reply_ad 默认开启；作者/最低版本/非目标规则不变。回滚 dpl_6yStanspZNJRJZcX5eJw4ge1RtAT，04:36失败部署 dpl_42WT4a3fYELmvaUE19Dew18aZiwN 不再使用。
 - 04:36 已实测失败并回滚，04:44 发布前逐一核对16+历史文件（实际25基线）；两处目标变更为主插件与新增JS。只回滚目标文件，若其他应用有后续发布不得回滚整个项目。[04:44 最新接手与回滚快照](snapshots/2026-12-22/weibo-cleanup-0444/README.md)
+
+## 2026-12-22 04:52 北京｜微博净化独立荐读卡片
+
+源码 bdf02411c6497e1e9cc01e8dcba1b534b77d06c4，生产 dpl_GR49BWmYL1epBYEhMPUmCfZUiMpY READY，原订阅 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin ，04:52版，26文件仅主插件 UID 变化，25个其余文件未变；28次正式HTTP回读、目标全文与GitHub源码一致。回滚 dpl_HQAyWanec66xXmuF92BXgtRzjN9R。04:52荐读真机待确认。
+回读运行50896539609 / 157105892873。[04:52 当前接手与回滚](snapshots/2026-12-22/weibo-cleanup-0452/README.md)
