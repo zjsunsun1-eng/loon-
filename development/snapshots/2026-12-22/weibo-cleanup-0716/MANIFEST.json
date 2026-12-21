@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "source_commit": "fee52e068085af62f10b5383d4b06806f8256218",
+  "production_deployment": "dpl_ARWWT3k6fUkpMGfVsWFQBcUdGfS8",
+  "rollback_deployment": "dpl_BTMHjtcsA3XQzFZT9aCNiFnqfPet",
+  "subscription": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+  "verified_public_assets": 29,
+  "verified_versioned_asset_requests": 3,
+  "unchanged_previous_assets": 27,
+  "paths": {
+    "current/weibo-comments-purchase.js": "6398af6b319eeb4d29e89eb0eff78fd24c84d633c8f3f175ef6ff2218c2c84e6",
+    "current/weibo-profile-compat.plugin": "df91bbae6af3e6e56ec7a618be7b02bbe64ca26f72cfabfcf10c1f5c0b67ba1d",
+    "rollback/weibo-profile-compat.plugin": "016c6f094c3c5d0e2bc753ba39bd8370d6db6a28c86e1100588285f9c3c07574",
+    "rollback/weibo-comments-summary.js": "8b6bae899bfce11a0c43894133d2dfb33a9599b39f4bbaf68f80f4eed7831776"
+  },
+  "real_device": "pending"
+}
