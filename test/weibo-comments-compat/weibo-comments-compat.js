@@ -1,4 +1,4 @@
-/* Weibo comment cleanup: preserve legacy root rules; strict reply-ad and block-warning predicates. */
+/* Root warning text only: keep the component, its flags, comment list and legacy cleanup. Reply JS retained as isolated fallback, native jq is the active reply route. */
 (function(){
 "use strict";
 const route=/^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail_comment(?:\?|$)/;
@@ -38,9 +38,11 @@ function transform(url,status,body,iron,block,reply){
     const items=data[key].filter(x=>{
       if(sub)return !replyAd(x);
       if(iron&&(x?.type==="trend"||(x?.commentAdType?.[marker]===undefined?x?.commentAdType:Number(x.commentAdType[marker]))||ironTip(x)))return false;
-      return !(block&&blockTip(x));
+      return true;
     });
-    if(items.length===data[key].length)return body;
+    let changed=items.length!==data[key].length;
+    if(root&&block)for(const x of items){if(blockTip(x)){x.data.tip_msg="";changed=true;}}
+    if(!changed)return body;
     data[key]=items;
     return JSON.stringify(data).replace(restore,"$1");
   }catch{return body;}
