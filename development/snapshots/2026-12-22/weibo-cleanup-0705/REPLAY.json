@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "case": "微博帖子标签和罗伯特总结卡片",
+  "capture": {
+    "exchanges": 277,
+    "private_raw_archived": false
+  },
+  "tested": {
+    "tag_jq": "1.8.1",
+    "tag_responses": 20,
+    "nonempty_switch_combinations": 7,
+    "tag_cases_passed": 140,
+    "tag_idempotence_checked": true,
+    "root_comment_responses": 16,
+    "comment_switch_combinations": 16,
+    "comment_cases_passed": 256,
+    "script_entry_vm": true,
+    "synthetic_negative_cases": true
+  },
+  "matched_delivered_and_original": {
+    "hot_search": [
+      1,
+      1
+    ],
+    "hot_rank": [
+      1,
+      3
+    ],
+    "store": [
+      1,
+      1
+    ],
+    "robert": [
+      2,
+      2
+    ]
+  },
+  "device": "not tested for this revision",
+  "scope": {
+    "hot_search": "post-level tag_struct",
+    "hot_rank": "post-level tag_struct",
+    "store": "post-level tag_struct",
+    "robert": "root comment card only; observed comment responses had script and no native rewrite"
+  },
+  "previous": {
+    "source": "08bd4a8ce42b7116aed06db5b98d5c24cf786e51",
+    "deployment": "dpl_HfWFk9tftLvHfk62RDRjT7AUTVhj"
+  }
+}
