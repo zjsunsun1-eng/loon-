@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "capture": {
+    "exchanges": 386,
+    "raw_archived": false
+  },
+  "tests": {
+    "jq": "1.8.1",
+    "detail_feed_responses": 16,
+    "individual_jq_cases_passed": 22,
+    "combined_order_cases_passed": 6,
+    "main_comment_responses": 9,
+    "comment_switch_cases_passed": 288,
+    "actual_root_target_removed": 1,
+    "untagged_purchase_comment_retained": 1,
+    "matched_apply_scope_script": true,
+    "matched_apply_scope_rewrite": false,
+    "synthetic_negative_cases": true
+  },
+  "matched_replay": {
+    "loyal_fan_extend": 4,
+    "loyal_fan_nested": 2,
+    "loyal_fan_header_card": 2,
+    "related_author_group": 2,
+    "feed_comment_guide": 12
+  },
+  "notes": [
+    "原始/实际返回为同次抓包可比副本，不是新的独立发帖。未找到可靠置顶标记，不用排序或置顶判广告。确认商售有 commercial_id=1 和 adFeedTextLink；仅在本博主、官方购买链接、微博购物短链匹配时隐藏。带同类购买链接但无商业标记的另一个普通评论保留。",
+    "本次 07:16 真机尚未验证。"
+  ],
+  "previous": {
+    "source": "ddfcbde1f9fd10c409bd789f5a7f3d5e50b509ad",
+    "deployment": "dpl_BTMHjtcsA3XQzFZT9aCNiFnqfPet",
+    "real_device": "用户07:05确认上一版四项均生效"
+  }
+}
