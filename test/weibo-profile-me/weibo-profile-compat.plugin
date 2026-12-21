@@ -1,5 +1,5 @@
 #!name=微博净化
-#!date=2026-12-22 04:52
+#!date=2026-12-22 05:01
 #!author=The Last of Us
 #!desc=净化微博「我」页、详情页和评论区；保留账号资料、正文、评论及底部互动。各项可独立开关。
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
@@ -8,7 +8,7 @@
 [Argument]
 weibo_reply_rec = switch,true,tag=去除二级回复荐读卡片（实验）
 
-weibo_block_tip = switch,true,tag=仅隐藏评论区博主拉黑提示文字（实验）
+weibo_block_tip = switch,true,tag=隐藏评论区博主拉黑提示条（实验）
 
 weibo_reply_ad = switch,true,tag=去除二级回复广告（实验）
 
@@ -25,7 +25,7 @@ detail_ad = switch,true,tag=去掉正文与评论间广告（实验）
 
 [Script]
 response if ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/profile\/me(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612210555", {${weibo_profile_promo}, ${weibo_profile_circled}, ${weibo_profile_more}}) with enable=${weibo_profile_promo}, tag="微博「我」页兼容测试", timeout=10, requires_body=true
-response if (${weibo_iron_fan} == true || ${weibo_block_tip} == true) && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail_comment(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-comments-compat.js?v=202612220444", {${weibo_iron_fan}, ${weibo_block_tip}, ${weibo_reply_ad}}) with tag="微博评论区兼容净化", timeout=10, requires_body=true
+response if (${weibo_iron_fan} == true || ${weibo_block_tip} == true) && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/statuses\/container_detail_comment(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/weibo-comments-banner.js?v=202612220501", {${weibo_iron_fan}, ${weibo_block_tip}, ${weibo_reply_ad}}) with tag="微博评论区兼容净化", timeout=10, requires_body=true
 
 [Rewrite]
 response if ${weibo_reply_ad} == true && ${url} ~= /^https:\/\/api\.weibo\.cn\/2\/comments\/build_comments(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.datas | type) == \"array\" then .datas |= map(select((type==\"object\" and .item_category==\"trend\" and .type==1 and .commentAdType==1 and .commentAdSubType==1 and .adType==\"广告\" and (.data | type)==\"object\" and .data.item_category==\"status\" and .data.is_ad==1 and (.data.promotion | type)==\"object\" and (.data.ad_object | type)==\"object\") | not)) else . end) catch $root")
