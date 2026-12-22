@@ -108,3 +108,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 ### 2026-12-22 虎扑第三方源码专项对照（只读维护）
 - [Cloinhc 虎扑 vs 自研完整对比](third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。
+
+- 2026-12-22 16:12 微博快捷评论框第四种精确文案：[源码、抓包脱敏记录与回滚](snapshots/2026-12-22/weibo-cleanup-1612/README.md)、[线上30资源逐项回读](snapshots/2026-12-22/weibo-cleanup-1612/DEPLOYMENT-READBACK.json)。13:09 上传抓包130条，实际首页字段路径定位；23项 jq 合成回归，未做全响应 HAR 回放及真机。
