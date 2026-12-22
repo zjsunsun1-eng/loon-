@@ -1,0 +1,35 @@
+{
+  "source_commit": "11cc2c68dcb58cc7b9a5696502758a2c4eb7806a",
+  "source_blob": "4b751ebd219bad22e2851de2bba5557f59095436",
+  "deployment": "dpl_VsfSMmRdxyH5ACsrSX7jx4nuQda8",
+  "prior_deployment": "dpl_qsjWbXqYZjsHfgyDePQja24kDgUK",
+  "status": "READY",
+  "production": "https://loon-sunsun.vercel.app/hupu.plugin",
+  "sha256": "1b31c4ebbbeb90556851bbd29b0ac343d12d9a4a228478513b95ef462d8d1833",
+  "sha1": "9d2c1051625dae9857c3e3807527deb122391025",
+  "bytes": 21671,
+  "observed_at": "2026-12-22T22:51:56.964Z",
+  "http_200": 32,
+  "unchanged": 31,
+  "changed": [
+    "hupu.plugin"
+  ],
+  "actual_har_replay": 1,
+  "original_navs": 38,
+  "filtered_navs": 37,
+  "synthetic_checks": 66,
+  "conflict_suite": 38,
+  "device_test": false,
+  "private_har_audit_jobs": [
+    {
+      "run_id": 51190462634,
+      "status": "failure",
+      "reason": "Draft read token scope returned HTTP403"
+    },
+    {
+      "run_id": 51190580519,
+      "status": "success"
+    }
+  ],
+  "source_commit_actions_runs": 0
+}
