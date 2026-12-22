@@ -116,3 +116,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - 2026-12-22 16:40 微博首页活动推广标签整项过滤：[脱敏结构证据、34项合成测试及回滚](snapshots/2026-12-22/weibo-cleanup-1640/README.md)、[30资源线上核验](snapshots/2026-12-22/weibo-cleanup-1640/DEPLOYMENT-READBACK.json)。16:37:19抓包340交换，四个独立目标；按结构非文案，新增独立默认开启开关，原规则/JS保持。真机待验。
 
 - 2026-12-22 18:03 微博推荐流底部整块标签去除：[源码、真实当前/原始HAR回放及失败教训](snapshots/2026-12-22/weibo-cleanup-1803/README.md)、[线上30资源回读](snapshots/2026-12-22/weibo-cleanup-1803/DEPLOYMENT-READBACK.json)。17:57:39抓包521交换，12/12真实响应jq回放、88项合成测试；移除专用tag_struct容器，保留原开关键/default、其他代码及MitM，待真机验证。
+
+- 2026-12-22 18:10 微博我页AI伴聊整卡删除：[源码、32真实回放/55合成、独立开关与回滚](snapshots/2026-12-22/weibo-profile-1810/README.md)，[线上30资源核对](snapshots/2026-12-22/weibo-profile-1810/DEPLOYMENT-READBACK.json)。18:07:43私包32交换；MitM、旧开关、其他28线上文件原样，真机待验。
