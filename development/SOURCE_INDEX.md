@@ -138,3 +138,7 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 ## 2026-12-22 20:39 北京｜印象笔记常态 MitM 精确补充
 用户20:37:46同意仅新增 `config.app.yinxiang.com`。19:51:09 HAR证实旧规则清空2个展示字段，175字段不变；用户实际抓包开/关对照支持普通模式未正常解密。只改插件日期及一个域名；原两开关、jq、JS、其他29资源完整保留。63组离线、公开配置回放及30/30线上匿名字节回读通过。部署 dpl_HVSFZAso1kisc8QR8DxSRJMuib2f，源 a6932ccdc011051ef5fcd981937498bc3cd14718，SHA256 99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9，原版19:44可按目标文件回滚。关闭抓包真机验证待用户确认，底部智能推荐仍无安全证据。
 [源码和证据](snapshots/2026-12-22/yinxiang-mitm-2039/README.md) · [部署回读](snapshots/2026-12-22/yinxiang-mitm-2039/DEPLOYMENT-READBACK.json)
+
+
+## 2026-12-22 21:50 北京｜微博详情与推荐流四项净化
+[研发、测试与回滚](snapshots/2026-12-22/weibo-detail-2150/README.md)。21:32:12、21:39:15两份实包，共1591网络记录。定位相关评论228/143组及10条supp评论、推荐关注4/143/30组、汇川内层222广告、首页comment_summary。保留旧开关及MitM；新增两独立默认开关，已有关注/广告沿原开关；真实原始/当前回放无正常内容差异。最终严格补充ad_from_comment===true，31个真实标志均符合，11组末版JS与15组jq合成测试通过。Loon真机待验。

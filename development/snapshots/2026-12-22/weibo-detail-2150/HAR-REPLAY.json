@@ -1,0 +1,206 @@
+{
+  "version": "2026-12-22 21:50",
+  "sources": [
+    {
+      "id": 921832839,
+      "size": 71728247,
+      "updated_at": "2026-12-22T13:39:15Z",
+      "digest": "sha256:793c582ecc185874f94188f1706331e509158927aa317a80af1218fcc99986ed"
+    },
+    {
+      "id": 921787065,
+      "size": 29949840,
+      "updated_at": "2026-12-22T13:32:12Z",
+      "digest": "sha256:a5023d38fed6451838e4bd38c743269491d5b5ef558a58f40909ef8611d5e6e3"
+    }
+  ],
+  "inspection_runs": [
+    51072372477,
+    51072667466
+  ],
+  "replay_run": 51073256755,
+  "replay_job": 157699018943,
+  "replay_commit": "d643ed850b47e56a7187db437a9544fc98a203c7",
+  "replay": [
+    {
+      "kind": "HAR_READ_OK",
+      "data": {
+        "asset_id": 921832839,
+        "finished_utc": "2026-12-22T13:39:15Z",
+        "exchanges": 1076,
+        "oversized": 0
+      }
+    },
+    {
+      "kind": "REPLAY",
+      "data": {
+        "counts": [
+          [
+            "/2/statuses/container_detail",
+            "current",
+            34
+          ],
+          [
+            "/2/statuses/container_detail",
+            "original",
+            34
+          ],
+          [
+            "/2/statuses/container_detail_comment",
+            "current",
+            43
+          ],
+          [
+            "/2/statuses/container_detail_comment",
+            "original",
+            35
+          ],
+          [
+            "/2/statuses/container_timeline_hot",
+            "current",
+            6
+          ],
+          [
+            "/2/statuses/container_timeline_hot",
+            "original",
+            6
+          ]
+        ],
+        "target_removed": [
+          [
+            "detail_ad",
+            "current",
+            1
+          ],
+          [
+            "detail_ad",
+            "original",
+            1
+          ],
+          [
+            "weibo_detail_related_author",
+            "current",
+            1
+          ],
+          [
+            "weibo_detail_related_author",
+            "original",
+            1
+          ],
+          [
+            "weibo_feed_hot_comment",
+            "current",
+            1
+          ],
+          [
+            "weibo_feed_hot_comment",
+            "original",
+            1
+          ]
+        ],
+        "supp_flags": [],
+        "fail": []
+      }
+    },
+    {
+      "kind": "HAR_READ_OK",
+      "data": {
+        "asset_id": 921787065,
+        "finished_utc": "2026-12-22T13:32:12Z",
+        "exchanges": 515,
+        "oversized": 0
+      }
+    },
+    {
+      "kind": "REPLAY",
+      "data": {
+        "counts": [
+          [
+            "/2/statuses/container_detail",
+            "current",
+            14
+          ],
+          [
+            "/2/statuses/container_detail",
+            "original",
+            14
+          ],
+          [
+            "/2/statuses/container_detail_comment",
+            "current",
+            15
+          ],
+          [
+            "/2/statuses/container_detail_comment",
+            "original",
+            9
+          ],
+          [
+            "/2/statuses/container_timeline_hot",
+            "current",
+            3
+          ],
+          [
+            "/2/statuses/container_timeline_hot",
+            "original",
+            3
+          ]
+        ],
+        "target_removed": [
+          [
+            "related_comments",
+            "current",
+            "all_on",
+            11
+          ],
+          [
+            "related_comments",
+            "current",
+            "isolated",
+            11
+          ],
+          [
+            "related_comments",
+            "original",
+            "all_on",
+            11
+          ],
+          [
+            "related_comments",
+            "original",
+            "isolated",
+            11
+          ],
+          [
+            "weibo_feed_hot_comment",
+            "current",
+            1
+          ],
+          [
+            "weibo_feed_hot_comment",
+            "original",
+            1
+          ]
+        ],
+        "supp_flags": [
+          [
+            "1",
+            "True",
+            31
+          ]
+        ],
+        "fail": []
+      }
+    }
+  ],
+  "final_narrowing": "Related supplemental row requires ad_from_comment===true instead of property presence. All 31 original/current supplemental flag observations are (1,true); this narrower condition has identical target match for these observations. 11 synthetic groups run on exact final version including false-marker negative; no additional full HAR replay after narrowing.",
+  "scope": "Actual supplied HAR read inside existing private repo only; JSON parse + local jq/Node replay, not device or actual Loon engine. No actual private text archived.",
+  "synthetic": {
+    "jq": 15,
+    "js": 11
+  },
+  "production_before": "dpl_HVSFZAso1kisc8QR8DxSRJMuib2f",
+  "new_plugin_sha256": "a46f266a93c9fec1395f0b5c028fea17ba901fafa2ca40a4ee6d30682ac4b024",
+  "new_script_sha256": "c253ab80f5a9cb3d77d56afde8d5282c205f4f2ae97f9f5223402e39225ddd53",
+  "iphone": "pending"
+}
