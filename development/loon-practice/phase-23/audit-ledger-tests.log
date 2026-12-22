@@ -1,0 +1,16 @@
+✔ wraps oldest first and sums retained and lifetime aggregates (2.196519ms)
+✔ invalid cannot advance sequence or evict even when full (0.328497ms)
+✔ bucket endpoints and count boundaries (0.665756ms)
+✔ reject accessors, proxies, nonplain, forbidden metadata with no accessor side effects (0.638735ms)
+✔ snapshots and stats are detached from live ledger/event (0.548429ms)
+✔ fixtures serialize in one bounded redacted transaction (0.592135ms)
+✔ fixture rejects holes/accessors/array props/oversize without callbacks (0.257359ms)
+✔ capacity input strict, no implicit coercion, empty defaults (0.637883ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 152.426361

@@ -71,3 +71,7 @@
 ## 第二十二阶段：结构差分与候选门槛
 
 Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投影和合成展示最小替换，不能证明原生 Loon 安装状态、真实广告语义或白屏因果。项目1028基线不变，1033另列TestFlight，真机仍待验。[历史与范围](../loon-practice/phase-22/HISTORICAL.md)。
+
+## 第二十三阶段：诊断证据与因果边界
+
+[隔离真机方案](../loon-practice/phase-23/DEVICE-PLAN.md)，官方日志/Script匹配不等于实际写入或稳定跨任务ID。项目1028基线不变。Node/JSC合成归约和模型因果各30项，Node环形账本不直接移植 Loon；真机待验。

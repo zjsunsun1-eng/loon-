@@ -1,0 +1,54 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "workers": 4,
+  "elapsedMs": 15183.121,
+  "total": 64651264,
+  "accepted": 48488448,
+  "rejected": 16162816,
+  "failures": 0,
+  "workersAfterExit": 0,
+  "processMaxRSSKiB": 371300,
+  "maxSampledWorkerHeapBytes": 43715024,
+  "totalsPerRing": [
+    {
+      "capacity": 1024,
+      "size": 1024,
+      "accepted": 12152832,
+      "rejected": 4050944,
+      "evicted": 12151808,
+      "retainedCount": 3072
+    },
+    {
+      "capacity": 1024,
+      "size": 1024,
+      "accepted": 12020736,
+      "rejected": 4006912,
+      "evicted": 12019712,
+      "retainedCount": 3072
+    },
+    {
+      "capacity": 1024,
+      "size": 1024,
+      "accepted": 12140544,
+      "rejected": 4046848,
+      "evicted": 12139520,
+      "retainedCount": 3072
+    },
+    {
+      "capacity": 1024,
+      "size": 1024,
+      "accepted": 12174336,
+      "rejected": 4058112,
+      "evicted": 12173312,
+      "retainedCount": 3072
+    }
+  ],
+  "latencyMs": {
+    "samples": 40000,
+    "p50": 0.000631,
+    "p95": 0.001011,
+    "p99": 0.001322
+  }
+}

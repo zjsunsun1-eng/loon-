@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "synthetic": true,
+  "generatedDeveloperOracle": true,
+  "configurations": 160,
+  "itemsPerConfiguration": 64,
+  "verified": 120,
+  "controlledUnknown": 40,
+  "expectedGroups": 140,
+  "confirmedGroups": 140,
+  "wrongAttribution": 0,
+  "missedGroups": 0,
+  "totalOracleCalls": 22460,
+  "medianCalls": 154,
+  "p95Calls": 328,
+  "maxCalls": 356,
+  "p50ms": 0.088,
+  "p95ms": 0.338,
+  "p99ms": 0.653,
+  "peakProcessRSSKiB": 46020
+}

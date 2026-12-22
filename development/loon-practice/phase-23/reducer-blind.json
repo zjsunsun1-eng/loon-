@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "two truly disjoint failures recovered independently in lexical-nonascending order",
+      "pass": true
+    },
+    {
+      "name": "nonmonotonic disjoint-remainder masking may hide a real-context fault but no unsupported claims",
+      "pass": true
+    },
+    {
+      "name": "one-minimal certificate does not claim global minimality on a nonmonotonic oracle",
+      "pass": true
+    },
+    {
+      "name": "reproduction uses stable controls; all-pass full is not no-fault; bad empty stops immediately",
+      "pass": true
+    },
+    {
+      "name": "unknown, flaky, throwing and unsafe oracle results hold with no partial report/leakage",
+      "pass": true
+    },
+    {
+      "name": "budget cap counts physical probes and invalid input never reaches oracle",
+      "pass": true
+    },
+    {
+      "name": "stop at disjoint fault cap rather than declare remaining safe",
+      "pass": true
+    }
+  ]
+}

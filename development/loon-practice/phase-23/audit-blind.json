@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "chronology, exact redacted timing thresholds, and max integer count",
+      "pass": true
+    },
+    {
+      "name": "interleaved invalid appends do not allocate seq or evict; oldest goes first across wrap",
+      "pass": true
+    },
+    {
+      "name": "snapshot and original records cannot mutate historical bookkeeping",
+      "pass": true
+    },
+    {
+      "name": "reject free text, control and alternate labels, coercions, missing/unknown/symbol fields",
+      "pass": true
+    },
+    {
+      "name": "accessors and Proxy traps are rejected without evaluation, including audit-fixture wrapper",
+      "pass": true
+    },
+    {
+      "name": "fixture records serialized without raw timings, can reject malformed later entry atomically",
+      "pass": true
+    },
+    {
+      "name": "capacity 1 and 1024 inclusive; invalid capacities do not silently clamp",
+      "pass": true
+    }
+  ]
+}

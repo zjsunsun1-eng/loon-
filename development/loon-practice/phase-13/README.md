@@ -41,3 +41,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 多帧增补：[P21完整体分帧和有限 Node Readable 诊断](../phase-21/README.md)。不假定真正 Loon 流式拦截；没有独立完整原始输入时不得接管；原代码不改。
 
 结构/故障方面增补：[P22 schema 差分、合成 HAR 提取、诊断与最小候选](../phase-22/README.md)，外部业务证据必需，歧义保留原体。不接入正式插件。
+
+诊断组件增补：[P23 匿名审计、受控因果及最小故障组合](../phase-23/README.md)，只对合成 oracle 和允许类别验证，不全局改变插件开关，无可靠证据不归因。

@@ -1,0 +1,13 @@
+✔ synthetic two-component interaction, prior wire/text/framing and differential normal evidence (23.394578ms)
+✔ uncertain or masked oracle does not create fixture (0.424792ms)
+✔ budget exhaustion at additional reversal controls excludes output fixture (0.351942ms)
+✔ privacy guard does not retain raw request/body even on malformed event (0.182446ms)
+✔ prior lifecycle prevents stale diagnostic result during generation change (1.2974ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 161.650241
