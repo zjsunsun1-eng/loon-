@@ -85,3 +85,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 第二十二阶段 [结构差分、HAR合成提取/投影、故障诊断及最小候选索引](loon-practice/phase-22/README.md)，历史固定源[清单](loon-practice/phase-22/HISTORICAL.md)，不更新正式源码。
 
 第二十三阶段 [诊断、审计与最小复现组件](loon-practice/phase-23/README.md)，严格匿名合成输入；不执行实际插件切换；归约非全局因果证明。
+
+第二十四阶段 [版本资产、证据链及只读公开地址清单](loon-practice/phase-24/README.md)，实验文件限定development，不改变正式发布。

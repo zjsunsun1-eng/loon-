@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "filesystem": "tmpfs",
+  "elapsedMs": 10004.657,
+  "total": 1761,
+  "failures": 0,
+  "maxStateFileBytes": 699437,
+  "payloadBytes": 262144,
+  "processMaxRSSKiB": 199116,
+  "finalStoreFiles": [
+    "asset-state.json"
+  ],
+  "latencyMs": {
+    "sampleCount": 1761,
+    "p50": 4.913,
+    "p95": 9.008,
+    "p99": 16.538
+  }
+}

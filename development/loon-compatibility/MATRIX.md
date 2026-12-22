@@ -75,3 +75,7 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 ## 第二十三阶段：诊断证据与因果边界
 
 [隔离真机方案](../loon-practice/phase-23/DEVICE-PLAN.md)，官方日志/Script匹配不等于实际写入或稳定跨任务ID。项目1028基线不变。Node/JSC合成归约和模型因果各30项，Node环形账本不直接移植 Loon；真机待验。
+
+## 第二十四阶段：版本、HTTP 缓存和加载证据
+
+[矩阵](../loon-practice/phase-24/COMPATIBILITY.md)，#!loon_version最低客户端版本，非资产修订；更新订阅不等于实际加载。公开资源只读 GET 17，无实机；Node实际 HTTP和POSIX原子更新不代表Loon。1028基线不变，1033另列，现有真机待办。

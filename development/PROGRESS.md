@@ -356,3 +356,5 @@
 第二十二阶段双引擎各39/39、HAR投影9/9、组合7/7、独盲47组、历史合成73回归，四worker21918合成观察零校验失败；160自造开发试验修复无误删。真实HAR0/真机0，[完整证据](loon-practice/phase-22/README.md)，[第二十三阶段](loon-practice/phase-23/START.md)。
 
 第二十三阶段双引擎各30项，审计8、综合5、独立盲测34组；160个64标签合成配置120验证40未知，140可见组全部识别；四worker审计压力0错配。HAR0/真机0。[报告](loon-practice/phase-23/README.md) [第二十四阶段](loon-practice/phase-24/START.md)。
+
+第二十四阶段：双引擎各37项，Node文件/HTTP/门禁18，独立43组；600模型零错误生效，1761本地激活零校验失败、40回滚正确。公开资产17 GET、16独立预期匹配（含3主机转换），1未确认预期；HAR0/真机0。[报告](loon-practice/phase-24/README.md)，[第二十五阶段](loon-practice/phase-25/START.md)。

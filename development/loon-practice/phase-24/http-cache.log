@@ -1,0 +1,14 @@
+✔ actual local 200 body hash, server cache metadata not device load (20.356394ms)
+✔ real local 304 conditional with verified held bytes (5.12819ms)
+✔ stale server returns old bytes despite version query (2.916007ms)
+✔ misleading same ETag 304 cannot prove new content (2.446788ms)
+✔ http503 and partial body never produce complete downloaded evidence (1005.442429ms)
+✔ no-store observed policy does not make loaded or function evidence (2.858711ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1141.162515

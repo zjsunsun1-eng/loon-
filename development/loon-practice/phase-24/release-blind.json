@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "out-of-order manifest produces dependency-valid order and same-run complete evidence",
+      "pass": true
+    },
+    {
+      "name": "partial dependency evidence cannot promote downstream proof; evidence stages still independently recorded",
+      "pass": true
+    },
+    {
+      "name": "wrong candidate version/channel/commit/digest never becomes observed matching proof",
+      "pass": true
+    },
+    {
+      "name": "identical corroboration permitted, mixed evidence versions/conflicting runs or result cannot promote",
+      "pass": true
+    },
+    {
+      "name": "load and function cannot lend proof across two individually matching runs; explicit fail remains failed",
+      "pass": true
+    },
+    {
+      "name": "cycles, duplicates and exact dependency tuple mismatch fail without partial graph",
+      "pass": true
+    },
+    {
+      "name": "bad event shapes, unknown assets and tight resource budgets reject atomically",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+✔ cold read, all bundle bytes, CAS and exact settings through rollback (8.206479ms)
+✔ bad digest/size/extra assets/missing dependency/DAG cycle leave exact prior file (2.795338ms)
+✔ corrupted previous or truncated snapshot blocks even a valid replacement (2.507569ms)
+✔ lock contention is process-level; after success same old generation cannot update (240.76635ms)
+✔ process kill immediately after publish: complete new bundle readable and rollback after quiescence (79.953939ms)
+✔ pre/post-publication fault errors do not misreport commit state (1.43197ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 450.384108

@@ -471,3 +471,5 @@ module.exports = {transform, diagnose};
 第二十二阶段：[协议差分与故障定位](loon-practice/phase-22/README.md) 独立离线验收，历史已知案例与新盲测分别记录；实际白屏/点击原因仍待真机。下一阶段[可审计诊断证据与最小复现](loon-practice/phase-23/START.md)。
 
 第二十三阶段：[可审计证据、模型因果与最小组合](loon-practice/phase-23/README.md) 通过独立离线验收；真实白屏/点击尚无因果对照，真机待验。第二十四阶段[版本资产一致性及生效](loon-practice/phase-24/START.md)。
+
+第二十四阶段：[版本证据、缓存与原子回滚](loon-practice/phase-24/README.md)，17个正式服务器资源只读盘点、原子升级/独立回滚通过，手机实际生效未知；[第二十五阶段规则语言](loon-practice/phase-25/START.md)。

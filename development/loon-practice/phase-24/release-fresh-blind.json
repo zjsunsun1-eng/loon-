@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "same synthetic lineage independently valid in each lane; no cross-channel stage promotion",
+      "pass": true
+    },
+    {
+      "name": "experimental versus both established lanes conflict even with identical version/digest/run/match",
+      "pass": true
+    },
+    {
+      "name": "partially evidenced experimental parent blocks leaf; wrong-lane proof and mismatched run never complete chain",
+      "pass": true
+    },
+    {
+      "name": "graph rejects mixed-lane manifest member/dependency and unknown lane vocabulary",
+      "pass": true
+    }
+  ]
+}

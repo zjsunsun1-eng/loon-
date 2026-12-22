@@ -1,0 +1,11 @@
+# Synthetic offline asset transaction store
+
+Run `node --test asset-store.test.cjs` and `node asset-store-bench.cjs` in an authorized local environment; optionally select a writable, disposable area via P24_TMP. Linux/POSIX Node only; not Loon/iPhone or serving integration. No remote fetching, no real settings or user content. Keep the directory private, trusted, precreated and dedicated to this isolated store.
+
+Each bundle supplies 1–16 ASCII-named assets, exact byte counts and expected SHA256 digests, and an acyclic dependency graph. Digest and exact canonical bytes are checked before publication and again on read. Checks detect accidental corruption; SHA256 alone does not authenticate an untrusted manifest or state. No signatures or key management. This store does not hand callers executable bytes or read any unrelated settings file.
+
+Activation and rollback use a compare-and-set generation protected by an exclusive writer lock, then file fsync, same-directory rename, and directory fsync. A single snapshot contains complete active and previous bundles; read reports metadata only. Corruption of either bundled snapshot blocks both reads and mutation. Rollback swaps active and previous at a new generation. A post-rename synchronization failure returns commit-uncertain; re-read and reconcile before retrying. Deletion of the entire state file is indistinguishable from a fresh store; do not treat the store as adversarially tamper-proof.
+
+A killed process may leave an exclusive lock and one unreferenced temporary snapshot. Readers open the immutable committed single file only. Writes fail closed until independent quiescence verification. Only in the controlled lab after reaping the paused process and excluding every other writer, quarantine the stale lock plus orphan `.asset-state-*.tmp` (do not touch the committed snapshot or settings), reread, then resume. No timestamp/PID heuristic or force-unlock API. Tests on tmpfs prove process crash behavior and restart, not disk power-loss durability.
+
+The benchmark measures synthetic activate+bounds/hash verification+publish+fresh-handle read; tmpfs latency is not SSD/iPhone storage latency. The process RSS includes V8 and test overhead.

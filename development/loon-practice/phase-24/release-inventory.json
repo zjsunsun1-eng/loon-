@@ -1,0 +1,314 @@
+{
+  "scope": "Read-only GETs of previously archived public subscriptions and exact linked JS; no download/load or functional verification on Loon; HEAD/CDN presence alone does not prove freshness.",
+  "observations": {
+    "pluginGets": 10,
+    "scriptGets": 7,
+    "pluginExact": 7,
+    "pluginExactAfterExplicitHostTranslation": 3,
+    "scriptExactToExpectedArchive": 6,
+    "scriptObservedOnly": 1
+  },
+  "formalPlugins": [
+    {
+      "plugin": "倒数日去广告",
+      "liveURL": "https://loon-sunsun.vercel.app/daysmatter.plugin",
+      "sourcePath": "daysmatter.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "serverSha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed",
+      "serverGitBlob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "comparison": "exact",
+      "githubJS": [],
+      "liveJS": [],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18777",
+        "ETag": "\"3a81f1ded28de8534aef976c4e5fceb3\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:40 GMT"
+      }
+    },
+    {
+      "plugin": "游民星空净化",
+      "liveURL": "https://loon-sunsun.vercel.app/gamersky.plugin",
+      "sourcePath": "gamersky.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "serverSha256": "290b963c86d3c6e14530825c2fc70c347dd8c2e7b546e37656a1d87c38c2070e",
+      "serverGitBlob": "35b1d9363e8853b6e1b0be95175adea4b978a74f",
+      "comparison": "exact after replacing GitHub Raw /main script URL host with production Vercel; no other bytes differ",
+      "githubJS": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/gamersky.js"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/gamersky.js"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18778",
+        "ETag": "\"8df780c86d6cd84fe0f8578467813669\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:40 GMT"
+      }
+    },
+    {
+      "plugin": "小黑盒净化",
+      "liveURL": "https://loon-sunsun.vercel.app/heybox.plugin",
+      "sourcePath": "heybox.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "serverSha256": "d3f0473f49168fc4443156e934647cc312d2617d714f420183682a5c4df437ce",
+      "serverGitBlob": "bb862eb8709f0d387b7e51f8fe2da221c9ca2fc5",
+      "comparison": "exact after replacing GitHub Raw /main script URL host with production Vercel; no other bytes differ",
+      "githubJS": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/heybox_store.js"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/heybox_store.js"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18778",
+        "ETag": "\"24d048f95f976b6108a3087c55e0f213\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:40 GMT"
+      }
+    },
+    {
+      "plugin": "虎扑净化",
+      "liveURL": "https://loon-sunsun.vercel.app/hupu.plugin",
+      "sourcePath": "hupu.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "serverSha256": "824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3",
+      "serverGitBlob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "comparison": "exact",
+      "githubJS": [
+        "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18777",
+        "ETag": "\"7ce34344075cc6113e12c14ba7953d9f\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:40 GMT"
+      }
+    },
+    {
+      "plugin": "IT之家净化",
+      "liveURL": "https://loon-sunsun.vercel.app/ithome.plugin",
+      "sourcePath": "ithome.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "serverSha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb",
+      "serverGitBlob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "comparison": "exact",
+      "githubJS": [],
+      "liveJS": [],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18777",
+        "ETag": "\"fdc888b6389f4972da1d577aee4d3903\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:40 GMT"
+      }
+    },
+    {
+      "plugin": "哔哩哔哩漫画净化",
+      "liveURL": "https://b-manga-clean.vercel.app/manga.plugin",
+      "sourcePath": "manga.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "serverSha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0",
+      "serverGitBlob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "comparison": "exact",
+      "githubJS": [],
+      "liveJS": [],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "11411",
+        "ETag": "\"ce7703e1a397c8074a4de820064cad04\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:53 GMT"
+      }
+    },
+    {
+      "plugin": "向日葵红包提醒净化",
+      "liveURL": "https://loon-sunsun.vercel.app/sunlogin.plugin",
+      "sourcePath": "sunlogin.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "serverSha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7",
+      "serverGitBlob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "comparison": "exact",
+      "githubJS": [],
+      "liveJS": [],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18788",
+        "ETag": "\"c5aa469def49337ebee8bcacc10c5baa\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:51 GMT"
+      }
+    },
+    {
+      "plugin": "印象笔记净化",
+      "liveURL": "https://loon-sunsun.vercel.app/yinxiang.plugin",
+      "sourcePath": "yinxiang.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "bd08a0f0dc14191a5a5777247bdd80a3e57888d3",
+      "serverSha256": "85081e774833e70f172e2ad721c7faae64849c4a950a9b55bc75a636dc0c1337",
+      "serverGitBlob": "d45cb9ec57f21834f6abbc142a1a61d214026f29",
+      "comparison": "exact after replacing GitHub Raw /main script URL host with production Vercel; no other bytes differ",
+      "githubJS": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/yinxiang_promo.js"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/yinxiang_promo.js"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18785",
+        "ETag": "\"30144d93a593681fc273b866da20fb44\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:51 GMT"
+      }
+    },
+    {
+      "plugin": "直播吧净化",
+      "liveURL": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+      "sourcePath": "zhibo8.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "serverSha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50",
+      "serverGitBlob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "comparison": "exact",
+      "githubJS": [
+        "https://loon-sunsun.vercel.app/zhibo8_compact.js"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/zhibo8_compact.js"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18782",
+        "ETag": "\"ad103a0c6f7a396eb7f1599112dc7171\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:51 GMT"
+      }
+    },
+    {
+      "plugin": "微博净化",
+      "liveURL": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+      "sourcePath": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "sourceRef": "default branch fetched during Phase24",
+      "minLoon": "3.5.4(1028)",
+      "gitSourceBlob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "serverSha256": "685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5",
+      "serverGitBlob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "comparison": "exact",
+      "githubJS": [
+        "https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612210555",
+        "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup.js?v=202612220750"
+      ],
+      "liveJS": [
+        "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup.js?v=202612220750",
+        "https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612210555"
+      ],
+      "serverHttp": 200,
+      "serverHeaders": {
+        "Age": "18785",
+        "ETag": "\"52f7ebc551cf8b4f4868db92bb9c5712\"",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "X-Vercel-Cache": "HIT",
+        "Date": "Tue, 22 Dec 2026 05:37:51 GMT"
+      }
+    }
+  ],
+  "linkedScripts": [
+    {
+      "url": "https://loon-sunsun.vercel.app/gamersky.js",
+      "serverStatus": 200,
+      "sha256": "06136ebb90a40b3a15d3d16eff210219169fa41b5d32fe9241d21524dd22c10f",
+      "gitBlob": "00025b5e551bbbc978219ea08048b09db343c0e3",
+      "edgeAge": "18833",
+      "pinnedQuery": false,
+      "provenance": "Exact bytes match root JS blob from default branch."
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/heybox_store.js",
+      "serverStatus": 200,
+      "sha256": "1cf6d41751bfe23d01c3520a483dc947c3f7fa634a29686a81f6796ba43fdd95",
+      "gitBlob": "95f08e2dd1f6a070cde0fb25a6f926e8beb99a92",
+      "edgeAge": "18833",
+      "pinnedQuery": false,
+      "provenance": "Exact bytes match root JS blob from default branch."
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844",
+      "serverStatus": 200,
+      "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645",
+      "gitBlob": "714858f4327ff5613440ef73cb4e8d56d2ab98ac",
+      "edgeAge": "18832",
+      "pinnedQuery": true,
+      "provenance": "Exact bytes match root JS blob from default branch."
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup.js?v=202612220750",
+      "serverStatus": 200,
+      "sha256": "e8acf6af6cd7c0174ee9835174c72c9031b7336cd1dae1bba56615744aa8d54e",
+      "gitBlob": "5989195cfe1ad53fb07a5788b5d8e20abfda59c2",
+      "edgeAge": "18844",
+      "pinnedQuery": true,
+      "provenance": "Matches Stage4 archived stable SHA256; P4 REPLAY_RESULTS.json"
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612210555",
+      "serverStatus": 200,
+      "sha256": "435ebe2405f7388667250934506d53f21c58ef56d87b0f4fe6ee8a5d83cd1542",
+      "gitBlob": "f09ce4e2eeecd0acafc6b558c8db94c0beb8e33d",
+      "edgeAge": "18844",
+      "pinnedQuery": true,
+      "provenance": "Exact server bytes also resolve from GitHub blob by observed hash; matching independently pinned source path/ref not established, so server observation only."
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/yinxiang_promo.js",
+      "serverStatus": 200,
+      "sha256": "3ea34fe59cd89b1cdc28b281cffd0724628a2492978cdd56c26afbaf11cef721",
+      "gitBlob": "6e3687847019d474e253f1ffb8689d2055584f54",
+      "edgeAge": "18798",
+      "pinnedQuery": false,
+      "provenance": "Exact bytes match root JS blob from default branch."
+    },
+    {
+      "url": "https://loon-sunsun.vercel.app/zhibo8_compact.js",
+      "serverStatus": 200,
+      "sha256": "cd63f824eb995dff66740aa9a864ef85c4106734d6c1bdae8b4d8b56d03ffefb",
+      "gitBlob": "e2e55e457269d0e2e2c3589809e57332b98973ce",
+      "edgeAge": "18798",
+      "pinnedQuery": false,
+      "provenance": "Exact bytes match root JS blob from default branch."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "node": "v24.24.0",
+  "synthetic": true,
+  "upgradeCount": 40,
+  "rollbackCount": 40,
+  "successfulRollback": 40,
+  "failed": 0,
+  "downgradesRejected": 40,
+  "rollbackP50ms": 0.196,
+  "rollbackP95ms": 0.512,
+  "rollbackP99ms": 0.959,
+  "upgradeP95ms": 1.39,
+  "peakProcessRSSKiB": 44104
+}

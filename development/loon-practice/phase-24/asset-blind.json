@@ -1,0 +1,41 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "initial state, ordered dependency manifest, activation CAS, repeated rollback and configuration untouched",
+      "pass": true
+    },
+    {
+      "name": "bad lengths, SHA, extra and missing bytes-map entries do not alter the stored state",
+      "pass": true
+    },
+    {
+      "name": "cyclic, self, ambiguous, missing and malformed dependency/name/IDs are rejected",
+      "pass": true
+    },
+    {
+      "name": "inclusive per-asset and combined size ties and asset-count limits",
+      "pass": true
+    },
+    {
+      "name": "invalid persisted state is never treated as initial or overwritten by activate/rollback",
+      "pass": true
+    },
+    {
+      "name": "persisted previous bundle with same-size altered data fails closed before rollback",
+      "pass": true
+    },
+    {
+      "name": "two independent writers at same generation produce only one committed generation",
+      "pass": true
+    },
+    {
+      "name": "verified worker death before-publish preserves an exact recognized generation",
+      "pass": true
+    },
+    {
+      "name": "verified worker death after-publish preserves an exact recognized generation",
+      "pass": true
+    }
+  ]
+}

@@ -43,3 +43,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 结构/故障方面增补：[P22 schema 差分、合成 HAR 提取、诊断与最小候选](../phase-22/README.md)，外部业务证据必需，歧义保留原体。不接入正式插件。
 
 诊断组件增补：[P23 匿名审计、受控因果及最小故障组合](../phase-23/README.md)，只对合成 oracle 和允许类别验证，不全局改变插件开关，无可靠证据不归因。
+
+发布一致性增补：[P24 独立五层证据、缓存诊断及实验资产回滚](../phase-24/README.md)，仅证据完整才确认已验；Node目录/本地HTTP不等同 Loon缓存或真实设备。

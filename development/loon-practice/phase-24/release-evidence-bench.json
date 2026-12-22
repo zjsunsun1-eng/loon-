@@ -1,0 +1,16 @@
+{
+  "node": "v24.24.0",
+  "synthetic": true,
+  "generatedDeveloperOracle": true,
+  "scenarios": 600,
+  "positive": 102,
+  "confirmed": 102,
+  "negative": 498,
+  "detected": 498,
+  "falseEffective": 0,
+  "invalidManifestRejected": 99,
+  "p50ms": 0.126,
+  "p95ms": 0.522,
+  "p99ms": 1.078,
+  "processPeakRSSKiB": 51360
+}
