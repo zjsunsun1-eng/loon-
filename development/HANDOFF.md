@@ -442,3 +442,6 @@ module.exports = {transform, diagnose};
 
 ### 2026-12-22 · 微博第四阶段：评论候选未到发布门槛
 [真实回放与真机缺口](loon-practice/phase-4/README.md)：192 组无回归，但真实样本没有目标正例；保留隔离，等待实际出现的同帖证据和 iPhone 验收，不进入第五阶段。
+
+### 2026-12-22 · Loon 多插件第五阶段
+[虎扑、直播吧跨项目验证](loon-practice/phase-5/README.md)：四份真实 HAR、36 项独立测试；新候选未导入 iPhone、正式订阅不变。[下一阶段](loon-practice/phase-5/NEXT_STAGE.md)小黑盒优先。

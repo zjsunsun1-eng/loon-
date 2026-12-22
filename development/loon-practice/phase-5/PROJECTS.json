@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "source_head": "eafefa5fc4374f902c86357521b169c3976a948c",
+  "runtime_rules": [
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "switches": 0,
+      "rewrite": 5,
+      "script": 0,
+      "rules": 0,
+      "mitmHosts": 3
+    },
+    {
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "switches": 11,
+      "rewrite": 9,
+      "script": 2,
+      "rules": 3,
+      "mitmHosts": 3
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "switches": 23,
+      "rewrite": 19,
+      "script": 1,
+      "rules": 0,
+      "mitmHosts": 1
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "switches": 40,
+      "rewrite": 49,
+      "script": 1,
+      "rules": 0,
+      "mitmHosts": 3
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "switches": 5,
+      "rewrite": 6,
+      "script": 0,
+      "rules": 0,
+      "mitmHosts": 2
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "switches": 24,
+      "rewrite": 24,
+      "script": 0,
+      "rules": 0,
+      "mitmHosts": 1
+    },
+    {
+      "path": "sunlogin.plugin",
+      "blob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "switches": 0,
+      "rewrite": 1,
+      "script": 0,
+      "rules": 0,
+      "mitmHosts": 1
+    },
+    {
+      "path": "yinxiang.plugin",
+      "blob": "bd08a0f0dc14191a5a5777247bdd80a3e57888d3",
+      "switches": 2,
+      "rewrite": 0,
+      "script": 1,
+      "rules": 0,
+      "mitmHosts": 1
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "switches": 92,
+      "rewrite": 102,
+      "script": 1,
+      "rules": 2,
+      "mitmHosts": 11
+    },
+    {
+      "path": "连接测试.plugin",
+      "blob": "8d72dadf50cad035f6164b26165aceda2c02eec1",
+      "switches": 0,
+      "rewrite": 0,
+      "script": 0,
+      "rules": 0,
+      "mitmHosts": 0
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "switches": 19,
+      "rewrite": 13,
+      "script": 2,
+      "rules": 0,
+      "mitmHosts": 1
+    }
+  ],
+  "read_only_online_sha256": {
+    "hupu.plugin": {
+      "status": 200,
+      "sha256": "824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3"
+    },
+    "hupu_nav_request.js": {
+      "status": 200,
+      "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645"
+    },
+    "zhibo8.plugin": {
+      "status": 200,
+      "sha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50"
+    },
+    "zhibo8_compact.js": {
+      "status": 200,
+      "sha256": "cd63f824eb995dff66740aa9a864ef85c4106734d6c1bdae8b4d8b56d03ffefb"
+    },
+    "weibo-profile-compat.plugin": {
+      "status": 200,
+      "sha256": "685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5"
+    },
+    "gamersky.plugin": {
+      "status": 200,
+      "sha256": "290b963c86d3c6e14530825c2fc70c347dd8c2e7b546e37656a1d87c38c2070e"
+    },
+    "gamersky.js": {
+      "status": 200,
+      "sha256": "06136ebb90a40b3a15d3d16eff210219169fa41b5d32fe9241d21524dd22c10f"
+    },
+    "heybox.plugin": {
+      "status": 200,
+      "sha256": "d3f0473f49168fc4443156e934647cc312d2617d714f420183682a5c4df437ce"
+    },
+    "heybox_store.js": {
+      "status": 200,
+      "sha256": "1cf6d41751bfe23d01c3520a483dc947c3f7fa634a29686a81f6796ba43fdd95"
+    },
+    "ithome.plugin": {
+      "status": 200,
+      "sha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb"
+    },
+    "sunlogin.plugin": {
+      "status": 200,
+      "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7"
+    },
+    "daysmatter.plugin": {
+      "status": 200,
+      "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed"
+    },
+    "yinxiang.plugin": {
+      "status": 200,
+      "sha256": "85081e774833e70f172e2ad721c7faae64849c4a950a9b55bc75a636dc0c1337"
+    },
+    "yinxiang_promo.js": {
+      "status": 200,
+      "sha256": "3ea34fe59cd89b1cdc28b281cffd0724628a2492978cdd56c26afbaf11cef721"
+    }
+  },
+  "manga_separate_online_sha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0"
+}

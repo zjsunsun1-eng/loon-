@@ -125,3 +125,5 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 - 2026-12-16 09:05：用户要求直播间微信球迷群引流推广净化，独立开关置顶默认开启。HAR1350实际177请求，零基112条（第113条）page_10/20.json，live_pid=-9并非广告专用（正常直播也使用），故严格匹配user_chn=直播、text_url为m.zhibo8.com/appurl、mini_program_type、编码contact路径及type=siyu。新增fangroup开关和单条jq规则，覆盖page_N及lit_page_N；原有livepromo不动。实际jq回放4个列表24条，仅删除目标1条，其余23条对象完整保留；真机待测。发现GitHub与线上仅小图脚本URL不同，保留线上Vercel URL并同步仓库。commit d9e487badd60718f3090c1f75bb4920d2a439a8d，blob 3210cf9ccad73b2259338110b17e22603d41d875，正式部署 dpl_CMdAPEecqVmRK6EZDGsDckwF4QE9 READY，HTTP200全文一致，其他18文件UID不变。回滚点 dpl_35xTHC9qQmFFwnTETevVwJcPsxAC。原HAR不上传。
 
 - 2026-12-17：用户真机确认 2026-12-16 合并的「去除直播间球迷群推广（测试）」成功，设置置顶默认开启；HAR回放及真机双重验证通过。保留当前规则，不改动。
+
+- 2026-12-22 第五阶段：重读 HAR1350 和 1263；三条适用直播页的 12 组双开关 A/B 等价，有真实的 AI 工坊同删正例；结构候选仅在模拟修复字段换序、相邻、查询值误匹配。无新真机或上线。[结果](../loon-practice/phase-5/README.md)。

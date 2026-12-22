@@ -26,3 +26,5 @@
 ## 2026-12-22 08:02 北京｜微博首页品牌推荐广告
 
 新增独立默认开启 `weibo_feed_brand_ad`，只过滤推荐流已确认的品牌广告卡。真实抓包 4 份路由响应回放、12 个合成反例通过；原订阅线上 30 份资源已回读，29 份不变。手机效果待确认。[详情和回滚](snapshots/2026-12-22/weibo-cleanup-0802/README.md)
+
+- [第五阶段完整运行项目、源码分层及只读现行哈希](loon-practice/phase-5/README.md)；源码配置数见[清单](loon-practice/phase-5/PROJECTS.json)。不将过期历史版本当现行。

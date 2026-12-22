@@ -147,3 +147,5 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 
 ## 2026-12-20 10:09 北京｜虎扑 AI 工坊推荐卡
 - 新实包定位 `aigameforge`，原生规则回放 6/6：移除 1 张，保留 49 张普通帖；普通帖子详情未发现拦截证据。[证据、测试、故障对照](hupu-ai-workshop-feed-2026-12-20.md)。
+
+- 2026-12-22 第五阶段：湿区三条原始响应默认透传；同一冻结导航脚本与隔离参数护栏在两条捕获请求等价，合成重现并规避畸形值。白屏/整栏、图片与同帖点击没有新真机确证；不改正式文件。[结果](../loon-practice/phase-5/README.md)。

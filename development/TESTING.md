@@ -216,3 +216,5 @@
 08:22 上传的包内，目标卡在首页 API 的原始与当前两份正文均存在。它不是仅本地缓存：现行分支要求品牌来源或 `page_info`，该卡两者均未满足，双主题标题实际为「广告」而非「荐读」。
 
 [测试与回滚](snapshots/2026-12-22/weibo-cleanup-0827/README.md)
+
+- 第五阶段 [双项目离线报告](loon-practice/phase-5/README.md)：36/36 合成及独立复核；HAR target 与档案总交换分开；长整数原字节保护回归；不计 Device Pass。
