@@ -1,0 +1,20 @@
+✔ one logical flight and identical Promise despite many consumers (7.275337ms)
+✔ TTL starts at completion and exact expiry removes hit eligibility (0.620868ms)
+✔ LRU and UTF-8 byte caps are separate; no cache of bad/oversize results (0.620337ms)
+✔ sync and async loader failures leave nothing; next healthy caller can retry (0.356499ms)
+✔ timeout aborts but hanging flight retains real slot pending late settlement (1.955425ms)
+✔ clock advancement without timer dispatch still rejects late completion at deadline (0.743754ms)
+✔ deadline elapsed before loader dispatch does not call loader (2.924654ms)
+✔ config generation fences old callback, invalidates cache and preserves scoped new body (0.736643ms)
+✔ close is idempotent and does not permit further values (0.425554ms)
+✔ reentrant caller in abort signal cannot double-start a timed-out key (0.957437ms)
+✔ limits reject oversized configuration and invalid keys permit no loader (0.454457ms)
+✔ fake-clock timer scheduling failure is isolated and never runs loader (1.006942ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 173.001817

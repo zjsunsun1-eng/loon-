@@ -348,3 +348,5 @@
 第十八阶段：34 个合成参数用例在 Node 与 JSC 各通过，独立参数盲测 28/28，真实 Linux 恢复开发 7/7（含一项旧版失效复现），独立恢复 8/8。详见[报告](loon-practice/phase-18/README.md)，0 HAR/0 真机；[第十九阶段计划](loon-practice/phase-19/START.md)。
 
 第十九阶段：合成 Node/JSC 各 61/61、宿主压缩 17/17、混合 9/9、独立 51 组盲测通过，旧合成回归 17/17，1680 次性能测量零失败；HAR 0、iPhone 0。详见[研究报告](loon-practice/phase-19/README.md)。下一阶段[异步脚本生命周期](loon-practice/phase-20/START.md)。
+
+第二十阶段：Node/JSC 各36项合成、缓存12和桥接9、47组独立复验、组合回归5；真实 Node 20秒生命周期及缓存4.5/30秒压测合计1,739,296逻辑任务，0校验错配/遗留；无HAR和真机。详见[报告](loon-practice/phase-20/README.md)。下一阶段 [增量多帧](loon-practice/phase-21/START.md)。

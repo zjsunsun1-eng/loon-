@@ -1,0 +1,25 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "completed disposer reenters status, cancel and late reply; throwing does not replace commit",
+      "pass": true
+    },
+    {
+      "name": "disposer on failed shared attempt reenters cancel before retry; no stale retry owns a timer",
+      "pass": true
+    },
+    {
+      "name": "two overlapping lifecycles share scheduler; cancel one without dropping sibling deadlines",
+      "pass": true
+    },
+    {
+      "name": "generation reader failed after initial dispatch, at callback; candidate preserves original",
+      "pass": true
+    },
+    {
+      "name": "scheduler throws during retry placement; no orphan original deadline or accepted late result",
+      "pass": true
+    }
+  ]
+}

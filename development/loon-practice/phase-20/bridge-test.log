@@ -1,0 +1,17 @@
+✔ Loon simulated callback with integer ms and duplicate callback (2.855839ms)
+✔ Surge mock seconds are rounded up; original passthrough (0.322418ms)
+✔ Quantumult X mock Promise statusCode, no invented timeout option (0.468708ms)
+✔ rejected Promise and callback throws are fail-open (0.728121ms)
+✔ non-2xx and noninteger status rejected (0.593397ms)
+✔ lost callback and very late callback no second done (23.054157ms)
+✔ bounded retry later valid response (4.621449ms)
+✔ config changes while transport outstanding discards replacement (0.392494ms)
+✔ done throws but adapter cannot send twice (0.379193ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.565769

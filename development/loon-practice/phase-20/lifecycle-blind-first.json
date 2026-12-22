@@ -1,0 +1,48 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "synchronous reply takes precedence; duplicate reply and stale timers inert",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 1\n\n    at phase20-lab/async-lifecycle.blind.cjs:46:9\n    at test (phase20-lab/async-lifecycle.blind.cjs:7:27)\n    at Object.<anonymous> (phase20-lab/async-lifecycle.blind.cjs:42:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "lost callback finishes exact deadline; late reply inert; cancellation clears all timers",
+      "pass": true
+    },
+    {
+      "name": "callback delivery at deadline loses even before deadline timer dispatched",
+      "pass": true
+    },
+    {
+      "name": "delayed retry ignores obsolete attempt, honors per-attempt disposal, succeeds once",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 2\n\n    at phase20-lab/async-lifecycle.blind.cjs:69:9\n    at test (phase20-lab/async-lifecycle.blind.cjs:7:27)\n    at Object.<anonymous> (phase20-lab/async-lifecycle.blind.cjs:62:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "retry cancelled before firing; generation change invalidates replies and scheduled retry",
+      "pass": true
+    },
+    {
+      "name": "generation startup mismatch and zero lifetime dispatch neither transport nor replacement",
+      "pass": true
+    },
+    {
+      "name": "exhausted errors, no-op and invalid results fail open without accidental retry",
+      "pass": true
+    },
+    {
+      "name": "invalid static options throw; failing live dependency restores exact original",
+      "pass": true
+    },
+    {
+      "name": "observer and disposer throws are isolated; invalid premature scheduler is fail-open",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 1\n\n    at phase20-lab/async-lifecycle.blind.cjs:104:9\n    at test (phase20-lab/async-lifecycle.blind.cjs:7:27)\n    at Object.<anonymous> (phase20-lab/async-lifecycle.blind.cjs:99:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "transport throws before and after callback: later throw cannot replace committed success",
+      "pass": true
+    }
+  ]
+}

@@ -463,3 +463,5 @@ module.exports = {transform, diagnose};
 第十八阶段：[跨运行时设置与异常恢复](loon-practice/phase-18/README.md) 独立离线通过。实际 Node/V8 与 Linux JavaScriptCore 对照；冻结 P17 的未确认回滚边界故障已复现，在隔离新原型中修复。真机待验，[第十九阶段](loon-practice/phase-19/START.md)。
 
 第十九阶段：[二进制与混合编码隔离验收](loon-practice/phase-19/README.md)，Node/JSC 双引擎、独立盲测及性能通过；未复用缺安全 schema 的历史真实二进制抓包，真机继续待验。[第二十阶段计划](loon-practice/phase-20/START.md)。
+
+第二十阶段：[异步生命周期与请求响应协作](loon-practice/phase-20/README.md) 独立离线通过；两轮独立资源回调缺陷均修复，真机待验。[能力盘点](loon-practice/phase-20/COVERAGE.md)及[第二十一阶段](loon-practice/phase-21/START.md)。

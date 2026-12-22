@@ -59,3 +59,7 @@
 ## 第十九阶段：二进制与压缩
 
 [官方与运行时矩阵](../loon-practice/phase-19/COMPATIBILITY.md)，Build 983 脚本新语法 requires_body 与 binary_body_mode 独立；gzip Build 988 起。文档不保证具体每种 HTTP coding 的 script 可见字节及 Node API。当前 1028 项目基线不变，1033 为 TestFlight；Node/JSC 各 61 合成用例，Node 宿主编解码和混合层单列，均非 iPhone。未知 schema 原样放行。
+
+## 第二十阶段：生命周期与代理 API
+
+见 [Loon/Surge/Quantumult X 契约和实机待办](../loon-practice/phase-20/COMPATIBILITY.md)。HTTP 与规则 timeout 不同，逻辑取消不等于宿主物理取消，未证明 Loon 跨脚本稳定 ID 与原子存储。1028 项目基线不变。Node/JSC 各36 合成用例；Node真实计时器/Promise为合成负载，不是 iPhone。未扩大权限。

@@ -1,0 +1,41 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "same key joins exact Promise, loader call is asynchronous, and returned value then hits",
+      "pass": true
+    },
+    {
+      "name": "TTL originates at completion, exact boundary expires; LRU refresh is not TTL refresh",
+      "pass": true
+    },
+    {
+      "name": "lost callback timeout and exact boundary, physical slot cannot be reused before late settlement",
+      "pass": true
+    },
+    {
+      "name": "obsolete generation cancels coalesced request; same-key new request cannot be overwritten",
+      "pass": true
+    },
+    {
+      "name": "aborting a loader which immediately settles cannot replace cancellation observation",
+      "pass": true
+    },
+    {
+      "name": "closure aborts pending, clears hits, blocks all restart, and discards late values",
+      "pass": true
+    },
+    {
+      "name": "sync throw, rejection, non-string and overflow do not poison subsequent retry",
+      "pass": true
+    },
+    {
+      "name": "exact key length, overload independent of same-key joins, timeout goes stale after recovery",
+      "pass": true
+    },
+    {
+      "name": "hard option caps reject invalid structure before use",
+      "pass": true
+    }
+  ]
+}

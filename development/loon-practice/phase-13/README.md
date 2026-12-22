@@ -35,3 +35,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 跨运行时设置与恢复：[P18 适配器及恢复原型](../phase-18/README.md)，清晰界定类型、版本降级和回滚意图。仅参数核心可在两个引擎离线复用；文件日志不适用于 Loon 原生持久化。
 
 二进制组件增补：[P19 wire、文本转换与宿主压缩原型](../phase-19/README.md)，已完成合成双引擎和独立盲测。仅明确 schema 进行修改，Node 压缩不可直接移植到 Loon；P13 原件和正式插件保持不动。
+
+异步组件增补：[P20 生命周期、单写者关联与有界 async cache](../phase-20/README.md)。注入 host 适配仅模拟；一次性结果、generation 与超时防线可复用，跨脚本身份及存储仍待证。

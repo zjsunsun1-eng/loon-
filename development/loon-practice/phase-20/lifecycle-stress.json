@@ -1,0 +1,22 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "synthetic": true,
+  "wallSeconds": 20.034,
+  "batchSize": 96,
+  "batches": 867,
+  "calls": 83232,
+  "attempts": 83232,
+  "disposed": 83232,
+  "deadlines": 20808,
+  "replaced": 41616,
+  "duplicates": 0,
+  "failures": 0,
+  "p50ms": 1.085,
+  "p95ms": 22.717,
+  "p99ms": 22.942,
+  "peakProcessRSSKiB": 185660,
+  "retainedAfterBatchPeak": 0,
+  "remainingTimers": 0,
+  "remainingTransportTimers": 0
+}

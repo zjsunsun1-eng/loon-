@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "sourceBlob": "56a6c29ac3453cb3ba448b9d4fbae7b10aea2581",
+  "benchBlob": "ccd9d53cda397079c1a269cbab03423f4865df1e",
+  "runs": [
+    {
+      "scope": "synthetic local Node timers, not network or Loon",
+      "mode": "burst",
+      "environment": {
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "cpu": "AMD EPYC 9V74 80-Core Processor"
+      },
+      "durationTargetMs": 4500,
+      "elapsedMs": 4504.603295,
+      "drainMs": 0.014912000000549597,
+      "width": 512,
+      "waves": 1656,
+      "requests": 847872,
+      "measuredLastSamples": 10000,
+      "p50Ms": 0.09826799999973446,
+      "p95Ms": 3.5410359999996217,
+      "p99Ms": 5.574963000000025,
+      "outcomes": {
+        "busy": 312432,
+        "loaded": 166320,
+        "hit": 359024,
+        "error": 3504,
+        "stale-generation": 6592
+      },
+      "callCount": 11026,
+      "aborts": 412,
+      "independentlyObservedPeakOutstanding": 16,
+      "maxInFlight": 16,
+      "peakEntries": 48,
+      "peakReported": 16,
+      "maxDrain": 16,
+      "mismatches": 0,
+      "duplicateCalls": 0,
+      "orphans": 0,
+      "retained": 0,
+      "after": {
+        "generation": 97,
+        "entries": 0,
+        "inFlight": 0,
+        "joinable": 0,
+        "draining": 0,
+        "closed": true
+      },
+      "terminalIssues": 0,
+      "memory": {
+        "processLifetimeHighWaterKiB": 110416,
+        "sampledHeapMaxBytes": 38477992,
+        "sampledRssMaxBytes": 112279552,
+        "heapBeforeBytes": 8020576,
+        "heapAfterBytes": 22637176,
+        "note": "RSS process high-water KiB on Linux; includes test harness. Heap is sampled without forced GC. Zero retained logical work is not proof of no native leak."
+      }
+    },
+    {
+      "scope": "synthetic local Node timers, not network or Loon",
+      "mode": "soak",
+      "environment": {
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "cpu": "AMD EPYC 9V74 80-Core Processor"
+      },
+      "durationTargetMs": 30000,
+      "elapsedMs": 30037.088592,
+      "drainMs": 45.53972299999805,
+      "width": 224,
+      "waves": 3608,
+      "requests": 808192,
+      "measuredLastSamples": 10000,
+      "p50Ms": 0.1053490000012971,
+      "p95Ms": 5.526483000001463,
+      "p99Ms": 7.152461999998195,
+      "outcomes": {
+        "busy": 109447,
+        "loaded": 237056,
+        "hit": 438677,
+        "error": 4596,
+        "stale-generation": 14099,
+        "timeout": 4317
+      },
+      "callCount": 27784,
+      "aborts": 1967,
+      "independentlyObservedPeakOutstanding": 16,
+      "maxInFlight": 16,
+      "peakEntries": 48,
+      "peakReported": 16,
+      "maxDrain": 16,
+      "mismatches": 0,
+      "duplicateCalls": 0,
+      "orphans": 0,
+      "retained": 0,
+      "after": {
+        "generation": 212,
+        "entries": 0,
+        "inFlight": 0,
+        "joinable": 0,
+        "draining": 0,
+        "closed": true
+      },
+      "terminalIssues": 0,
+      "memory": {
+        "processLifetimeHighWaterKiB": 107088,
+        "sampledHeapMaxBytes": 41502600,
+        "sampledRssMaxBytes": 109658112,
+        "heapBeforeBytes": 8027648,
+        "heapAfterBytes": 14994728,
+        "note": "RSS process high-water KiB on Linux; includes test harness. Heap is sampled without forced GC. Zero retained logical work is not proof of no native leak."
+      }
+    }
+  ]
+}

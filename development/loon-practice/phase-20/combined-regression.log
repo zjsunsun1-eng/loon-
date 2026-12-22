@@ -1,0 +1,13 @@
+✔ prior v18 and v19 reused on explicitly enabled synthetic response (4.249444ms)
+✔ false, missing and invalid settings preserve original host body (0.66848ms)
+✔ malformed encoding and unknown protocol do not modify (3.898103ms)
+✔ outdated generation ignores valid target body (0.459645ms)
+✔ already clean body preserves original rather than re-encoding (0.470942ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.880268

@@ -1,0 +1,45 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "synchronous reply takes precedence; duplicate reply and stale timers inert",
+      "pass": true
+    },
+    {
+      "name": "lost callback finishes exact deadline; late reply inert; cancellation clears all timers",
+      "pass": true
+    },
+    {
+      "name": "callback delivery at deadline loses even before deadline timer dispatched",
+      "pass": true
+    },
+    {
+      "name": "delayed retry ignores obsolete attempt, honors per-attempt disposal, succeeds once",
+      "pass": true
+    },
+    {
+      "name": "retry cancelled before firing; generation change invalidates replies and scheduled retry",
+      "pass": true
+    },
+    {
+      "name": "generation startup mismatch and zero lifetime dispatch neither transport nor replacement",
+      "pass": true
+    },
+    {
+      "name": "exhausted errors, no-op and invalid results fail open without accidental retry",
+      "pass": true
+    },
+    {
+      "name": "invalid static options throw; failing live dependency restores exact original",
+      "pass": true
+    },
+    {
+      "name": "observer and disposer throws are isolated; invalid premature scheduler is fail-open",
+      "pass": true
+    },
+    {
+      "name": "transport throws before and after callback: later throw cannot replace committed success",
+      "pass": true
+    }
+  ]
+}
