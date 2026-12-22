@@ -1,0 +1,36 @@
+{
+  "scope": "training-only original capture replay; no HTTP or iPhone; results reused, not fresh samples",
+  "archiveCount": 1,
+  "exchanges": 177,
+  "excluded": 0,
+  "original": 3,
+  "captured": 1,
+  "variants": {
+    "off": {
+      "n": 3,
+      "removed": 0
+    },
+    "masterOnly": {
+      "n": 3,
+      "removed": 0
+    },
+    "aiOnly": {
+      "n": 3,
+      "removed": 0
+    },
+    "both": {
+      "n": 3,
+      "removed": 1
+    }
+  },
+  "retainedByteStableChecks": 95,
+  "secondPassChecks": 12,
+  "timing": {
+    "n": 750,
+    "p50Ms": 0.1613779999999565,
+    "p95Ms": 0.3567379999999787,
+    "p99Ms": 0.5761349999999936
+  },
+  "baselineRssKiB": 46712,
+  "processLifetimeMaxRssKiB": 65860
+}

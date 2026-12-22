@@ -1,0 +1,97 @@
+{
+  "label": "offline Node deterministic owned fixtures; not mobile/transport/native Loon",
+  "node": "v24.24.0",
+  "arch": "x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "workloadTotal": 8150,
+  "results": {
+    "small-edit": {
+      "inputBytes": 1053,
+      "n": 1000,
+      "p50Ms": 0.020802000000003318,
+      "p95Ms": 0.07885100000000023,
+      "p99Ms": 0.16162799999999322,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 58024,
+      "processLifetimeMaxBeforeKiB": 44740
+    },
+    "medium-edit": {
+      "inputBytes": 36313,
+      "n": 850,
+      "p50Ms": 0.41147099999989223,
+      "p95Ms": 0.7744489999999757,
+      "p99Ms": 1.0838730000000112,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 65760,
+      "processLifetimeMaxBeforeKiB": 60572
+    },
+    "large-edit": {
+      "inputBytes": 410383,
+      "n": 150,
+      "p50Ms": 4.03417300000001,
+      "p95Ms": 8.196229000000017,
+      "p99Ms": 9.06445199999996,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 71508
+    },
+    "large-disabled": {
+      "inputBytes": 410383,
+      "n": 2500,
+      "p50Ms": 0.0017230000000836299,
+      "p95Ms": 0.0021429999999327265,
+      "p99Ms": 0.0035950000001321314,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 99904
+    },
+    "large-foreign-route": {
+      "inputBytes": 410383,
+      "n": 2500,
+      "p50Ms": 0.00022999999987405317,
+      "p95Ms": 0.0003309999999601132,
+      "p99Ms": 0.0006009999999605498,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 99904
+    },
+    "over-budget": {
+      "inputBytes": 628183,
+      "n": 500,
+      "p50Ms": 0.004096000000117783,
+      "p95Ms": 0.005658999999923253,
+      "p99Ms": 0.03565499999990607,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 99904
+    },
+    "parse-reject": {
+      "inputBytes": 36311,
+      "n": 250,
+      "p50Ms": 0.49601099999995313,
+      "p95Ms": 0.7839630000000852,
+      "p99Ms": 0.9756379999998899,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 99904
+    },
+    "invalid-media": {
+      "inputBytes": 410383,
+      "n": 400,
+      "p50Ms": 0.00009999999997489795,
+      "p95Ms": 0.00010100000008606003,
+      "p99Ms": 0.00018000000000029104,
+      "failures": 0,
+      "failureRate": 0,
+      "processLifetimeMaxRssKiB": 99904,
+      "processLifetimeMaxBeforeKiB": 99904
+    }
+  }
+}

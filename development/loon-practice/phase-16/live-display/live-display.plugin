@@ -1,0 +1,10 @@
+#!name=直播吧文字流 AI 推广隔离实验 v0.2.0
+#!desc=离线验证用，不替代正式插件；总开关与 AI 开关默认关闭，不声明 MitM。
+#!loon_version=3.5.4(1028)
+
+[Argument]
+live_ai = switch,false,tag=隐藏 AI 工坊推广
+live_enabled = switch,false,tag=启用本地实验
+
+[Script]
+response if ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/page_\d+\/\d+\.json(?:\?[^#\s]*)?$/ && ${request.method} == "GET" && ${response.status} == 200 && ${response.header['Content-Type']} ~= /^[ \t]*application\/json(?:[ \t]*;[ \t]*charset[ \t]*=[ \t]*(?:utf-8|"utf-8"))?[ \t]*$/i && ${live_enabled} == true && ${live_ai} == true then script("live-display.js", {${live_enabled}, ${live_ai}}) with tag="Phase 16 isolated live display", timeout=5, requires_body=true

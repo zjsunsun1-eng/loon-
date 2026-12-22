@@ -454,3 +454,6 @@ module.exports = {transform, diagnose};
 
 ## 2026-12-22｜第十五阶段与第十六阶段入口
 [第十五阶段](loon-practice/phase-15/README.md)完成独立离线验收：冻结十插件静态盘点、两款授权旧包回放、合成冷启动/内存/故障及回归阈值。全部真机待办保留，无正式变更。下一步 [第十六阶段](loon-practice/phase-16/START.md)用自有合成信息流完成隔离流程。
+
+## 第十六阶段｜独立实战
+[真实案例与结果](loon-practice/phase-16/README.md)：直播吧 v0.1 的球迷群动作在独立盲测未通过；v0.2 撤下该动作后，仅 AI 展示过滤通过独立离线。回退点和全部真机待办保留。[第十七阶段](loon-practice/phase-17/START.md)已经起步。

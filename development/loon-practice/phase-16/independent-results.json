@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "scope": "independent offline; no actual iPhone or Loon runtime",
+  "archive": {
+    "id": 1349,
+    "uploadBeijing": "2026-12-16T08:56:40+08:00",
+    "originalRecords": 4,
+    "distinctOriginalBodies": 2,
+    "distinctRows": 20,
+    "firstUse": "pre-labelled held-out",
+    "secondUse": "disclosed corpus regression; not a new blind test"
+  },
+  "v01": {
+    "sourceBlob": "f425011b3253e4889f2c90cf9ba946c177d807a7",
+    "pluginBlob": "437bd020a7a2505176e485540883048d7e36a12b",
+    "syntheticNew": {
+      "passed": 34,
+      "total": 34
+    },
+    "rawBodySwitchMatrix": {
+      "off": 4,
+      "aiOnly": 4,
+      "fanOnly": 2,
+      "both": 2,
+      "eachDenominator": 4
+    },
+    "unverifiedRemoved": {
+      "distinctRowsPerFanMask": 1,
+      "rawEventsPerFanMask": 2,
+      "aggregateRawEvents": 4,
+      "aggregateDistinctRowPerMaskEvents": 2
+    },
+    "decision": "reject fan-group write path",
+    "basis": "promotion-like nested shape with no independent proof of business intent; original archived processing retained row; neither proves ordinary nor validates deletion"
+  },
+  "v02": {
+    "sourceBlob": "a32c4ee07afd67f393ea1de9f82e97420ffffb6d",
+    "pluginBlob": "556b9945a8032cdfcfd983ad8c1eef40a1a0c19d",
+    "regression": {
+      "checksPassed": 16,
+      "checks": 16,
+      "rawAiRemovals": 2,
+      "distinctAiRemovals": 1,
+      "rawProtectedRows": 38,
+      "distinctProtectedRows": 19,
+      "falsePositive": 0,
+      "falseNegative": 0
+    },
+    "freshSynthetic": {
+      "passed": 32,
+      "total": 32,
+      "groups": {
+        "positive and retained exact lexemes": 4,
+        "ambiguous or damaged should pass through": 13,
+        "argument combinations and invalid values": 7,
+        "route and response eligibility": 7,
+        "replay idempotence": 1
+      },
+      "runner": "independently generated before re-evaluation; Node stdin, raw tests not persisted by read-only evaluator"
+    },
+    "decision": "narrow AI-only local candidate passed; no fan-positive or device claim"
+  }
+}

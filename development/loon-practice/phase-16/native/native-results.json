@@ -1,0 +1,25 @@
+{
+  "scope": "synthetic jq model only; no actual Loon or capture",
+  "cases": 33,
+  "jq": "jq-1.7",
+  "node": "v24.24.0",
+  "input": " { \"id\":9223372036854775807, \"fraction\":1.2000, \"emoji\":\"\\u263A\" } ",
+  "nativeIdentity": "{\"id\":9223372036854775807,\"fraction\":1.2000,\"emoji\":\"☺\"}",
+  "arithmeticRisk": "{\"id\":9223372036854776000,\"fraction\":1.2000,\"emoji\":\"☺\"}",
+  "static": {
+    "pluginPairs": 0,
+    "actionPairs": 3,
+    "disjoint": 0,
+    "overlap": 3,
+    "unknown": 0,
+    "inactive": 0,
+    "conditional": 3,
+    "exactDuplicates": 0,
+    "routePolicy": 0,
+    "dnsUnknown": 0,
+    "mitmOverlap": 0,
+    "mitmRouteOverlap": 0,
+    "unknownLines": 3,
+    "reportOmitted": 0
+  }
+}

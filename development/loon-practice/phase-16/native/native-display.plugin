@@ -1,0 +1,12 @@
+#!name=Phase 16 Native Rewrite Synthetic Lab
+#!desc=Offline-only demonstration; default off, not an install recommendation.
+#!loon_version=3.5.4(1028)
+
+[Argument]
+lab_hide_banner = switch,false,tag=Hide synthetic banner
+lab_hide_badge = switch,false,tag=Hide synthetic badge
+
+[Rewrite]
+response if ${url} ~= /^https:\/\/display\.example\/lab\/native$/ && ${request.method} == "GET" && ${response.status} == 200 && ${lab_hide_banner} == true && ${lab_hide_badge} == false then response.json.jq("if type == \"object\" and .lab == \"display-v1\" and (.slots | type == \"object\") and (.rows | type == \"array\") then .slots |= with_entries(if (.key == \"banner\" and (.value | type == \"object\") and .value.kind == \"paid-banner\") then empty else . end) else . end")
+response if ${url} ~= /^https:\/\/display\.example\/lab\/native$/ && ${request.method} == "GET" && ${response.status} == 200 && ${lab_hide_banner} == false && ${lab_hide_badge} == true then response.json.jq("if type == \"object\" and .lab == \"display-v1\" and (.slots | type == \"object\") and (.rows | type == \"array\") then .slots |= with_entries(if (.key == \"badge\" and (.value | type == \"object\") and .value.kind == \"paid-badge\") then empty else . end) else . end")
+response if ${url} ~= /^https:\/\/display\.example\/lab\/native$/ && ${request.method} == "GET" && ${response.status} == 200 && ${lab_hide_banner} == true && ${lab_hide_badge} == true then response.json.jq("if type == \"object\" and .lab == \"display-v1\" and (.slots | type == \"object\") and (.rows | type == \"array\") then .slots |= with_entries(if (.key == \"banner\" and (.value | type == \"object\") and .value.kind == \"paid-banner\") or (.key == \"badge\" and (.value | type == \"object\") and .value.kind == \"paid-badge\") then empty else . end) else . end")

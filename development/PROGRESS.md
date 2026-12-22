@@ -340,3 +340,5 @@
 
 ## 2026-12-22｜第十五阶段通过离线验收
 [结果与可复现入口](loon-practice/phase-15/README.md)：10 个正式配置静态回核，4 个旧档案仅选 7 个原响应，合成压力与真机严格区分。未改生产、Vercel、MitM 或开关，[第十六阶段](loon-practice/phase-16/START.md)已排定。
+
+- 第十六阶段 [离线验收](loon-practice/phase-16/README.md)：真实留出发现一条证据不足的误删风险，撤下球迷群写入，AI-only 回归 16/16，新的独立合成 32/32。未部署，真机 0。

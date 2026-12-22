@@ -1,0 +1,45 @@
+{
+  "scope": "static P14 declaration model; no actual Loon runtime, user configuration or detection of all conflicts",
+  "note": "Complex guards remain opaque. Preserve original subscription; never activate this alongside old same-route writers.",
+  "isolated": {
+    "declaredRows": 1,
+    "unknownLines": 1,
+    "findings": []
+  },
+  "stacked": {
+    "declaredRows": 4,
+    "unknownLines": 1,
+    "findings": [
+      [
+        "body-writer-suppresses-script",
+        "review",
+        "unknown"
+      ],
+      [
+        "body-writer-suppresses-script",
+        "review",
+        "unknown"
+      ],
+      [
+        "body-writer-suppresses-script",
+        "review",
+        "unknown"
+      ],
+      [
+        "body-order-sensitive",
+        "review",
+        "unknown"
+      ],
+      [
+        "body-order-sensitive",
+        "review",
+        "unknown"
+      ],
+      [
+        "body-order-sensitive",
+        "review",
+        "unknown"
+      ]
+    ]
+  }
+}

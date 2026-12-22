@@ -1,0 +1,122 @@
+'use strict';
+const {readFileSync}=require('node:fs');
+const {join}=require('node:path');
+const {runInNewContext}=require('node:vm');
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {transform,scanJSON}=require('./live-display.js');
+const base='https://dingshi2.qiumibao.com/livetext/data/cache/livetext/7/9/page_2/77.json';
+const promoBase='https://m.zhibo8.com/appurl/?';
+const fanPath=encodeURIComponent('/pages/contact/contact?channel=work&type=siyu&name=fixture');
+const ai={live_id:6,text_url:promoBase+'game_id=44&type=ai_workshop_game'};
+const fan={live_pid:-9,user_chn:'直播',text_url:promoBase+'appid=fixture&path='+fanPath+'&type=mini_program_type'};
+const ordinary={text:'普通消息',author:'用户',meta:{page:1,next:true}};
+const next={more:true,cursor:'n'};
+const meta={type:'application/json',method:'GET',status:200,url:base+'?fresh=1'};
+const both={live_ai:true,live_fan:true};
+const json=JSON.stringify;
+const source=json([ai,ordinary,fan,next]);
+function testList(rows,expected,flags=both,m=meta){assert.equal(transform(m,json(rows),flags),json(expected));}
+test('four separate settings combinations',()=>{
+ assert.equal(transform(meta,source,{}),source);
+ testList([ai,ordinary,fan,next],[ordinary,fan,next],{live_ai:true});
+ testList([ai,ordinary,fan,next],[ai,ordinary,next],{live_fan:true});
+ testList([ai,ordinary,fan,next],[ordinary,next]);
+});
+test('lit_page supports fan group only',()=>testList([ai,ordinary,fan,next],[ai,ordinary,next],both,{...meta,url:base.replace('/page_','/lit_page_')}));
+test('no unconditional delete when original contains only suspected promos',()=>testList([ai,fan],[ai,fan]));
+test('require exact GET/200/host/path; reject fragment and hidden newline',()=>{
+ for(const m of [{...meta,method:'POST'},{...meta,status:206},{...meta,status:'200'},...[
+ base.replace('https:','http:'),base.replace('qiumibao.com','qiumibao.com.evil.test'),
+ base.replace('qiumibao.com','qiumibao.com:443'),base+'/anything',base+'#tag',base+'\n',
+ base.replace('page_2','p_age_2'),base.replace('/7/9/','/7//9/')].map(url=>({...meta,url}))]){
+  assert.equal(transform(m,source,both),source);
+ }
+});
+test('unknown body type, invalid structure, malformed JSON and missing data unchanged',()=>{
+ for(const body of [undefined,null,'','{','[{},]','{},[]','{"rows":'+source+'}','[]',true,Buffer.from(source)])assert.equal(transform(meta,body,both),body);
+});
+test('duplicate, escaped duplicate, and prototype-sensitive keys pass through',()=>{
+ for(const normal of ['{"live_id":1,"live_id":2}','{"key":1,"\\u006bey":2}','{"nested":{"__proto__":1}}']){
+  const body='['+json(ai)+','+normal+']';assert.equal(transform(meta,body,both),body);
+ }
+});
+test('promotional link is exact origin/path and unambiguous literal key/value',()=>{
+ for (const text_url of [
+ promoBase+'ref=type=ai_workshop_game&game_id=44',promoBase+'%74ype=ai_workshop_game&game_id=44',
+ promoBase+'type=ai_workshop_game&type=news&game_id=44',promoBase+'type=ai_workshop_game&game_id=',
+ promoBase+'type=ai_workshop_game&game_id=44#tag','https://m.zhibo8.com.evil.test/appurl/?type=ai_workshop_game&game_id=44',
+ promoBase+'type=ai_workshop_game&game_id=44&bad'
+ ])testList([{...ai,text_url},ordinary],[{...ai,text_url},ordinary]);
+ const unknown={...ai,live_id:{id:7}};testList([unknown,ordinary],[unknown,ordinary]);
+});
+test('fan requires role, pid, explicit intent, one decode and exact landing route',()=>{
+ for(const row of [
+ {...fan,user_chn:'其他'},
+ {...fan,live_pid:-8},
+ {...fan,text_url:fan.text_url.replace('path=','next=')},
+ {...fan,text_url:fan.text_url.replace(fanPath,encodeURIComponent(fanPath))},
+ ...['/pages/contact/contact?type=channel','/pages/contact/contact?type=siyu&type=normal','/pages/contact/contact_bak?type=siyu','/pages/contact/contact?ref=type=siyu'].map(path=>({...fan,text_url:fan.text_url.replace(fanPath,encodeURIComponent(path))}))
+ ])testList([row,ordinary],[row,ordinary]);
+ testList([{...fan,live_pid:'-9'},ordinary],[ordinary]);
+});
+test('preserve exact surviving row lexemes and outer whitespace, including metadata/pagination',()=>{
+ const rawRow='{"wide":9007199254740993, "astral":"🚀", "letter":"\\u0041", "nested":[0, 1.00]}';
+ const body=' \r\n[ \t'+json(ai)+' , '+rawRow+' ,'+json(fan)+','+json(next)+'\n] ';
+ assert.equal(transform(meta,body,both),' \r\n[ \t'+rawRow+','+json(next)+'\n] ');
+ assert.equal(scanJSON(body).entries.length,4);
+});
+test('unknown rows stay in place; repeat processing is byte-for-byte unchanged',()=>{
+ const body=json([0,ai,['plain'],undefined,fan,ordinary]);
+ const out=transform(meta,body,both);
+ assert.equal(out,json([0,['plain'],null,ordinary]));
+ assert.equal(transform(meta,out,both),out);
+});
+test('maximum byte/depth/array bounds preserve original',()=>{
+ for(const normal of ['{"x":"'+('🚀'.repeat(132000))+'"}','['.repeat(34)+'0'+']'.repeat(34),json(Array(4097).fill(1))]){
+  const body='['+json(ai)+','+normal+']';assert.equal(transform(meta,body,both),body);
+ }
+});
+test('reject invalid parameter values and unknown flags without normalizing',()=>{
+ for(const flags of [null,false,'{"live_ai":true}',{live_ai:'true'},{live_ai:true,extra:true},{get live_ai(){throw Error('not invoked');}}])assert.equal(transform(meta,source,flags),source);
+});
+test('Content-Encoding guard only permits absent or explicit identity',()=>{
+ for(const headers of [{},{'Content-Encoding':'IDENTITY'}])testList([ai,ordinary],[ordinary],both,{...meta,headers});
+ for(const headers of [{'Content-Encoding':'gzip'},{'content-encoding':'br'},{'content-encoding':'identity','Content-Encoding':'identity'}])assert.equal(transform({...meta,headers},source,both),source);
+});
+const adapter=readFileSync(join(__dirname,'live-display.js'),'utf8');
+function vm(input,request,flags,statusParts){
+ const done=[];
+ const init='const $request='+json(request)+';const $response='+json({body:input,headers:{'Content-Type':'application/json'},...statusParts})+';const $argument='+json(flags)+';';
+ runInNewContext(init+adapter,{$done:value=>done.push(json(value)),console:undefined},{timeout:1000});
+ assert.equal(done.length,1);
+ return JSON.parse(done[0]);
+}
+test('Loon adapter VM without Buffer/CommonJS/URL invokes done once',()=>{
+ const req={url:base,method:'GET'};
+ assert.deepEqual(vm(source,req,both,{status:200}),{body:json([ordinary,next])});
+ assert.deepEqual(vm(source,req,both,{statusCode:200}),{body:json([ordinary,next])});
+ assert.deepEqual(vm(source,req,both,{status:200,statusCode:206}),{});
+ assert.deepEqual(vm(source,req,both,{status:200,headers:{'Content-Type':'application/json','content-encoding':'gzip'}}),{});
+ assert.deepEqual(vm(source,req,{}, {status:200}),{});
+ assert.deepEqual(vm('[bad]',req,both,{status:200}),{});
+});
+test('manifest is single source/single writer and has no MitM/Rewrite/network action',()=>{
+ const manifest=readFileSync(join(__dirname,'live-display.plugin'),'utf8');
+ assert.equal(manifest.split('\n').filter(x=>x.startsWith('response if ')).length,1);
+ assert.doesNotMatch(manifest,/\[(?:MitM|Rule|Rewrite)\]/i);
+ assert.match(manifest,/live_ai = switch,false/);assert.match(manifest,/live_fan = switch,false/);
+ assert.match(manifest,/then script\("live-display.js", \{\$\{live_ai\}, \$\{live_fan\}\}\) with /);
+});
+test('require recognized Content-Type; refuse duplicate or conflicting media values',()=>{
+ for(const type of ['application/json',' Application/JSON ; CHARSET = UTF-8','application/json; charset="utf-8"'])testList([ai,ordinary],[ordinary],both,{...meta,type});
+ for(const type of [undefined,'text/html','application/json; charset=gbk','application/json\n','application/json, application/json'])assert.equal(transform({...meta,type},source,both),source);
+ for(const headers of [{'Content-Type':'text/html'},{'Content-Type':'application/json','content-type':'application/json'}])assert.equal(transform({...meta,headers},source,both),source);
+ testList([ai,ordinary],[ordinary],both,{...meta,type:undefined,headers:{'content-TYPE':'application/json'}});
+});
+test('missing status/media and serialized duplicate flags are fail-open',()=>{
+ const req={url:base,method:'GET'};
+ assert.deepEqual(vm(source,req,both,{}),{});
+ assert.deepEqual(vm(source,req,both,{status:200,headers:{}}),{});
+ assert.equal(transform(meta,source,'{"live_ai":true,"live_ai":false}'),source);
+});
