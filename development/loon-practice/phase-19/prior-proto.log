@@ -1,0 +1,16 @@
+✔ default off and strict boolean (1.519867ms)
+✔ byte-identical retained cards, opaque label and original order (including header interleaving) (0.498653ms)
+✔ matching requires every independent signal; never delete all cards (0.32388ms)
+✔ unknown field, version, kind, issuer, flag and unknown binary wire bypass all (0.491693ms)
+✔ duplicate/missing tags and duplicate IDs bypass all (0.364491ms)
+✔ canonical safe uint32 and strict lengths (1.025549ms)
+✔ caps and buffer contracts (4.776748ms)
+✔ controlled truncations and deterministic repeated filtering (14.412448ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 159.915274

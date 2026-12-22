@@ -1,0 +1,45 @@
+{
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "arch": "x64",
+  "platform": "linux",
+  "synthetic": true,
+  "results": [
+    {
+      "name": "proto known synthetic display 153005 B",
+      "n": 200,
+      "fail": 0,
+      "p50ms": 0.168,
+      "p95ms": 0.397,
+      "p99ms": 1.27,
+      "processPeakRSSKiB": 75544
+    },
+    {
+      "name": "invalid oversized proto exact passthrough",
+      "n": 200,
+      "fail": 0,
+      "p50ms": 0.037,
+      "p95ms": 0.483,
+      "p99ms": 0.753,
+      "processPeakRSSKiB": 95768
+    },
+    {
+      "name": "UTF8 encode/decode 1048000 B",
+      "n": 40,
+      "fail": 0,
+      "p50ms": 10.89,
+      "p95ms": 22.111,
+      "p99ms": 85.378,
+      "processPeakRSSKiB": 147432
+    },
+    {
+      "name": "Base64 encode/decode 1048000 B",
+      "n": 40,
+      "fail": 0,
+      "p50ms": 15.552,
+      "p95ms": 22.084,
+      "p99ms": 24.637,
+      "processPeakRSSKiB": 147680
+    }
+  ]
+}

@@ -55,3 +55,7 @@
 ## 第十八阶段：跨引擎与文件恢复
 
 详见 [版本与运行时差异矩阵](../loon-practice/phase-18/COMPATIBILITY.md) 。3.5.4(1028) 基线不变，3.5.5(1033) 单列 TestFlight；旧 Script 不限于字符串，旧插件参数对象仍待实机。Node/V8 与 Linux JavaScriptCoreGTK 各 34/34 合成夹具通过，不等于 iOS/Loon。P18 文件日志仅 Node Linux；前向读旧水位，禁止直接拿新目录降级。仍无新增真机证据。
+
+## 第十九阶段：二进制与压缩
+
+[官方与运行时矩阵](../loon-practice/phase-19/COMPATIBILITY.md)，Build 983 脚本新语法 requires_body 与 binary_body_mode 独立；gzip Build 988 起。文档不保证具体每种 HTTP coding 的 script 可见字节及 Node API。当前 1028 项目基线不变，1033 为 TestFlight；Node/JSC 各 61 合成用例，Node 宿主编解码和混合层单列，均非 iPhone。未知 schema 原样放行。

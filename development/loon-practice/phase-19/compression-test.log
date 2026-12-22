@@ -1,0 +1,25 @@
+✔ gzip round-trip with exact encoding evidence (2.630214ms)
+✔ gzip truncated input and appended unrelated bytes cannot escape partial data (1.05235ms)
+✔ deflate round-trip with exact encoding evidence (0.745046ms)
+✔ deflate truncated input and appended unrelated bytes cannot escape partial data (0.385713ms)
+✔ br round-trip with exact encoding evidence (5.53941ms)
+✔ br truncated input and appended unrelated bytes cannot escape partial data (0.719377ms)
+✔ gzip multiple valid members consume complete representation (0.32488ms)
+✔ two and three explicit layers reverse their application order (2.381719ms)
+✔ partially decoded outer valid and inner corrupt preserves entire original encoded body (0.776693ms)
+✔ unknown / absent evidence / decoded representation do not trigger magic guessing (0.551333ms)
+✔ metadata getters are not invoked and options cannot grow caps (0.348286ms)
+✔ reject raw deflate instead of trying a legacy guess, and reject non-Buffers (0.25843ms)
+✔ input budget and layer budget are independent (1.003477ms)
+✔ final and cumulative limits refuse original encoded bytes on overrun (0.910767ms)
+✔ intermediate budget cannot be bypassed by small final leaf (0.816564ms)
+✔ all codings handle valid empty body; zero raw bytes are not a stream (0.540797ms)
+✔ gzip footer changed and independent recovery call valid (0.890035ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 114.282614

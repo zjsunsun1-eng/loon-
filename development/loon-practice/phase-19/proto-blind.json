@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "cases": [
+    {
+      "name": "inspect coordinates within nonzero-offset Uint8Array",
+      "pass": true
+    },
+    {
+      "name": "unknown bytes/order preserved, high tags, max uint64, repeated selectors and idempotence",
+      "pass": true
+    },
+    {
+      "name": "duplicate or wrong-wire discriminators and root #4 fail open all-or-nothing",
+      "pass": true
+    },
+    {
+      "name": "truncated and malformed nested fields, groups, tag range, and varint overflow",
+      "pass": true
+    },
+    {
+      "name": "length varints bounded to enclosing card; empty and nonminimal accepted",
+      "pass": true
+    },
+    {
+      "name": "exact byte/aggregate field/card limits and rejected ceiling overrides",
+      "pass": true
+    },
+    {
+      "name": "standalone VM export and same explicit semantics",
+      "pass": true
+    }
+  ]
+}

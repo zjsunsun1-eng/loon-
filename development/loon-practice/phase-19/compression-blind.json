@@ -1,0 +1,39 @@
+{
+  "node": "v24.24.0",
+  "zlib": "1.4-02826db",
+  "cases": [
+    {
+      "name": "single coding parity; no original Buffer mutation",
+      "pass": true
+    },
+    {
+      "name": "reverse layered decode and both length transitions",
+      "pass": true
+    },
+    {
+      "name": "explicit evidence only: do not sniff bytes",
+      "pass": true
+    },
+    {
+      "name": "strict prefixes including missing checksum/trailer",
+      "pass": true
+    },
+    {
+      "name": "gzip CRC, ISIZE and deflate checksum corruption",
+      "pass": true
+    },
+    {
+      "name": "noncoding trailing bytes rejected; gzip member and padding consumption checked",
+      "pass": true
+    },
+    {
+      "name": "failure in inner coding must return entire original outer wire",
+      "pass": true
+    },
+    {
+      "name": "equal/tighter per-layer, total, input, and depth bounds",
+      "pass": true
+    }
+  ],
+  "assertions": 151
+}

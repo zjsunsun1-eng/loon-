@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "cases": [
+    {
+      "name": "base64 all 256 values, fixed 0/1/2/3-tail cohorts, and empty",
+      "pass": true
+    },
+    {
+      "name": "base64 rejects invalid padding, pad bits, omitted padding and alternate alphabets",
+      "pass": true
+    },
+    {
+      "name": "valid UTF-8 control, BOM, noncharacters, combining marks and every frame width",
+      "pass": true
+    },
+    {
+      "name": "invalid UTF-8 has no replacement or overlong normalization",
+      "pass": true
+    },
+    {
+      "name": "own copies and nonzero views; untouched neighbors; ArrayBuffer permitted",
+      "pass": true
+    },
+    {
+      "name": "wrong view/buffer brand and shared storage rejected",
+      "pass": true
+    },
+    {
+      "name": "1 MiB exact decoded-byte and UTF-8 byte boundaries",
+      "pass": true
+    },
+    {
+      "name": "standalone VM fallback independent of Buffer and TextEncoder globals",
+      "pass": true
+    }
+  ]
+}

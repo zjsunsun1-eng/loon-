@@ -1,0 +1,17 @@
+✔ exact preserved plaintext identity (2.63382ms)
+✔ exact preserved plaintext gzip (1.864167ms)
+✔ exact preserved plaintext deflate (1.153003ms)
+✔ exact preserved plaintext br (3.999174ms)
+✔ exact preserved plaintext gzip,br (3.094686ms)
+✔ exact preserved plaintext deflate,gzip,br (2.497824ms)
+✔ unproven schema, layer order, and representation preserve original (2.113434ms)
+✔ unknown wire, duplicate discriminator and malformed Base64 pass through (0.645155ms)
+✔ malformed compressed suffix never gives partial data (0.411562ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.956785
