@@ -113,13 +113,13 @@ function domainIntersection(a,b){
 }
 function analyze(configs,{settings=null,order=null}={}){
  if(!Array.isArray(configs)||configs.length>MAX_PLUGINS)throw Error('bounded plugin count exceeded');
- const ids=new Set(),by=new Map(),seen=new Map(),networkSeen=new Map(),buckets={'high-static':[],review:[],info:[]};let totalFindings=0;const counts={pluginPairs:0,actionPairs:0,disjoint:0,overlap:0,unknown:0,inactive:0,conditional:0,exactDuplicates:0,routePolicy:0,dnsUnknown:0,mitmOverlap:0,mitmRouteOverlap:0,unknownLines:0,reportOmitted:0};
+ const ids=new Set(),by=new Map(),seen=new Map(),networkSeen=new Map(),buckets={'high-static':[],knownReview:[],review:[],info:[]};let totalFindings=0;const counts={pluginPairs:0,actionPairs:0,disjoint:0,overlap:0,unknown:0,inactive:0,conditional:0,exactDuplicates:0,routePolicy:0,dnsUnknown:0,mitmOverlap:0,mitmRouteOverlap:0,unknownLines:0,reportOmitted:0};
  if(configs.some(c=>typeof c.id!=='string'||! /^[a-zA-Z0-9_-]{1,63}$/.test(c.id)||ids.has(c.id)||(ids.add(c.id),false)))throw Error('unique plugin ID required');
  if(order!==null&&(!Array.isArray(order)||order.length!==ids.size||new Set(order).size!==ids.size||order.some(x=>!ids.has(x))))throw Error('incomplete load order');
  const rank=order&&new Map(order.map((x,i)=>[x,i]));
  const pos=x=>({plugin:x.source,line:x.line,phase:x.phase});
  const add=(code,severity,urlEvidence,a,b,condition='eligible',pairOrder=true)=>{
-  totalFindings++; const rows=buckets[severity]; if(rows.length===MAX_FINDINGS)return;
+  totalFindings++; const rows=buckets[severity==='review'&&urlEvidence==='overlap'?'knownReview':severity]; if(rows.length===MAX_FINDINGS)return;
   const orderStatus=!pairOrder?'not-modeled':a.source===b.source?(a.line===b.line?(Number.isInteger(a.actionIndex)&&Number.isInteger(b.actionIndex)&&a.actionIndex!==b.actionIndex?(a.actionIndex<b.actionIndex?'left-first':'right-first'):'same-line-unknown'):(a.line<b.line?'left-first':'right-first')):rank===null?'unknown':rank.get(a.source)<rank.get(b.source)?'left-first':'right-first';
   const suggestion=({
    'first-complete-script':'核对实际装载顺序；让同一响应只有一个明确正文处理者。',
@@ -173,7 +173,7 @@ function analyze(configs,{settings=null,order=null}={}){
   if(!same)for(const [ma,rb] of [[a.mitm,b.route],[b.mitm,a.route]])for(const p of ma)for(const q of rb){const z=domainIntersection(p,q);if(z==='overlap'){counts.mitmRouteOverlap++;add('mitm-route-scope','info',z,p,q,'metadata-only',false);}else if(z==='unknown')counts.dnsUnknown++;}
   for(let x=0;x<a.route.length;x++)for(let y=same?x+1:0;y<b.route.length;y++){const p=a.route[x],q=b.route[y],z=domainIntersection(p,q);if(z==='unknown')counts.dnsUnknown++;else if(z==='overlap'&&p.policyKey&&q.policyKey&&p.policyKey!==q.policyKey){counts.routePolicy++;add('different-route-policy','review',z,p,q,'metadata-only',false);}}
  }
- const findings=[...buckets['high-static'],...buckets.review,...buckets.info].slice(0,MAX_FINDINGS);
+ const findings=[...buckets['high-static'],...buckets.knownReview,...buckets.review,...buckets.info].slice(0,MAX_FINDINGS);
  counts.reportOmitted=totalFindings-findings.length;
  return {evidence:'static-only',declaredPlugins:ids.size,declaredRows:n,loadOrder:order===null?'unknown':'supplied',settings:settings===null?'unknown':'supplied-partial',counts,findings};
 }

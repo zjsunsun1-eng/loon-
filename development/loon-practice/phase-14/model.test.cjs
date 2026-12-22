@@ -108,3 +108,9 @@ test('unsupported predicate cannot warrant disjoint; Unicode Loon folding is unk
  A.equal(M.analyze([{...weird,id:'weird'},pack('other',[row('response','body',v(base+'x$'))])]).counts.unknown,1);
  A.equal(M.patternForm(v(base+'é$','i')),null);
 });
+
+test('known URL intersection with unknown toggles precedes opaque review under report truncation',()=>{
+ const input=Array.from({length:30},(_,i)=>pack('prefix'+i,[row('response','body',v(base+'[abc]+$'))]));
+ input.push(pack('explicit-a',[row('response','script',v(end),{maybe:true})]),pack('explicit-b',[row('response','body',v(end))]));
+ const report=M.analyze(input);A(report.counts.reportOmitted>0);A.equal(report.findings[0].urlEvidence,'overlap');
+});

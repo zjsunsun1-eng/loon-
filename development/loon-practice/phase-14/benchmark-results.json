@@ -6,9 +6,9 @@
       "plugins": 80,
       "rows": 80,
       "samples": 30,
-      "p50ms": 1.7042749999999955,
-      "p95ms": 3.0601139999999987,
-      "retainedHeapDelta": -20016,
+      "p50ms": 1.4859250000000088,
+      "p95ms": 2.384391999999991,
+      "retainedHeapDelta": -3352,
       "counts": {
         "pluginPairs": 3160,
         "actionPairs": 3160,
@@ -31,9 +31,9 @@
       "plugins": 80,
       "rows": 80,
       "samples": 30,
-      "p50ms": 1.6299129999999877,
-      "p95ms": 5.081939999999975,
-      "retainedHeapDelta": -392,
+      "p50ms": 2.0900880000000086,
+      "p95ms": 5.025331999999992,
+      "retainedHeapDelta": 120936,
       "counts": {
         "pluginPairs": 3160,
         "actionPairs": 3160,
@@ -56,9 +56,9 @@
       "plugins": 80,
       "rows": 80,
       "samples": 30,
-      "p50ms": 1.7840449999999919,
-      "p95ms": 2.5213099999999713,
-      "retainedHeapDelta": 107240,
+      "p50ms": 1.7708659999999554,
+      "p95ms": 2.5629020000000082,
+      "retainedHeapDelta": 107408,
       "counts": {
         "pluginPairs": 3160,
         "actionPairs": 3160,
@@ -81,9 +81,9 @@
       "plugins": 80,
       "rows": 318,
       "samples": 30,
-      "p50ms": 15.569858000000067,
-      "p95ms": 24.887837999999988,
-      "retainedHeapDelta": 83192,
+      "p50ms": 14.726157999999941,
+      "p95ms": 23.143294999999966,
+      "retainedHeapDelta": 161336,
       "counts": {
         "pluginPairs": 3160,
         "actionPairs": 39978,
@@ -234,6 +234,295 @@
       "unknownLines": 23,
       "reportOmitted": 17847
     },
-    "examples": []
+    "examples": [
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "heybox",
+          "line": 54,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "heybox",
+          "line": 55,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 17,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 18,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 17,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 19,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 17,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 20,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 18,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 19,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 18,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 20,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "ithome",
+          "line": 19,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "ithome",
+          "line": 20,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "zhibo8",
+          "line": 208,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "zhibo8",
+          "line": 209,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 51,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 52,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 53,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 55,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 53,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 62,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 53,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 63,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 55,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 62,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 55,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 63,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 60,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 61,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      },
+      {
+        "code": "body-order-sensitive",
+        "severity": "review",
+        "urlEvidence": "overlap",
+        "condition": "unknown",
+        "order": "left-first",
+        "left": {
+          "plugin": "weibo",
+          "line": 62,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "weibo",
+          "line": 63,
+          "phase": "response"
+        },
+        "suggestion": "用相同输入交换顺序，检查保留项与分页；不能只凭重叠判故障。"
+      }
+    ]
   }
 }
