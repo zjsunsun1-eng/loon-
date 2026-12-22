@@ -421,3 +421,7 @@ module.exports = {transform, diagnose};
 ### 2026-12-22 · 第三方技术研究：优酷去广告（杏九）
 
 已收到用户提供的优酷去广告 Loon 配置，并读取作者公开配套 JS（约 53 KB）。研究摘要、来源、架构拆解、可复用设计模式、风险边界及 Dot 后续任务见 [third-party-research/youku-ad-cleaner-xingjiu.md](third-party-research/youku-ad-cleaner-xingjiu.md)。本轮仅归档研究摘要；未复制无明确许可证的第三方完整源码到公开仓库，未修改正式插件、未部署、未真机验证。下一步由 Dot 按研究记录做逐模块静态审计与隔离测试。
+
+### 2026-12-22 · 第三方插件研究资料集（第一批）
+
+已整理用户上传的 8 份插件配置，并从作者上游 raw URL 成功读取 10 个 JS 文件；腾讯体育为无 JS 的 Rewrite-only 实验。样本目录、JS 入口、文件读取情况、Loon 3.5.4(1028) 开发基线、未来版本跟踪流程及 Dot 执行任务见 [first-batch-plugin-catalog.md](third-party-research/first-batch-plugin-catalog.md)。本仓库仅存研究索引，不镜像未经授权的第三方源码。
