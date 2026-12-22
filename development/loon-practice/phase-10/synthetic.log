@@ -1,0 +1,20 @@
+✔ hide only independently marked synthetic display banner (2.851199ms)
+✔ typed opt-in only (0.268846ms)
+✔ ordinary, expiry, and security independent protection (0.464552ms)
+✔ abstract blanket alternative conceals protected fixture siblings (0.211179ms)
+✔ wrong or missing independent marker and type variants pass (0.448938ms)
+✔ duplicate ID aborts whole plan including other eligible rows (0.188415ms)
+✔ active reference or unknown writer always preserve (0.222315ms)
+✔ unknown version, shape, surface, and non-array pass (0.207393ms)
+✔ mixed malformed row aborts plan; empty and all-promotional keep UI (0.479064ms)
+✔ do not call getters for switches, row fields or index access (0.795107ms)
+✔ repeat decision deterministic, and projected remaining UI is idempotent (0.409299ms)
+✔ bounded scan, no content changes (2.764258ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.098983
