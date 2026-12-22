@@ -1,0 +1,38 @@
+✔ identity preserves exact protected, link, opaque frame and ordering (4.68292ms)
+✔ matching markers arbitrary order not based on id/position (0.743655ms)
+✔ non-targets include missing/changed/>1-byte/unknown tags (0.415218ms)
+✔ bad inner duplicate/truncation/malformed length and bad terminal preserve all bytes (1.186524ms)
+✔ not removing only content and bounded frame/count decisions (8.304393ms)
+✔ strict version/scope/completeness and manifest includes generation checks (0.818558ms)
+✔ header raw evidence overrides/coheres exactly; ambiguous and protected retained (1.825038ms)
+✔ v2 strict reversed decode + reencode and exact expected bytes after decode (5.627277ms)
+✔ wrong coding stack, malformed Brotli, expansion bound, version magic and unknown route no-edit (14.743158ms)
+✔ proxy and caller buffer accessors cannot influence edition (0.547417ms)
+✖ real localhost origin→gateway→client observes exact outcome, conditions, truncation, resources (22.516608ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 10
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 68.067477
+
+✖ failing tests:
+
+✖ real localhost origin→gateway→client observes exact outcome, conditions, truncation, resources (22.516608ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  400 !== 200
+  
+      at TestContext.eval (eval at sub ([stdin]:2:44), <anonymous>:44:42)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 400,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

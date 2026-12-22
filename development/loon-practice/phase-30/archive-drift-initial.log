@@ -1,0 +1,77 @@
+✔ identity preserves exact protected, link, opaque frame and ordering (3.088618ms)
+✔ matching markers arbitrary order not based on id/position (0.272862ms)
+✔ non-targets include missing/changed/>1-byte/unknown tags (0.364171ms)
+✔ bad inner duplicate/truncation/malformed length and bad terminal preserve all bytes (0.579035ms)
+✔ not removing only content and bounded frame/count decisions (3.268749ms)
+✔ strict version/scope/completeness and manifest includes generation checks (0.394947ms)
+✔ header raw evidence overrides/coheres exactly; ambiguous and protected retained (1.0454ms)
+✔ v2 strict reversed decode + reencode and exact expected bytes after decode (5.152836ms)
+✔ wrong coding stack, malformed Brotli, expansion bound, version magic and unknown route no-edit (6.202993ms)
+✔ proxy and caller buffer accessors cannot influence edition (0.372823ms)
+✔ real localhost origin→gateway→client observes exact outcome, conditions, truncation, resources (78.528388ms)
+✖ real localhost active rollover blocks an edit both before compute and before publication (4.908258ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 11
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 108.456985
+
+✖ failing tests:
+
+✖ real localhost active rollover blocks an edit both before compute and before publication (4.908258ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+  + Buffer(30) [Uint8Array] [
+  - Buffer(51) [Uint8Array] [
+      65,
+      82,
+      67,
+      49,
+      65,
+  ...
+      1,
+  -   0,
+  -   4,
+  -   0,
+      1,
+  -   0,
+  -   65,
+  -   0,
+  -   0,
+  -   0,
+  -   16,
+  -   1,
+  -   0,
+  -   1,
+  -   49,
+  -   2,
+  -   0,
+  -   1,
+  -   167,
+  -   3,
+  -   0,
+  -   1,
+  -   1,
+      4,
+      0,
+      1,
+      0,
+      255,
+  
+      at preserved (eval at sub ([stdin]:2:44), <anonymous>:73:49)
+      at TestContext.eval (eval at sub ([stdin]:2:44), <anonymous>:74:3)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Buffer [Uint8Array]],
+    expected: [Buffer [Uint8Array]],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

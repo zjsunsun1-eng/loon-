@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "elapsedMs": 5585.926,
+  "attempts": 480,
+  "concurrency": 4,
+  "limits": {
+    "maxActive": 4,
+    "maxQueued": 6,
+    "maxBytes": 655360,
+    "timeoutMs": 240,
+    "wireMax": 32768,
+    "wirePartition": 393216,
+    "corePartition": 262144
+  },
+  "windows": [
+    {
+      "edited": 20,
+      "exactPass": 180,
+      "declaredUnavailable": 30,
+      "peerAbort": 10
+    },
+    {
+      "edited": 20,
+      "exactPass": 180,
+      "declaredUnavailable": 30,
+      "peerAbort": 10
+    }
+  ],
+  "resultMismatches": 0,
+  "protectedMismatches": 0,
+  "unexpectedUnavailable": 0,
+  "unreported": 0,
+  "releaseMismatches": 0,
+  "traceMismatches": 0,
+  "gates": {
+    "bounds": true,
+    "drained": true,
+    "coverage": true
+  },
+  "stats": {
+    "wire": {
+      "active": 0,
+      "queued": 0,
+      "reservedBytes": 0,
+      "timers": 0,
+      "peakActive": 4,
+      "peakQueued": 0,
+      "peakReservedBytes": 393216,
+      "closed": true
+    },
+    "display": {
+      "active": 0,
+      "queued": 0,
+      "reservedBytes": 0,
+      "timers": 0,
+      "peakActive": 1,
+      "peakQueued": 0,
+      "peakReservedBytes": 244,
+      "closed": true,
+      "generation": 2,
+      "historySize": 400,
+      "historyCapacity": 2048,
+      "duplicates": 0,
+      "historyRefused": 0
+    },
+    "sockets": {
+      "origin": 0,
+      "gateway": 0
+    }
+  },
+  "audit": {
+    "issued": 480,
+    "refused": 0,
+    "invalidMarks": 0,
+    "counts": {
+      "ingress": {
+        "arrived": 480,
+        "unknown": 0
+      },
+      "admission": {
+        "admitted": 480,
+        "capacity-rejected": 0,
+        "deadline-rejected": 0,
+        "cancelled": 0,
+        "unknown": 0
+      },
+      "upstream": {
+        "complete": 400,
+        "truncated": 40,
+        "timeout": 0,
+        "transport-error": 0,
+        "cancelled": 40,
+        "unknown": 0
+      },
+      "decision": {
+        "edited": 40,
+        "exact-pass": 360,
+        "unavailable": 60,
+        "not-published": 20,
+        "unknown": 0
+      },
+      "host": {
+        "finished": 460,
+        "closed": 20,
+        "unknown": 0
+      },
+      "peer": {
+        "complete": 460,
+        "aborted": 20,
+        "timeout": 0,
+        "transport-error": 0,
+        "not-sent": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "latencyMs": {
+    "p50": 2.686,
+    "p95": 26.225,
+    "p99": 242.168
+  },
+  "ordinaryLatencyMs": {
+    "p50": 2.066,
+    "p95": 10.709,
+    "p99": 18.834
+  },
+  "cpuMs": {
+    "user": 790.195,
+    "system": 360.803
+  },
+  "memory": {
+    "sampleCount": 756,
+    "peakSampledBytes": {
+      "rss": 84553728,
+      "heapUsed": 23764160,
+      "heapTotal": 49082368,
+      "external": 4311347,
+      "arrayBuffers": 384099
+    },
+    "finalBytes": {
+      "rss": 85209088,
+      "heapTotal": 48295936,
+      "heapUsed": 21907824,
+      "external": 4266703,
+      "arrayBuffers": 339455
+    },
+    "processMaxRSSKiB": 83212
+  },
+  "gc": {
+    "count": 16,
+    "totalMs": 33.931
+  }
+}

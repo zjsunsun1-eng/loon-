@@ -1,0 +1,97 @@
+P29 known content 24
+{"scope":"synthetic Node independent before/after proof","assertionGroups":25,"generatedTransactions":768,"node":"v24.24.0"}
+✔ explicit disabled defaults, snapshot is frozen and never data (4.496324ms)
+✔ staged v2 selection atomically migrates both boolean flags (1.331081ms)
+✔ independent bool patch preserves unrelated flag; string/null rejected (0.524513ms)
+✔ partial dependency download and extra assets leave previous view exact (0.485403ms)
+✔ malformed and wrong dependency manifests reject before visibility (0.493606ms)
+✔ wrong downloaded content rejects despite matching metadata digest (0.342497ms)
+✔ stale HTTP200 digest and old URL are not release evidence (0.696553ms)
+✔ 304 accepts exact local cache bytes only with traceable weak validators (2.690926ms)
+✔ rollback restores prior version and its exact flag snapshot (0.639105ms)
+✔ future/stale generation, wrong scope and attempted downgrade rejected (0.575399ms)
+✔ verified buffers copied both inward and outward (0.491072ms)
+✔ no-op patch does not advance generation; unsupported asset observations do not imply load (0.267514ms)
+✔ reentrant flags Proxy is refused before any descriptor trap can overwrite a generation (0.293072ms)
+✔ reentrant install nested receipt or manifest array Proxy cannot run traps (0.533646ms)
+✔ actual buffer copy uses typed-array internals, not attacker-supplied data getters (0.346073ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.391856
+✔ real v1 edit preserves exact normal tokens and headers; inactive v2 exactly bypasses (38.473549ms)
+✔ real release changes active codec; v2 preserves survivor raw lines exactly and configured switch isolation (16.333919ms)
+✔ unknown MIME/encoding; HTTP no-body and conditional/range/redirect; preserve complete carrier bytes (22.867857ms)
+✔ version drift or unexpected changed output falls back to complete exact source (7.028712ms)
+✔ direct envelope routine independently refuses aliases, unsafe metadata and forged incompleteness (3.140976ms)
+✔ transport faults, no-ingress caller and client abort never promoted to observed exact return (151.914863ms)
+✔ unchanged-neighbor whitespace cannot be normalized by a forged candidate (1.575321ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 377.239922
+✔ atomic bundle updates, cache rejection, per-module migration, separate route and rollback in actual loopback (72.097125ms)
+✔ capture-time generation drift suppresses late change, next valid request unaffected (6.004965ms)
+✔ two-writer conflict, unknown protocol and broken transport never claim a transformed response (19.255388ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.03353
+✔ FIFO accepted and constrained across bytes and slots (2.191091ms)
+✔ deadline outcomes and delayed physical release are separate (30.510307ms)
+✔ abort cannot be hidden by earlier abort listener; late reject is cleaned once (0.550572ms)
+✔ close cancels queued jobs and awaits a cooperating active job (0.492053ms)
+✔ real double-hop: large and layered changed, exact protected originals, explicit unavailable (341.916859ms)
+✔ real downstream disconnect and overload safely report or drain (45.903836ms)
+✔ monotonic publication guard blocks a synchronous worker after deadline before timer callback (25.725415ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 584.956493
+{"scope":"synthetic safe-integer subset; CLI typed preflight, no wire equivalence","comparisons":140,"excluded":5,"errors":0,"elapsedMs":628.7404,"node":"v24.24.0","jq":"jq-1.7"}
+PASS settings flag matrix and v1 migration preserve explicit false
+PASS snapshot malformed and invalid bool fail open
+PASS numeric precision raw order/unicode lexemes retained by complete system
+PASS selected missing or all-removal abort earlier edit; disabled avoids shape requirement
+PASS duplicate escaped keys and truncated JSON fail open
+PASS strict route media writer generation and manifest gates
+PASS actual gzip decode and reencode with original wire bytes unchanged on next pass/invalid
+PASS P21 complete multi-frame evidence does not equal single JSON: preserve event order
+PASS P20 single-writer correlation supplies original setting mask once
+PASS P14 modeled body writer disables corresponding script: same veto in orchestration
+PASS P22/P23 contract drift and smallest false-positive witness
+PASS P24 asset evidence distinguishes model function from native load
+PASS lifecycle-success-duplicate-callback
+PASS lifecycle-deadline
+PASS lifecycle-generation
+PASS lifecycle-invalid-generation
+PASS async-options-closed
+{"mode":"generated-synthetic-system","cases":1024,"target":876,"deleted":876,"missed":0,"protectedOrDisabled":10032,"normalDeleted":0,"unexpected":0,"elapsedMs":238.232913,"p50":0.15665599999999813,"p95":0.4734760000000051,"p99":0.7171940000000063,"rss":61648896,"maxRssKiB":63496,"testGroups":17,"node":"v24.24.0","manifest":"418abd3304b7d1117d5c5ac9e2c595a8970bc71c1fb371ff13c43c74b6def782"}
+✔ complete real entities preserve supported coding and emit exact length of new bytes (39.349871ms)
+✔ cache validators invalidated on changed body; no assumptions for conditional or partial (7.580137ms)
+✔ encoded-vs-invalid evidence and trailers refuse edit without losing original bytes (5.070933ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.766016
+{"scope":"synthetic strict receipts and parity against independent old scans","cases":1360,"developmentAssertions":17,"node":"v24.24.0"}

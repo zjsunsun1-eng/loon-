@@ -1,0 +1,77 @@
+{
+  "scope": "exact isolated final local sources and dependencies; not deployed or natively loaded",
+  "files": [
+    {
+      "path": "phase-30/trailboard.js",
+      "gitBlob": "3eb0822a6235cd72aea962e1d63c0642ca71ff00",
+      "bytes": 7784,
+      "sha256": "736602fd68f04c27e9c731772c7a47f690ce711beff57547b4ad07967067d005"
+    },
+    {
+      "path": "phase-30/trailboard-proof.cjs",
+      "gitBlob": "2bb04e02fcbdb156d8ddd029fe421ab986db4c36",
+      "bytes": 2910,
+      "sha256": "7011cc6c8b50e4c4a95abbcbf99bef61d4abc1183282d1e78efd39a636f60857"
+    },
+    {
+      "path": "phase-30/trailboard-gateway.cjs",
+      "gitBlob": "9f33987ea4723c3efb75786072d9b3e0c855eb94",
+      "bytes": 9647,
+      "sha256": "65ba4524d4eaa96d0bc0344d540f5f5815e768148ef203f7595b7382b2978574"
+    },
+    {
+      "path": "phase-30/archive-catalogue.cjs",
+      "gitBlob": "9d8f8cc219c028dd8c55762ac5fdfda1eb43a668",
+      "bytes": 9653,
+      "sha256": "477f8c9ada39c06b2344e8b460d92b92f07091dee763616252cede5cfc6ba012"
+    },
+    {
+      "path": "phase-30/archive-wire.cjs",
+      "gitBlob": "719ea9a0d75011850fd758becad74e8fc8ff9bde",
+      "bytes": 5763,
+      "sha256": "b1cd415298cb6b05d24a5e6763a52887292cb3a056db485c48b5562a14d0c085"
+    },
+    {
+      "path": "phase-30/display-owner.cjs",
+      "gitBlob": "e551f432a2c6e4e4ffbe26638223e35233c40c72",
+      "bytes": 4246,
+      "sha256": "662f140a44bb5f7aed5e81605121edf91d249b2eaaa9564c8b91b9185c50a7f8"
+    },
+    {
+      "path": "phase-30/wire-maker.cjs",
+      "gitBlob": "1c5b5b763b8e2842dac36bbf2b481c804f932da1",
+      "bytes": 10611,
+      "sha256": "42f46f338be65ec38b6f1dfd3680da38fec46f5420b28c6cc18b45f083478f09"
+    },
+    {
+      "path": "phase-30/local-http.cjs",
+      "gitBlob": "79bcad59b7ff9223a63b0865bd6126675b81f84b",
+      "bytes": 2214,
+      "sha256": "dc2fa3f61070a093df5a946849585ba8a4d02761ab688bd86299734b10efd696"
+    },
+    {
+      "path": "phase-30/local-trace.cjs",
+      "gitBlob": "9eff8cc5c27eb7be0ebec9ec2b706c895c1e79a9",
+      "bytes": 1675,
+      "sha256": "b437d36945b65195e5448435d01cbcb3163426a8b6b4e6ea9e9ded838d966273"
+    },
+    {
+      "path": "phase-13/data/data-policy.cjs",
+      "gitBlob": "0e3cf76f7f60d1141eab907e476e5673b48f52f0",
+      "bytes": 5719,
+      "sha256": "cc516d9e3669744859e71f0e2b0d74d71547aca86ebd51f5ec318ef8f03bd44e"
+    },
+    {
+      "path": "phase-19/compression-pipeline.cjs",
+      "gitBlob": "581ee403e183db112972c6cf0d542bd878645d74",
+      "bytes": 3003,
+      "sha256": "fb05cd70bc55f0e674309285b79bfffa23c393dc9ff126e0561e70e5990a5c69"
+    },
+    {
+      "path": "phase-28/resource-budget.cjs",
+      "gitBlob": "42cd944e2be3b6592bce2cb849e4e731c592be64",
+      "bytes": 3557,
+      "sha256": "3230f4a20536e06f7ad222ef5f6c4ce9b16576729f54eb1c6df14b73d49642be"
+    }
+  ]
+}

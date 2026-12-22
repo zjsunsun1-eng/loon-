@@ -1,0 +1,19 @@
+✔ identity preserves exact protected, link, opaque frame and ordering (3.905372ms)
+✔ matching markers arbitrary order not based on id/position (0.371191ms)
+✔ non-targets include missing/changed/>1-byte/unknown tags (0.865308ms)
+✔ bad inner duplicate/truncation/malformed length and bad terminal preserve all bytes (0.712768ms)
+✔ not removing only content and bounded frame/count decisions (4.16229ms)
+✔ strict version/scope/completeness and manifest includes generation checks (0.60176ms)
+✔ header raw evidence overrides/coheres exactly; ambiguous and protected retained (1.042065ms)
+✔ v2 strict reversed decode + reencode and exact expected bytes after decode (4.551278ms)
+✔ wrong coding stack, malformed Brotli, expansion bound, version magic and unknown route no-edit (7.281615ms)
+✔ proxy and caller buffer accessors cannot influence edition (0.44996ms)
+✔ real localhost origin→gateway→client observes exact outcome, conditions, truncation, resources (87.605221ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.346668

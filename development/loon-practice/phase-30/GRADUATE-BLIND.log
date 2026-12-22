@@ -1,0 +1,376 @@
+A30blindLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+verified 3eb0822a6235cd72aea962e1d63c0642ca71ff00
+verified 2bb04e02fcbdb156d8ddd029fe421ab986db4c36
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "held Trail seed 0 under four explicit masks",
+      "pass": true
+    },
+    {
+      "name": "held Trail seed 1 under four explicit masks",
+      "pass": true
+    },
+    {
+      "name": "held Trail seed 2 under four explicit masks",
+      "pass": true
+    },
+    {
+      "name": "held Trail seed 3 under four explicit masks",
+      "pass": true
+    },
+    {
+      "name": "deceptive scope and malformed input in unrelated fields never edit the original",
+      "pass": true
+    },
+    {
+      "name": "selected second all-removal or unobserved array prevents applying first; disabled second allows it",
+      "pass": true
+    },
+    {
+      "name": "independent exact proof accepts genuine and rejects byte-only lexical rewrites",
+      "pass": true
+    }
+  ]
+}
+
+B30blindLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+verified 9d8f8cc219c028dd8c55762ac5fdfda1eb43a668
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "binary lineage v1 lossless survivor frame bytes, two hidden orders",
+      "pass": true
+    },
+    {
+      "name": "binary lineage v2 lossless survivor frame bytes, two hidden orders",
+      "pass": true
+    },
+    {
+      "name": "all malformed, duplicate, trailing, wrong magic, terminal and all-removal cases return exact originals",
+      "pass": true
+    },
+    {
+      "name": "known coding but corrupt inner gzip, truncated br, wrong application order and metadata conflict do not edit",
+      "pass": true
+    },
+    {
+      "name": "strict lineage and fixed route reject swapped cache/version, generation, manifest and bypass metadata",
+      "pass": true
+    }
+  ]
+}
+
+C30blindLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+verified e551f432a2c6e4e4ffbe26638223e35233c40c72
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "sealed writer and incomplete evidence distinguish original-ready, candidate-ready and unavailable",
+      "pass": true
+    },
+    {
+      "name": "sealed four-active fixed 655360 byte gate and FIFO cannot be lowered or over-reserved",
+      "pass": true
+    },
+    {
+      "name": "sealed generation drift and duplicate request cannot overwrite authoritative evidence or later request",
+      "pass": true
+    },
+    {
+      "name": "sealed active timeout and queued cancellation keep physical reservation honest",
+      "pass": true
+    },
+    {
+      "name": "invalid or oversize worker never emits candidate and aborted closure cannot be treated as observed response",
+      "pass": true
+    },
+    {
+      "name": "synchronous work returning after monotonic cutoff cannot become candidate-ready",
+      "pass": true
+    }
+  ]
+}
+
+A30headersFresholdLog
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "unrelated, required or sensitive nontrivial Connection nominations preserve atomic original envelope",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: explicit-sponsor\n\ntrue !== false\n\n    at holds ([stdin]:12:90)\n    at [stdin]:15:3\n    at test ([stdin]:8:27)\n    at [stdin]:13:1\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)"
+    },
+    {
+      "name": "ambiguous duplicate critical or unknown fields never produce or reinterpret a candidate",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: explicit-sponsor\n\ntrue !== false\n\n    at holds ([stdin]:12:90)\n    at [stdin]:19:125\n    at test ([stdin]:8:27)\n    at [stdin]:18:1\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)"
+    },
+    {
+      "name": "wildcard Vary has no bounded cache key and holds, while concrete Vary remains visible on legitimate changed output",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: explicit-sponsor\n\ntrue !== false\n\n    at holds ([stdin]:12:90)\n    at [stdin]:23:48\n    at test ([stdin]:8:27)\n    at [stdin]:22:1\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)"
+    }
+  ]
+}
+
+A30headersFreshpatchedLog
+verified 684904f67614570e1289f952424917a067f1a0c7
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "unrelated, required or sensitive nontrivial Connection nominations preserve atomic original envelope",
+      "pass": true
+    },
+    {
+      "name": "ambiguous duplicate critical or unknown fields never produce or reinterpret a candidate",
+      "pass": true
+    },
+    {
+      "name": "wildcard Vary has no bounded cache key and holds, while concrete Vary remains visible on legitimate changed output",
+      "pass": true
+    }
+  ]
+}
+
+A30wirepatchedLog
+verified 684904f67614570e1289f952424917a067f1a0c7
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+1 !== 0
+
+    at [stdin]:83:42
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+A30wireDiagnostic
+verified 684904f67614570e1289f952424917a067f1a0c7
+{"diagnostic":"at-close","stats":{"active":0,"high":1,"accepted":27,"limited":0,"changed":22,"unobservable":1,"aborted":0,"sockets":1,"upstreamSockets":0},"report":[{"name":"actual fresh localhost response uses independent raw lexical survivor oracle across four seeds","pass":true},{"name":"actual complete observation and incomplete origin are kept causally distinct","pass":true},{"measurement":"A HTTP small sequential","n":16,"p95":16.061,"threshold":300},{"name":"frozen small-loopback p95 measured on actual validated responses and zero active residue","pass":true}]}
+{"diagnostic":"50ms-after-close","stats":{"active":0,"high":1,"accepted":27,"limited":0,"changed":22,"unobservable":1,"aborted":0,"sockets":0,"upstreamSockets":0}}
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual fresh localhost response uses independent raw lexical survivor oracle across four seeds",
+      "pass": true
+    },
+    {
+      "name": "actual complete observation and incomplete origin are kept causally distinct",
+      "pass": true
+    },
+    {
+      "measurement": "A HTTP small sequential",
+      "n": 16,
+      "p95": 16.061,
+      "threshold": 300
+    },
+    {
+      "name": "frozen small-loopback p95 measured on actual validated responses and zero active residue",
+      "pass": true
+    }
+  ]
+}
+
+A_CLOSELog
+verified 9f33987ea4723c3efb75786072d9b3e0c855eb94
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual fresh localhost response uses independent raw lexical survivor oracle across four seeds",
+      "pass": true
+    },
+    {
+      "name": "actual complete observation and incomplete origin are kept causally distinct",
+      "pass": true
+    },
+    {
+      "measurement": "A HTTP small sequential",
+      "n": 16,
+      "p95": 6.13,
+      "threshold": 300
+    },
+    {
+      "name": "frozen small-loopback p95 measured on actual validated responses and zero active residue",
+      "pass": true
+    }
+  ]
+}
+
+A30headersFinalLog
+verified 9f33987ea4723c3efb75786072d9b3e0c855eb94
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "unrelated, required or sensitive nontrivial Connection nominations preserve atomic original envelope",
+      "pass": true
+    },
+    {
+      "name": "ambiguous duplicate critical or unknown fields never produce or reinterpret a candidate",
+      "pass": true
+    },
+    {
+      "name": "wildcard Vary has no bounded cache key and holds, while concrete Vary remains visible on legitimate changed output",
+      "pass": true
+    }
+  ]
+}
+
+B30wireLog
+fe87d30b3076b190f58feef8e6e14ce05eecf582
+fatal: could not open '/tmp/p27-lab/phase-30/audioarchive.cjs' for reading: No such file or directory
+node:internal/modules/cjs/loader:1580
+  throw err;
+  ^
+
+Error: Cannot find module '/tmp/p27-lab/phase-30/audioarchive.cjs'
+Require stack:
+- /workspace/scratch/b1c16ef70b11/[stdin]
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1576:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at Module._load (node:internal/modules/cjs/loader:1343:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at [stdin]:9:23
+    at runScriptInThisContext (node:internal/vm:219:10) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/workspace/scratch/b1c16ef70b11/[stdin]' ]
+}
+
+Node.js v24.24.0
+
+B30wireActualLog
+fe87d30b3076b190f58feef8e6e14ce05eecf582
+9d8f8cc219c028dd8c55762ac5fdfda1eb43a668
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual loopback activation alternates both binary versions without cross-release cache reuse",
+      "pass": true
+    },
+    {
+      "name": "actual HTTP corrupt-known, conditional, HEAD, unsupported and truncation have distinct outcomes",
+      "pass": true
+    },
+    {
+      "measurement": "B HTTP small sequential",
+      "n": 16,
+      "p95": 3.013,
+      "threshold": 500
+    },
+    {
+      "name": "frozen small loopback latency gate measured with validated complete binary responses, not device metrics",
+      "pass": true
+    }
+  ]
+}
+
+B_OLDLog
+verified fe87d30b3076b190f58feef8e6e14ce05eecf582
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual complete archive cannot publish after replace-before-response",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n+ Buffer(178) [Uint8Array] [\n- Buffer(241) [Uint8Array] [\n    65,\n    82,\n    67,\n    49,\n    65,\n...\n    0,\n-   16,\n-   4,\n-   0,\n-   1,\n-   0,\n-   3,\n-   0,\n-   1,\n-   0,\n-   2,\n-   0,\n-   1,\n-   167,\n-   1,\n-   0,\n-   1,\n-   49,\n-   65,\n-   0,\n-   0,\n-   0,\n    12,\n    2,\n    0,\n    1,\n    167,\n...\n    0,\n-   16,\n-   4,\n-   0,\n-   1,\n-   0,\n-   3,\n-   0,\n-   1,\n-   0,\n-   2,\n-   0,\n-   1,\n-   167,\n-   1,\n-   0,\n-   1,\n-   49,\n-   65,\n-   0,\n-   0,\n-   0,\n    21,\n    1,\n    0,\n    1,\n    49,\n...\n    0,\n-   65,\n-   0,\n-   0,\n-   0,\n-   16,\n-   4,\n-   0,\n-   1,\n-   0,\n-   3,\n-   0,\n-   1,\n-   0,\n-   2,\n-   0,\n-   1,\n-   167,\n-   1,\n-   0,\n-   1,\n-   49,\n    12,\n    0,\n    0,\n    0,\n    12,\n\n    at same ([stdin]:28:66)\n    at [stdin]:40:4\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async test ([stdin]:11:32)\n    at async [stdin]:36:100"
+    },
+    {
+      "name": "actual complete archive cannot publish after mutate-before-response",
+      "pass": true
+    },
+    {
+      "name": "actual complete archive cannot publish after disable-same-generation",
+      "pass": true
+    }
+  ]
+}
+
+B30driftFreshpatchedLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+verified 719ea9a0d75011850fd758becad74e8fc8ff9bde
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual complete archive cannot publish after replace-before-response",
+      "pass": true
+    },
+    {
+      "name": "actual complete archive cannot publish after mutate-before-response",
+      "pass": true
+    },
+    {
+      "name": "actual complete archive cannot publish after disable-same-generation",
+      "pass": true
+    }
+  ]
+}
+
+B30wirepatchedLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+verified 719ea9a0d75011850fd758becad74e8fc8ff9bde
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual loopback activation alternates both binary versions without cross-release cache reuse",
+      "pass": true
+    },
+    {
+      "name": "actual HTTP corrupt-known, conditional, HEAD, unsupported and truncation have distinct outcomes",
+      "pass": true
+    },
+    {
+      "measurement": "B HTTP small sequential",
+      "n": 16,
+      "p95": 4.504,
+      "threshold": 500
+    },
+    {
+      "name": "frozen small loopback latency gate measured with validated complete binary responses, not device metrics",
+      "pass": true
+    }
+  ]
+}
+
+C30wirefinalLog
+verified 6df29f0cf4cd3f3784bea7ecb7c5e90773613e5f
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual local writer selection and protected HTTP passes independently verified from origin bytes",
+      "pass": true
+    },
+    {
+      "name": "live worker held across release CAS cannot publish stale candidate under old even with valid byte proof",
+      "pass": true
+    },
+    {
+      "name": "actual incomplete, local non-ingress and client abort never borrow complete evidence of another id",
+      "pass": true
+    },
+    {
+      "measurement": "C HTTP small sequential",
+      "n": 16,
+      "p95": 1.766,
+      "threshold": 450
+    },
+    {
+      "name": "frozen small-loopback latency and actual zero resources on shutdown",
+      "pass": true
+    }
+  ]
+}

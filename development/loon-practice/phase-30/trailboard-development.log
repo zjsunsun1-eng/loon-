@@ -1,0 +1,109 @@
+{
+  "candidate": "Domain A TrailBoard only",
+  "knownFrozenScope": "public synthetic protocol, no hidden sample input was used",
+  "node": "v24.24.0 [\"two modules preserve exterior and untouched separators exactly\",\"events and rail independent + explicit false\",\"defaults off and flags strict\",\"route status complete and MIME fail closed to original\",\"closure/emergency/navigation/map/comment and unknown fields protect\",\"all-removal abort both\",\"only selected missing or wrong type abort\",\"duplicate lexical aliases globally abort\",\"reserved object names globally abort\",\"incomplete JSON safe with no partial output\",\"idempotent result\",\"UTF8 size not code-unit cap\",\"getter parameters not read\",\"512 seeded exact byte cases across switches\"]",
+  "javascriptCoreLinux": [
+    "two modules preserve exterior and untouched separators exactly",
+    "events and rail independent + explicit false",
+    "defaults off and flags strict",
+    "route status complete and MIME fail closed to original",
+    "closure/emergency/navigation/map/comment and unknown fields protect",
+    "all-removal abort both",
+    "only selected missing or wrong type abort",
+    "duplicate lexical aliases globally abort",
+    "reserved object names globally abort",
+    "incomplete JSON safe with no partial output",
+    "idempotent result",
+    "UTF8 size not code-unit cap",
+    "getter parameters not read",
+    "512 seeded exact byte cases across switches"
+  ],
+  "localTwoHop": {
+    "scope": "real localhost HTTP/1.1 two-hop, own synthetic data, not a native Loon gate",
+    "node": "v24.24.0",
+    "proofChecks": 7,
+    "headerRegressionGroups": 10,
+    "wireGroups": 19,
+    "boundedPressureRequests": 128,
+    "stats": {
+      "active": 0,
+      "high": 8,
+      "accepted": 153,
+      "limited": 16,
+      "changed": 137,
+      "unobservable": 1,
+      "aborted": 1,
+      "sockets": 0,
+      "upstreamSockets": 0
+    },
+    "originSockets": 0,
+    "latencyMs": {
+      "p50": 3.6268010000000004,
+      "p95": 7.086097999999993,
+      "p99": 7.560683999999981
+    },
+    "lane": 4,
+    "elapsedMs": 293.905592,
+    "processCpuMs": 376.349,
+    "processPeakRssKiB": 61728,
+    "initialRss": 39907328
+  },
+  "developerDefects": [
+    {
+      "problem": "JavaScript end anchor can allow terminal newline on the optional MIME pattern",
+      "before": "ff2ff57d9fdf05c574a7acb4534d199ab246ebd9",
+      "after": "3eb0822a6235cd72aea962e1d63c0642ca71ff00",
+      "status": "found in developer audit before consuming blind reports; generated public regression added"
+    }
+  ],
+  "counts": {
+    "newHAR": 0,
+    "iphone": 0
+  },
+  "scope": "API/proof and complete local HTTP synthetic tests only. No held blind item in this log.",
+  "originalLocalTwoHop": {
+    "scope": "real localhost HTTP/1.1 two-hop, own synthetic data, not a native Loon gate",
+    "node": "v24.24.0",
+    "proofChecks": 7,
+    "wireGroups": 15,
+    "boundedPressureRequests": 128,
+    "stats": {
+      "active": 0,
+      "high": 8,
+      "accepted": 149,
+      "limited": 16,
+      "changed": 137,
+      "unobservable": 1,
+      "aborted": 0,
+      "sockets": 0
+    },
+    "originSockets": 0,
+    "latencyMs": {
+      "p50": 3.521992999999952,
+      "p95": 8.144228999999996,
+      "p99": 12.127880000000005
+    },
+    "lane": 4,
+    "elapsedMs": 309.471158,
+    "processCpuMs": 425.636,
+    "processPeakRssKiB": 63820,
+    "initialRss": 39915520
+  },
+  "headerDefect": {
+    "before": "f9ac95760f33769df6439bc37a9fb87a4cc05e8f",
+    "after": "684904f67614570e1289f952424917a067f1a0c7",
+    "actualNode": {
+      "beforeChanged": true,
+      "beforeTypePreserved": false,
+      "afterChanged": false,
+      "afterOriginalBytes": true,
+      "afterOriginalHeaders": true
+    },
+    "independentFreshSeal": "194dcc6deeb1f13395d0801f446d3859f1de4b12"
+  },
+  "drainageDefect": {
+    "before": "684904f67614570e1289f952424917a067f1a0c7",
+    "after": "9f33987ea4723c3efb75786072d9b3e0c855eb94",
+    "observation": "Hidden raw server.close callback had one tracked socket still open, despite active=0 and upstreamSockets=0; closed later. Event-backed close/drain now waits for observed zero; a timer can only fail. Directly tested main developer suite without post-close grace."
+  }
+}

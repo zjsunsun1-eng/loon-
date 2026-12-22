@@ -102,3 +102,7 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 
 ## 第二十九阶段：陌生需求综合开发
 [研究、测试和回滚](../loon-practice/phase-29/README.md)。Node/Linux JSC 各24内容组；合成两版schema/policy资产、原子内存代次，不是Loon原生更新或安装证据。P25规则只静态；真实本地HTTP1.1非Loon；1MiB实验通过，而冻结655360 weighted可用性门槛失败。原生1028基线不变、1033仍测试渠道，所有既有真机/版本/规则/内存待办保留。每日官方追踪 active。
+
+
+## 第三十阶段：综合毕业验收
+[最终综合总结](../loon-practice/phase-30/README.md)、[能力地图](../loon-practice/phase-30/CAPABILITY-MAP.md)。三合成领域34/34最终独立组与真本机HTTP/1.1，A Linux JSC旧/新fixture、B多层压缩/版本、C有限32KiB工作集655360weighted cap；旧大体内存与45秒/可用性门槛仍未通过。App Store 3.5.4公开不含Build，1028项目基线、1033TestFlight另列；没有新增真机/H2/H3/真实HAR。每日版本追踪保持，不自动建31阶段。

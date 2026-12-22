@@ -1,0 +1,22 @@
+e551f432a2c6e4e4ffbe26638223e35233c40c72
+79bcad59b7ff9223a63b0865bd6126675b81f84b
+9eff8cc5c27eb7be0ebec9ec2b706c895c1e79a9
+c25f84e561a0ea5fe561e849e83b8551f9ff514e
+1c5b5b763b8e2842dac36bbf2b481c804f932da1
+42cd944e2be3b6592bce2cb849e4e731c592be64
+✔ scope, unknown/colliding writers and incompleteness are distinct and never run the callback (2.452561ms)
+✔ release CAS and ABA protect late results; same ticket never binds two tasks (4.633091ms)
+✔ late physical work holds bytes through timeout and duplicate cannot retake slot (31.003886ms)
+✔ bounded edits no-op, oversized exact pass, asynchronous worker faults explicit (0.895774ms)
+✔ actual real owner edit, known collisions/stale protected and status exact-pass (61.482317ms)
+✔ actual forged worker corruption and racing publication cannot ship edited bytes (11.632312ms)
+✔ actual truncated/stalled/peer abort/no-ingress evidence stay distinct and resources drain (280.294566ms)
+✔ actual capacity rejection happens before source observation; absent ticket differs from accepted ingress (247.690278ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 775.566051
