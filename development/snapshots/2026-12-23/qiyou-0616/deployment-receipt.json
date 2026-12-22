@@ -1,0 +1,18 @@
+{
+  "source_commit": "2d99eaf42aa54aa41765d433a119ef277b74f08c",
+  "subscription": "https://loon-sunsun.vercel.app/qiyou.plugin",
+  "version_date": "2026-12-23 06:16",
+  "deployment_id": "dpl_qsjWbXqYZjsHfgyDePQja24kDgUK",
+  "prior_deployment": "dpl_2MK3XC1G3rnHxiph2ytcmaiSWatj",
+  "state": "READY",
+  "http_200_count": 32,
+  "unchanged_non_target": 31,
+  "new": {
+    "path": "qiyou.plugin",
+    "sha1": "0814dafc62c03bd138337fe11e53e57ebfd8403a",
+    "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e",
+    "bytes": 4564
+  },
+  "verified_at": "2026-12-22T22:20:29.186Z",
+  "device_verified": false
+}
