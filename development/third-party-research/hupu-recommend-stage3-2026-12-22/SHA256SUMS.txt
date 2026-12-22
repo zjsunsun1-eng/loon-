@@ -1,0 +1,2 @@
+5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160  hupu-recommend-lab-r3.js
+b826e5b66e6354ec74803bf55291779f0e93beaf865c1f5691f140098fea1b12  hupu-recommend-lab-r3.plugin

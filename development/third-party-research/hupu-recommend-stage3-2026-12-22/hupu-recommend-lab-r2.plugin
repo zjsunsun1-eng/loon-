@@ -1,0 +1,13 @@
+#!name=虎扑首页推荐广告位·独立实验 r2
+#!desc=仅推荐流独立广告位，默认关闭；不修改正式插件。Script v2 Build 983+，目标 Loon 3.5.4(1028)。
+#!version=0.1.2
+#!loon_version=3.5.4(1028)
+#!date=2026-12-22 15:25
+#!icon=https://loon-sunsun.vercel.app/hupu-icon-clean.png
+#!tag=独立实验,虎扑
+[Argument]
+recommend_lab_r2 = switch,false,tag=推荐流广告位实验
+[Script]
+response if ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/[0-9]+\/[0-9]+(?:\.[0-9]+)+\/bbsallapi\/recommend\/v2\/getRecommendList(?:\?[^\s\x00-\x1f\x7f#\\]*)?$/ && ${request.method} == "GET" && ${response.status} == 200 && ${response.header['Content-Type']} ~= /^application\/json(?:[ \t]*;[ \t]*charset[ \t]*=[ \t]*(?:utf-8|"utf-8"))?$/i then script("hupu-recommend-lab-r2.js", {${recommend_lab_r2}}) with enable=${recommend_lab_r2}, requires_body=true, binary_body_mode=true, timeout=5, tag="推荐流广告位实验r2"
+[MitM]
+hostname = bbs.mobileapi.hupu.com

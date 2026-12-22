@@ -1,0 +1,13 @@
+{
+  "scope": "actual captured target URLs checked against existing own patterns using ECMAScript regex, no Loon engine; flags ignored conservatively",
+  "ownPatterns": 50,
+  "realTargets": 5,
+  "ownUrlMatches": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "explicitThirdPartyOverlap": "Cloinhc HupuClean.lpx line 27 same route body rewrite; can suppress candidate script per official docs"
+}

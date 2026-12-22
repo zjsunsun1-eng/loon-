@@ -1,0 +1,133 @@
+✔ positive identity-without-length, gzip-metadata/no-length same text bytes (7.850102ms)
+✔ actual compressed and conflicting length are opaque (8.609709ms)
+✔ strict aliases and controls; accepted fresh pagination query (16.695082ms)
+✔ strict flags and probe non-writing (15.514104ms)
+✔ mixed unknown, duplicate positions, alternate placement types remain byte-order stable (2.116295ms)
+✔ invalid UTF8, duplicate decoded keys, malformed input, boundary protect complete original (12.181082ms)
+✔ abnormal response headers, Range and trailers bypass (25.917137ms)
+✖ response no-transform is fail-open (2.776902ms)
+✖ request no-transform and duplicate cache-control are fail-open (4.18534ms)
+✖ request conditional is fail-open (1.609591ms)
+✖ body-only edit must not leave a stale Last-Modified validator (2.546125ms)
+✔ throwing getters fail closed and still call done once (2.441767ms)
+✖ Set-Cookie on response prevents edit; unused request Cookie accessor not inspected (1.438361ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 8
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 204.271409
+
+✖ failing tests:
+
+test at ../../..hupu-stage3-independent.test.cjs:59:1
+✖ response no-transform is fail-open (2.776902ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at off (hupu-stage3-independent.test.cjs:18:22)
+      at TestContext.<anonymous> (hupu-stage3-independent.test.cjs:59:44)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../..hupu-stage3-independent.test.cjs:60:1
+✖ request no-transform and duplicate cache-control are fail-open (4.18534ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at off (hupu-stage3-independent.test.cjs:18:22)
+      at TestContext.<anonymous> (hupu-stage3-independent.test.cjs:61:2)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../..hupu-stage3-independent.test.cjs:64:1
+✖ request conditional is fail-open (1.609591ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at off (hupu-stage3-independent.test.cjs:18:22)
+      at TestContext.<anonymous> (hupu-stage3-independent.test.cjs:64:42)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../..hupu-stage3-independent.test.cjs:65:1
+✖ body-only edit must not leave a stale Last-Modified validator (2.546125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at off (hupu-stage3-independent.test.cjs:18:22)
+      at TestContext.<anonymous> (hupu-stage3-independent.test.cjs:65:71)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../..hupu-stage3-independent.test.cjs:70:1
+✖ Set-Cookie on response prevents edit; unused request Cookie accessor not inspected (1.438361ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at off (hupu-stage3-independent.test.cjs:18:22)
+      at TestContext.<anonymous> (hupu-stage3-independent.test.cjs:71:2)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

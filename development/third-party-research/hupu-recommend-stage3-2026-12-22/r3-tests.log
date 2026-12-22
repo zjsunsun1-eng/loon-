@@ -1,0 +1,17 @@
+Node v24.24.0 core 14/14 [
+  'identity exact bytes',
+  'all seven explicit placements preserves nonempty normal data and metadata',
+  'tail and interior gap exact',
+  'schema and normal data anchored',
+  'unknown or rounded is_ad not selected',
+  'strict duplicate, reserved keys, bad UTF8, malformed',
+  'status method URL and Boolean exact',
+  'seven other envelopes no-op',
+  'conflicting duplicate position now fails closed',
+  'conditional and no-transform validators pass unchanged',
+  'gzip decoded exact matches modeled capture metadata',
+  'raw gzip and invalid/json-undocumented encoding no-op',
+  'over-limit, complete headerless-length identity, nonbinary, request Range',
+  'probe taxonomy and no raw content output'
+]
+Node adapter: 3/3, exactly one $done each

@@ -1,0 +1,351 @@
+{
+  "conflict-hupu-r3.json": {
+    "counts": {
+      "pluginPairs": 1,
+      "actionPairs": 1227,
+      "disjoint": 704,
+      "overlap": 0,
+      "unknown": 510,
+      "inactive": 13,
+      "conditional": 510,
+      "exactDuplicates": 1,
+      "routePolicy": 0,
+      "dnsUnknown": 0,
+      "mitmOverlap": 1,
+      "mitmRouteOverlap": 0,
+      "unknownLines": 3,
+      "reportOmitted": 212
+    },
+    "candidate_file": {
+      "id": "input02",
+      "actions": 1,
+      "unknown": 1
+    },
+    "reported_candidate_findings": [],
+    "strict_exit": 2,
+    "limitations": "P14 static parser only, unknown/omitted findings retained in counts, no claim actual Loon/80 plugins"
+  },
+  "conflict-cloinhc-r3.json": {
+    "counts": {
+      "pluginPairs": 1,
+      "actionPairs": 91,
+      "disjoint": 0,
+      "overlap": 0,
+      "unknown": 91,
+      "inactive": 0,
+      "conditional": 13,
+      "exactDuplicates": 1,
+      "routePolicy": 0,
+      "dnsUnknown": 0,
+      "mitmOverlap": 1,
+      "mitmRouteOverlap": 0,
+      "unknownLines": 1,
+      "reportOmitted": 0
+    },
+    "candidate_file": {
+      "id": "input02",
+      "actions": 1,
+      "unknown": 1
+    },
+    "reported_candidate_findings": [
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 25,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 26,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 27,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 28,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 29,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 30,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 31,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 32,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 33,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 34,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 35,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 36,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "body-writer-suppresses-script",
+        "severity": "review",
+        "urlEvidence": "unknown",
+        "condition": "unknown",
+        "order": "unknown",
+        "left": {
+          "plugin": "input01",
+          "line": 37,
+          "phase": "response"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 11,
+          "phase": "response"
+        },
+        "suggestion": "以单正文处理者为候选，先做关闭与保护功能对照。"
+      },
+      {
+        "code": "exact-duplicate",
+        "severity": "info",
+        "urlEvidence": "metadata-only",
+        "condition": "metadata-only",
+        "order": "not-modeled",
+        "left": {
+          "plugin": "input01",
+          "line": 40,
+          "phase": "network"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 13,
+          "phase": "network"
+        },
+        "suggestion": "先核对来源与实际启用状态；报告本身不删规则。"
+      },
+      {
+        "code": "shared-mitm-metadata",
+        "severity": "info",
+        "urlEvidence": "overlap",
+        "condition": "metadata-only",
+        "order": "not-modeled",
+        "left": {
+          "plugin": "input01",
+          "line": 40,
+          "phase": "network"
+        },
+        "right": {
+          "plugin": "input02",
+          "line": 13,
+          "phase": "network"
+        },
+        "suggestion": "共用域名不等于冲突；只核对已授权加载配置。"
+      }
+    ],
+    "strict_exit": 2,
+    "limitations": "P14 static parser only, unknown/omitted findings retained in counts, no claim actual Loon/80 plugins"
+  },
+  "conflict-own-r3.json": {
+    "counts": {
+      "pluginPairs": 45,
+      "actionPairs": 24555,
+      "disjoint": 5396,
+      "overlap": 53,
+      "unknown": 19093,
+      "inactive": 13,
+      "conditional": 19146,
+      "exactDuplicates": 1,
+      "routePolicy": 0,
+      "dnsUnknown": 0,
+      "mitmOverlap": 1,
+      "mitmRouteOverlap": 0,
+      "unknownLines": 10,
+      "reportOmitted": 18848
+    },
+    "candidate_file": {
+      "id": "input10",
+      "actions": 1,
+      "unknown": 1
+    },
+    "reported_candidate_findings": [],
+    "strict_exit": 2,
+    "limitations": "P14 static parser only, unknown/omitted findings retained in counts, no claim actual Loon/80 plugins"
+  }
+}

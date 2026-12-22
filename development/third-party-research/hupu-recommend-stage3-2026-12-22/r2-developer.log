@@ -1,0 +1,19 @@
+Node v24.24.0 core 12/12 [
+  'identity exact bytes',
+  'all seven explicit placements preserves nonempty normal data and metadata',
+  'tail and interior gap exact',
+  'schema and normal data anchored',
+  'unknown or rounded is_ad not selected',
+  'strict duplicate, reserved keys, bad UTF8, malformed',
+  'status method URL and Boolean exact',
+  'seven other envelopes no-op',
+  'gzip decoded exact matches modeled capture metadata',
+  'raw gzip and invalid/json-undocumented encoding no-op',
+  'over-limit, complete headerless-length identity, nonbinary, request Range',
+  'probe taxonomy and no raw content output'
+]
+Node adapter: 3/3, exactly one $done each
+Linux JavaScriptCoreGTK core: ["identity exact bytes","all seven explicit placements preserves nonempty normal data and metadata","tail and interior gap exact","schema and normal data anchored","unknown or rounded is_ad not selected","strict duplicate, reserved keys, bad UTF8, malformed","status method URL and Boolean exact","seven other envelopes no-op","gzip decoded exact matches modeled capture metadata","raw gzip and invalid/json-undocumented encoding no-op","over-limit, complete headerless-length identity, nonbinary, request Range","probe taxonomy and no raw content output"]
+jq-1.7
+{"id":90071992547409931235,"d":1.23000,"is_ad":0,"keep":"A"}
+{"is_ad":1}

@@ -1,0 +1,1 @@
+Pre-run gate: active warm p95 <= 20ms and p99 <= 50ms; independent process RSS delta <= 32 MiB. Research only, not device promotion.

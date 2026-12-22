@@ -1,0 +1,2 @@
+{"scope":"warm isolated Node VM core; private real decoded HAR fixture; no Loon runtime, no raw printed","mode":"off","n":250,"elapsedMs":0.307695,"p50Ms":0.00046,"p95Ms":0.001802,"p99Ms":0.003475,"cpuMs":0.456,"startRssBytes":39268352,"processMaxRSSKiB":38604,"node":"v24.24.0"}
+{"scope":"warm isolated Node VM core; private real decoded HAR fixture; no Loon runtime, no raw printed","mode":"on","n":250,"elapsedMs":1601.635438,"p50Ms":6.144646,"p95Ms":7.617204,"p99Ms":9.574769,"cpuMs":1605.294,"startRssBytes":39002112,"processMaxRSSKiB":59384,"node":"v24.24.0"}

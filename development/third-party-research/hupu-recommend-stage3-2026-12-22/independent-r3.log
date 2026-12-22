@@ -1,0 +1,24 @@
+✔ positive identity-without-length, gzip-metadata/no-length same text bytes (7.581714ms)
+✔ actual compressed and conflicting length are opaque (8.550617ms)
+✔ strict aliases and controls; accepted fresh pagination query (14.881852ms)
+✔ strict flags and probe non-writing (7.516926ms)
+✔ mixed unknown, unique positive placements and lexical survivor protections (2.267576ms)
+✔ invalid UTF8, duplicate decoded keys, malformed input, boundary protect complete original (10.5577ms)
+✔ abnormal response headers, Range and trailers bypass (13.147732ms)
+✔ response no-transform is fail-open (1.634379ms)
+✔ request no-transform and duplicate cache-control are fail-open (4.662523ms)
+✔ request conditional is fail-open (0.784164ms)
+✔ body-only edit must not leave a stale Last-Modified validator (0.785847ms)
+✔ throwing getters fail closed and still call done once (3.095847ms)
+✔ Set-Cookie on response prevents edit; unused request Cookie accessor not inspected (2.51546ms)
+✔ repeat confirmed position or unknown extension in same position rescinds all edits (2.407517ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 203.926999
+d271d50df0200f330a17a9208a5a5b5ee13eceee
+f69d0a4e0fc3f722c40efce46c5153305fd0ac5e

@@ -1,0 +1,46 @@
+✔ preflight CLI redacts paths and explicit mock routes (287.302268ms)
+✔ request Header and response Script only (3.046764ms)
+✔ cross-plugin body and Script (0.468007ms)
+✔ two body writers with final order unknown (0.336709ms)
+✔ same route scripts with complementary toggle (0.354546ms)
+✔ near path is not literal match (0.341596ms)
+✔ unknown regex scope (0.216146ms)
+✔ request mock/terminal and later writer (0.183778ms)
+✔ current opt-out and missing explicit Build (0.338802ms)
+✔ labeled subset oracle incl query order, percent slash, path case, port and boundary (5.907336ms)
+✔ normal multi-stage, early mock, explicit encoding dependency and header clash (2.179253ms)
+✔ load order explicit, not inferred from supplied file order; inactive and same-name plugin switches (1.056547ms)
+✔ unrecognized OR may not prove disjoint, legacy matching stays opaque (6.156714ms)
+✔ unknown head details cannot imply same writer; same line duplicate actions not duplicate rules (0.57571ms)
+✔ domain exact/suffix boundary, metadata only, not a clinical routing decision (0.630532ms)
+✔ 80 plugins 3160 pairs: independent simplistic exact route oracle, dense and opaque budgets (74.685295ms)
+✔ preserve high-priority findings even after report cap; no payload reflection (4.855538ms)
+✔ mandatory fixed origin can prove disjoint even when path opaque; an alternative cannot (0.333864ms)
+✔ query-marker with end guard is opaque rather than arbitrary query; action indices preserve same-line order (0.913411ms)
+✔ unsupported predicate cannot warrant disjoint; Unicode Loon folding is unknown (3.346547ms)
+✔ known URL intersection with unknown toggles precedes opaque review under report truncation (3.596144ms)
+✔ declared switch and anchored v2 selector (5.79728ms)
+✔ opaque optional, unanchored, unsupported and modified regexes (2.01138ms)
+✔ script enable and guarded flags (0.925078ms)
+✔ action chains preserve order and ignore quoted pipe/then (0.622701ms)
+✔ response mocks are terminal, distinct from body rewrite (0.265792ms)
+✔ legacy role detection remains opaque (1.080613ms)
+✔ network sections are metadata only, with no target policy text (0.974173ms)
+✔ line, payload, adapter mode and unknown-section safety checks (5.210705ms)
+✔ reserved flag names and conflicting predicates are opaque (0.610813ms)
+✔ unknown action and undocumented Flag wrapper do not gain confidence (0.669321ms)
+✔ dotted lookalikes, malformed outer calls and arity remain opaque (2.21007ms)
+✔ historical Weibo pattern reproduced only in toy model: second writer does not execute (2.364914ms)
+✔ two scripts: swapping supplied order changes the first output (0.375577ms)
+✔ body order and non-idempotent repeated delete-by-position (0.422489ms)
+✔ headers alone do not suppress body script; response mock has no upstream (0.30393ms)
+✔ Hupu empty default tab negative is a toy renderer, not a diagnosis (0.348577ms)
+✔ toy callbacks failing mid-change preserve pre-step data, then halt in our harness only (0.339323ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 454.3647
