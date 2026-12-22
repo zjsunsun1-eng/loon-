@@ -1,0 +1,296 @@
+{
+  "asset_id": 920927899,
+  "size": 30980957,
+  "sha256": "ed03c38b91e44b630745b239cef4568f09c206b1fbe50ba3348954c027bb4609",
+  "uploaded_beijing": "2026-12-22 18:18:17",
+  "started_beijing": "2026-12-22 18:17:15",
+  "exchanges": 282,
+  "inspection_job": 157559099430,
+  "replay_job": 157559990912,
+  "ai_shape": [
+    [
+      24,
+      "captured",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      24,
+      "original",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      50,
+      "captured",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      50,
+      "original",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      106,
+      "captured",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      106,
+      "original",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      131,
+      "captured",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      131,
+      "original",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      167,
+      "captured",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ],
+    [
+      167,
+      "original",
+      {
+        "top_title_exact": true,
+        "bot_nick": true,
+        "ai_desc": true,
+        "group_length": 1,
+        "vote_list_type": "list",
+        "create_source": 16,
+        "vote_type": 0,
+        "verify_type": 0,
+        "show_type": 2,
+        "resultpage_type": 0
+      }
+    ]
+  ],
+  "related_search_shape": [
+    [
+      205,
+      "captured",
+      "/2/searchall",
+      2,
+      [
+        42,
+        17
+      ],
+      true
+    ],
+    [
+      205,
+      "original",
+      "/2/searchall",
+      2,
+      [
+        42,
+        17
+      ],
+      true
+    ]
+  ],
+  "real_replay": [
+    [
+      24,
+      "captured",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      24,
+      "original",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      50,
+      "captured",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      50,
+      "original",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      89,
+      "captured",
+      "/2/statuses/container_detail",
+      0
+    ],
+    [
+      89,
+      "original",
+      "/2/statuses/container_detail",
+      0
+    ],
+    [
+      106,
+      "captured",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      106,
+      "original",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      123,
+      "captured",
+      "/2/statuses/container_detail",
+      0
+    ],
+    [
+      123,
+      "original",
+      "/2/statuses/container_detail",
+      0
+    ],
+    [
+      131,
+      "captured",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      131,
+      "original",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      167,
+      "captured",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      167,
+      "original",
+      "/2/statuses/container_detail",
+      1
+    ],
+    [
+      205,
+      "captured",
+      "/2/searchall",
+      1
+    ],
+    [
+      205,
+      "original",
+      "/2/searchall",
+      1
+    ]
+  ],
+  "synthetic_jq": 78,
+  "iphone": "pending"
+}
