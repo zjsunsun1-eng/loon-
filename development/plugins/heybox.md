@@ -51,3 +51,5 @@ api.xiaoheihe.cn/bbs/app/link/tree/v2、link/web/view、feeds：result.link/link
 完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
 
 - 2026-12-15 14:22 北京时间：用户要求将小黑盒正文底部「活动」标签直接更新正式净化。HAR1327 实际读取11908795 bytes/149条，api.xiaoheihe.cn/bbs/app/link/tree/v2 两份成功响应 result.link.body.text 为内嵌JSON数组，各有一个 type=simple_card、simple_card.title=活动；/bbs/app/feeds 一份预加载 result.links[].link_content.preload_detail.body.text 有同类卡片。实际jq回放三处各去1项，其他字段和正文数组元素不变。新增独立默认开启 activity_card，22→23开关；仅匹配上述两个接口，精确过滤活动卡片，异常及无目标保持原字符串；不改首页外层底部话题标签、其他卡片、正文/图片/评论、游戏库JS及原22开关。源码 heybox.plugin commit a8ab7f3f358f462055a2ee45cd521bbcfcebbb0d blob dd5f5aab3846ab2c91dbb9233cf1c818aef299a3。保留线上现有 Vercel JS URL 映射；旧部署文件UID复用，预览 dpl_EAg9qVYZcHWBujMunsJEKAAzQRvo、正式 dpl_J95nkZ19bZUJ2dYppL3i2kK3bVcs 均 READY/HTTP200，线上与预期源码一致，18文件仅heybox.plugin UID变化，其他17不变。原订阅 https://loon-sunsun.vercel.app/heybox.plugin；回滚 dpl_CfhgZRvuMxwCHSTNVmXts4qZKsEg。按用户明确要求直接正式发布，尚待真机确认，不上传原HAR。
+
+- 2026-12-22 第六阶段：[64 组真实对照](../loon-practice/phase-6/README.md)与十段无目标内嵌 JSON 原样；游戏库候选少做序列化只经 3,072 组合合成检查。线上 12-15 14:22 / 23 开关只读一致，未更新。

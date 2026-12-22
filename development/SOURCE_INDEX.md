@@ -65,3 +65,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - 微博第四阶段：[提取器](loon-practice/phase-4/extract.py)、[对照](loon-practice/phase-4/compare.cjs)、[脱敏日志](loon-practice/phase-4/REPLAY_RESULTS.json)。冻结合规源脚本，原始 HAR 不入库。
 
 - 2026-12-22 第五阶段：[当前各插件 GitHub blob 和线上只读哈希](loon-practice/phase-5/PROJECTS.json)、[独立测试代码](loon-practice/phase-5/cross-lab.test.cjs)、[真实回放计数](loon-practice/phase-5/RESULTS.json)。原始 HAR 不入库。
+
+- 第六阶段：[小黑盒独立 jq、脚本性能与脱敏日志](loon-practice/phase-6/README.md)；正式配置与独立候选分开。

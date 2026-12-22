@@ -218,3 +218,5 @@
 [测试与回滚](snapshots/2026-12-22/weibo-cleanup-0827/README.md)
 
 - 第五阶段 [双项目离线报告](loon-practice/phase-5/README.md)：36/36 合成及独立复核；HAR target 与档案总交换分开；长整数原字节保护回归；不计 Device Pass。
+
+- 小黑盒第六阶段 [离线结果](loon-practice/phase-6/RESULTS.json)：真实 HAR 1327 仅确认已有相关搜索与活动类型；游戏库穷举和基准仅模拟，未运行 iPhone，不计真机通过。

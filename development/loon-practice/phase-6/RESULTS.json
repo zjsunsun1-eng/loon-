@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "phase": 6,
+  "source_snapshot": "7618dd5f6343fbc47745da0f8ec04a6914a57cb7",
+  "runtime": "Linux; Node VM v24.24.0 and jq 1.7; not iPhone/Loon",
+  "har": {
+    "reopened_captures": 1,
+    "upload_beijing": "2026-12-15 14:22:24",
+    "activity": 3,
+    "case_responses": 64,
+    "exact_search_cards": 2,
+    "feed": 1,
+    "feed_ads": 0,
+    "feed_rows": 10,
+    "nested_strings": 12,
+    "original": 3,
+    "target_route_exchanges": 3,
+    "total_exchanges": 149,
+    "tree": 2,
+    "unchanged_non_target_strings": 10
+  },
+  "simulated": {
+    "jq_assertions": 25,
+    "node_test_groups": 6,
+    "store_switch_offset_combinations": 3072,
+    "repeated_per_combination": 1,
+    "store_real_responses": 0,
+    "store_benchmark": {
+      "bytes": 526915,
+      "retained_items": 4000,
+      "repetitions_per_arm": 12,
+      "baseline_ms": 13.129,
+      "candidate_ms": 4.463,
+      "scope": "Node VM with allocation/VM overhead; medians, not mobile timing"
+    }
+  },
+  "assets": {
+    "nested_code_sha256": "5ac05f0cbab25930419e6b141554efa9168737fa6d47cce4804f57c757ea338c",
+    "store_test_sha256": "54fbd2afba53b79313eb91f4cd6b9da455f6d00a4834916c4c701e2ddf3f9127"
+  },
+  "iphone": 0,
+  "production_edits": 0,
+  "deployments": 0
+}

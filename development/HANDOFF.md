@@ -445,3 +445,6 @@ module.exports = {transform, diagnose};
 
 ### 2026-12-22 · Loon 多插件第五阶段
 [虎扑、直播吧跨项目验证](loon-practice/phase-5/README.md)：四份真实 HAR、36 项独立测试；新候选未导入 iPhone、正式订阅不变。[下一阶段](loon-practice/phase-5/NEXT_STAGE.md)小黑盒优先。
+
+### 2026-12-22 · 第六阶段小黑盒
+[隔离验收](loon-practice/phase-6/README.md)：3 条原始响应、64 组真实回放；游戏库 3,072 组合仅模拟。保持正式订阅，虎扑及直播吧真机待办不变。[第七阶段游民星空](loon-practice/phase-6/NEXT_STAGE.md)。
