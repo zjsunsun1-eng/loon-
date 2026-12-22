@@ -1,0 +1,19 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "durationMs": 10004.406,
+  "rulesInSupportedUnion": 32,
+  "acceptedPatternChars": 1921,
+  "unsupportedPatternChars": 8003,
+  "attempts": 66550,
+  "failures": 0,
+  "processMaxRSSKiB": 60952,
+  "heapSampledHighBytes": 16164488,
+  "latencyMs": {
+    "samples": 12000,
+    "p50": 0.137077,
+    "p95": 0.243979,
+    "p99": 0.420415
+  }
+}

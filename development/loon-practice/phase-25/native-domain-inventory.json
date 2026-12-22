@@ -1,0 +1,77 @@
+[
+  {
+    "path": "zhibo8.plugin",
+    "sha": "3210cf9ccad73b2259338110b17e22603d41d875",
+    "line": 103,
+    "raw": "DOMAIN,ggck.qiumibao.com,REJECT",
+    "parsed": {
+      "status": "supported",
+      "raw": "DOMAIN,ggck.qiumibao.com,REJECT",
+      "type": "DOMAIN",
+      "domain": "ggck.qiumibao.com",
+      "policy": "REJECT"
+    },
+    "exact": true,
+    "near": false
+  },
+  {
+    "path": "zhibo8.plugin",
+    "sha": "3210cf9ccad73b2259338110b17e22603d41d875",
+    "line": 104,
+    "raw": "DOMAIN,impress.qiumibao.com,REJECT",
+    "parsed": {
+      "status": "supported",
+      "raw": "DOMAIN,impress.qiumibao.com,REJECT",
+      "type": "DOMAIN",
+      "domain": "impress.qiumibao.com",
+      "policy": "REJECT"
+    },
+    "exact": true,
+    "near": false
+  },
+  {
+    "path": "gamersky.plugin",
+    "sha": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+    "line": 23,
+    "raw": "DOMAIN,ad.gamersky.com,REJECT",
+    "parsed": {
+      "status": "supported",
+      "raw": "DOMAIN,ad.gamersky.com,REJECT",
+      "type": "DOMAIN",
+      "domain": "ad.gamersky.com",
+      "policy": "REJECT"
+    },
+    "exact": true,
+    "near": false
+  },
+  {
+    "path": "gamersky.plugin",
+    "sha": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+    "line": 24,
+    "raw": "DOMAIN,ads.gamersky.com,REJECT",
+    "parsed": {
+      "status": "supported",
+      "raw": "DOMAIN,ads.gamersky.com,REJECT",
+      "type": "DOMAIN",
+      "domain": "ads.gamersky.com",
+      "policy": "REJECT"
+    },
+    "exact": true,
+    "near": false
+  },
+  {
+    "path": "gamersky.plugin",
+    "sha": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+    "line": 25,
+    "raw": "DOMAIN,tracking.gamersky.com,REJECT",
+    "parsed": {
+      "status": "supported",
+      "raw": "DOMAIN,tracking.gamersky.com,REJECT",
+      "type": "DOMAIN",
+      "domain": "tracking.gamersky.com",
+      "policy": "REJECT"
+    },
+    "exact": true,
+    "near": false
+  }
+]

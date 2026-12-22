@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "native domain membership is whole DNS labels, not a raw string suffix",
+      "pass": true
+    },
+    {
+      "name": "comparison witnesses differentiate suffix, exact, policy and root-labeled scope",
+      "pass": true
+    },
+    {
+      "name": "unsupported syntax cannot be equated even with itself; surrounding rule semantics unknown",
+      "pass": true
+    },
+    {
+      "name": "canonical DNS excludes malformed, ambiguous and non-domain inputs for both parser and matcher",
+      "pass": true
+    }
+  ]
+}

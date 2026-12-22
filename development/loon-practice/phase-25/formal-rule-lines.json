@@ -1,0 +1,923 @@
+{
+  "scope": "Static line classification; no repo regex/JS/jq evaluation",
+  "frozenCommit": "99e90362d5b67292839f92bb777ee7a785c3f196",
+  "rows": [
+    {
+      "path": "hupu.plugin",
+      "sha": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "sections": {
+        "[Argument]": 40,
+        "[Rewrite]": 49,
+        "[Script]": 1,
+        "[MITM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 47,
+        "response response.body.mock": 2,
+        "http-request": 1
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          77,
+          78,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          113,
+          114,
+          115,
+          116,
+          117,
+          119,
+          122
+        ],
+        "response response.body.mock": [
+          75,
+          76
+        ],
+        "http-request": [
+          125
+        ]
+      },
+      "lexicalHintLines": {
+        "[^": [
+          63,
+          67,
+          73,
+          76,
+          77,
+          78,
+          89,
+          90,
+          92,
+          94,
+          98,
+          102,
+          103,
+          114,
+          115,
+          119
+        ],
+        "|=": [
+          63,
+          68,
+          69,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          93,
+          94,
+          96,
+          99,
+          100,
+          102,
+          107,
+          108,
+          109,
+          110,
+          111,
+          113,
+          114,
+          116,
+          122
+        ],
+        "map(": [
+          63,
+          64,
+          65,
+          66,
+          68,
+          69,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          96,
+          102,
+          107,
+          108,
+          109,
+          110,
+          111,
+          116,
+          122
+        ],
+        "(?!": [
+          64,
+          114
+        ],
+        "(?=": [
+          67
+        ],
+        "contains(": [
+          122
+        ]
+      }
+    },
+    {
+      "path": "zhibo8.plugin",
+      "sha": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "sections": {
+        "[Argument]": 92,
+        "[Rule]": 2,
+        "[Rewrite]": 102,
+        "[Script]": 1,
+        "[MITM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 95,
+        "request reject_array": 5,
+        "request reject_dict": 1,
+        "response response.body.replace": 1,
+        "response script": 1
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          107,
+          108,
+          114,
+          115,
+          116,
+          117,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          208,
+          209,
+          211
+        ],
+        "request reject_array": [
+          110,
+          111,
+          112,
+          113,
+          144
+        ],
+        "request reject_dict": [
+          118
+        ],
+        "response response.body.replace": [
+          119
+        ],
+        "response script": [
+          214
+        ]
+      },
+      "lexicalHintLines": {
+        "map(": [
+          107,
+          108,
+          115,
+          117,
+          124,
+          127,
+          128,
+          129,
+          130,
+          135,
+          136,
+          141,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          211
+        ],
+        "contains(": [
+          107
+        ],
+        "[^": [
+          115,
+          117,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          138,
+          139,
+          144
+        ],
+        "|=": [
+          115,
+          117,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          134,
+          141,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          211
+        ],
+        "(?=": [
+          119
+        ],
+        "(?!": [
+          119
+        ],
+        "body.replace": [
+          119
+        ],
+        "response.status": [
+          214
+        ]
+      }
+    },
+    {
+      "path": "ithome.plugin",
+      "sha": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "sections": {
+        "[Argument]": 5,
+        "[Rewrite]": 6,
+        "[MitM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 5,
+        "legacy Rewrite": 1
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          17,
+          18,
+          19,
+          20,
+          22
+        ],
+        "legacy Rewrite": [
+          23
+        ]
+      },
+      "lexicalHintLines": {
+        "|=": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "map(": [
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "path": "yinxiang.plugin",
+      "sha": "bd08a0f0dc14191a5a5777247bdd80a3e57888d3",
+      "sections": {
+        "[Argument]": 2,
+        "[Script]": 1,
+        "[Mitm]": 1
+      },
+      "actions": {
+        "response script": 1
+      },
+      "actionLines": {
+        "response script": [
+          15
+        ]
+      },
+      "lexicalHintLines": {
+        ".*": [
+          15
+        ],
+        "request.method": [
+          15
+        ],
+        "response.status": [
+          15
+        ]
+      }
+    },
+    {
+      "path": "heybox.plugin",
+      "sha": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "sections": {
+        "[Argument]": 23,
+        "[Rewrite]": 19,
+        "[Script]": 1,
+        "[MitM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 19,
+        "response script": 1
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          52,
+          54,
+          55,
+          57,
+          58,
+          60
+        ],
+        "response script": [
+          63
+        ]
+      },
+      "lexicalHintLines": {
+        "|=": [
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          52,
+          57
+        ],
+        "map(": [
+          38,
+          39,
+          40,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          52
+        ],
+        "fromjson": [
+          38,
+          39,
+          40,
+          45
+        ],
+        "try ": [
+          38,
+          39,
+          40,
+          45
+        ],
+        "catch ": [
+          38,
+          39,
+          40,
+          45
+        ],
+        "contains(": [
+          42
+        ],
+        "response.status": [
+          63
+        ]
+      }
+    },
+    {
+      "path": "daysmatter.plugin",
+      "sha": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "sections": {
+        "[Rewrite]": 5,
+        "[MitM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 5
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "lexicalHintLines": {
+        "[^": [
+          13
+        ]
+      }
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "sha": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "sections": {
+        "[Argument]": 19,
+        "[Script]": 2,
+        "[Rewrite]": 13,
+        "[Mitm]": 1
+      },
+      "actions": {
+        "response script": 2,
+        "response response.json.jq": 13
+      },
+      "actionLines": {
+        "response script": [
+          47,
+          48
+        ],
+        "response response.json.jq": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ]
+      },
+      "lexicalHintLines": {
+        "response.status": [
+          47,
+          48,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "|=": [
+          51,
+          52,
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "map(": [
+          51,
+          52,
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "try ": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "catch ": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "contains(": [
+          52,
+          53,
+          54
+        ]
+      }
+    },
+    {
+      "path": "gamersky.plugin",
+      "sha": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "sections": {
+        "[Argument]": 11,
+        "[Rule]": 3,
+        "[Rewrite]": 9,
+        "[Script]": 2,
+        "[MITM]": 1
+      },
+      "actions": {
+        "request request.header.set": 1,
+        "response response.json.jq": 4,
+        "request reject": 3,
+        "request reject_dict": 1,
+        "response script": 2
+      },
+      "actionLines": {
+        "request request.header.set": [
+          28
+        ],
+        "response response.json.jq": [
+          29,
+          30,
+          34,
+          36
+        ],
+        "request reject": [
+          31,
+          32,
+          33
+        ],
+        "request reject_dict": [
+          35
+        ],
+        "response script": [
+          38,
+          39
+        ]
+      },
+      "lexicalHintLines": {
+        "|=": [
+          30
+        ],
+        "response.status": [
+          38,
+          39
+        ]
+      }
+    },
+    {
+      "path": "sunlogin.plugin",
+      "sha": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "sections": {
+        "[Rewrite]": 1,
+        "[MITM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 1
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          10
+        ]
+      },
+      "lexicalHintLines": {}
+    },
+    {
+      "path": "manga.plugin",
+      "sha": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "sections": {
+        "[Argument]": 24,
+        "[Rewrite]": 24,
+        "[MitM]": 1
+      },
+      "actions": {
+        "response response.json.jq": 14,
+        "request reject_dict": 10
+      },
+      "actionLines": {
+        "response response.json.jq": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          57,
+          58,
+          59
+        ],
+        "request reject_dict": [
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ]
+      },
+      "lexicalHintLines": {
+        "|=": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          57,
+          58,
+          59
+        ],
+        "map(": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          57,
+          58,
+          59
+        ],
+        "try ": [
+          44
+        ]
+      }
+    }
+  ]
+}

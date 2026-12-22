@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "parentheses and AND/OR precedence are parsed, not string-normalized",
+      "pass": true
+    },
+    {
+      "name": "regex delimiters, escaped slash and bracket class contain pipes and slash without creating actions",
+      "pass": true
+    },
+    {
+      "name": "raw strings do not expand variables; doubled ticks, quoted escapes and header normalization",
+      "pass": true
+    },
+    {
+      "name": "required capture remains under all matching paths; optional index retained as capture",
+      "pass": true
+    },
+    {
+      "name": "phase and type validation; unknown action/variable/expression retained raw",
+      "pass": true
+    },
+    {
+      "name": "Script guard cannot be bypassed through alternate condition; action/options order stays visible",
+      "pass": true
+    },
+    {
+      "name": "Legacy and Argument variants remain separate from Modern grammar",
+      "pass": true
+    },
+    {
+      "name": "malformed and excluded regex/captures return original raw; regexes never executed",
+      "pass": true
+    }
+  ]
+}

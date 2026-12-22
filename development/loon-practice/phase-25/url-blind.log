@@ -1,0 +1,29 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "lexically different branch order, duplicate branches, and singleton optional vs union prove equal",
+      "pass": true
+    },
+    {
+      "name": "query-only expansion and contraction carry exact concrete valid witnesses",
+      "pass": true
+    },
+    {
+      "name": "adjacent path, host, root and lexicographic witness ordering stay exact",
+      "pass": true
+    },
+    {
+      "name": "strict unsupported constructs remain unknown against both supported and identical unsupported source",
+      "pass": true
+    },
+    {
+      "name": "generate a deterministic supported normal form and preserve prefix pairs without widening",
+      "pass": true
+    },
+    {
+      "name": "caps exact and over, reject malformed route fields rather than assume equivalence",
+      "pass": true
+    }
+  ]
+}

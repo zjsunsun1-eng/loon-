@@ -1,0 +1,17 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "numeric sublabels and letter-containing final labels accepted without admitting address-like suffixes",
+      "pass": true
+    },
+    {
+      "name": "longest canonical domain cannot synthesize an overlong subdomain witness",
+      "pass": true
+    },
+    {
+      "name": "domain literal equivalence cannot be inferred between unknown scope variants",
+      "pass": true
+    }
+  ]
+}

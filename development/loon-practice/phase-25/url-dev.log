@@ -1,0 +1,15 @@
+✔ roundtrip normalized route unions including escaped slash alias (3.573198ms)
+✔ symbolic two-query classes, absence witness and empty query witness (0.651906ms)
+✔ domain/path correlation and deterministic witness when branches reorder (0.799099ms)
+✔ unknown unsupported syntax is neither proved nor sampled (1.164182ms)
+✔ three query modes exhaustive pairwise truth table (1.52614ms)
+✔ generation refuses implicit regexp, malformed records and oversized input (0.530723ms)
+✔ proof preserves near-domain and path negatives: branches enumerate only exact tuples (0.948566ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 143.330704

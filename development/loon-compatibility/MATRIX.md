@@ -79,3 +79,8 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 ## 第二十四阶段：版本、HTTP 缓存和加载证据
 
 [矩阵](../loon-practice/phase-24/COMPATIBILITY.md)，#!loon_version最低客户端版本，非资产修订；更新订阅不等于实际加载。公开资源只读 GET 17，无实机；Node实际 HTTP和POSIX原子更新不代表Loon。1028基线不变，1033另列，现有真机待办。
+
+
+## 第二十五阶段：声明规则语义与跨工具边界
+
+[官方与运行时矩阵](../loon-practice/phase-25/COMPATIBILITY.md)：Rewrite 978/Script 983/Argument 733/DOMAIN-WILDCARD 1008；旧式 Script URL 差异、类型绑定、捕获范围和 Rewrite/Script 抑制。Loon 1028基线不变、1033测试版另列；实际 Node/V8 和 Linux JSC 各32合成夹具，正式规则仅静态审计，iPhone待验。每日官方追踪核验 active。

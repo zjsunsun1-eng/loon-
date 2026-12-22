@@ -1,0 +1,22 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "native domain membership is whole DNS labels, not a raw string suffix",
+      "pass": true
+    },
+    {
+      "name": "comparison witnesses differentiate suffix, exact, policy and root-labeled scope",
+      "pass": true
+    },
+    {
+      "name": "unsupported syntax cannot be equated even with itself; surrounding rule semantics unknown",
+      "pass": true
+    },
+    {
+      "name": "canonical DNS excludes malformed, ambiguous and non-domain inputs for both parser and matcher",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: 127.0.0.1\n\nfalse !== null\n\n    at /tmp/p25root/domain-rule.blind.cjs:66:10\n    at test (/tmp/p25root/domain-rule.blind.cjs:11:27)\n    at Object.<anonymous> (/tmp/p25root/domain-rule.blind.cjs:58:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    }
+  ]
+}

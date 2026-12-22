@@ -1,0 +1,9 @@
+PASS saved false survives parameter adapter and suppresses rewrite
+PASS default true suppresses response script without execution
+PASS query widening detected by finite proof and trace counterexample
+PASS symbolic batch vs scalar order preserved
+PASS new schema does not prove promotion, report remains correlation
+PASS source and download proof cannot elevate symbolic trace to actual load
+PASS unsupported regex never executed; old rule preserved
+PASS malformed config is unknown not pass
+{"syntheticContexts":3600,"matched":1200,"unchanged":2400,"failures":0,"elapsedMs":48.603751,"p50":0.007380999999995197,"p95":0.03432200000000307,"p99":0.07581399999999405,"rss":52822016,"node":"v24.24.0"}

@@ -87,3 +87,6 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 第二十三阶段 [诊断、审计与最小复现组件](loon-practice/phase-23/README.md)，严格匿名合成输入；不执行实际插件切换；归约非全局因果证明。
 
 第二十四阶段 [版本资产、证据链及只读公开地址清单](loon-practice/phase-24/README.md)，实验文件限定development，不改变正式发布。
+
+
+第二十五阶段 [规则语言组件及实际测试](loon-practice/phase-25/README.md)；[正式规则静态索引](loon-practice/phase-25/FORMAL-SURVEY.md)，固定10份配置，不执行输入正则、JS或jq。不修改正式源码。

@@ -1,0 +1,29 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "first script choice depends on order independently in each phase",
+      "pass": true
+    },
+    {
+      "name": "matching same-phase body rewrite suppresses script, other phase and nonmatch retain theirs",
+      "pass": true
+    },
+    {
+      "name": "terminal request action blocks scripts and downstream phase",
+      "pass": true
+    },
+    {
+      "name": "same symbolic output shares sampled equivalence; order of two native actions remains distinguishable",
+      "pass": true
+    },
+    {
+      "name": "explicit false wins over default true; missing and mistyped conditions are not silently coerced",
+      "pass": true
+    },
+    {
+      "name": "header predicates and non-proved regexes remain unknown in the bounded trace model",
+      "pass": true
+    }
+  ]
+}
