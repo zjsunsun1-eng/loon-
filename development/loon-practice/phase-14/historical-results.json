@@ -1,0 +1,20 @@
+{
+  "weibo": {
+    "total_exchanges": 65,
+    "target": 3,
+    "http200": 3,
+    "rewrite_nonempty": 3,
+    "hot_label_in_rewrite": 3,
+    "script_empty": 3,
+    "modified_flag": 3
+  },
+  "hupu": {
+    "total_exchanges": 363,
+    "target": 3,
+    "http200": 3,
+    "rewrite_nonempty": 3,
+    "hot_label_in_rewrite": 0,
+    "script_empty": 3,
+    "modified_flag": 3
+  }
+}

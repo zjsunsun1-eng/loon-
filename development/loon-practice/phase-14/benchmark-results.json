@@ -1,0 +1,239 @@
+{
+  "node": "v24.24.0",
+  "cohorts": [
+    {
+      "label": "80 synthetic sparse",
+      "plugins": 80,
+      "rows": 80,
+      "samples": 30,
+      "p50ms": 1.7042749999999955,
+      "p95ms": 3.0601139999999987,
+      "retainedHeapDelta": -20016,
+      "counts": {
+        "pluginPairs": 3160,
+        "actionPairs": 3160,
+        "disjoint": 3160,
+        "overlap": 0,
+        "unknown": 0,
+        "inactive": 0,
+        "conditional": 0,
+        "exactDuplicates": 0,
+        "routePolicy": 0,
+        "dnsUnknown": 0,
+        "mitmOverlap": 0,
+        "mitmRouteOverlap": 0,
+        "unknownLines": 0,
+        "reportOmitted": 0
+      }
+    },
+    {
+      "label": "80 synthetic overlapping",
+      "plugins": 80,
+      "rows": 80,
+      "samples": 30,
+      "p50ms": 1.6299129999999877,
+      "p95ms": 5.081939999999975,
+      "retainedHeapDelta": -392,
+      "counts": {
+        "pluginPairs": 3160,
+        "actionPairs": 3160,
+        "disjoint": 0,
+        "overlap": 3160,
+        "unknown": 0,
+        "inactive": 0,
+        "conditional": 0,
+        "exactDuplicates": 0,
+        "routePolicy": 0,
+        "dnsUnknown": 0,
+        "mitmOverlap": 0,
+        "mitmRouteOverlap": 0,
+        "unknownLines": 0,
+        "reportOmitted": 2860
+      }
+    },
+    {
+      "label": "80 synthetic opaque",
+      "plugins": 80,
+      "rows": 80,
+      "samples": 30,
+      "p50ms": 1.7840449999999919,
+      "p95ms": 2.5213099999999713,
+      "retainedHeapDelta": 107240,
+      "counts": {
+        "pluginPairs": 3160,
+        "actionPairs": 3160,
+        "disjoint": 0,
+        "overlap": 0,
+        "unknown": 3160,
+        "inactive": 0,
+        "conditional": 0,
+        "exactDuplicates": 0,
+        "routePolicy": 0,
+        "dnsUnknown": 0,
+        "mitmOverlap": 0,
+        "mitmRouteOverlap": 0,
+        "unknownLines": 0,
+        "reportOmitted": 2860
+      }
+    },
+    {
+      "label": "10 own archived extracts + 8 third-party-derived shapes + 62 synthetic",
+      "plugins": 80,
+      "rows": 318,
+      "samples": 30,
+      "p50ms": 15.569858000000067,
+      "p95ms": 24.887837999999988,
+      "retainedHeapDelta": 83192,
+      "counts": {
+        "pluginPairs": 3160,
+        "actionPairs": 39978,
+        "disjoint": 12273,
+        "overlap": 2231,
+        "unknown": 25461,
+        "inactive": 13,
+        "conditional": 25738,
+        "exactDuplicates": 0,
+        "routePolicy": 0,
+        "dnsUnknown": 0,
+        "mitmOverlap": 0,
+        "mitmRouteOverlap": 0,
+        "unknownLines": 23,
+        "reportOmitted": 27392
+      }
+    }
+  ],
+  "actualConfigurationNotCollected": true,
+  "formal": [
+    {
+      "id": "daysmatter",
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "excludedLines": 0,
+      "sourceLines": 17,
+      "parsedActions": 5,
+      "unknownLines": 0,
+      "mitmMetadata": 3,
+      "routingMetadata": 0
+    },
+    {
+      "id": "gamersky",
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "excludedLines": 0,
+      "sourceLines": 43,
+      "parsedActions": 11,
+      "unknownLines": 3,
+      "mitmMetadata": 2,
+      "routingMetadata": 3
+    },
+    {
+      "id": "heybox",
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "excludedLines": 2,
+      "sourceLines": 67,
+      "parsedActions": 18,
+      "unknownLines": 1,
+      "mitmMetadata": 1,
+      "routingMetadata": 0
+    },
+    {
+      "id": "hupu",
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "excludedLines": 0,
+      "sourceLines": 129,
+      "parsedActions": 50,
+      "unknownLines": 2,
+      "mitmMetadata": 3,
+      "routingMetadata": 0
+    },
+    {
+      "id": "ithome",
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "excludedLines": 0,
+      "sourceLines": 27,
+      "parsedActions": 6,
+      "unknownLines": 1,
+      "mitmMetadata": 2,
+      "routingMetadata": 0
+    },
+    {
+      "id": "manga",
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "excludedLines": 18,
+      "sourceLines": 63,
+      "parsedActions": 7,
+      "unknownLines": 0,
+      "mitmMetadata": 1,
+      "routingMetadata": 0
+    },
+    {
+      "id": "sunlogin",
+      "path": "sunlogin.plugin",
+      "blob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "excludedLines": 0,
+      "sourceLines": 14,
+      "parsedActions": 1,
+      "unknownLines": 0,
+      "mitmMetadata": 1,
+      "routingMetadata": 0
+    },
+    {
+      "id": "yinxiang",
+      "path": "yinxiang.plugin",
+      "blob": "bd08a0f0dc14191a5a5777247bdd80a3e57888d3",
+      "excludedLines": 0,
+      "sourceLines": 19,
+      "parsedActions": 1,
+      "unknownLines": 1,
+      "mitmMetadata": 1,
+      "routingMetadata": 0
+    },
+    {
+      "id": "zhibo8",
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "excludedLines": 0,
+      "sourceLines": 218,
+      "parsedActions": 104,
+      "unknownLines": 1,
+      "mitmMetadata": 11,
+      "routingMetadata": 2
+    },
+    {
+      "id": "weibo",
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "excludedLines": 2,
+      "sourceLines": 67,
+      "parsedActions": 14,
+      "unknownLines": 14,
+      "mitmMetadata": 1,
+      "routingMetadata": 0
+    }
+  ],
+  "scan": {
+    "declaredPlugins": 10,
+    "declaredRows": 248,
+    "counts": {
+      "pluginPairs": 45,
+      "actionPairs": 23237,
+      "disjoint": 5077,
+      "overlap": 16,
+      "unknown": 18131,
+      "inactive": 13,
+      "conditional": 18147,
+      "exactDuplicates": 0,
+      "routePolicy": 0,
+      "dnsUnknown": 0,
+      "mitmOverlap": 0,
+      "mitmRouteOverlap": 0,
+      "unknownLines": 23,
+      "reportOmitted": 17847
+    },
+    "examples": []
+  }
+}
