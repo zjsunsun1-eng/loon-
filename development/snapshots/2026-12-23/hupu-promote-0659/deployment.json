@@ -1,0 +1,37 @@
+{
+  "source_commit": "7f86b1ed7a37d965e71bac443691e14ddd03d0b7",
+  "source_blob": "8b6294934d9b09843237c22a8745596752fe2760",
+  "production": "https://loon-sunsun.vercel.app/hupu.plugin",
+  "version": "0.2.0",
+  "deployment": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK",
+  "prior_deployment": "dpl_VsfSMmRdxyH5ACsrSX7jx4nuQda8",
+  "test_deployment": "dpl_GCwW7EgcXt7FGS3goTk1ukt51U8V",
+  "verified_at": "2026-12-22T23:00:30.634Z",
+  "status": "READY",
+  "http200": 33,
+  "prior_assets_unchanged": 31,
+  "changed": [
+    "hupu.plugin"
+  ],
+  "added": [
+    "hupu-recommend-lab-r3.js"
+  ],
+  "plugin_sha256": "7eaf467c93f7fc277242a0df696389277c384ea1b977c625cd3d43ef0a820e8b",
+  "script_sha256": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160",
+  "script_url": "https://loon-sunsun.vercel.app/hupu-recommend-lab-r3.js?v=202612221537",
+  "new_har": 0,
+  "device_user_feedback": "昨日测试体验尚可，用户明确批准转正；合并版未真机",
+  "tests": {
+    "core": 14,
+    "adapter": 3,
+    "independent": 14,
+    "integration": 7,
+    "conflict": 38,
+    "static_full_merge": true
+  },
+  "switches": 42,
+  "rewrites": 50,
+  "scripts": 2,
+  "mitm_domains": 3,
+  "actions_runs": 0
+}
