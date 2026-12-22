@@ -1,0 +1,134 @@
+{
+  "source": "19c34589a29cd1c0090c252a8173408334cb2ee3",
+  "version": "2026-12-22 16:40",
+  "subscription": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+  "deployment": "dpl_FCJLqYKd9FLgXcU5qRcLSWBt7uBM",
+  "rollback": "dpl_5bSq7Z7mcZcWTVA8z4goHUVEtUet",
+  "ready": true,
+  "verifiedAnonymousHTTPS": 30,
+  "untouched": 29,
+  "sourceExact": true,
+  "iphone": "pending",
+  "files": [
+    {
+      "name": "bilibili_manga_banner.js",
+      "sha": "bec382ce3060f43b395efb7edf3c0af7434d1a85"
+    },
+    {
+      "name": "bilibili_manga_test.plugin",
+      "sha": "00dd71ed6de4e5fa87c3871611d9aca545f97c9d"
+    },
+    {
+      "name": "daysmatter.plugin",
+      "sha": "884912409dc9be9fd7a3ef26900e9f461895f584"
+    },
+    {
+      "name": "gamersky.js",
+      "sha": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a"
+    },
+    {
+      "name": "gamersky.plugin",
+      "sha": "0e4948798865a9193550bdf39725e19db670918b"
+    },
+    {
+      "name": "heybox.plugin",
+      "sha": "e0c746bac3fc196ee28662e07144a45fa8331e48"
+    },
+    {
+      "name": "heybox_store.js",
+      "sha": "d484ce679599cbe6b5a580569a96c8c7d92aa41e"
+    },
+    {
+      "name": "hupu-icon-clean.png",
+      "sha": "eb7dc1fc9e0d67b7a9c411b361c8bc6998bbfaaf"
+    },
+    {
+      "name": "hupu-icon.jpg",
+      "sha": "86a51dffb48c5644017e555fecbdcfe2b8ba4b17"
+    },
+    {
+      "name": "hupu.plugin",
+      "sha": "12d2b899510d0ac2965a2c87511a5095858a5542"
+    },
+    {
+      "name": "hupu_nav_request.js",
+      "sha": "9746ef2e2d444c0fff43984fc8b0872fcf94c65f"
+    },
+    {
+      "name": "index.html",
+      "sha": "b060d6bc29cbae972c183961ec4ba81eb49a0984"
+    },
+    {
+      "name": "ithome.plugin",
+      "sha": "60017d8e4c9d4c93694baf149b26bb866bcb2a9b"
+    },
+    {
+      "name": "sunlogin.plugin",
+      "sha": "1fe341f4a765af1b80c003f9a3b80050642fab0d"
+    },
+    {
+      "name": "weibo-comment-iron-fan.js",
+      "sha": "e0066b525a41e83723b88601a01277b7972f5334"
+    },
+    {
+      "name": "weibo-comment-iron-fan.plugin",
+      "sha": "97952985b9b3de171e1715bc82c04cd359f8ce19"
+    },
+    {
+      "name": "weibo-comments-banner.js",
+      "sha": "0b6db6055644d74012c28ab424ec496e40a93beb"
+    },
+    {
+      "name": "weibo-comments-compat.js",
+      "sha": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6"
+    },
+    {
+      "name": "weibo-comments-purchase-followup.js",
+      "sha": "c69d63ede884f75e7bf2985121ad156da2aa5461"
+    },
+    {
+      "name": "weibo-comments-purchase.js",
+      "sha": "3292463279cff2291072d84742d98da9e37234be"
+    },
+    {
+      "name": "weibo-comments-summary.js",
+      "sha": "4c5960f83678433ffa06a8f18e2bc4d0903b96b1"
+    },
+    {
+      "name": "weibo-detail-ad.js",
+      "sha": "fbd084dcc1d5c92efcaa128761c5b521de502653"
+    },
+    {
+      "name": "weibo-detail-ad.plugin",
+      "sha": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef"
+    },
+    {
+      "name": "weibo-profile-compat.js",
+      "sha": "3a82b1f6bca43a35496d520c82b1a7e201622484"
+    },
+    {
+      "name": "weibo-profile-compat.plugin",
+      "sha": "6c7afd787d5dad41783edf9ce62fbd0c71003348"
+    },
+    {
+      "name": "yinxiang-icon.png",
+      "sha": "9790399358aef20b0f3fe680cc844a5886351690"
+    },
+    {
+      "name": "yinxiang.plugin",
+      "sha": "90a2a47bffc12f9110e5f76c761318063de616f5"
+    },
+    {
+      "name": "yinxiang_promo.js",
+      "sha": "53bedb5e3e60a73d6452e58ba0790dc743ec3adf"
+    },
+    {
+      "name": "zhibo8.plugin",
+      "sha": "8c236fa1d99d4c87c16c8b060af47f5a3f8d7dfa"
+    },
+    {
+      "name": "zhibo8_compact.js",
+      "sha": "37f575dfd3f85471ac26799971b48fd08a0ee843"
+    }
+  ]
+}

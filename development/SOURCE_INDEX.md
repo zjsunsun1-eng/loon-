@@ -112,3 +112,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - 2026-12-22 16:12 微博快捷评论框第四种精确文案：[源码、抓包脱敏记录与回滚](snapshots/2026-12-22/weibo-cleanup-1612/README.md)、[线上30资源逐项回读](snapshots/2026-12-22/weibo-cleanup-1612/DEPLOYMENT-READBACK.json)。13:09 上传抓包130条，实际首页字段路径定位；23项 jq 合成回归，未做全响应 HAR 回放及真机。
 
 - 2026-12-22 16:16 微博快捷评论框文案无关结构识别：[源码、真机反馈、28项 jq 回归及回滚](snapshots/2026-12-22/weibo-cleanup-1616/README.md)、[30资产发布回读](snapshots/2026-12-22/weibo-cleanup-1616/DEPLOYMENT-READBACK.json)。同13:09抓包直接定位「爱评论的人运气不会差」；仅关闭已知 feed/status type0 专用显示开关，正常功能及其他插件不动。
+
+- 2026-12-22 16:40 微博首页活动推广标签整项过滤：[脱敏结构证据、34项合成测试及回滚](snapshots/2026-12-22/weibo-cleanup-1640/README.md)、[30资源线上核验](snapshots/2026-12-22/weibo-cleanup-1640/DEPLOYMENT-READBACK.json)。16:37:19抓包340交换，四个独立目标；按结构非文案，新增独立默认开启开关，原规则/JS保持。真机待验。
