@@ -1,0 +1,16 @@
+✔ request Header and response Script only (2.854674ms)
+✔ cross-plugin body and Script (0.499124ms)
+✔ two body writers with final order unknown (0.234865ms)
+✔ same route scripts with complementary toggle (0.204839ms)
+✔ near path is not literal match (0.194624ms)
+✔ unknown regex scope (0.137538ms)
+✔ request mock/terminal and later writer (0.122435ms)
+✔ current opt-out and missing explicit Build (0.275617ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.700935
