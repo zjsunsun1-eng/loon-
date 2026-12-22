@@ -71,3 +71,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - 第七阶段：[游民星空冻结源码与线上 SHA](loon-practice/phase-7/README.md)、[代码](loon-practice/phase-7/guard.cjs)、[脱敏回放](loon-practice/phase-7/RESULTS.json)。正式文件未改。
 
 - [性能回归工具、实包摘要与规范](loon-practice/phase-15/README.md)只在 development；[P16 合成实战](loon-practice/phase-16/START.md)不进入正式发布。
+
+第十七阶段 [设置实验索引](loon-practice/phase-17/README.md) 仅在 development：原生 Generic 预览、配置核心、Node 快照及独立测试，不属于生产插件。

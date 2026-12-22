@@ -1,0 +1,12 @@
+#!name=设置面板隔离实验
+#!desc=手动运行演示，仅查看计算结果，不修改设备设置
+
+[Argument]
+master = switch,false,tag=总开关,desc=关闭时不启用任何演示功能
+banner = select,"inherit","on","off",tag=展示 / 横幅,desc=继承或单独指定
+badge = select,"inherit","on","off",tag=展示 / 徽标,desc=继承或单独指定
+limit = select,1,3,5,type=number,tag=展示 / 数量
+verbose = switch,false,tag=诊断 / 详细预览
+
+[Script]
+generic then script("settings-lab.js", {${master}, ${banner}, ${badge}, ${limit}, ${verbose}}) with tag="查看实验设置", timeout=5

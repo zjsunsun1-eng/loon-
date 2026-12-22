@@ -1,0 +1,37 @@
+v24.24.0
+Linux x86_64
+59ad36eb3bfaa2cf7034985f80e8643946a71371
+1c1534f33257edb475d503864f3e7b2793f3bd89
+b9d2831236f6fc068e3d463203e182bb98203ec4
+✔ 1: persisted save is visible to a new process with untouched defaults (161.813993ms)
+✔ 2: local false stays authoritative, remote revision decreases are rejected and state survives restart (73.126387ms)
+✔ 3: legacy migration preserves false, rejects non-booleans, only imports local layer (7.238518ms)
+✔ 4: malformed current restores previous snapshot at burned generation; malformed backup also fails closed (3.015947ms)
+✔ 5: whole-state rollback preserves newer remote watermark; stale writes cannot resurrect rollback target (3.838741ms)
+✔ 6: thrown prepublish I/O fault cannot publish and returns no durable success (80.726115ms)
+✔ 7: actual kill preserves committed state; deliberate manual lock recovery after reaped child (264.087735ms)
+✔ 8: a process observing old value during a write cannot obtain an accepted token for the new state (68.631189ms)
+✔ 9: after acknowledged rollback, torn current falls back to the same rolled-back state (67.815747ms)
+✔ defaults and explicit local false take precedence; null restores remote (2.748353ms)
+✔ remote replaces remote-only scope without deleting local (0.389068ms)
+✔ stale, equal, and unsafe remote revisions never publish (0.847932ms)
+✔ remote cannot change local-only key; whole invalid patch is rejected (3.608212ms)
+✔ snapshot is deterministic regardless of insertion; validated restart (1.27693ms)
+✔ legacy migration preserves explicit values and resets remote (0.720028ms)
+✔ malformed, duplicate lexical-equivalent, oversized, and corrupt snapshots fail closed (0.524713ms)
+✔ accessors are not evaluated; symbols, inherited fields, and exotic values rejected (0.362838ms)
+✔ no mutability leaks from inputs, outputs, schema, or forged state (0.584824ms)
+✔ other schemas work without changing precedence/migration code (0.440505ms)
+✔ static plugin is manually invoked; defaults and argument declarations agree (2.68677ms)
+✔ master off masks independent choices (2.213119ms)
+✔ default and explicit choices differ (2.410182ms)
+✔ wrong types and unknown values are not enabled or logged (3.594231ms)
+✔ fresh VM binds current arguments without relying on globals (3.485607ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 893.586366

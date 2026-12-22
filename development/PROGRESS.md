@@ -342,3 +342,5 @@
 [结果与可复现入口](loon-practice/phase-15/README.md)：10 个正式配置静态回核，4 个旧档案仅选 7 个原响应，合成压力与真机严格区分。未改生产、Vercel、MitM 或开关，[第十六阶段](loon-practice/phase-16/START.md)已排定。
 
 - 第十六阶段 [离线验收](loon-practice/phase-16/README.md)：真实留出发现一条证据不足的误删风险，撤下球迷群写入，AI-only 回归 16/16，新的独立合成 32/32。未部署，真机 0。
+
+第十七阶段通过独立离线验收，[源码、日志和失败记录](loon-practice/phase-17/README.md)独立归档；没有 HAR 回放或 iPhone 真机验证。虎扑、直播吧旧真机项保留，[下一阶段](loon-practice/phase-18/START.md)为跨运行时兼容与恢复。

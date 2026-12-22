@@ -29,3 +29,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 调用层的 Rewrite/Script 优先用官方顺序；不能将 Node 专有 Buffer/require 或 Python 工具直接放进 Loon。规模上限见各模块。JQ 与逻辑比较仅在同一数据语义明确时使用，不以 UI 表现或响应 200 推断应用成功。维护流程、三层来源、阶段下一项见 [使用与验收](TESTS.md)、[证据索引](EVIDENCE_MAP.md)、[后续计划](NEXT_STAGE.md)。
 
 **性能组件的扩展验收**：[P15 冷启动、压力、内存、失败回退与兼容门禁](../phase-15/README.md)可从开发目录直接执行，不是 Loon 运行时或正式部署代码。
+
+设置组件：[第十七阶段参数核心与原型](../phase-17/README.md) 可复用白名单、显式覆盖与迁移；Node 持久化实验不作为 Loon 存储组件，不自动接入正式插件。
