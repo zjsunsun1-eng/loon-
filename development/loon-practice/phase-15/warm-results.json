@@ -1,0 +1,96 @@
+{
+  "node": "v24.24.0",
+  "scope": "warm synthetic; no memory peak, cold process, real Loon or device measurement",
+  "results": [
+    {
+      "scenario": "positive",
+      "bytes": 4343,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.03012499999999818,
+      "baselineP95ms": 0.12523000000000195,
+      "preservingP50ms": 0.2926530000000014,
+      "preservingP95ms": 0.8402620000000098
+    },
+    {
+      "scenario": "none",
+      "bytes": 4349,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.01078699999999344,
+      "baselineP95ms": 0.01634400000000369,
+      "preservingP50ms": 0.06610000000000582,
+      "preservingP95ms": 0.18366799999998307
+    },
+    {
+      "scenario": "malformed",
+      "bytes": 4348,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.024066000000004806,
+      "baselineP95ms": 0.05867900000001214,
+      "preservingP50ms": 0.11533499999998753,
+      "preservingP95ms": 0.2128319999999917
+    },
+    {
+      "scenario": "positive",
+      "bytes": 69095,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.26702399999999216,
+      "baselineP95ms": 0.4726959999999849,
+      "preservingP50ms": 2.7144910000000095,
+      "preservingP95ms": 3.9586760000000254
+    },
+    {
+      "scenario": "none",
+      "bytes": 69173,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.16496000000000777,
+      "baselineP95ms": 0.28890799999999217,
+      "preservingP50ms": 0.9997749999999996,
+      "preservingP95ms": 3.051140999999973
+    },
+    {
+      "scenario": "malformed",
+      "bytes": 69172,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.2820270000000278,
+      "baselineP95ms": 0.48647700000003624,
+      "preservingP50ms": 1.3154729999999972,
+      "preservingP95ms": 2.002593000000047
+    },
+    {
+      "scenario": "positive",
+      "bytes": 215867,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 1.050948999999946,
+      "baselineP95ms": 4.688860999999974,
+      "preservingP50ms": 10.102202000000034,
+      "preservingP95ms": 19.734453999999914
+    },
+    {
+      "scenario": "none",
+      "bytes": 216107,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.5394860000000108,
+      "baselineP95ms": 1.2725940000000264,
+      "preservingP50ms": 3.7393950000000586,
+      "preservingP95ms": 6.523495000000025
+    },
+    {
+      "scenario": "malformed",
+      "bytes": 216106,
+      "warmSamples": 30,
+      "byteEquivalentOnFixture": true,
+      "baselineP50ms": 0.7022620000000188,
+      "baselineP95ms": 1.1236489999998867,
+      "preservingP50ms": 3.682849000000033,
+      "preservingP95ms": 5.1815560000000005
+    }
+  ]
+}
