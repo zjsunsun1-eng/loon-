@@ -1,0 +1,41 @@
+{
+  "archives": 3,
+  "allExchanges": 728,
+  "discovery": {
+    "host": 541,
+    "outside_route": 515,
+    "route": 26,
+    "badge-list_captured": 6,
+    "banner_captured": 14,
+    "other_method_captured": 5,
+    "badge-entry_captured": 1
+  },
+  "replay": {
+    "checks": 84,
+    "matching": 84,
+    "different": 0,
+    "modifications": 12,
+    "noops": 72,
+    "idempotent": 84,
+    "headerPreserved": 12,
+    "bodyNeverChangedByDisabledSwitch": 42,
+    "bodiesModifiedOnceWithAllOn": 6,
+    "shapeEvidence": {
+      "knownEmptyList": 15,
+      "other": 6
+    },
+    "byOrigin": {
+      "captured": 21
+    },
+    "byRoute": {
+      "badge-list": 6,
+      "banner": 14,
+      "badge-entry": 1
+    },
+    "allOnModifiedByRoute": {
+      "badge-list": 2,
+      "banner": 3,
+      "badge-entry": 1
+    }
+  }
+}

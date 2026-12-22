@@ -1,0 +1,22 @@
+✔ all switch states 0 (5.825967ms)
+✔ all switch states 1 (5.591462ms)
+✔ all switch states 2 (5.515717ms)
+✔ all switch states 3 (6.633648ms)
+✔ keeps exact header including signed sequence, with nonzero buffer offset (11.323847ms)
+✔ sequence separation is independent of call order; changed result is idempotent (5.281133ms)
+✔ exact badge only; original sequence and false-stop tail are preserved (1.392675ms)
+✔ regular media/sync/note/login and near-name unknown methods untouched (0.36391ms)
+✔ strict response marker; unsupported and incomplete envelopes pass through (0.38395ms)
+✔ negative, huge, wrong-container and impossible counts pass through (0.458943ms)
+✔ reproduces legacy bad-boolean removal and candidate protects malformed frame (1.605878ms)
+✔ truncated/negative strings, extra root fields, repeated fields, unrecognized types preserved (0.434437ms)
+✔ known bounded nested lists/maps/sets/strings skip structurally (2.445677ms)
+✔ depth, node budget and inherited/non-boolean switches fail open (3.560412ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 220.114446
