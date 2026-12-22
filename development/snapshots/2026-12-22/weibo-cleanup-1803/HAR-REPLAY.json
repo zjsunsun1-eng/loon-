@@ -1,0 +1,347 @@
+{
+  "asset_id": 920833229,
+  "sha256": "d2b65e21484a7d373494deeae825c393c40f039645bdf37316843566b15f4f48",
+  "bytes": 45103783,
+  "uploaded_beijing": "2026-12-22 17:57:39",
+  "started_beijing": "2026-12-22 17:56:23",
+  "exchanges": 521,
+  "oversized_entries": 0,
+  "inspection_job": 157547218704,
+  "replay_job": 157548649975,
+  "route": "/2/statuses/container_timeline_hot",
+  "shapes": [
+    [
+      "captured",
+      {
+        "origin_object_type": "str",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      3
+    ],
+    [
+      "captured",
+      {
+        "origin_object_type": "str",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_other"
+      },
+      1
+    ],
+    [
+      "captured",
+      {
+        "origin_object_type": "video_content_rank_darwin",
+        "tag_promotion_nonempty": null,
+        "tag_scheme_class": "str",
+        "tag_type": 4
+      },
+      1
+    ],
+    [
+      "original",
+      {
+        "bd_object_type": "adFeedHotDarwinTag",
+        "origin_object_type": "adFeedHotDarwinTag",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "str",
+        "tag_type": 2
+      },
+      1
+    ],
+    [
+      "original",
+      {
+        "bd_object_type": "city",
+        "origin_object_type": "city",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_other",
+        "tag_type": 2
+      },
+      1
+    ],
+    [
+      "original",
+      {
+        "bd_object_type": "hot_rank_darwin",
+        "origin_object_type": "hot_rank_darwin",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "str",
+        "tag_type": 2
+      },
+      6
+    ],
+    [
+      "original",
+      {
+        "bd_object_type": "hot_search_topic",
+        "origin_object_type": "hot_search_topic",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_searchall",
+        "tag_type": 2
+      },
+      1
+    ],
+    [
+      "original",
+      {
+        "origin_object_type": "str",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      3
+    ],
+    [
+      "original",
+      {
+        "origin_object_type": "str",
+        "promotion": "dict",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_other"
+      },
+      1
+    ],
+    [
+      "original",
+      {
+        "origin_object_type": "video_content_rank_darwin",
+        "tag_promotion_nonempty": null,
+        "tag_scheme_class": "str",
+        "tag_type": 4
+      },
+      1
+    ]
+  ],
+  "targets": [
+    {
+      "entry": 52,
+      "view": "captured",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 52,
+      "view": "captured",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 52,
+      "view": "captured",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 52,
+      "view": "original",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 52,
+      "view": "original",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 52,
+      "view": "original",
+      "target_category": 0,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_browser"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 157,
+      "view": "captured",
+      "target_category": 1,
+      "marker": {
+        "origin_object_type": "video_content_rank_darwin",
+        "tag_type": 4,
+        "tag_promotion_nonempty": null,
+        "tag_scheme_class": "str"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 157,
+      "view": "original",
+      "target_category": 1,
+      "marker": {
+        "origin_object_type": "video_content_rank_darwin",
+        "tag_type": 4,
+        "tag_promotion_nonempty": null,
+        "tag_scheme_class": "str"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 241,
+      "view": "captured",
+      "target_category": 2,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_other"
+      },
+      "previous_candidate_matched": false
+    },
+    {
+      "entry": 241,
+      "view": "original",
+      "target_category": 2,
+      "marker": {
+        "promotion": "dict",
+        "origin_object_type": "str",
+        "tag_promotion_nonempty": true,
+        "tag_scheme_class": "sinaweibo_other"
+      },
+      "previous_candidate_matched": false
+    }
+  ],
+  "real_replay": [
+    [
+      52,
+      "captured",
+      6,
+      3,
+      3
+    ],
+    [
+      52,
+      "original",
+      6,
+      6,
+      3
+    ],
+    [
+      157,
+      "captured",
+      2,
+      1,
+      1
+    ],
+    [
+      157,
+      "original",
+      3,
+      3,
+      1
+    ],
+    [
+      241,
+      "captured",
+      3,
+      1,
+      1
+    ],
+    [
+      241,
+      "original",
+      4,
+      4,
+      1
+    ],
+    [
+      281,
+      "captured",
+      1,
+      0,
+      0
+    ],
+    [
+      281,
+      "original",
+      1,
+      1,
+      0
+    ],
+    [
+      376,
+      "captured",
+      0,
+      0,
+      0
+    ],
+    [
+      376,
+      "original",
+      0,
+      0,
+      0
+    ],
+    [
+      446,
+      "captured",
+      0,
+      0,
+      0
+    ],
+    [
+      446,
+      "original",
+      0,
+      0,
+      0
+    ]
+  ],
+  "assertions": "actual jq CLI on raw bodies, independent Python structural comparison of all non-tag data, exact parsed values/types, idempotence",
+  "aggregate": {
+    "capture": {
+      "responses": 6,
+      "tag_fields": 12,
+      "tag_objects": 5,
+      "target_objects": 5
+    },
+    "original": {
+      "responses": 6,
+      "tag_fields": 14,
+      "tag_objects": 14,
+      "target_objects": 5
+    }
+  },
+  "iphone": "pending",
+  "synthetic_checks": 88
+}
