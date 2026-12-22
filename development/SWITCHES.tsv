@@ -204,3 +204,8 @@ fee52e068085af62f10b5383d4b06806f8256218	weibo-profile-compat.plugin	2026-12-22 
 fee52e068085af62f10b5383d4b06806f8256218	weibo-profile-compat.plugin	2026-12-22 07:16	3.5.4(1028)	weibo_author_purchase_comment	true	隐藏明确带商业标记的博主购买评论（实验）
 0cece0f00036fa1909a1d71020bc23cc7ea73417	weibo-profile-compat.plugin	2026-12-22 08:02	3.5.4(1028)	weibo_feed_brand_ad	true	隐藏首页品牌推荐广告（实验）
 e75902c5a4b4a8169ddc93afa91aadfa2b1331c6	weibo-profile-compat.plugin	2026-12-22 08:18	3.5.4(1028)	weibo_feed_rec	true	隐藏首页荐读广告卡（实验）
+20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	home_banner	true	去除首页横幅广告
+20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	home_shortcuts	true	去除首页快捷入口
+20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	home_hot	true	去除首页热游推荐（实验）
+20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	profile_banner	true	去除个人中心推广横幅
+20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	profile_tools	true	去除个人中心常用工具（实验）

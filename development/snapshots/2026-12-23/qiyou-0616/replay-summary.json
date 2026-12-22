@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "upload_beijing": "2026-12-23 06:08:14",
+  "capture_bytes": 24250820,
+  "synthetic_assertions": 672,
+  "replay": {
+    "file_verified": true,
+    "exchanges": 166,
+    "json_responses": 86,
+    "switch_scenarios": 7,
+    "assertions": 602,
+    "default_rules_matched": {
+      "home_banner": 5,
+      "profile_banner": 8,
+      "home_hot": 2,
+      "profile_tools": 1,
+      "home_shortcuts": 1
+    },
+    "default_changed_paths": {
+      "/api/common_bll/v1/notices": 2,
+      "/api/common_bll/v2/game/game_top_list/ios/list": 2,
+      "/api/common_bll/v1/common_operation": 3,
+      "/api/common_bll/v1/client_advertisements": 3
+    },
+    "protected_unchanged": true,
+    "jq_version": "jq-1.8.1"
+  },
+  "device_verified": false,
+  "plugin_sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e"
+}

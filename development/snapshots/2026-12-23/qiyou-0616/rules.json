@@ -1,0 +1,53 @@
+[
+  {
+    "sw": "home_banner",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/client_advertisements(?:\\?|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.data|type)==\"array\" then .data |= map(select((type==\"object\" and .advertise_type==6 and (.advertise_data_list|type)==\"array\" and all(.advertise_data_list[]; type==\"object\" and .adv_type==6))|not)) else . end) catch $r",
+    "extra": [
+      {
+        "regex": "[?&]app_type=ios(?:&|$)"
+      },
+      {
+        "regex": "[?&]client_type=20(?:&|$)"
+      }
+    ]
+  },
+  {
+    "sw": "profile_banner",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/client_advertisements(?:\\?|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.data|type)==\"array\" then .data |= map(select((type==\"object\" and .advertise_type==7 and (.advertise_data_list|type)==\"array\" and all(.advertise_data_list[]; type==\"object\" and .adv_type==7))|not)) else . end) catch $r",
+    "extra": [
+      {
+        "regex": "[?&]app_type=ios(?:&|$)"
+      },
+      {
+        "regex": "[?&]client_type=20(?:&|$)"
+      }
+    ]
+  },
+  {
+    "sw": "home_shortcuts",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/common_operation\\?(?:[^&#]*&)*position=ACCT_LIST(?:&|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r"
+  },
+  {
+    "sw": "home_hot",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v2\\/game\\/game_top_list\\/ios\\/list\\?(?:[^&#]*&)*top_type=hot(?:&|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.top_list|type)==\"array\" then .top_list |= map(if type==\"object\" and .top_type==\"hot\" and (.selected_top_games|type)==\"array\" then .selected_top_games=[] else . end) else . end) catch $r"
+  },
+  {
+    "sw": "profile_banner",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/common_operation\\?(?:[^&#]*&)*position=MEMBER_BANNER(?:&|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r"
+  },
+  {
+    "sw": "profile_banner",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/notices(?:\\?|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.notices|type)==\"array\" and (.count|type)==\"number\" and .count==(.notices|length) then .notices |= map(select((type==\"object\" and .notice_type==\"ACTIVITY_NOTICE\" and (.notice_summary|type)==\"string\" and (.notice_summary|contains(\"认证大学生身份\") and contains(\"专属会员特价\")))|not)) | .count=(.notices|length) else . end) catch $r"
+  },
+  {
+    "sw": "profile_tools",
+    "regex": "^https:\\/\\/api\\.qiyou\\.cn\\/api\\/common_bll\\/v1\\/common_operation\\?(?:[^&#]*&)*position=COMMON_TOOL(?:&|$)",
+    "jq": ". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r"
+  }
+]

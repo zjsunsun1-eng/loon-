@@ -1,0 +1,26 @@
+#!name=奇游加速器净化
+#!desc=去除首页广告、快捷入口、热游推荐和个人中心推广及工具模块；仅修改已确认的展示接口，保留登录、会员、区服、加速与游戏数据。
+#!author=The Last of Us
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/57/b8/2957b83d-0743-cb7d-4cc5-f598b979edfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+#!system=ios,ipados
+#!loon_version=3.5.4(1028)
+#!date=2026-12-23 06:16
+
+[Argument]
+home_banner = switch,true,tag=去除首页横幅广告,desc=关闭立即恢复原接口数据
+home_shortcuts = switch,true,tag=去除首页快捷入口,desc=关闭立即恢复原接口数据
+home_hot = switch,true,tag=去除首页热游推荐（实验）,desc=与热门榜共用接口，若需显示热门榜可关闭此项
+profile_banner = switch,true,tag=去除个人中心推广横幅,desc=关闭立即恢复原接口数据
+profile_tools = switch,true,tag=去除个人中心常用工具（实验）,desc=清空服务端工具列表；本地客服入口待真机确认
+
+[Rewrite]
+response if ${home_banner} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/client_advertisements(?:\?|$)/ && ${url} ~= /[?&]app_type=ios(?:&|$)/ && ${url} ~= /[?&]client_type=20(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.data|type)==\"array\" then .data |= map(select((type==\"object\" and .advertise_type==6 and (.advertise_data_list|type)==\"array\" and all(.advertise_data_list[]; type==\"object\" and .adv_type==6))|not)) else . end) catch $r")
+response if ${profile_banner} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/client_advertisements(?:\?|$)/ && ${url} ~= /[?&]app_type=ios(?:&|$)/ && ${url} ~= /[?&]client_type=20(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.data|type)==\"array\" then .data |= map(select((type==\"object\" and .advertise_type==7 and (.advertise_data_list|type)==\"array\" and all(.advertise_data_list[]; type==\"object\" and .adv_type==7))|not)) else . end) catch $r")
+response if ${home_shortcuts} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/common_operation\?(?:[^&#]*&)*position=ACCT_LIST(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r")
+response if ${home_hot} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v2\/game\/game_top_list\/ios\/list\?(?:[^&#]*&)*top_type=hot(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.top_list|type)==\"array\" then .top_list |= map(if type==\"object\" and .top_type==\"hot\" and (.selected_top_games|type)==\"array\" then .selected_top_games=[] else . end) else . end) catch $r")
+response if ${profile_banner} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/common_operation\?(?:[^&#]*&)*position=MEMBER_BANNER(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r")
+response if ${profile_banner} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/notices(?:\?|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.notices|type)==\"array\" and (.count|type)==\"number\" and .count==(.notices|length) then .notices |= map(select((type==\"object\" and .notice_type==\"ACTIVITY_NOTICE\" and (.notice_summary|type)==\"string\" and (.notice_summary|contains(\"认证大学生身份\") and contains(\"专属会员特价\")))|not)) | .count=(.notices|length) else . end) catch $r")
+response if ${profile_tools} == true && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https:\/\/api\.qiyou\.cn\/api\/common_bll\/v1\/common_operation\?(?:[^&#]*&)*position=COMMON_TOOL(?:&|$)/ then response.json.jq(". as $r | try (if type==\"object\" and (.data|type)==\"array\" and all(.data[];type==\"object\" and has(\"title\") and has(\"redirect_way\")) then .data=[] else . end) catch $r")
+
+[MitM]
+hostname = api.qiyou.cn
