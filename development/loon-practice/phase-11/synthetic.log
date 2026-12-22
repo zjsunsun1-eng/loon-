@@ -1,0 +1,21 @@
+✔ all 32 synthetic switches independent over same two known route families (4.936579ms)
+✔ do not change payload, badge, flags, notes or linked fixture metadata (0.335237ms)
+✔ root scope and business bodies never accessed before target route gate (0.239282ms)
+✔ scope accepts query and known 200 string, other status/type/surface preserve (0.254465ms)
+✔ no implicit, permissive, inherited or accessor option states (0.247674ms)
+✔ unknown schema, writer, or competing popup lane always preserved (0.341076ms)
+✔ bad markers, normal date/reminder/sync/privacy notifications, explicit importance preserved (1.368377ms)
+✔ duplicate/colliding identifiers and unknown row cause conservative rollback (0.155435ms)
+✔ mixed lanes only; preserve empty or all-ad lanes (0.259592ms)
+✔ deterministic and projected second pass empty; never writes input (0.375688ms)
+✔ oversized combined lanes preserve everything (5.865673ms)
+✔ four-lane frozen baseline reproduced on toy input only; intentional contrast (27.618162ms)
+✔ popup frozen baseline emptied both mock promotion and reminder; candidate hides only promotion (3.67291ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 178.733782

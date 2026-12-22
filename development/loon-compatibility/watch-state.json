@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-22T03:11:00.139Z",
+  "check": "baseline_snapshot",
+  "baseline": {
+    "version": "3.5.4",
+    "build": 1028
+  },
+  "formal": {
+    "version": "3.5.4",
+    "build": null,
+    "source": "https://apps.apple.com/us/app/loon/id1373567447",
+    "publication_label": "Dec 10",
+    "note": "App Store不公开Build；1028另见官方RC。"
+  },
+  "testflight": {
+    "version": "3.5.5",
+    "build": 1033,
+    "source": "https://t.me/s/LoonNews",
+    "post": "https://t.me/LoonNews/2104",
+    "note": "可见官方 iOS 测试通道；不自动升基线。"
+  },
+  "docs": {
+    "Plugin/": {
+      "url": "https://nsloon.app/docs/Plugin/",
+      "status": "ok",
+      "normalized_sha256": "55b6cab4ab32dbb444de5e849c2e3785d576d34ffd4943724219feed90894b70",
+      "normalized_chars": 7306
+    },
+    "Rewrite/rewrite_v2/": {
+      "url": "https://nsloon.app/docs/Rewrite/rewrite_v2/",
+      "status": "ok",
+      "normalized_sha256": "c9e5779d6c29102f3c075f265205c8652cf3a6486cad27c5872393970efaa1b7",
+      "normalized_chars": 16769
+    },
+    "Script/script_v2/": {
+      "url": "https://nsloon.app/docs/Script/script_v2/",
+      "status": "ok",
+      "normalized_sha256": "9be56cae302005086958ddcad1f66d00574504be1caaa316221a3877c78af565",
+      "normalized_chars": 12456
+    },
+    "Script/script_api/": {
+      "url": "https://nsloon.app/docs/Script/script_api/",
+      "status": "ok",
+      "normalized_sha256": "2385a7f35cfe9aea0e177b245701c92a0d4232cb25849f2219200dd01d48f088",
+      "normalized_chars": 17993
+    },
+    "MitM/": {
+      "url": "https://nsloon.app/docs/MitM/",
+      "status": "ok",
+      "normalized_sha256": "e5e5e8ed43ab4d96f09bdfc981e57d00b4987beb42325b6992d29c8fa0b00158",
+      "normalized_chars": 345
+    }
+  },
+  "new_technical_changes": [],
+  "device_validation": "not_run"
+}

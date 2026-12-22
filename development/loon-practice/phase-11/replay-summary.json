@@ -1,0 +1,11 @@
+{
+  "archives": 3,
+  "results": {
+    "exchanges": 212,
+    "app_ad_responses": 10,
+    "source_original": 10,
+    "scoped_noop_controls": 20,
+    "page_popups_responses": 10,
+    "source_captured": 10
+  }
+}
