@@ -67,3 +67,7 @@
 ## 第二十一阶段：应用消息与代理传输
 
 [官方协议和运行时矩阵](../loon-practice/phase-21/COMPATIBILITY.md)，H1 Chunked 与 H2/H3 DATA、WebSocket、gRPC、SSE、NDJSON 分层。没有 Loon 逐帧 callback 证据；Node Readable 诊断仅有独立全量原输入才安全。1028基线不变，1033仍TestFlight；双引擎各31合成，无新真机。
+
+## 第二十二阶段：结构差分与候选门槛
+
+Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投影和合成展示最小替换，不能证明原生 Loon 安装状态、真实广告语义或白屏因果。项目1028基线不变，1033另列TestFlight，真机仍待验。[历史与范围](../loon-practice/phase-22/HISTORICAL.md)。

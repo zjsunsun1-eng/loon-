@@ -39,3 +39,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 异步组件增补：[P20 生命周期、单写者关联与有界 async cache](../phase-20/README.md)。注入 host 适配仅模拟；一次性结果、generation 与超时防线可复用，跨脚本身份及存储仍待证。
 
 多帧增补：[P21完整体分帧和有限 Node Readable 诊断](../phase-21/README.md)。不假定真正 Loon 流式拦截；没有独立完整原始输入时不得接管；原代码不改。
+
+结构/故障方面增补：[P22 schema 差分、合成 HAR 提取、诊断与最小候选](../phase-22/README.md)，外部业务证据必需，歧义保留原体。不接入正式插件。

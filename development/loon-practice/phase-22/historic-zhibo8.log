@@ -1,0 +1,15 @@
+✔ both gates required; off, individual switches and obsolete fan option do not touch bytes (2.43568ms)
+✔ keeps literal large IDs and fan-like display row (0.320945ms)
+✔ reject neighboring host, kind, method or status (0.228786ms)
+✔ query marker, literal encoding, duplicate keys and strict route inside row (1.661541ms)
+✔ protect content type, unknown encoding and malformed independent rows (0.426184ms)
+✔ unchanged second pass, no stale rollback after invalid response (0.372413ms)
+✔ Loon shim calls done once; portable sandbox has no Buffer, require or HTTP function (4.947677ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.229522

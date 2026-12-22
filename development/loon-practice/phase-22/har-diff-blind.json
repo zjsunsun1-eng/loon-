@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "dual independent route/method version, utf8 + base64, and status-free foreign ignore",
+      "pass": true
+    },
+    {
+      "name": "strict raw URL and host scope excludes bodies from malformed-looking foreign entries",
+      "pass": true
+    },
+    {
+      "name": "later malformed matching entry invalidates all earlier good bodies, either side",
+      "pass": true
+    },
+    {
+      "name": "HTTP status and declared JSON MIME must match on every in-scope response",
+      "pass": true
+    },
+    {
+      "name": "base64 rejections are atomic: alphabet, padding, no fallback, and invalid UTF8",
+      "pass": true
+    },
+    {
+      "name": "no matched body and rejected metadata expose no projected results",
+      "pass": true
+    },
+    {
+      "name": "observations are not rule execution: disabled expected route remains eligible for schema evidence",
+      "pass": true
+    },
+    {
+      "name": "response extraction supports ordinary primitive JSON and never reports body or request content",
+      "pass": true
+    }
+  ]
+}

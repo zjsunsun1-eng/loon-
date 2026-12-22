@@ -1,0 +1,15 @@
+✔ declared route drift and schema drift are independent signals (7.564572ms)
+✔ overlap and protected regression block minimal repair (1.078791ms)
+✔ same response shape no evidence gives unresolved; device cause not invented (0.6351ms)
+✔ automatic HAR extraction compares base64 new shape, no private query/body/header values emitted (1.682553ms)
+✔ duplicate JSON decoded keys, bad encoding/late non200 veto compare (2.589002ms)
+✔ prior P19/P21 on explicit complete fragmented synthetic NDJSON then schema-diff (2.043368ms)
+✔ prior binary frame inspection and P20 deadline/generation gate (2.571246ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 189.483639

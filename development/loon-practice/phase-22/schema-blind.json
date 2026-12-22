@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "lexical member ordering and heterogeneous array ordering are observationally equivalent",
+      "pass": true
+    },
+    {
+      "name": "new root field, type change with union, and disappeared subtree only at missing branch",
+      "pass": true
+    },
+    {
+      "name": "observed optionality denominator is parent-object observations; null counts as present",
+      "pass": true
+    },
+    {
+      "name": "empty or unobservable parent does not imply child shape drift",
+      "pass": true
+    },
+    {
+      "name": "escaped slash, tilde and literal wildcard distinct from array element marker",
+      "pass": true
+    },
+    {
+      "name": "shape-only rename/move/ambiguity hypotheses, without fabricating path equality",
+      "pass": true
+    },
+    {
+      "name": "explicit enums only, safe metadata, opaque sample values never emitted",
+      "pass": true
+    },
+    {
+      "name": "resources and invalid values fail with no partial report and do not invoke a getter",
+      "pass": true
+    }
+  ]
+}

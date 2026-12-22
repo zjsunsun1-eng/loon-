@@ -1,0 +1,29 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "exact ordered method matching, enabled-only conflicts, disabled/nonconfigured observed entries",
+      "pass": true
+    },
+    {
+      "name": "strict raw route scope without percent, path, host, fragment or creds normalization",
+      "pass": true
+    },
+    {
+      "name": "malformed items distinguished from structurally valid entries outside policy",
+      "pass": true
+    },
+    {
+      "name": "disabled expected route may be observed with no diagnostic selected route",
+      "pass": true
+    },
+    {
+      "name": "empty HAR is counted, invalid configuration or HAR return no projected partial result",
+      "pass": true
+    },
+    {
+      "name": "fixed input byte, entry, config and URL caps are inclusive and unreported on overflow",
+      "pass": true
+    }
+  ]
+}

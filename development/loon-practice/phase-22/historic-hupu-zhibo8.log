@@ -1,0 +1,44 @@
+✔ Hupu stable unambiguous topNavVersion=123 (2.645708ms)
+✔ Hupu stable unambiguous x=x%20y&topNavVersion=123&tag=a (0.921113ms)
+✔ Hupu stable unambiguous topNavVersion=000 (0.834972ms)
+✔ Hupu stable unambiguous topNavVersion=0 (0.713588ms)
+✔ Hupu stable unambiguous user=x (0.723944ms)
+✔ Hupu fail-open topNavVersion=123abc (0.113672ms)
+✔ Hupu fail-open topNavVersion=12%20 (0.051137ms)
+✔ Hupu fail-open topNavVersion=9&topNavVersion=14 (0.067212ms)
+✔ Hupu fail-open topNavVersion=2&%74opNavVersion=3 (0.076496ms)
+✔ Hupu fail-open topNavVersion=123#frag (0.166862ms)
+✔ historic string-prefix fault reproduced (0.709051ms)
+✔ historic duplicates only first rewritten (0.691595ms)
+✔ Hupu scopes by host (0.132239ms)
+✔ Hupu full object misses unchanged (10.296397ms)
+✔ Live structural and frozen head (1.275247ms)
+✔ Live structural and frozen tail (0.397601ms)
+✔ Live structural and frozen wrong field order (0.248446ms)
+✔ Live structural and frozen adjacent (0.177398ms)
+✔ Live structural and frozen nested query false positive (0.204459ms)
+✔ Live structural and frozen gameplay suffix (3.525147ms)
+✔ Live no-op exact other path (0.085409ms)
+✔ Live no-op exact off (0.037577ms)
+✔ Live no-op exact non boolean switch (0.022033ms)
+✔ Live no-op exact malformed (0.071608ms)
+✔ Live no-op exact wrong root (0.038248ms)
+✔ Live no-op exact duplicate type (0.048463ms)
+✔ Live no-op exact encoded name (0.091328ms)
+✔ Live no-op exact external host (0.094473ms)
+✔ Live no-op exact missing id (0.040661ms)
+✔ Live no-op exact reserved bytes too many (0.949075ms)
+✔ Live response Script preserves article and thumbnail, writes layout only (1.006731ms)
+✔ Live fan-group exact jq does not remove an ordinary -9 row (7.290583ms)
+✔ Composition preserves order and restores failed stage only (20.427529ms)
+✔ Composition with all off exact passthrough (0.173843ms)
+✔ Live positive preserves large decimal and escaped syntax verbatim for survivors (0.32377ms)
+✔ Loon route source gate also applies to compact operators (1.437453ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 243.549995

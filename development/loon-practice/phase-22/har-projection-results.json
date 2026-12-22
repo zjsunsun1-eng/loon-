@@ -1,0 +1,19 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "lanes": 4,
+  "elapsedMs": 15145.161,
+  "rawBytes": 187391,
+  "total": 21918,
+  "failures": 0,
+  "openWorkersAfterDrain": 0,
+  "processMaxRssKiB": 375356,
+  "maxSampledPerWorkerHeapBytes": 44328032,
+  "latencyMs": {
+    "n": 8000,
+    "p50": 2.991,
+    "p95": 3.236,
+    "p99": 5.156
+  }
+}

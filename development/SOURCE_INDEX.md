@@ -81,3 +81,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 第二十阶段 [源码与测试索引](loon-practice/phase-20/README.md)：生命周期、单写者关联、Node 缓存与 mock bridge，独立隔离代码不接入正式插件。
 
 第二十一阶段 [流式边界、帧处理及混合组件索引](loon-practice/phase-21/README.md)，完整事务实验而非Loon流式API。第二阶段相邻续研 [原始报告](https://github.com/zjsunsun1-eng/loon-/blob/1b0d3d1d2eece93ad4a19447accc84a19b210a29/development/loon-compatibility/lab/surface-filter/README.md)，原文未标正式阶段号，[时序证据](loon-practice/phase-21/PHASE-2-ARCHIVE.md)。
+
+第二十二阶段 [结构差分、HAR合成提取/投影、故障诊断及最小候选索引](loon-practice/phase-22/README.md)，历史固定源[清单](loon-practice/phase-22/HISTORICAL.md)，不更新正式源码。

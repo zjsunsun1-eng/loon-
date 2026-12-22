@@ -1,0 +1,17 @@
+✔ expected absence, wrong method and independent normal routes (3.777064ms)
+✔ conflict survives ordering changes; disabled route remains observed (0.885468ms)
+✔ non-overlapping exact route segments keep innocent neighbor (2.215806ms)
+✔ synthetic sensitive strings in unrelated HAR fields are unobservable (0.660627ms)
+✔ userinfo, alternative authority, bad percent path, raw CRLF and fragments excluded (0.366684ms)
+✔ bad request/response fields count malformed; status allowed endpoints remain matched (0.301396ms)
+✔ invalid config does not return IDs or partial diagnosis (0.355017ms)
+✔ allowlisted count cap and UTF8 byte cap independent (3.210468ms)
+✔ JSON data __proto__ not consulted and does not mutate object prototype (0.463731ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.673064

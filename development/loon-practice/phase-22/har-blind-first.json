@@ -1,0 +1,30 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "exact ordered method matching, enabled-only conflicts, disabled/nonconfigured observed entries",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   reason: 'invalid-config',\n+   status: 'unavailable'\n-   expected: {\n-     conflicted: 2,\n-     id: 'script',\n-     observed: 2,\n-     selected: 0\n-   },\n-   malformed: 0,\n-   outOfScope: 1,\n-   routes: [\n-     {\n-       conflicted: 2,\n-       id: 'rewrite',\n-       matched: 2,\n-       selected: 0\n-     },\n-     {\n-       conflicted: 2,\n-       id: 'script',\n-       matched: 2,\n-       selected: 0\n-     },\n-     {\n-       conflicted: 0,\n-       id: 'disabled',\n-       matched: 2,\n-       selected: 0\n-     },\n-     {\n-       conflicted: 0,\n-       id: 'post',\n-       matched: 1,\n-       selected: 1\n-     },\n-     {\n-       conflicted: 0,\n-       id: 'soloOff',\n-       matched: 1,\n-       selected: 0\n-     }\n-   ],\n-   status: 'ok',\n-   total: 6,\n-   unmatched: 2\n  }\n\n    at phase22-lab/har-projection-first.blind.cjs:22:9\n    at test (phase22-lab/har-projection-first.blind.cjs:14:27)\n    at Object.<anonymous> (phase22-lab/har-projection-first.blind.cjs:18:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    },
+    {
+      "name": "strict raw route scope without percent, path, host, fragment or creds normalization",
+      "pass": true
+    },
+    {
+      "name": "malformed items distinguished from structurally valid entries outside policy",
+      "pass": true
+    },
+    {
+      "name": "disabled expected route may be observed with no diagnostic selected route",
+      "pass": true
+    },
+    {
+      "name": "empty HAR is counted, invalid configuration or HAR return no projected partial result",
+      "pass": true
+    },
+    {
+      "name": "fixed input byte, entry, config and URL caps are inclusive and unreported on overflow",
+      "pass": true
+    }
+  ]
+}

@@ -467,3 +467,5 @@ module.exports = {transform, diagnose};
 第二十阶段：[异步生命周期与请求响应协作](loon-practice/phase-20/README.md) 独立离线通过；两轮独立资源回调缺陷均修复，真机待验。[能力盘点](loon-practice/phase-20/COVERAGE.md)及[第二十一阶段](loon-practice/phase-21/START.md)。
 
 第二十一阶段：[多帧与增量处理离线验收](loon-practice/phase-21/README.md)，双JS引擎及真实Linux Node缓冲/超时/盲测通过，未知完整体不接管；真机待验。第二阶段[相邻续研档案索引](loon-practice/phase-21/PHASE-2-ARCHIVE.md)已补。下一阶段[协议结构变动与故障定位](loon-practice/phase-22/START.md)。
+
+第二十二阶段：[协议差分与故障定位](loon-practice/phase-22/README.md) 独立离线验收，历史已知案例与新盲测分别记录；实际白屏/点击原因仍待真机。下一阶段[可审计诊断证据与最小复现](loon-practice/phase-23/START.md)。
