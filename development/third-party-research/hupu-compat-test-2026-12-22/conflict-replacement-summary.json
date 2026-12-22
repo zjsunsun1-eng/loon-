@@ -1,0 +1,68 @@
+{
+  "counts": {
+    "pluginPairs": 36,
+    "actionPairs": 24555,
+    "disjoint": 5396,
+    "overlap": 53,
+    "unknown": 19093,
+    "inactive": 13,
+    "conditional": 19146,
+    "exactDuplicates": 0,
+    "routePolicy": 0,
+    "dnsUnknown": 0,
+    "mitmOverlap": 0,
+    "mitmRouteOverlap": 0,
+    "unknownLines": 10,
+    "reportOmitted": 18846
+  },
+  "declaredPlugins": 9,
+  "files": [
+    {
+      "id": "input01",
+      "actions": 5,
+      "unknown": 0
+    },
+    {
+      "id": "input02",
+      "actions": 11,
+      "unknown": 3
+    },
+    {
+      "id": "input03",
+      "actions": 20,
+      "unknown": 1
+    },
+    {
+      "id": "input04",
+      "actions": 6,
+      "unknown": 1
+    },
+    {
+      "id": "input05",
+      "actions": 24,
+      "unknown": 0
+    },
+    {
+      "id": "input06",
+      "actions": 1,
+      "unknown": 0
+    },
+    {
+      "id": "input07",
+      "actions": 1,
+      "unknown": 1
+    },
+    {
+      "id": "input08",
+      "actions": 104,
+      "unknown": 1
+    },
+    {
+      "id": "input09",
+      "actions": 51,
+      "unknown": 3
+    }
+  ],
+  "strictExit": 2,
+  "scope": "nine staged own plug-ins, not Loon nor actual ~80"
+}

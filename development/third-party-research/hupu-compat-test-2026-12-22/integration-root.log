@@ -1,0 +1,15 @@
+{
+  "activeFormalArguments": 40,
+  "activeTestArguments": 41,
+  "unchangedRewrite": 49,
+  "formalMitm": 3,
+  "legacyRequestScript": 1,
+  "newResponseScript": 1,
+  "independentArgumentMasks": 8,
+  "sha256": {
+    "formal": "824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3",
+    "test": "51c132147a9dfadaa1961956a45848380bbc35a34d5c16e821be5ec0603216d3",
+    "nav": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645",
+    "r3": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160"
+  }
+}

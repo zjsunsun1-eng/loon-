@@ -1,0 +1,82 @@
+[
+  {
+    "path": "hupu-compat-test.plugin",
+    "version_query": "",
+    "status": "200",
+    "size": 21850,
+    "sha256": "51c132147a9dfadaa1961956a45848380bbc35a34d5c16e821be5ec0603216d3",
+    "equal": true,
+    "curl_return": 0,
+    "headers": {
+      "date": "Tue, 22 Dec 2026 07:45:15 GMT",
+      "cache-control": "no-cache, max-age=0, must-revalidate",
+      "content-type": "text/plain; charset=utf-8",
+      "etag": "\"0caeed8c67614626e699cd5b8c61fc59\"",
+      "content-length": "21850"
+    }
+  },
+  {
+    "path": "hupu_nav_request.js",
+    "version_query": "?v=202612120844",
+    "status": "200",
+    "size": 122,
+    "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645",
+    "equal": true,
+    "curl_return": 0,
+    "headers": {
+      "date": "Tue, 22 Dec 2026 07:45:15 GMT",
+      "cache-control": "no-cache, max-age=0, must-revalidate",
+      "content-type": "application/javascript; charset=utf-8",
+      "etag": "\"1dcd028bfb05f9ee74566c2b5eb96024\"",
+      "content-length": "122"
+    }
+  },
+  {
+    "path": "hupu-recommend-lab-r3.js",
+    "version_query": "?v=202612221537",
+    "status": "200",
+    "size": 10295,
+    "sha256": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160",
+    "equal": true,
+    "curl_return": 0,
+    "headers": {
+      "date": "Tue, 22 Dec 2026 07:45:15 GMT",
+      "cache-control": "no-cache, max-age=0, must-revalidate",
+      "content-type": "application/javascript; charset=utf-8",
+      "etag": "\"45bca93cfe12935601f4567f4a407526\"",
+      "content-length": "10295"
+    }
+  },
+  {
+    "path": "hupu-icon-clean.png",
+    "version_query": "",
+    "status": "200",
+    "size": 1588,
+    "sha256": "88874431c479bef1f17df9c4e1dd6dfdb17fdb56b8c307efdafb4c8953c522d7",
+    "equal": true,
+    "curl_return": 0,
+    "headers": {
+      "date": "Tue, 22 Dec 2026 07:45:15 GMT",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "image/png",
+      "etag": "\"775bc4c9af3ee92439d7b633bb633d4a\"",
+      "content-length": "1588"
+    }
+  },
+  {
+    "path": "index.html",
+    "version_query": "",
+    "status": "200",
+    "size": 267,
+    "sha256": "de41097fc48c7541c9ff70208c43b89237d97a68870197cdba1782e5fcd221c3",
+    "equal": true,
+    "curl_return": 0,
+    "headers": {
+      "date": "Tue, 22 Dec 2026 07:45:15 GMT",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-type": "text/html; charset=utf-8",
+      "etag": "\"9513ff9e6ba4cd231ee13cb872a6b5e9\"",
+      "content-length": "267"
+    }
+  }
+]

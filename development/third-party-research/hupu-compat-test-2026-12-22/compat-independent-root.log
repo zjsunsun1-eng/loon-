@@ -1,0 +1,15 @@
+✔ pinned base is exactly 40 ordered arguments, 49 rewrites, one request script, three MitM hosts (1.368639ms)
+✔ compat exactly adds one default true flag and one response; original settings immutable (1.243439ms)
+✔ all 50 original URL guards and both script directions on synthetic target and adjacent paths (6.667548ms)
+✔ both staged scripts are byte-identical to their pinned independent sources (0.324781ms)
+✔ positive native adapter simulation preserves old navigation and new body/protected byte lexemes (15.928263ms)
+✔ wrong envelope, OFF, conditional, stale cache and true compressed are exactly no-op (35.178848ms)
+✔ HTTP condition and slot negatives do not blur other three research features into candidate (5.700836ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 74.458565

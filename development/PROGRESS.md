@@ -367,3 +367,6 @@
 
 ### 2026-12-22 虎扑第三阶段候选 r3（仅独立 research 分支，待真机）
 - [源码、实包、失败与独立复验、真机操作/回滚](third-party-research/hupu-recommend-stage3-2026-12-22/README.md)。候选单开关默认关闭，仅已存在 bbs.mobileapi 域，源码保留r2失败样本及r3修复。实际3历史HAR/5推荐响应去35明确位置、50帖/6湿乎乎保护，15异常回退，14组独立复验通过；真实Loon/iPhone及约80个插件配置待验。正式main、40开关、订阅、MitM、Vercel全不动。用户批准且真机通过前禁止合并。
+
+### 2026-12-22 虎扑完整优化兼容版 0.2.0-test（独立测试分支，真机待验）
+- [源码、完整功能清单、实包回放、独立验收及线上凭证](third-party-research/hupu-compat-test-2026-12-22/README.md)；原40开关/默认、49 Rewrite/顺序、3 MitM 及旧JS字节全部保持，仅新增推荐独立过滤默认true，第41开关。3份旧实包5个推荐响应去35个明确位，正常50帖/6湿乎乎完整；独立7/7及r3测试通过。独立测试订阅 https://hupu-compat-sunsun.vercel.app/hupu-compat-test.plugin，测试项目 dpl_GCwW7EgcXt7FGS3goTk1ukt51U8V READY，匿名5资源200逐字节一致。正式 dpl_CrWdpnCW4y5Z89DyCX9UZGRh29iS 保留，main 无变。真实Loon/iPhone、用户约80插件组合及个人保存参数迁移未验证；测试过程仅暂停正式版，不删除，无须手动JS。正式发布须真机通过且用户另批准。

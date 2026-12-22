@@ -1,0 +1,73 @@
+{
+  "scope": "actual historical decoded HAR body with actual target header metadata; offline VM of candidate Loon globals / ECMAScript regex; NOT actual Loon script engine or actual HTTP transport, no raw logged",
+  "files": [
+    {
+      "har": "1306",
+      "upload": "2026-12-14 17:07:13",
+      "requests": 111,
+      "matched": 1,
+      "modified": 1,
+      "removed": 7,
+      "posts": 10,
+      "wet": 0
+    },
+    {
+      "har": "1308",
+      "upload": "2026-12-14 17:15:10",
+      "requests": 105,
+      "matched": 1,
+      "modified": 1,
+      "removed": 7,
+      "posts": 10,
+      "wet": 3
+    },
+    {
+      "har": "1322",
+      "upload": "2026-12-15 13:09:13",
+      "requests": 363,
+      "matched": 3,
+      "modified": 3,
+      "removed": 21,
+      "posts": 30,
+      "wet": 3
+    }
+  ],
+  "counts": {
+    "capturedRequests": 579,
+    "hupu": 447,
+    "matchedOn": 5,
+    "matchedOff": 0,
+    "modified": 5,
+    "removed": 35,
+    "postsPreserved": 50,
+    "wholeOutsideAdFlowExact": 5,
+    "offExact": 5,
+    "repeatExact": 5,
+    "wetExact": 6,
+    "invalidPass": 15,
+    "scriptDoneExactlyOnce": 386,
+    "decodedGzipNoCL": 5
+  },
+  "timingMs": {
+    "on": {
+      "n": 150,
+      "p50": 8.626415,
+      "p95": 12.601968,
+      "p99": 25.846677
+    },
+    "off": {
+      "n": 150,
+      "p50": 0.72791,
+      "p95": 1.502591,
+      "p99": 2.469443
+    }
+  },
+  "cpuMs": {
+    "on": 1995.664,
+    "off": 229.936
+  },
+  "processMaxRSSKiB": 353116,
+  "node": "v24.24.0",
+  "script": "hupu-recommend-lab-r3.js",
+  "plugin": "hupu-compat-test.plugin"
+}
