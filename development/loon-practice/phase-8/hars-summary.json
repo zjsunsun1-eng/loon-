@@ -1,0 +1,34 @@
+{
+  "results": {
+    "exchanges": 369,
+    "feedRows": 252,
+    "feedWithImageField": 198,
+    "feedAdTags": 26,
+    "feedPinnedTags": 9,
+    "feedFocus": 9,
+    "feedHongbao": 9,
+    "mixedEditorialAd": 0,
+    "byteExactNoop": 88,
+    "feedChecks": 320,
+    "idempotentChecks": 320,
+    "stablePolicyAligned": 320,
+    "frozenDefaultRemoved": 53,
+    "candidateAllOnRemoved": 35,
+    "footerExchanges": 9,
+    "gradeChecks": 9
+  },
+  "harBodies": {
+    "feed_original": 10,
+    "live_captured": 9,
+    "related_captured": 9,
+    "grade_captured": 4,
+    "article_captured": 9,
+    "grade_original": 5
+  },
+  "crossRouteByteExact": {
+    "live": 288,
+    "related": 288,
+    "article": 288
+  },
+  "archives": 6
+}
