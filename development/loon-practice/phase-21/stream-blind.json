@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "NDJSON every boundary through CRLF, Unicode astral code point and adjacent records",
+      "pass": true
+    },
+    {
+      "name": "SSE each byte split plus sequential CRLF/LF/CR mixed boundaries and byte preservation",
+      "pass": true
+    },
+    {
+      "name": "SSE BOM-first selector, unknown/duplicate/control and extra data all survive",
+      "pass": true
+    },
+    {
+      "name": "NDJSON literal and escaped duplicate, near-match and nonobject records retained exactly",
+      "pass": true
+    },
+    {
+      "name": "transactional failure after earlier known promo on incomplete or malformed data",
+      "pass": true
+    },
+    {
+      "name": "sequence guard: gap, replay, reorder and original mismatch preserve caller identity",
+      "pass": true
+    },
+    {
+      "name": "pushed chunk copied before external mutation, cancellation poisons further push, single-use",
+      "pass": true
+    },
+    {
+      "name": "exact byte/line/frame/chunk caps with CRLF delimiter counted only in frame",
+      "pass": true
+    }
+  ]
+}

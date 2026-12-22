@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "testResults": [
+    {
+      "name": "lost first next() times out; resolving it later cannot cause another pull or completion",
+      "pass": true
+    },
+    {
+      "name": "valid complete frame bytes or partial data before stall still unavailable without EOF",
+      "pass": true
+    },
+    {
+      "name": "noncooperative return() and late next() rejection do not delay/poison logical timeout",
+      "pass": true
+    },
+    {
+      "name": "exact preflight allows and validates EOF, omitted/oversize evidence must not touch iterator",
+      "pass": true
+    }
+  ]
+}

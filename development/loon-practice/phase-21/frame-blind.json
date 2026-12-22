@@ -1,0 +1,45 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "strict chunked any single cut and byte increments: payload CRLF/UTF8 opaque",
+      "pass": true
+    },
+    {
+      "name": "gRPC 5-byte header cuts, zero-size frame, and opaque binary",
+      "pass": true
+    },
+    {
+      "name": "interrupted/unsupported chunk framing original including boundaries; no partial earlier frame",
+      "pass": true
+    },
+    {
+      "name": "incomplete/unknown gRPC frame with valid earlier frame neither drops nor publishes earlier frame",
+      "pass": true
+    },
+    {
+      "name": "exact equal/tighter byte, chunk, frame-count and frame-payload bounds",
+      "pass": true
+    },
+    {
+      "name": "no early completion and never multiple outstanding next() pulls",
+      "pass": true
+    },
+    {
+      "name": "raw over-cap closes source without later pull; source errors never return partial replay",
+      "pass": true
+    },
+    {
+      "name": "Node Readable success and abort cleanup on raw budget",
+      "pass": true
+    },
+    {
+      "name": "preflight evidence required; short or unexpected EOF cannot replay an incomplete original",
+      "pass": true
+    },
+    {
+      "name": "raw cap cancellation settles without waiting for stalled return",
+      "pass": true
+    }
+  ]
+}

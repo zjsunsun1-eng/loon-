@@ -1,0 +1,21 @@
+✔ all two-way splits of minimal chunked example (3.82966ms)
+✔ one-byte gRPC split via real Node Readable, empty message included (3.888118ms)
+✔ incomplete or unsupported chunked emits full copies only (0.584185ms)
+✔ gRPC unsupported flag, short frames and huge declared frame return all original (0.442691ms)
+✔ empty gRPC is a zero-message diagnostic result (0.195556ms)
+✔ no preflight, excessive preflight, invalid cap consume nothing (0.271612ms)
+✔ actual length/chunk overflow has no partial output and closes (0.34307ms)
+✔ source rejects after yielding valid frame: no partial result (0.270689ms)
+✔ raw Buffer reused by source cannot corrupt earlier chunks (0.401718ms)
+✔ frame count and payload caps return bounded exact original (0.515511ms)
+✔ one pending pull; collector produces nothing before source EOF (0.405794ms)
+✔ on over-cap, non-settling source cleanup does not hang collector (0.171159ms)
+✔ collection deadline abandons stalled pull and requests one asynchronous close (15.713142ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34.352841

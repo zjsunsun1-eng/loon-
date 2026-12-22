@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "synthetic": true,
+  "results": [
+    {
+      "mode": "ndjson",
+      "bodyBytes": 131322,
+      "survivorBytes": 125712,
+      "iterations": 2147,
+      "failures": 0,
+      "elapsedSeconds": 6.002,
+      "peakChunks": 258,
+      "p50ms": 2.6,
+      "p95ms": 3.913,
+      "p99ms": 5.703,
+      "processPeakRSSKiB": 67264
+    },
+    {
+      "mode": "sse",
+      "bodyBytes": 151113,
+      "survivorBytes": 142533,
+      "iterations": 2511,
+      "failures": 0,
+      "elapsedSeconds": 6.004,
+      "peakChunks": 297,
+      "p50ms": 2.2,
+      "p95ms": 3.497,
+      "p99ms": 5.376,
+      "processPeakRSSKiB": 86832
+    }
+  ]
+}

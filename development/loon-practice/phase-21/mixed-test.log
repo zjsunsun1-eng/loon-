@@ -1,0 +1,22 @@
+✔ ndjson identity exact survivors (4.016195ms)
+✔ ndjson gzip exact survivors (2.125725ms)
+✔ ndjson gzip,br exact survivors (5.784152ms)
+✔ sse identity exact survivors (0.722429ms)
+✔ sse gzip exact survivors (0.888119ms)
+✔ sse gzip,br exact survivors (4.398012ms)
+✔ grpc identity exact survivors (5.47189ms)
+✔ grpc gzip exact survivors (1.853174ms)
+✔ grpc gzip,br exact survivors (3.936756ms)
+✔ incomplete, unsupported compressed flag and bad gRPC message preserve whole original (4.856362ms)
+✔ late malformed NDJSON and SSE partial event, incorrect coding and proof (2.945871ms)
+✔ prior lifecycle discards replacement on configuration generation change (2.357183ms)
+✔ prior lifecycle on valid complete framed display (2.384806ms)
+✔ prior single-flight cache: only deterministic synthetic fixture uses fixed identity, no cross-body caching (2.20135ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 186.675155

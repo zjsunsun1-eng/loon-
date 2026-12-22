@@ -1,0 +1,28 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "v8": "13.6.233.17-node.66",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "elapsedMs": 25004.148,
+  "concurrency": 8,
+  "total": 155702,
+  "failures": 0,
+  "peakInFlight": 8,
+  "outstanding": 0,
+  "streams": 0,
+  "inputPayloadBytes": 131072,
+  "sourceHighWaterMarkBytes": 8192,
+  "observedPeakReadableLength": 8192,
+  "sampledRSSHighBytes": 194887680,
+  "processMaxRSSKiB": 191404,
+  "sampledHeapHighBytes": 23213184,
+  "samplingLargestDelayMs": 20.782,
+  "latency": {
+    "count": 10000,
+    "p50": 0.097,
+    "p95": 0.362,
+    "p99": 1.364
+  }
+}

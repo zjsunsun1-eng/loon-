@@ -465,3 +465,5 @@ module.exports = {transform, diagnose};
 第十九阶段：[二进制与混合编码隔离验收](loon-practice/phase-19/README.md)，Node/JSC 双引擎、独立盲测及性能通过；未复用缺安全 schema 的历史真实二进制抓包，真机继续待验。[第二十阶段计划](loon-practice/phase-20/START.md)。
 
 第二十阶段：[异步生命周期与请求响应协作](loon-practice/phase-20/README.md) 独立离线通过；两轮独立资源回调缺陷均修复，真机待验。[能力盘点](loon-practice/phase-20/COVERAGE.md)及[第二十一阶段](loon-practice/phase-21/START.md)。
+
+第二十一阶段：[多帧与增量处理离线验收](loon-practice/phase-21/README.md)，双JS引擎及真实Linux Node缓冲/超时/盲测通过，未知完整体不接管；真机待验。第二阶段[相邻续研档案索引](loon-practice/phase-21/PHASE-2-ARCHIVE.md)已补。下一阶段[协议结构变动与故障定位](loon-practice/phase-22/START.md)。

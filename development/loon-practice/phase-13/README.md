@@ -37,3 +37,5 @@ const res=filterBody('{"cards":[{"name":"news"},{"flag":"ad","kind":"slot","sour
 二进制组件增补：[P19 wire、文本转换与宿主压缩原型](../phase-19/README.md)，已完成合成双引擎和独立盲测。仅明确 schema 进行修改，Node 压缩不可直接移植到 Loon；P13 原件和正式插件保持不动。
 
 异步组件增补：[P20 生命周期、单写者关联与有界 async cache](../phase-20/README.md)。注入 host 适配仅模拟；一次性结果、generation 与超时防线可复用，跨脚本身份及存储仍待证。
+
+多帧增补：[P21完整体分帧和有限 Node Readable 诊断](../phase-21/README.md)。不假定真正 Loon 流式拦截；没有独立完整原始输入时不得接管；原代码不改。
