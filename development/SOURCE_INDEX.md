@@ -110,3 +110,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - [Cloinhc 虎扑 vs 自研完整对比](third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。
 
 - 2026-12-22 16:12 微博快捷评论框第四种精确文案：[源码、抓包脱敏记录与回滚](snapshots/2026-12-22/weibo-cleanup-1612/README.md)、[线上30资源逐项回读](snapshots/2026-12-22/weibo-cleanup-1612/DEPLOYMENT-READBACK.json)。13:09 上传抓包130条，实际首页字段路径定位；23项 jq 合成回归，未做全响应 HAR 回放及真机。
+
+- 2026-12-22 16:16 微博快捷评论框文案无关结构识别：[源码、真机反馈、28项 jq 回归及回滚](snapshots/2026-12-22/weibo-cleanup-1616/README.md)、[30资产发布回读](snapshots/2026-12-22/weibo-cleanup-1616/DEPLOYMENT-READBACK.json)。同13:09抓包直接定位「爱评论的人运气不会差」；仅关闭已知 feed/status type0 专用显示开关，正常功能及其他插件不动。
