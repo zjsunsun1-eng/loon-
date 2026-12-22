@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "phase": 7,
+  "source_snapshot": "a23ae9c571d3b4de0cc88a013d106407a4f6ffba",
+  "runtime": "Linux Node v24.24.0 and jq CLI; not Loon",
+  "isolated_group_count": 19,
+  "independent_rerun_groups": 18,
+  "supplemental_statusCode_group": 1,
+  "fixture_masks": {
+    "list": 8,
+    "article": 32
+  },
+  "actual_HARs": 2,
+  "actual_exchanges": 712,
+  "original_valid_target_responses": 63,
+  "article_or_list_bytewise_AB_checks": 1416,
+  "actual_comment_unchanged_checks": 128,
+  "normal_feed_rows_retained": 75,
+  "feed_rows_matching_existing_ad_predicate": 3,
+  "native_unchanged_scope_replays": 6,
+  "iphone_runs": 0,
+  "deployments": 0,
+  "sources": [
+    {
+      "exchanges": 268,
+      "list": 9,
+      "article": 14,
+      "original": 23,
+      "captured": 0,
+      "checks": 520,
+      "unchangedCommentChecks": 48,
+      "articleAuthorChecks": 448,
+      "articleCommentChecks": 448,
+      "originalWithImage": 14,
+      "originalWithNativeVideo": 0,
+      "articleBodiesChangedWithAllOn": 13,
+      "feedAdsByFrozenShape": 1,
+      "ordinaryFeedRowsProvedRetained": 23,
+      "related": 2,
+      "feed": 1,
+      "unusable": 0,
+      "nativeChecks": 2,
+      "nativeOriginal": 2,
+      "nativeFallback": 0,
+      "nativeKnownNonNullFields": 4
+    },
+    {
+      "exchanges": 444,
+      "list": 16,
+      "article": 24,
+      "original": 40,
+      "captured": 0,
+      "checks": 896,
+      "unchangedCommentChecks": 80,
+      "articleAuthorChecks": 768,
+      "articleCommentChecks": 768,
+      "originalWithImage": 24,
+      "originalWithNativeVideo": 0,
+      "articleBodiesChangedWithAllOn": 21,
+      "feedAdsByFrozenShape": 2,
+      "ordinaryFeedRowsProvedRetained": 52,
+      "related": 4,
+      "feed": 2,
+      "unusable": 0,
+      "nativeChecks": 4,
+      "nativeOriginal": 0,
+      "nativeFallback": 4,
+      "nativeKnownNonNullFields": 8
+    }
+  ],
+  "isolated_hashes": {
+    "guard.cjs": "6b2dc98e88994660640646dc4d520b7fd616033b3c61c3df1ac2032d46e08ab4",
+    "guard.test.cjs": "f79aab5abe344b732eaa38dae13ffa998d47bd4aa4fd82cdaf8a7a44dedcf235",
+    "replay.cjs": "0aaa5e5adaec6cc4ce384edac599942717e3521d5669b7dfb22ca16973e08aa1"
+  },
+  "optional_foreign_route_mock_benchmark": {
+    "bytes": 1040038,
+    "median_ms_baseline": 1.749,
+    "median_ms_candidate": 0.722,
+    "iterations": 15,
+    "scope": "Synthetic foreign route; VM included; no valid route or iPhone speed claim"
+  }
+}

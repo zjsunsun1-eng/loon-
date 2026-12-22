@@ -448,3 +448,6 @@ module.exports = {transform, diagnose};
 
 ### 2026-12-22 · 第六阶段小黑盒
 [隔离验收](loon-practice/phase-6/README.md)：3 条原始响应、64 组真实回放；游戏库 3,072 组合仅模拟。保持正式订阅，虎扑及直播吧真机待办不变。[第七阶段游民星空](loon-practice/phase-6/NEXT_STAGE.md)。
+
+### 2026-12-22 · 游民星空第七阶段
+[实战](loon-practice/phase-7/README.md)：63 条原始主响应，1,416 组候选 A/B 一致；另 6 条原有广告 jq 独立回放。正式订阅不动，无 iPhone。[第八阶段 IT 之家](loon-practice/phase-7/NEXT_STAGE.md)。
