@@ -1,0 +1,18 @@
+{
+  "source_commit": "4219283d133eaa477630cf68d65699579b478995",
+  "deployment": "dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz",
+  "rollback_deployment": "dpl_FkpaH1VKyatQ2hGX1hCwGMjLGpz7",
+  "source_sha256": "649228c7fcc6263d841d9f45e9ad07c5854d9b6279443e5d4627776a94720e46",
+  "files_verified": 30,
+  "unchanged": 29,
+  "apple_unique_exchanges": 2,
+  "unicom_unique_exchanges": 1,
+  "har_exchanges": [
+    119,
+    139,
+    240
+  ],
+  "replayed_bodies": 12,
+  "synthetic_negatives": 13,
+  "device": "pending"
+}
