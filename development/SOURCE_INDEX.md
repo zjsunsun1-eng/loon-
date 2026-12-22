@@ -48,3 +48,7 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 ## 第三方技术研究
 
 - [优酷去广告（杏九）](third-party-research/youku-ad-cleaner-xingjiu.md)：用户提供配置并读取上游公开 JS；初步研究多层过滤、细粒度独立开关、远程设置面板、云控接管及多运行环境适配层。仅技术摘要归档；上游未见明确许可证，未复制完整第三方源码。Dot 后续逐模块审计与隔离测试，不改正式插件。
+
+## 第三方插件研究资料集
+
+- [第一批插件目录与 Dot 学习任务](third-party-research/first-batch-plugin-catalog.md)：星巴克、优酷、天猫、腾讯体育、猫眼、贴吧 Lite、淘宝、知乎；10 个 JS 上游入口已逐一读取确认，Dot 待逐模块审计。项目开发基线为 Loon 3.5.4(1028)，后续版本需按官方变更记录与最小真机验证流程更新。
