@@ -1,0 +1,60 @@
+{
+  "asset_id": 921337080,
+  "uploaded_beijing": "2026-12-22 19:51:09",
+  "size": 562442,
+  "sha256": "6cd71c09d0ee1aa91e32ebc978f722ba24a0412688e3045a9c0086cecee53309",
+  "exchanges": 110,
+  "actual_target_responses": 1,
+  "report": [
+    {
+      "i": 51,
+      "method": "GET",
+      "status": 200,
+      "current": {
+        "bytes": 55745,
+        "sha256": "2feead178811ea8a786fe9e317814bb555a26fc33b47f4cb9a7addaba327034a",
+        "fields": 177,
+        "target": {
+          "home_promotion_for_eight_years": {
+            "present": true,
+            "empty": true,
+            "type": "str",
+            "has_icon": false
+          },
+          "homepage_topbar": {
+            "present": true,
+            "empty": true,
+            "type": "str",
+            "has_icon": false
+          }
+        }
+      },
+      "original": {
+        "bytes": 57238,
+        "sha256": "67ffbd8f01d4bf00f1e2040b8c21d463a13f8f9916cb9f4c5dc704c42f6de2e2",
+        "fields": 177,
+        "target": {
+          "home_promotion_for_eight_years": {
+            "present": true,
+            "empty": false,
+            "type": "str",
+            "has_icon": true
+          },
+          "homepage_topbar": {
+            "present": true,
+            "empty": false,
+            "type": "str",
+            "has_icon": true
+          }
+        }
+      },
+      "changed_keys": [
+        "home_promotion_for_eight_years",
+        "homepage_topbar"
+      ],
+      "other_fields_equal": true,
+      "candidate_replay_equal": true
+    }
+  ],
+  "device_feedback": "抓包开启时顶部消失，关闭后恢复。此为用户真实观察；实际常态MitM未直接测，依据规则仅在HTTPS解密时有效和插件现有域名推断配置域未在常态解密。等待用户批准精确配置域MitM，未擅改。"
+}
