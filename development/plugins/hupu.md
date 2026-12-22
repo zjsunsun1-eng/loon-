@@ -149,3 +149,6 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 - 新实包定位 `aigameforge`，原生规则回放 6/6：移除 1 张，保留 49 张普通帖；普通帖子详情未发现拦截证据。[证据、测试、故障对照](hupu-ai-workshop-feed-2026-12-20.md)。
 
 - 2026-12-22 第五阶段：湿区三条原始响应默认透传；同一冻结导航脚本与隔离参数护栏在两条捕获请求等价，合成重现并规避畸形值。白屏/整栏、图片与同帖点击没有新真机确证；不改正式文件。[结果](../loon-practice/phase-5/README.md)。
+
+### 2026-12-22 虎扑第三方源码专项对照（只读维护）
+- [Cloinhc 虎扑 vs 自研完整对比](../third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。

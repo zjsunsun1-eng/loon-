@@ -1,0 +1,56 @@
+{
+  "scope": "read-only comparison; no external source copied or executed",
+  "baseline": "Loon 3.5.4(1028)",
+  "own": {
+    "repository": "zjsunsun1-eng/loon-",
+    "commit": "89ed10a73a5dada4e6cd5ac41ccfd952e899c7e4",
+    "files": [
+      {
+        "path": "hupu.plugin",
+        "bytes": 21154,
+        "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+        "sha256": "824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3",
+        "public_http": {
+          "url": "https://loon-sunsun.vercel.app/hupu.plugin",
+          "status": 200,
+          "date": "2026-12-22T06:58:02Z",
+          "age": 23598
+        }
+      },
+      {
+        "path": "hupu_nav_request.js",
+        "bytes": 122,
+        "blob": "714858f4327ff5613440ef73cb4e8d56d2ab98ac",
+        "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645",
+        "public_http": {
+          "url": "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844",
+          "status": 200,
+          "date": "2026-12-22T06:58:04Z",
+          "age": 23601
+        }
+      }
+    ]
+  },
+  "third_party": {
+    "repository": "Cloinhc/loon-plugins",
+    "author": "cloinhc",
+    "commit": "a8e2be2ef505b137a2b703561cad1fa757e5d969",
+    "tree": "9827cdb5bbb613dc9988b21bd306d724ff7bc6ac",
+    "path": "HupuClean.lpx",
+    "bytes": 5199,
+    "lines": 40,
+    "blob": "614dbf552442bb62b6fd8e2db6c4e79a4ab3a176",
+    "sha256": "de4c12cee742d9a73d771ac62c6c97afe0a7f6d4a0ac9b102438bf069ffd1213",
+    "version": "1.0.0",
+    "original_raw": "https://raw.githubusercontent.com/Cloinhc/loon-plugins/main/HupuClean.lpx",
+    "attribution": "README line 28 credits LHC/Masamisuki; withdrawn separate URL not examined",
+    "license": "no visible grant located; no source copied"
+  },
+  "test": {
+    "synthetic_scenarios": 20,
+    "engine": "jq 1.7 and Python model",
+    "new_har_replay": 0,
+    "loon_native": 0,
+    "iphone": 0
+  }
+}

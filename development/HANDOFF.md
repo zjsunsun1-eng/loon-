@@ -491,3 +491,6 @@ module.exports = {transform, diagnose};
 
 
 第三十阶段（大规模训练收尾）：[毕业综合实战与完整总结](loon-practice/phase-30/README.md)，三个不同合成领域34/34最终独立组、实际本地HTTP及开发回归；保留初始失败、预封流程短板、P28/P29大体资源门槛和全真机待办。[30阶段能力地图](loon-practice/phase-30/CAPABILITY-MAP.md) 与[日常开发/维护/发布标准](loon-practice/phase-30/DAILY-DEVELOPMENT-RELEASE-CHECKLIST.md)。正式配置不变，不自动启动31阶段，后续按真实工程需求。
+
+### 2026-12-22 虎扑第三方源码专项对照（只读维护）
+- [Cloinhc 虎扑 vs 自研完整对比](third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。

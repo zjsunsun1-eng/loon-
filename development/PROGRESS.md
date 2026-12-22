@@ -358,3 +358,6 @@
 第二十三阶段双引擎各30项，审计8、综合5、独立盲测34组；160个64标签合成配置120验证40未知，140可见组全部识别；四worker审计压力0错配。HAR0/真机0。[报告](loon-practice/phase-23/README.md) [第二十四阶段](loon-practice/phase-24/START.md)。
 
 第二十四阶段：双引擎各37项，Node文件/HTTP/门禁18，独立43组；600模型零错误生效，1761本地激活零校验失败、40回滚正确。公开资产17 GET、16独立预期匹配（含3主机转换），1未确认预期；HAR0/真机0。[报告](loon-practice/phase-24/README.md)，[第二十五阶段](loon-practice/phase-25/START.md)。
+
+### 2026-12-22 虎扑第三方源码专项对照（只读维护）
+- [Cloinhc 虎扑 vs 自研完整对比](third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。

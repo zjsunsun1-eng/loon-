@@ -1,0 +1,333 @@
+{
+  "engine": "jq-1.7",
+  "sample_count": 20,
+  "scope": "synthetic semantics and independent decision models only; no third-party code imported/executed, no current HAR or iPhone; no equivalence or ad truth asserted",
+  "samples": [
+    {
+      "example": "array-vs-null",
+      "shape": "array",
+      "input": {
+        "slot": {
+          "items": [
+            "ad"
+          ],
+          "list": [
+            1,
+            2
+          ]
+        }
+      },
+      "unconditional_null_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": null,
+            "list": [
+              1,
+              2
+            ]
+          }
+        },
+        "error": false
+      },
+      "typed_array_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": [],
+            "list": [
+              1,
+              2
+            ]
+          }
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "array-vs-null",
+      "shape": "missing",
+      "input": {
+        "slot": {
+          "list": [
+            1,
+            2
+          ]
+        }
+      },
+      "unconditional_null_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "list": [
+              1,
+              2
+            ],
+            "items": null
+          }
+        },
+        "error": false
+      },
+      "typed_array_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "list": [
+              1,
+              2
+            ]
+          }
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "array-vs-null",
+      "shape": "null",
+      "input": {
+        "slot": {
+          "items": null
+        }
+      },
+      "unconditional_null_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": null
+          }
+        },
+        "error": false
+      },
+      "typed_array_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": null
+          }
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "array-vs-null",
+      "shape": "object",
+      "input": {
+        "slot": {
+          "items": {
+            "unknown": 1
+          }
+        }
+      },
+      "unconditional_null_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": null
+          }
+        },
+        "error": false
+      },
+      "typed_array_model": {
+        "exit": 0,
+        "value": {
+          "slot": {
+            "items": {
+              "unknown": 1
+            }
+          }
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "array-vs-null",
+      "shape": "scalar-parent",
+      "input": {
+        "slot": "error"
+      },
+      "unconditional_null_model": {
+        "exit": 5,
+        "value": null,
+        "error": true
+      },
+      "typed_array_model": {
+        "exit": 0,
+        "value": {
+          "slot": "error"
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "wet-passthrough-intended-model",
+      "query": "?topic_id=177&page=1",
+      "external_declared_route": true,
+      "own_wet_exception_intended": false
+    },
+    {
+      "example": "wet-passthrough-intended-model",
+      "query": "?page=1&topic_id=177",
+      "external_declared_route": true,
+      "own_wet_exception_intended": false
+    },
+    {
+      "example": "wet-passthrough-intended-model",
+      "query": "?topic_id=1770",
+      "external_declared_route": true,
+      "own_wet_exception_intended": true
+    },
+    {
+      "example": "wet-passthrough-intended-model",
+      "query": "?topic_id=192",
+      "external_declared_route": true,
+      "own_wet_exception_intended": true
+    },
+    {
+      "example": "wet-passthrough-intended-model",
+      "query": "?page=1",
+      "external_declared_route": true,
+      "own_wet_exception_intended": true
+    },
+    {
+      "example": "news-selector-difference-model",
+      "input": {
+        "id": "paid-marker",
+        "label": "AI工坊",
+        "kind": "LINK",
+        "url": "https://activity-static.hupu.com/shaper/example",
+        "encoded": "huputiyu://webview/openencodeurl?url=https%3A%2F%2Factivity-static.hupu.com%2Fshaper%2Fpublished%2Fexample"
+      },
+      "broad_branch_removes": true,
+      "narrow_branch_removes": true
+    },
+    {
+      "example": "news-selector-difference-model",
+      "input": {
+        "id": "ordinary-news-with-link",
+        "label": "赛事报道",
+        "kind": "ARTICLE",
+        "url": "https://activity-static.hupu.com/shaper/community",
+        "encoded": ""
+      },
+      "broad_branch_removes": true,
+      "narrow_branch_removes": false
+    },
+    {
+      "example": "news-selector-difference-model",
+      "input": {
+        "id": "ordinary-mentions-ai",
+        "label": "AI工坊",
+        "kind": "ARTICLE",
+        "url": "https://news.example/ordinary",
+        "encoded": ""
+      },
+      "broad_branch_removes": true,
+      "narrow_branch_removes": false
+    },
+    {
+      "example": "news-selector-difference-model",
+      "input": {
+        "id": "encoded-funded-link",
+        "label": "推广",
+        "kind": "LINK",
+        "url": "https://news.example/promo",
+        "encoded": "https://activity-static.hupu.com%2Fshaper%2Fpublished%2Fexample"
+      },
+      "broad_branch_removes": false,
+      "narrow_branch_removes": true
+    },
+    {
+      "example": "news-selector-difference-model",
+      "input": {
+        "id": "ordinary",
+        "label": "比赛资讯",
+        "kind": "ARTICLE",
+        "url": "https://news.example/score",
+        "encoded": ""
+      },
+      "broad_branch_removes": false,
+      "narrow_branch_removes": false
+    },
+    {
+      "example": "nav-event-scope-model",
+      "input": [
+        {
+          "id": "paid",
+          "url": "https://activity-static.hupu.com/shaper/promo"
+        },
+        {
+          "id": "normal-match",
+          "url": "huputiyu://match?id=123"
+        },
+        {
+          "id": "normal-activity",
+          "url": "https://activity-static.hupu.com/community/event"
+        }
+      ],
+      "clear_all_preserved": [],
+      "substring_preserved": [
+        "normal-match"
+      ],
+      "strict_business_proof_desired": [
+        "normal-match",
+        "normal-activity"
+      ]
+    },
+    {
+      "example": "map-without-type-guard",
+      "input": null,
+      "jq": {
+        "exit": 5,
+        "value": null,
+        "error": true
+      }
+    },
+    {
+      "example": "map-without-type-guard",
+      "input": {
+        "a": {
+          "kind": "news"
+        }
+      },
+      "jq": {
+        "exit": 0,
+        "value": {
+          "collection": [
+            {
+              "kind": "news"
+            }
+          ]
+        },
+        "error": false
+      }
+    },
+    {
+      "example": "map-without-type-guard",
+      "input": [
+        "value",
+        {
+          "kind": "ordinary"
+        }
+      ],
+      "jq": {
+        "exit": 5,
+        "value": null,
+        "error": true
+      }
+    },
+    {
+      "example": "map-without-type-guard",
+      "input": [
+        {
+          "kind": 2
+        }
+      ],
+      "jq": {
+        "exit": 5,
+        "value": null,
+        "error": true
+      }
+    }
+  ],
+  "assertions": "pass"
+}
