@@ -1,0 +1,104 @@
+release29reentryFirstLog
+verified 75457ec07f69f7645d65d12c21f2fe532627c12b
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "nested flag Proxy cannot enter validation, commit another configure, or overwrite a stale generation",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n3 !== 0\n\n    at [stdin]:19:9\n    at test ([stdin]:7:27)\n    at [stdin]:10:1\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)\n    at node:internal/main/eval_stdin:51:5"
+    },
+    {
+      "name": "declared asset getter and proxy data rejected without evaluating user callback or mutating release",
+      "pass": true
+    }
+  ]
+}
+
+release29reentryDiagnosticLog
+verified 75457ec07f69f7645d65d12c21f2fe532627c12b
+{"diagnostic":{"traps":3,"outerAccepted":true,"nestedAccepted":true,"before":1,"after":2,"flags":{"events":true,"archives":false}}}
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "nested flag Proxy cannot enter validation, commit another configure, or overwrite a stale generation",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n3 !== 0\n\n    at [stdin]:20:9\n    at test ([stdin]:7:27)\n    at [stdin]:10:1\n    at runScriptInThisContext (node:internal/vm:219:10)\n    at node:internal/process/execution:451:12\n    at [stdin]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:449:60)\n    at evalFunction (node:internal/process/execution:283:30)\n    at evalTypeScript (node:internal/process/execution:295:3)\n    at node:internal/main/eval_stdin:51:5"
+    },
+    {
+      "name": "declared asset getter and proxy data rejected without evaluating user callback or mutating release",
+      "pass": true
+    }
+  ]
+}
+
+release29blindReleaseFinalLog
+0667dc743afe074ff5101db9177346982e08d423
+7836a97f1d0c60509b78b4312fdfa2e518633b49
+fb1b5c1844ddde69b9a5dd98d5295644f54f5d08
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "sealed release transition preserves independent explicit switches across install and exact rollback",
+      "pass": true
+    },
+    {
+      "name": "partial, mismatched and stale release acquisition never corrupts flags, assets or generation",
+      "pass": true
+    },
+    {
+      "name": "wrong version and malformed option types reject while no-op retains exact frozen snapshot",
+      "pass": true
+    },
+    {
+      "name": "assets never originate from caller buffers or outdated snapshot after valid upgrade",
+      "pass": true
+    }
+  ]
+}
+
+gateway29blindReleaseFinalLog
+0667dc743afe074ff5101db9177346982e08d423
+7836a97f1d0c60509b78b4312fdfa2e518633b49
+fb1b5c1844ddde69b9a5dd98d5295644f54f5d08
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "actual release and flags transitions never activate the wrong endpoint or replay an earlier version",
+      "pass": true
+    },
+    {
+      "name": "known complete but unsupported/cache-sensitive states stay observable byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "valid content that retires its own generation during callback cannot publish changed response",
+      "pass": true
+    },
+    {
+      "name": "actual incomplete transit never becomes exact-pass; other request evidence cannot be borrowed",
+      "pass": true
+    }
+  ]
+}
+
+release29reentryReleaseFinalLog
+0667dc743afe074ff5101db9177346982e08d423
+7836a97f1d0c60509b78b4312fdfa2e518633b49
+fb1b5c1844ddde69b9a5dd98d5295644f54f5d08
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "nested flag Proxy cannot enter validation, commit another configure, or overwrite a stale generation",
+      "pass": true
+    },
+    {
+      "name": "declared asset getter and proxy data rejected without evaluating user callback or mutating release",
+      "pass": true
+    }
+  ]
+}

@@ -99,3 +99,6 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 
 第二十八阶段 [内存与预算源码、冻结门槛、真实双跳日志/失败、独立验收索引](loon-practice/phase-28/README.md)，未替换默认、未执行原始私有HAR/生产/真机。
+
+
+第二十九阶段 [自有社区协议、冻结独立样本、内容/校验器/版本/HTTP/观测源码及记录](loon-practice/phase-29/README.md)，[实际测试源SHA256](loon-practice/phase-29/BUILD-MANIFEST.json)。严格预算失败保留，未部署。

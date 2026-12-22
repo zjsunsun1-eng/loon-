@@ -1,0 +1,11 @@
+✔ atomic bundle updates, cache rejection, per-module migration, separate route and rollback in actual loopback (80.183153ms)
+✔ capture-time generation drift suppresses late change, next valid request unaffected (7.993072ms)
+✔ two-writer conflict, unknown protocol and broken transport never claim a transformed response (18.606455ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 261.09922

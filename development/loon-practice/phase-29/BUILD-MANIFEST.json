@@ -1,0 +1,95 @@
+{
+  "scope": "fixed exact local executable research source; not deployed/downloaded by Loon; schema/policy release manifest separate",
+  "files": [
+    {
+      "path": "phase-29/community-content.js",
+      "gitBlob": "8fad7e6486fa7b27c516e74de7cd5457994d69c3",
+      "bytes": 9156,
+      "sha256": "bb43f2cc6d3b8a7339b306e9861676f842dee0088aa89632d933014bcc069ca7"
+    },
+    {
+      "path": "phase-29/community-proof.cjs",
+      "gitBlob": "7836a97f1d0c60509b78b4312fdfa2e518633b49",
+      "bytes": 4237,
+      "sha256": "784bd4f17aaa666590564411bec209acf207fb84dc736d64f39587482f3221c1"
+    },
+    {
+      "path": "phase-29/community-gateway.cjs",
+      "gitBlob": "fb1b5c1844ddde69b9a5dd98d5295644f54f5d08",
+      "bytes": 14091,
+      "sha256": "5e076f9886354a6e0b7429a256072b9ad4d71d184fce9eb618ab1abbf39fda5e"
+    },
+    {
+      "path": "phase-29/release-coordinator.cjs",
+      "gitBlob": "0667dc743afe074ff5101db9177346982e08d423",
+      "bytes": 8383,
+      "sha256": "b5b510647c83cca4a22ebb81405a8bafd2801411e4b700be52dd426a1be59b9c"
+    },
+    {
+      "path": "phase-29/peer-telemetry.cjs",
+      "gitBlob": "2ddd6eeb52afedebefca0d0c7d5f5605eebaa75f",
+      "bytes": 1597,
+      "sha256": "297fd14e58b8a9e50b86cb2037fa763c1ac829b1401d8788e1c959a5a3cc4717"
+    },
+    {
+      "path": "phase-13/data/data-policy.cjs",
+      "gitBlob": "0e3cf76f7f60d1141eab907e476e5673b48f52f0",
+      "bytes": 5719,
+      "sha256": "cc516d9e3669744859e71f0e2b0d74d71547aca86ebd51f5ec318ef8f03bd44e"
+    },
+    {
+      "path": "phase-18/parameter-adapter.js",
+      "gitBlob": "0b6a443b36640eaa378fab5c574c3a053429680c",
+      "bytes": 6385,
+      "sha256": "74542775f01b8f7543cbde31486c23f7b70a08faf9ab85173e733f72291be843"
+    },
+    {
+      "path": "phase-19/compression-pipeline.cjs",
+      "gitBlob": "581ee403e183db112972c6cf0d542bd878645d74",
+      "bytes": 3003,
+      "sha256": "fb05cd70bc55f0e674309285b79bfffa23c393dc9ff126e0561e70e5990a5c69"
+    },
+    {
+      "path": "phase-24/cache-diagnosis.js",
+      "gitBlob": "acd2b1a2565dd03da082bc653166fa80d1d9af30",
+      "bytes": 4342,
+      "sha256": "cca83a22a046320304094b70c903a70645f74b9f9936afc0432f8d5f0f94603a"
+    },
+    {
+      "path": "phase-28/resource-budget.cjs",
+      "gitBlob": "42cd944e2be3b6592bce2cb849e4e731c592be64",
+      "bytes": 3557,
+      "sha256": "3230f4a20536e06f7ad222ef5f6c4ce9b16576729f54eb1c6df14b73d49642be"
+    },
+    {
+      "path": "phase-25/loon-rule-parser.js",
+      "gitBlob": "1c075b3f59c015627fb9bd6fd2ad38bdd472ddfc",
+      "bytes": 19838,
+      "sha256": "a8f26822f213f3242372a8e8331df7f2ff1d641aeb98db569cd193d40965c293"
+    },
+    {
+      "path": "phase-25/rule-trace.cjs",
+      "gitBlob": "2785d5b99b1b52ee72901a5fce02760c54246033",
+      "bytes": 5494,
+      "sha256": "078617843ab7361e278b84822e918a019b71eca6b7e1c62e6f10264be86227d3"
+    },
+    {
+      "path": "phase-25/url-rule-proof.cjs",
+      "gitBlob": "fddd4f61a2229042c23f29f72640954bc37c1be1",
+      "bytes": 4082,
+      "sha256": "002dd536afd0704010a778d10509178ea9ecdb58c8a678118cb774d0a7f815ed"
+    },
+    {
+      "path": "phase-29/rule-design.test.cjs",
+      "gitBlob": "ae75b564f97600215ad80288fcc83b13180591c6",
+      "bytes": 2312,
+      "sha256": "db43d8d502c8845759e42a7a0dd3fd715dac78a8bf19da74d07a250e2e439e6f"
+    },
+    {
+      "path": "phase-29/integrated-release.test.cjs",
+      "gitBlob": "26ab03fca8d6d2a14b8a3b2be2acf30c31ebd3fa",
+      "bytes": 5173,
+      "sha256": "27104b7e9ac196e2e76e80938d4a99a054a385f6f8d3628a11b4e0bc4f7b791e"
+    }
+  ]
+}

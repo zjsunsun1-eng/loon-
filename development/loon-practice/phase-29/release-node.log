@@ -1,0 +1,24 @@
+audit original reentrant {"innerAccepted":true,"outerAccepted":true,"generation":2,"events":false}
+✔ explicit disabled defaults, snapshot is frozen and never data (3.072713ms)
+✔ staged v2 selection atomically migrates both boolean flags (1.785093ms)
+✔ independent bool patch preserves unrelated flag; string/null rejected (0.953033ms)
+✔ partial dependency download and extra assets leave previous view exact (0.922046ms)
+✔ malformed and wrong dependency manifests reject before visibility (0.782996ms)
+✔ wrong downloaded content rejects despite matching metadata digest (0.598807ms)
+✔ stale HTTP200 digest and old URL are not release evidence (1.392919ms)
+✔ 304 accepts exact local cache bytes only with traceable weak validators (1.031081ms)
+✔ rollback restores prior version and its exact flag snapshot (0.85192ms)
+✔ future/stale generation, wrong scope and attempted downgrade rejected (0.962117ms)
+✔ verified buffers copied both inward and outward (0.838129ms)
+✔ no-op patch does not advance generation; unsupported asset observations do not imply load (0.482591ms)
+✔ reentrant flags Proxy is refused before any descriptor trap can overwrite a generation (0.492335ms)
+✔ reentrant install nested receipt or manifest array Proxy cannot run traps (0.964611ms)
+✔ actual buffer copy uses typed-array internals, not attacker-supplied data getters (0.563052ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25.012445

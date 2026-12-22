@@ -485,3 +485,6 @@ module.exports = {transform, diagnose};
 
 
 第二十八阶段：[内存与并发预算专项](loon-practice/phase-28/README.md)：独立24组通过、1387系统字节/2424primary对照、12进程960测量；紧凑候选未过RSS与gzip尾延迟冻结阈值。双跳1547短压通过；两次45秒压力分别非预期不可用/观测计数不一致，均不推广，原实现默认。历史真机待办保留。[第二十九阶段](loon-practice/phase-29/START.md)陌生综合实战。
+
+
+第二十九阶段：[陌生需求“街区活动簿”完整隔离工程](loon-practice/phase-29/README.md)。双版本独立内容与原子release，24/24独立验收，两个真实缺陷复现修复；384请求开发1MiB通过，严格655360资源配额下185非预期不可用失败，不推广。无真实HAR/iPhone；正式不变。[第三十阶段综合盲测](loon-practice/phase-30/START.md)。

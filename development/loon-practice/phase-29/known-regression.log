@@ -1,0 +1,9 @@
+# P29 known regression (independent worker, not new blind)
+Pinned 6f85017e54d32a16519f9770cedd2d75312a0175; SHA-exact own source transported in RAM (23 & 29 source dependency sets), Node v24.24.0 Linux x86_64. Seven commands exit0. No user/real HAR/phone. Prior synthetic tests remain known:
+- P28 compact-display.test.cjs 2424 exact lexeme/selector comparisons (281.279 ms).
+- P28 resource-budget.test.cjs 7/7 (511.041 ms); budget-lanes.test.cjs 2/2 (368.471 ms).
+- P26 system-lab.test.cjs 17/17 +1024 fixed-seed; 876/876 target removals, 10032 protected/disabled retained, unexpected0 (346.925 ms process).
+- P27 wire-envelope.test.cjs 3/3 (153.306 ms).
+- P27 gateway.test.cjs baseline/optimized each 21 actual local HTTP flows (7 changed/13 original/1 intentionally unobservable), 7 positive wire parity; each128 concurrency8 0 errors, both drain gateway/origin0/0 (654.563 ms).
+- P27 transaction-validator.test.cjs 1360 parity +17 dev assertions (459.474 ms).
+No repeated full P28 1387 parity, old 45s pressure or native claim. Prior complete gate failures preserved. Counts not summed into new independent or real HAR.

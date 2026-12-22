@@ -1,0 +1,195 @@
+{
+  "ok": false,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "elapsedMs": 6511.999,
+  "requests": 384,
+  "concurrency": 4,
+  "frozenCases": 12,
+  "testedBudget": {
+    "maxActive": 4,
+    "maxQueued": 6,
+    "maxBytes": 655360,
+    "timeoutMs": 300
+  },
+  "results": [
+    {
+      "version": 1,
+      "requests": 192,
+      "counts": {
+        "changed": 1,
+        "exactPass": 51,
+        "declaredUnavailable": 129,
+        "capacityRefused": 114,
+        "peerAbortLostAdmission": 5,
+        "clientDisconnect": 11
+      },
+      "stats": {
+        "pool": {
+          "active": 0,
+          "queued": 0,
+          "reservedBytes": 0,
+          "timers": 0,
+          "peakActive": 2,
+          "peakQueued": 0,
+          "peakReservedBytes": 524288,
+          "closed": true
+        },
+        "sockets": {
+          "origin": 0,
+          "gateway": 0
+        }
+      },
+      "audit": {
+        "issued": 192,
+        "retained": 192,
+        "blocked": 0,
+        "ignored": 0,
+        "unknown": {
+          "peer": 0,
+          "ingress": 0,
+          "source": 114,
+          "decision": 0,
+          "delivery": 0
+        },
+        "observed": {
+          "peer": {
+            "complete": 181,
+            "disconnect": 11,
+            "timeout": 0,
+            "protocol-error": 0
+          },
+          "ingress": {
+            "accepted": 192,
+            "declined": 0
+          },
+          "source": {
+            "complete": 52,
+            "incomplete": 2,
+            "timeout": 0,
+            "failure": 24
+          },
+          "decision": {
+            "changed": 1,
+            "exact-pass": 51,
+            "unavailable": 129,
+            "not-attempted": 11
+          },
+          "delivery": {
+            "finished": 181,
+            "closed": 11,
+            "not-started": 0
+          }
+        }
+      },
+      "telemetryMismatch": 97,
+      "bounds": true,
+      "drained": true
+    },
+    {
+      "version": 2,
+      "requests": 192,
+      "counts": {
+        "changed": 2,
+        "exactPass": 64,
+        "declaredUnavailable": 120,
+        "capacityRefused": 110,
+        "peerAbortLostAdmission": 10,
+        "clientDisconnect": 6
+      },
+      "stats": {
+        "pool": {
+          "active": 0,
+          "queued": 0,
+          "reservedBytes": 0,
+          "timers": 0,
+          "peakActive": 2,
+          "peakQueued": 0,
+          "peakReservedBytes": 524288,
+          "closed": true
+        },
+        "sockets": {
+          "origin": 0,
+          "gateway": 0
+        }
+      },
+      "audit": {
+        "issued": 192,
+        "retained": 192,
+        "blocked": 0,
+        "ignored": 0,
+        "unknown": {
+          "peer": 0,
+          "ingress": 0,
+          "source": 110,
+          "decision": 0,
+          "delivery": 0
+        },
+        "observed": {
+          "peer": {
+            "complete": 186,
+            "disconnect": 6,
+            "timeout": 0,
+            "protocol-error": 0
+          },
+          "ingress": {
+            "accepted": 192,
+            "declined": 0
+          },
+          "source": {
+            "complete": 66,
+            "incomplete": 2,
+            "timeout": 0,
+            "failure": 14
+          },
+          "decision": {
+            "changed": 2,
+            "exact-pass": 64,
+            "unavailable": 120,
+            "not-attempted": 6
+          },
+          "delivery": {
+            "finished": 186,
+            "closed": 6,
+            "not-started": 0
+          }
+        }
+      },
+      "telemetryMismatch": 88,
+      "bounds": true,
+      "drained": true
+    }
+  ],
+  "mismatches": 0,
+  "unexpectedUnavailable": 185,
+  "unreportedUnavailable": 0,
+  "protectedMismatches": 0,
+  "latencyMs": {
+    "p50": 1.36,
+    "p95": 300.563,
+    "p99": 302.57
+  },
+  "memory": {
+    "sampleCount": 705,
+    "peakSampledBytes": {
+      "rss": 69275648,
+      "heapUsed": 18197704,
+      "heapTotal": 30994432,
+      "external": 4443998,
+      "arrayBuffers": 516750
+    },
+    "finalBytes": {
+      "rss": 68489216,
+      "heapTotal": 31256576,
+      "heapUsed": 15509504,
+      "external": 4419252,
+      "arrayBuffers": 492004
+    },
+    "maxRSSKiB": 67652
+  },
+  "cpuMs": {
+    "user": 480.698,
+    "system": 203.104
+  }
+}

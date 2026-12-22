@@ -1,0 +1,20 @@
+✔ explicit disabled defaults, snapshot is frozen and never data (3.35547ms)
+✔ staged v2 selection atomically migrates both boolean flags (1.491771ms)
+✔ independent bool patch preserves unrelated flag; string/null rejected (0.531458ms)
+✔ partial dependency download and extra assets leave previous view exact (0.756156ms)
+✔ malformed and wrong dependency manifests reject before visibility (0.543897ms)
+✔ wrong downloaded content rejects despite matching metadata digest (0.33978ms)
+✔ stale HTTP200 digest and old URL are not release evidence (0.318399ms)
+✔ 304 accepts exact local cache bytes only with traceable weak validators (1.876228ms)
+✔ rollback restores prior version and its exact flag snapshot (0.500212ms)
+✔ future/stale generation, wrong scope and attempted downgrade rejected (0.457747ms)
+✔ verified buffers copied both inward and outward (0.477397ms)
+✔ no-op patch does not advance generation; unsupported asset observations do not imply load (0.305228ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17.213948

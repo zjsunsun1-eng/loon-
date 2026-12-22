@@ -1,0 +1,32 @@
+✖ unchanged-neighbor whitespace cannot be normalized by a forged candidate (6.999835ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 162.442688
+
+✖ failing tests:
+
+test at ../../..<temporary-test-dir>/phase-29/proof-regression.test.cjs:93:1
+✖ unchanged-neighbor whitespace cannot be normalized by a forged candidate (6.999835ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'changed'
+  - 'exact-pass'
+  
+      at TestContext.<anonymous> (<temporary-test-dir>/phase-29/proof-regression.test.cjs:107:4)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'changed',
+    expected: 'exact-pass',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

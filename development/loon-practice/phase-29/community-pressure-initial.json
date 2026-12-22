@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "elapsedMs": 9850.916,
+  "requests": 384,
+  "concurrency": 4,
+  "frozenCases": 12,
+  "results": [
+    {
+      "version": 1,
+      "requests": 192,
+      "counts": {
+        "changed": 16,
+        "exactPass": 128,
+        "declaredUnavailable": 32,
+        "clientDisconnect": 16
+      },
+      "stats": {
+        "pool": {
+          "active": 0,
+          "queued": 0,
+          "reservedBytes": 0,
+          "timers": 0,
+          "peakActive": 4,
+          "peakQueued": 0,
+          "peakReservedBytes": 1048576,
+          "closed": true
+        },
+        "sockets": {
+          "origin": 0,
+          "gateway": 0
+        }
+      },
+      "audit": {
+        "issued": 192,
+        "retained": 192,
+        "blocked": 0,
+        "ignored": 0,
+        "unknown": {
+          "peer": 0,
+          "ingress": 0,
+          "source": 0,
+          "decision": 0,
+          "delivery": 0
+        },
+        "observed": {
+          "peer": {
+            "complete": 176,
+            "disconnect": 16,
+            "timeout": 0,
+            "protocol-error": 0
+          },
+          "ingress": {
+            "accepted": 192,
+            "declined": 0
+          },
+          "source": {
+            "complete": 144,
+            "incomplete": 16,
+            "timeout": 0,
+            "failure": 32
+          },
+          "decision": {
+            "changed": 16,
+            "exact-pass": 128,
+            "unavailable": 32,
+            "not-attempted": 16
+          },
+          "delivery": {
+            "finished": 176,
+            "closed": 16,
+            "not-started": 0
+          }
+        }
+      },
+      "telemetryMismatch": 0,
+      "bounds": true,
+      "drained": true
+    },
+    {
+      "version": 2,
+      "requests": 192,
+      "counts": {
+        "changed": 16,
+        "exactPass": 128,
+        "declaredUnavailable": 32,
+        "clientDisconnect": 16
+      },
+      "stats": {
+        "pool": {
+          "active": 0,
+          "queued": 0,
+          "reservedBytes": 0,
+          "timers": 0,
+          "peakActive": 4,
+          "peakQueued": 0,
+          "peakReservedBytes": 1048576,
+          "closed": true
+        },
+        "sockets": {
+          "origin": 0,
+          "gateway": 0
+        }
+      },
+      "audit": {
+        "issued": 192,
+        "retained": 192,
+        "blocked": 0,
+        "ignored": 0,
+        "unknown": {
+          "peer": 0,
+          "ingress": 0,
+          "source": 0,
+          "decision": 0,
+          "delivery": 0
+        },
+        "observed": {
+          "peer": {
+            "complete": 176,
+            "disconnect": 16,
+            "timeout": 0,
+            "protocol-error": 0
+          },
+          "ingress": {
+            "accepted": 192,
+            "declined": 0
+          },
+          "source": {
+            "complete": 144,
+            "incomplete": 16,
+            "timeout": 0,
+            "failure": 32
+          },
+          "decision": {
+            "changed": 16,
+            "exact-pass": 128,
+            "unavailable": 32,
+            "not-attempted": 16
+          },
+          "delivery": {
+            "finished": 176,
+            "closed": 16,
+            "not-started": 0
+          }
+        }
+      },
+      "telemetryMismatch": 0,
+      "bounds": true,
+      "drained": true
+    }
+  ],
+  "mismatches": 0,
+  "unexpectedUnavailable": 0,
+  "unreportedUnavailable": 0,
+  "protectedMismatches": 0,
+  "latencyMs": {
+    "p50": 2.379,
+    "p95": 301.327,
+    "p99": 303.439
+  },
+  "memory": {
+    "sampleCount": 871,
+    "peakSampledBytes": {
+      "rss": 73543680,
+      "heapUsed": 19723632,
+      "heapTotal": 48820224,
+      "external": 6084528,
+      "arrayBuffers": 2157280
+    },
+    "finalBytes": {
+      "rss": 73674752,
+      "heapTotal": 48820224,
+      "heapUsed": 18681776,
+      "external": 4327708,
+      "arrayBuffers": 400460
+    },
+    "maxRSSKiB": 71948
+  },
+  "cpuMs": {
+    "user": 738.584,
+    "system": 275.733
+  }
+}

@@ -1,0 +1,19 @@
+fb1b5c1844ddde69b9a5dd98d5295644f54f5d08
+7836a97f1d0c60509b78b4312fdfa2e518633b49
+0667dc743afe074ff5101db9177346982e08d423
+
+✔ real v1 edit preserves exact normal tokens and headers; inactive v2 exactly bypasses (27.917895ms)
+✔ real release changes active codec; v2 preserves survivor raw lines exactly and configured switch isolation (11.72593ms)
+✔ unknown MIME/encoding; HTTP no-body and conditional/range/redirect; preserve complete carrier bytes (20.760939ms)
+✔ version drift or unexpected changed output falls back to complete exact source (6.201758ms)
+✔ direct envelope routine independently refuses aliases, unsafe metadata and forged incompleteness (2.541501ms)
+✔ transport faults, no-ingress caller and client abort never promoted to observed exact return (150.329921ms)
+✔ unchanged-neighbor whitespace cannot be normalized by a forged candidate (1.230144ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 328.333807

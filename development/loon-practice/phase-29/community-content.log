@@ -1,0 +1,49 @@
+{
+  "node": "v24.24.0 [\"v1 dual transactional exact-only removal\",\"v1 independent module flags\",\"default flags disabled exact raw\",\"unknown version pass-through\",\"invalid flag no coercion\",\"no configuration getters invoked\",\"official, emergency, references and unknown shapes protect\",\"v1 all target aborts other authorized stage\",\"v1 selected wrong shape aborts prior authorized stage\",\"v1 selected absent field aborts; inactive missing allowed\",\"v1 duplicate aliases anywhere abort\",\"v2 mixed line endings, blank, control, inactive and unknown preserved bytewise\",\"v2 unknown wrapper and control are not editable evidence\",\"v2 selected stream absent valid no-op\",\"v2 unknown frame cannot justify removing every known record\",\"v2 partial EOF terminal never commits prior eligible rows\",\"v2 duplicate known or unknown line aborts entire response\",\"v2 malformed late frame preserved\",\"v2 CR only separators unsafe\",\"v2 invalid raw surrogate aborts\",\"v2 oversized complete frame fails open\",\"reserved JSON keys rejected anywhere\",\"idempotence and exact pass through on repeats\",\"1280 generated raw-contract cases across protocols and masks\"]",
+  "javascriptCoreLinux": [
+    "v1 dual transactional exact-only removal",
+    "v1 independent module flags",
+    "default flags disabled exact raw",
+    "unknown version pass-through",
+    "invalid flag no coercion",
+    "no configuration getters invoked",
+    "official, emergency, references and unknown shapes protect",
+    "v1 all target aborts other authorized stage",
+    "v1 selected wrong shape aborts prior authorized stage",
+    "v1 selected absent field aborts; inactive missing allowed",
+    "v1 duplicate aliases anywhere abort",
+    "v2 mixed line endings, blank, control, inactive and unknown preserved bytewise",
+    "v2 unknown wrapper and control are not editable evidence",
+    "v2 selected stream absent valid no-op",
+    "v2 unknown frame cannot justify removing every known record",
+    "v2 partial EOF terminal never commits prior eligible rows",
+    "v2 duplicate known or unknown line aborts entire response",
+    "v2 malformed late frame preserved",
+    "v2 CR only separators unsafe",
+    "v2 invalid raw surrogate aborts",
+    "v2 oversized complete frame fails open",
+    "reserved JSON keys rejected anywhere",
+    "idempotence and exact pass through on repeats",
+    "1280 generated raw-contract cases across protocols and masks"
+  ],
+  "proofActualNode": {
+    "scope": "synthetic Node independent before/after proof",
+    "assertionGroups": 25,
+    "generatedTransactions": 768,
+    "node": "v24.24.0"
+  },
+  "changedOnly": "Independent v1 receipt. Primary and NDJSON proof unchanged. No network, private data, HAR, or device in these commands.",
+  "independentAudit": {
+    "finding": "old proof accepted normalized whitespace around the separator between untouched far neighbors",
+    "oldProof": "f706580a2c3d307690d935bebd2dad71dc3c342f",
+    "refrozenProof": "7836a97f1d0c60509b78b4312fdfa2e518633b49",
+    "source": "Synthetic events array containing [known partner, keep1, keep2] with ',   ' separator between both retained rows",
+    "oldAndNewActualNode": {
+      "node": "v24.24.0",
+      "oldAcceptsLegitimate": true,
+      "oldAcceptsForgedFarSeparator": true,
+      "newAcceptsLegitimate": true,
+      "newAcceptsForgedFarSeparator": false
+    }
+  }
+}
