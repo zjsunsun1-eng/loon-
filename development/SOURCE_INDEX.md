@@ -127,3 +127,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 ## 2026-12-22 19:18 北京｜微博话题综合搜索残留处理
 [候选源码、回滚、测试与实包证据](snapshots/2026-12-22/weibo-search-1918/README.md)。19:14:04真实HAR回放80组，合成103项，待上线读回/真机确认。仅两条既有规则，开关与MitM不变。
+
+已上线：dpl_2hkZ3vTyjGR4ArHvxrfqXAzAJJMv READY，正式URL无参数回读 SHA256 3004d4c982a28159742f7db5a09080e6809499b5ba1f40e00e1a2c3a9df9a34f，30/30资源，29不变。源码 dcf72205cea15195fbff40f45759e8a5eb169d4c，回滚 dpl_9TdFUEDqT5cVFPnFqchZVz4kQSLy。iPhone待验。[部署证据](snapshots/2026-12-22/weibo-search-1918/DEPLOYMENT-READBACK.json)
