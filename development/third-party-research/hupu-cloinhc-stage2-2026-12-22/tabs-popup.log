@@ -1,0 +1,2 @@
+{"groups":25,"engine":"v24.24.0","platform":"linux","arch":"x64"}
+{"iterations":40000,"edits":20000,"elapsedMs":61.01,"rssBytes":47251456,"scope":"hot synthetic only"}

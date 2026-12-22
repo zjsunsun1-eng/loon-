@@ -1,0 +1,17 @@
+✔ raw route aliases refused across both profiles (1.699729ms)
+✔ approved slot removal retains lexical precision and unknown shape (1.532756ms)
+✔ unknown config/route envelope keeps original (0.234334ms)
+✔ score approval exact identity and query plus real-shaped index.html (6.274303ms)
+✔ ambiguous nested destination aliases refused (0.31115ms)
+✔ sparse body/approval/default arrays never compact or change selection (0.346664ms)
+✔ missing eligible default and unsafe entitlement popup preserve body (0.240143ms)
+✔ throwing getters in request envelope/UI policy do not publish partial changes (0.371963ms)
+✔ compatibility probe: a throwing body accessor must fail closed rather than escape (0.286292ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.646456

@@ -1,0 +1,787 @@
+{
+  "scope": "read-only private originals, public display routes only; no request/response raw, IDs, arbitrary URLs, account, entitlement or cookies archived",
+  "files": [
+    {
+      "file": "1188_1796995927915.har",
+      "uploaded_at_beijing": "2026-12-11 21:33:20",
+      "bytes": 16985261,
+      "entries": 256,
+      "hupu_requests": 173,
+      "target_counts": {
+        "reward-metadata-only": 2
+      },
+      "observations": [
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1189_1796996079290.har",
+      "uploaded_at_beijing": "2026-12-11 21:37:12",
+      "bytes": 16224511,
+      "entries": 167,
+      "hupu_requests": 103,
+      "target_counts": {
+        "reward-metadata-only": 1
+      },
+      "observations": [
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1306_1797239088276.har",
+      "uploaded_at_beijing": "2026-12-14 17:07:13",
+      "bytes": 2657701,
+      "entries": 111,
+      "hupu_requests": 92,
+      "target_counts": {
+        "recommend": 1,
+        "reward-metadata-only": 1
+      },
+      "observations": [
+        {
+          "route": "recommend",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 16699,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 7,
+              "item_types": {
+                "dict": 7
+              }
+            },
+            "ad_poster": {
+              "kind": "object"
+            },
+            "ad_inside_pop": {
+              "kind": "object"
+            },
+            "data": {
+              "kind": "array",
+              "count": 10,
+              "item_types": {
+                "dict": 10
+              }
+            },
+            "list": {
+              "kind": "missing"
+            },
+            "items": {
+              "kind": "missing"
+            },
+            "threads": {
+              "kind": "missing"
+            }
+          },
+          "utf8_bytes": 16699
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1209_1797035914461.har",
+      "uploaded_at_beijing": "2026-12-12 08:39:44",
+      "bytes": 15019051,
+      "entries": 214,
+      "hupu_requests": 149,
+      "target_counts": {
+        "reward-metadata-only": 2
+      },
+      "observations": [
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1322_1797311272795.har",
+      "uploaded_at_beijing": "2026-12-15 13:09:13",
+      "bytes": 31802863,
+      "entries": 363,
+      "hupu_requests": 275,
+      "target_counts": {
+        "wet": 3,
+        "recommend": 3,
+        "reward-metadata-only": 3
+      },
+      "observations": [
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737761,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737761
+        },
+        {
+          "route": "recommend",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 16789,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 7,
+              "item_types": {
+                "dict": 7
+              }
+            },
+            "ad_poster": {
+              "kind": "object"
+            },
+            "ad_inside_pop": {
+              "kind": "object"
+            },
+            "data": {
+              "kind": "array",
+              "count": 10,
+              "item_types": {
+                "dict": 10
+              }
+            },
+            "list": {
+              "kind": "missing"
+            },
+            "items": {
+              "kind": "missing"
+            },
+            "threads": {
+              "kind": "missing"
+            }
+          },
+          "utf8_bytes": 16789
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737729,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737729
+        },
+        {
+          "route": "recommend",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 18166,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 7,
+              "item_types": {
+                "dict": 7
+              }
+            },
+            "ad_poster": {
+              "kind": "object"
+            },
+            "ad_inside_pop": {
+              "kind": "object"
+            },
+            "data": {
+              "kind": "array",
+              "count": 10,
+              "item_types": {
+                "dict": 10
+              }
+            },
+            "list": {
+              "kind": "missing"
+            },
+            "items": {
+              "kind": "missing"
+            },
+            "threads": {
+              "kind": "missing"
+            }
+          },
+          "utf8_bytes": 18166
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737692,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737692
+        },
+        {
+          "route": "recommend",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 16928,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 7,
+              "item_types": {
+                "dict": 7
+              }
+            },
+            "ad_poster": {
+              "kind": "object"
+            },
+            "ad_inside_pop": {
+              "kind": "object"
+            },
+            "data": {
+              "kind": "array",
+              "count": 10,
+              "item_types": {
+                "dict": 10
+              }
+            },
+            "list": {
+              "kind": "missing"
+            },
+            "items": {
+              "kind": "missing"
+            },
+            "threads": {
+              "kind": "missing"
+            }
+          },
+          "utf8_bytes": 16928
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1210_1797036096411.har",
+      "uploaded_at_beijing": "2026-12-12 08:44:24",
+      "bytes": 30681264,
+      "entries": 929,
+      "hupu_requests": 666,
+      "target_counts": {
+        "reward-metadata-only": 11
+      },
+      "observations": [
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1308_1797239518208.har",
+      "uploaded_at_beijing": "2026-12-14 17:15:10",
+      "bytes": 9984585,
+      "entries": 105,
+      "hupu_requests": 80,
+      "target_counts": {
+        "wet": 3,
+        "recommend": 1,
+        "reward-metadata-only": 1
+      },
+      "observations": [
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 19327,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "NoneType"
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 19327
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 3861,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "NoneType"
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 3861
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737812,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737812
+        },
+        {
+          "route": "recommend",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 16360,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 7,
+              "item_types": {
+                "dict": 7
+              }
+            },
+            "ad_poster": {
+              "kind": "object"
+            },
+            "ad_inside_pop": {
+              "kind": "object"
+            },
+            "data": {
+              "kind": "array",
+              "count": 10,
+              "item_types": {
+                "dict": 10
+              }
+            },
+            "list": {
+              "kind": "missing"
+            },
+            "items": {
+              "kind": "missing"
+            },
+            "threads": {
+              "kind": "missing"
+            }
+          },
+          "utf8_bytes": 16360
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1291_1797232352847.har",
+      "uploaded_at_beijing": "2026-12-14 15:13:51",
+      "bytes": 12705958,
+      "entries": 150,
+      "hupu_requests": 141,
+      "target_counts": {
+        "wet": 3
+      },
+      "observations": [
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 19327,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "NoneType"
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 19327
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 7753,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "NoneType"
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 7753
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737732,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737732
+        }
+      ]
+    },
+    {
+      "file": "1302_1797235744352.har",
+      "uploaded_at_beijing": "2026-12-14 16:09:56",
+      "bytes": 19380684,
+      "entries": 115,
+      "hupu_requests": 108,
+      "target_counts": {
+        "wet": 2
+      },
+      "observations": [
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737849,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737849
+        },
+        {
+          "route": "wet",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 2737800,
+          "json": true,
+          "shape": {
+            "ad_flow": {
+              "kind": "array",
+              "count": 0,
+              "item_types": {}
+            },
+            "data": {
+              "kind": "object"
+            }
+          },
+          "utf8_bytes": 2737800
+        }
+      ]
+    },
+    {
+      "file": "1152_1796973886355.har",
+      "uploaded_at_beijing": "2026-12-11 15:26:46",
+      "bytes": 12319605,
+      "entries": 394,
+      "hupu_requests": 257,
+      "target_counts": {
+        "nav": 2,
+        "reward-metadata-only": 1
+      },
+      "observations": [
+        {
+          "route": "nav",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 4136,
+          "json": true,
+          "shape": {
+            "page": "football.fifa.news",
+            "components": {
+              "kind": "array",
+              "count": 4,
+              "item_types": {
+                "dict": 4
+              }
+            },
+            "match": [
+              {
+                "eventInfo": {
+                  "kind": "array",
+                  "count": 2,
+                  "item_types": {
+                    "dict": 2
+                  }
+                },
+                "row_indicators": [
+                  {
+                    "fields": [
+                      "jumpLink",
+                      "title"
+                    ],
+                    "jump_class": "candidate-substring"
+                  },
+                  {
+                    "fields": [
+                      "jumpLink",
+                      "title"
+                    ],
+                    "jump_class": "candidate-substring"
+                  }
+                ]
+              }
+            ]
+          },
+          "utf8_bytes": 4136
+        },
+        {
+          "route": "nav",
+          "status": 200,
+          "method": "GET",
+          "mime": "application/json",
+          "body_size_reported": 5617,
+          "json": true,
+          "shape": {
+            "page": "nba.news",
+            "components": {
+              "kind": "array",
+              "count": 4,
+              "item_types": {
+                "dict": 4
+              }
+            },
+            "match": [
+              {
+                "eventInfo": {
+                  "kind": "array",
+                  "count": 2,
+                  "item_types": {
+                    "dict": 2
+                  }
+                },
+                "row_indicators": [
+                  {
+                    "fields": [
+                      "jumpLink",
+                      "title"
+                    ],
+                    "jump_class": "candidate-substring"
+                  },
+                  {
+                    "fields": [
+                      "jumpLink",
+                      "title"
+                    ],
+                    "jump_class": "candidate-substring"
+                  }
+                ]
+              }
+            ]
+          },
+          "utf8_bytes": 5617
+        },
+        {
+          "route": "reward-metadata-only",
+          "status": 200,
+          "method": "POST",
+          "mime": "application/json",
+          "body_size_reported": 59
+        }
+      ]
+    },
+    {
+      "file": "1151_1796973750769.har",
+      "uploaded_at_beijing": "2026-12-11 15:22:54",
+      "bytes": 201528,
+      "entries": 17,
+      "hupu_requests": 15,
+      "target_counts": {},
+      "observations": []
+    }
+  ]
+}

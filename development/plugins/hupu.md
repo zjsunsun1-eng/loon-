@@ -152,3 +152,6 @@ hupu-search-hint-test.vercel.app/hupu-search-hint.plugin；hupu-topic-clean-test
 
 ### 2026-12-22 虎扑第三方源码专项对照（只读维护）
 - [Cloinhc 虎扑 vs 自研完整对比](../third-party-research/hupu-cloinhc-2026-12-22/README.md)：锁定双方源码及线上资产；20 个独立合成场景断言通过，未新增原始 HAR 回放、Loon 引擎或 iPhone 验证。保留自研、禁止叠加；优先关注推荐直接接口及赛事逐项过滤证据，湿乎乎放行和所有既有真机待办保留。无正式插件、MitM、Vercel 部署或设置变更。
+
+### 2026-12-22 虎扑第二阶段：四项隔离借鉴实验（仅 research 分支）
+- [完整实验、真实历史回放、独立验收和回滚](../third-party-research/hupu-cloinhc-stage2-2026-12-22/README.md)。11 份历史原件、7个实际变换候选响应，35个明确首页广告位和4条经人工确认游戏运营项离线移除，50正常帖/5场比赛信息及11湿乎乎列表保留；22次激励弹窗仅元数据，权益不动；比赛标签无实包。最终64组合成及独立验收，未知协议安全放行。首页值得进入批准后候选，比分/标签需继续验证，激励现方案不迁移。正式 main、40开关、MitM、Vercel 无改动，原有真机待办保留。

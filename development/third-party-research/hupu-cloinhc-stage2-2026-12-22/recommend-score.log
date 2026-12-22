@@ -1,0 +1,15 @@
+ok feed positive preserves poster, popup, metadata
+ok score NBA and football only; exact scope
+ok unknown extra row/nested fields and shape stays
+ok ordinary sports and community markers protected
+ok keyword/title/URL alone does not classify
+ok explicit settings only; existing options and unrelated module inert
+ok wet, actual Hupu routes and suffix query never active
+ok envelope rejects method/status/partial/writer/codec/MIME/scope
+ok all-removal or malformed match component both roll back first
+ok untouched sibling component and unchanged lexemes
+ok exact separator, order, exponent, negative zero and big int
+ok duplicate alias, reserved keys, malformed, unicode and size
+ok idempotence fails safe
+ok all nonempty removal masks 2–8
+{"groups":14,"node":"v24.24.0","platform":"linux","bytes":120299,"runs":120,"p50":5.356229,"p95":6.717626,"p99":11.04596,"processMaxRSSKiB":64008}
