@@ -211,3 +211,5 @@ e75902c5a4b4a8169ddc93afa91aadfa2b1331c6	weibo-profile-compat.plugin	2026-12-22 
 20a6cd38953f3986d2d9da1d2038ecd421e707c7	qiyou.plugin	2026-12-23 06:16	3.5.4(1028)	profile_tools	true	去除个人中心常用工具（实验）
 
 5384fa9f86012072d0f44d0e4595f259e46059fd	hupu.plugin	2026-12-23 06:50	3.5.4(1028)	home_christmas_tab	true	隐藏首页圣诞大战活动栏目（实验，增量）
+
+45bf0bcd64bedd1b77807a149bc26192da981273	hupu.plugin	2026-12-23 06:59	3.5.4(1028)	recommend_lab_r3	true	隐藏首页推荐流广告位（昨日独立测试转正）

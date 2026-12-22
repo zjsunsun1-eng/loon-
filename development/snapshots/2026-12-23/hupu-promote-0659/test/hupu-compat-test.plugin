@@ -1,0 +1,133 @@
+#!name=虎扑净化·完整测试版
+#!date=2026-12-22 15:37
+#!version=0.2.0-test
+#!icon=https://hupu-compat-sunsun.vercel.app/hupu-icon-clean.png
+#!author=The Last of Us
+#!desc=隔离完整测试版：保留正式规则与默认，仅新增首页推荐广告位过滤；勿与正式版同时启用。
+#!loon_version=3.5.4(1028)
+
+[Argument]
+home_ai_workshop = switch,true,tag=隐藏首页推荐AI工坊小程序（实验）
+wet_list_passthrough = switch,true,tag=湿乎乎帖子列表原样放行（稳定性测试）
+forum_tabs = switch,true,tag=隐藏专区额外栏目（实验）
+man_city_tabs = switch,true,tag=曼城隐藏24小时榜及精华（实验）
+wet_forum_tabs = switch,true,tag=湿乎乎隐藏24小时榜及精华（实验）
+reply_atmosphere = switch,true,tag=隐藏评论气氛评分
+hide_video = switch,false,tag=隐藏视频频道
+swap_video = switch,true,tag=交换热榜与视频位置（关闭隐藏后生效）
+topic_bg = switch,true,tag=隐藏专区背景大图
+topic_admin = switch,true,tag=隐藏招募版主及专区信息入口
+topic_team = switch,true,tag=隐藏球队资料
+global_ad_mock = switch,true,tag=全局广告快速拦截（实验）
+
+feed_ad = switch,true,tag=去除首页信息流广告
+reply_ad = switch,true,tag=去除帖子回复广告
+deep_talk = switch,true,tag=隐藏问AI及问深聊
+
+red_badge = switch,true,tag=隐藏底部红色数字提醒
+
+nba_banner = switch,true,tag=隐藏NBA页面轮播横幅
+
+football_banner = switch,true,tag=隐藏国际足球轮播横幅
+nba_shortcuts = switch,true,tag=隐藏NBA的AI工坊及游戏入口
+football_shortcuts = switch,true,tag=隐藏国际足球冠军经理及游戏入口
+sport_match_ad = switch,true,tag=隐藏NBA及足球比分下方推广
+football_news_ad = switch,true,tag=去除国际足球资讯广告
+
+splash_fast = switch,true,tag=优化开屏广告白屏（测试）
+
+article_banner = switch,true,tag=隐藏文章内已识别的推广图片
+article_tags = switch,true,tag=隐藏文章底部关联标签（测试）
+
+sport_recent = switch,true,tag=隐藏查看近期热门比赛
+forum_ad = switch,true,tag=去除话题区帖子列表广告
+search_hot = switch,true,tag=隐藏搜索热门词
+search_hint = switch,true,tag=隐藏大家都在搜及默认搜索词
+search_banner = switch,true,tag=隐藏搜索推广横幅
+
+forum_banner = switch,true,tag=隐藏话题区顶部横幅
+search_rank = switch,true,tag=隐藏搜索热榜内容（测试）
+mine_message = switch,true,tag=隐藏个人中心消息栏
+mine_subscribe = switch,true,tag=隐藏个人中心播客及评分插眼
+mine_grids = switch,true,tag=隐藏个人中心关注浏览点亮收藏
+mine_promo = switch,true,tag=隐藏个人中心推广卡片
+mine_apps = switch,true,tag=隐藏个人中心我的应用
+
+forum_pinned = switch,true,tag=隐藏已识别的专区置顶游戏推广
+
+nba_news_ad = switch,true,tag=去除NBA资讯分页广告
+
+
+nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广
+
+recommend_lab_r3 = switch,true,tag=推荐流广告位实验
+
+[Rewrite]
+response if ${home_ai_workshop} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/buffer\/hotList(?:[?#]|$)/i then response.json.jq("def workshop: if type!=\"object\" or .type!=\"aigameforge\" or (.data|type)!=\"object\" then false else .data.type==\"aigameforge\" and (.data.game_bar|type)==\"object\" and (.data.game_bar.title|type)==\"string\" and (.data.game_bar.button_title|type)==\"string\" and (.schema_url|type)==\"string\" and (.schema_url|ascii_downcase|test(\"^huputiyu://webview/openencodeurl[?](?:[^&#]*&)*url=https%3a%2f%2factivity-static[.]hupu[.]com%2fshaper%2fpublished%2f\")) end; if type==\"object\" and (.result|type)==\"object\" then if .result.ad_page_id==\"home.recommend.topic\" and (.result.data|type)==\"array\" then .result.data |= map(select(workshop | not)) else . end else . end")
+response if ${forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/(?!(?:192|177)(?:\?|$))\d+(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" then (.data.tab | map(select(.ename==\"all\" and .tab_type==0))) as $a | if ($a|length)==1 and .data.tagShowDefaultTab==\"all\" then .data.tab=$a | if (.data.topicZones|type)==\"array\" then .data.topicZones=[] else . end else . end else . end")
+response if ${man_city_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/192(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" and .data.tagShowDefaultTab==\"lastest\" then (.data.tab|map(select((.ename==\"lastest\" and .tab_type==2) or (.ename==\"newest\" and .tab_type==1)))) as $a | if ($a|length)==2 then .data.tab=$a else . end else . end")
+response if ${wet_forum_tabs} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/177(?:\?|$)/i then response.json.jq("if (.data.tab|type)==\"array\" and .data.tagShowDefaultTab==\"lastest\" then (.data.tab|map(select((.ename==\"lastest\" and .tab_type==2) or (.ename==\"newest\" and .tab_type==1)))) as $a | if ($a|length)==2 then .data.tab=$a else . end else . end")
+response if ${reply_atmosphere} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsevaluateapi\/evaluate\/info\?(?=[^#]*\bsceneCode=reply(?:&|$))(?=[^#]*\boutBizType=thread(?:&|$))/i then response.json.jq("if .code == 1 and .success == true and has(\"data\") then .data = null else . end")
+response if ${hide_video} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\?/i then response.json.jq("if (.result.topNav.navs|type)==\"array\" then .result.topNav.navs |= map(select(.en != \"videofeed\")) else . end")
+response if ${hide_video} == false && ${swap_video} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\?/i then response.json.jq("if (.result.topNav.navs|type)==\"array\" then .result.topNav.navs |= ((map(.en)|index(\"hotRank\")) as $a | (map(.en)|index(\"videofeed\")) as $b | if $a != null and $b != null then .[$a] as $h | .[$b] as $v | .[$a]=$v | .[$b]=$h else . end) else . end")
+response if ${topic_bg} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.logo=\"\" else . end")
+response if ${topic_team} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topic|type)==\"object\" then .data.topic.link=null | .data.topic.team_link=null else . end")
+response if ${topic_admin} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsadmin\/v1\/data\/listAdmins(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data.adminApplicable=0 | .data.adminList=[] | .data.title=\"\" else . end")
+response if ${search_hint} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[^/]+\/search\/v2\/hintkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" and (.result.list|type)==\"array\" then .result.list=[] else . end")
+# 群友投稿方案：仅模拟广告接口；关闭实验开关恢复原规则。
+response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
+response if ${global_ad_mock} == false && ${splash_fast} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=999(?:&|$)/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
+response if ${global_ad_mock} == false && ${feed_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:1001|999|5001|16348|16729|1002|1003|1009|5002|16163|16349|16350|16388|14627)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${global_ad_mock} == false && ${reply_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:16751|16016|14621)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+
+response if ${red_badge} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplapi\/reddot\/v1\/app\/getReddot(?:\?|$)/i then response.json.jq("if (.result|type)==\"array\" then .result |= map(select(.id!=\"more\" and .id!=\"discovery\")) else . end")
+
+response if ${nba_banner} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq(". | if .result.adPageId==\"nba.news\" and (.result.components|type)==\"array\" then .result.components |= (map(select(.code!=\"adBanner\"))) else . end")
+response if ${football_banner} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq(". | if .result.adPageId==\"football.fifa.news\" and (.result.components|type)==\"array\" then .result.components |= (map(select(.code!=\"adBanner\"))) else . end")
+response if ${nba_shortcuts} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq(". | if .result.adPageId==\"nba.news\" and (.result.components|type)==\"array\" then .result.components |= (map(if .code==\"prominentSlot\" and (.data.configs|type)==\"array\" then .data.configs |= map(select(.title!=\"AI工坊\" and .title!=\"NBA游戏\")) else . end)) else . end")
+response if ${football_shortcuts} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq(". | if .result.adPageId==\"football.fifa.news\" and (.result.components|type)==\"array\" then .result.components |= (map(if .code==\"prominentSlot\" and (.data.configs|type)==\"array\" then .data.configs |= map(select(.title!=\"冠军经理\" and .title!=\"足球游戏\")) else . end)) else . end")
+response if ${sport_match_ad} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq("if (.result.adPageId==\"nba.news\" or .result.adPageId==\"football.fifa.news\") and (.result.components|type)==\"array\" then .result.components |= map(if .code==\"match\" and (.data.eventInfo|type)==\"array\" then .data.eventInfo=[] else . end) else . end")
+response if ${sport_recent} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplbffapi\/device\/v1\/nav\/content(?:\?|$)/i then response.json.jq("if (.result.adPageId==\"nba.news\" or .result.adPageId==\"football.fifa.news\") and (.result.components|type)==\"array\" then .result.components |= map(if .code==\"match\" and (.data|type)==\"object\" then .data |= (del(.jumpLink,.jumpText)) else . end) else . end")
+
+response if ${global_ad_mock} == false && ${sport_match_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/batch\?(?:[^#]*&)?pids=(?:16065(?:,|%2C)16066(?:,|%2C)16067(?:,|%2C)16068(?:,|%2C)16069|16561(?:,|%2C)16759)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${global_ad_mock} == false && ${football_news_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:5002|16349|16350|16163|16065|16066|16067|16068|16069)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+
+response if ${global_ad_mock} == false && ${football_news_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:1010|1011|1006|1014|14855|14860|14863|14868|16389)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${deep_talk} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("def hide: if (.deepTalk|type)==\"object\" then .deepTalk |= (.needShow=false | .replyAiShow=false | .guideName=\"\" | .replyGuideName=\"\" | .iconName=\"\") else . end; if type==\"object\" then hide | if (.data|type)==\"object\" then .data |= hide else . end else . end")
+response if ${article_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("def cleanhtml: gsub(\"<div>\\\\s*<center\\\\b[^>]*(?:f7948b67b402ee26d132484da509e7a9|fe593cbb51e5299302b961d307659fdf)[^>]*>\\\\s*</center>\\\\s*</div>\";\"\") | gsub(\"<p>\\\\s*<img\\\\b[^>]*(?:f7948b67b402ee26d132484da509e7a9|fe593cbb51e5299302b961d307659fdf)[^>]*>\\\\s*</p>\";\"\"); if (.data.moduleConfigList.content.moduleContent.content|type)==\"string\" then .data.moduleConfigList.content.moduleContent.content |= cleanhtml else . end | if (.offline_data.data.content|type)==\"string\" then .offline_data.data.content |= cleanhtml else . end")
+response if ${article_tags} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/(?:refactor\/)?\d+(?:\?|$)/i then response.json.jq("if (.tagInfoList|type)==\"array\" then .tagInfoList=[] else . end | if (.data.tagInfoList|type)==\"array\" then .data.tagInfoList=[] else . end | if (.offline_data.data.tagInfoList|type)==\"array\" then .offline_data.data.tagInfoList=[] else . end")
+response if ${article_tags} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/threads\/refactor\/\d+(?:\?|$)/i then response.json.jq("def player23: (.cardType==23 or .cardType==\"23\") and (.bizId|type)==\"string\" and (.bizId|test(\"^[0-9]+$\")) and (.title|type)==\"string\" and (.image|type)==\"string\" and (.isNational|type)==\"boolean\" and (.url|type)==\"string\" and (.url|startswith(\"huputiyu://webview/openencodeurl?url=\")); def team24: (.cardType==24 or .cardType==\"24\") and (.bizId|type)==\"string\" and (.bizId|test(\"^[0-9]+$\")) and (.title|type)==\"string\" and (.image|type)==\"string\" and (.image|startswith(\"https://assets-football.hoopchina.com.cn/football/teamLogo/\")) and (.isNational|type)==\"boolean\" and (.url|type)==\"string\" and ((.url|ascii_downcase)==(\"huputiyu://webview/openencodeurl?url=https%3a%2f%2fbasicdata.hupu.com%2f%23%2fteam%3fteamid%3d\"+.bizId)); if (.code==\"200\" or .code==200) and .success==true and (.data.cardList|type)==\"array\" then .data.cardList |= map(select(if type==\"object\" then (.cardType!=30 and .cardType!=31 and (player23 | not) and (team24 | not)) else true end)) else . end")
+
+response if ${global_ad_mock} == false && ${forum_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:14823|16519|16520|16452|16453|16393|16394|14004|14016|14005|14006|14007|14008|14017|14018|14019|14020)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${search_hot} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/search\/v2\/hotkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= (if (.list|type)==\"array\" then .list=[] else . end) else . end")
+response if ${search_banner} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/search\/v2\/hotkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" then .result |= (del(.banner)) else . end")
+
+response if ${global_ad_mock} == false && ${forum_banner} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/batch\?(?:[^#]*&)?pids=16673(?:,|%2C)16674(?:,|%2C)16675(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads |= map(select(.ad_pid.pid != 16675)) else . end")
+response if ${global_ad_mock} == false && ${search_banner} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=14587(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${search_rank} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/tag\/v1\/heatTag(?:\?|$)/i then response.json.jq("if (.data.content|type)==\"array\" then .data.content=[] | .data.totalElements=0 | .data.totalPage=0 else . end")
+response if ${search_rank} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsrankapi\/bff\/v1\/rating\/list(?:\?|$)/i then response.json.jq("if (.data.ratingItems|type)==\"array\" then .data.ratingItems=[] else . end")
+response if ${mine_subscribe} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bplcommentapi\/bpl\/user\/score\/userspace\/score\/v2\/detail(?:\?|$)/i then response.json.jq("if (.data.subscribeModuleList|type)==\"array\" then .data.subscribeModuleList=[] else . end")
+response if ${mine_message} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"infobox\")) else . end")
+response if ${mine_subscribe} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"subscribe\")) else . end")
+response if ${mine_grids} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"grids\")) else . end")
+response if ${mine_promo} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"advertisement\")) else . end")
+response if ${mine_apps} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsallapi\/lego\/data(?:\?|$)/i then response.json.jq("if (.data.pageInfo.name // \"\" | startswith(\"我的页_\")) and (.data.cards|type)==\"array\" then .data.cards |= map(select(.code!=\"multiIcon\")) else . end")
+
+response if ${forum_ad} == true && ${wet_list_passthrough} == false && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
+response if ${forum_ad} == true && ${wet_list_passthrough} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/getTopicThreads(?:\?(?!(?:[^#]*&)?topic_id=177(?:&|$))|$)/i then response.json.jq("if (.data|type)==\"object\" then .data |= (if (.ad_flow|type)==\"array\" then .ad_flow=[] else . end) else . end")
+response if ${global_ad_mock} == false && ${forum_banner} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/batch\?(?:[^#]*&)?pids=(?:16532|16533)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+response if ${forum_pinned} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicTopList|type)==\"array\" then .data.topicTopList |= map(select(.tid!=642772395 and .tid!=\"642772395\")) else . end")
+response if ${forum_banner} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/topics\/\d+(?:\?|$)/i then response.json.jq("if (.data.topicResources|type)==\"array\" then .data.topicResources=[] else . end")
+
+response if ${global_ad_mock} == false && ${nba_news_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:14828|14831|14836|16351)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
+
+
+response if ${nba_native_promo} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/basketballapi\/news\/(?:recommendNewsCommonList|newsCommonList)(?:\?|$)/i then response.json.jq("if (.result.newsCommonItems|type)==\"array\" then .result.newsCommonItems |= map(select((.data // {}) as $d | (($d.newsContentType==\"LINK\") and ((($d.linkUrl // \"\") | contains(\"activity-static.hupu.com%2Fshaper%2Fpublished%2F\")) or (($d.linkUrl // \"\") | startswith(\"huputiyu://score/wiki?itemId=628289\")) or (($d.image // \"\") | contains(\"/colorbox-ai-activity/\")))) | not)) else . end")
+
+[Script]
+http-request ^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\? script-path=https://hupu-compat-sunsun.vercel.app/hupu_nav_request.js?v=202612120844, requires-body=false, timeout=10, tag=强制请求完整频道配置
+
+response if ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/[0-9]+\/[0-9]+(?:\.[0-9]+)+\/bbsallapi\/recommend\/v2\/getRecommendList(?:\?[^\s\x00-\x1f\x7f#\\]*)?$/ && ${request.method} == "GET" && ${response.status} == 200 && ${response.header['Content-Type']} ~= /^application\/json(?:[ \t]*;[ \t]*charset[ \t]*=[ \t]*(?:utf-8|"utf-8"))?$/i then script("https://hupu-compat-sunsun.vercel.app/hupu-recommend-lab-r3.js?v=202612221537", {${recommend_lab_r3}}) with enable=${recommend_lab_r3}, requires_body=true, binary_body_mode=true, timeout=5, tag="推荐流广告位实验r3"
+
+[MITM]
+hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com

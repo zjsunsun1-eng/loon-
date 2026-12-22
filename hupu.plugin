@@ -1,11 +1,13 @@
 #!name=虎扑净化
-#!date=2026-12-23 06:50
+#!date=2026-12-23 06:59
+#!version=0.2.0
 #!icon=https://loon-sunsun.vercel.app/hupu-icon-clean.png
 #!author=The Last of Us
-#!desc=净化首页及帖子广告、问AI及问深聊入口；默认交换热榜和视频位置，可选隐藏视频频道。
+#!desc=净化首页推荐、帖子广告和活动频道；默认交换热榜和视频位置，可选隐藏视频频道。
 #!loon_version=3.5.4(1028)
 
 [Argument]
+recommend_lab_r3 = switch,true,tag=隐藏首页推荐流广告位
 home_christmas_tab = switch,true,tag=隐藏首页圣诞大战活动栏目（实验）
 home_ai_workshop = switch,true,tag=隐藏首页推荐AI工坊小程序（实验）
 wet_list_passthrough = switch,true,tag=湿乎乎帖子列表原样放行（稳定性测试）
@@ -125,6 +127,8 @@ response if ${nba_native_promo} == true && ${url} ~= /^https:\/\/games\.mobileap
 
 [Script]
 http-request ^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bpldeviceapi\/device\/v1\/nav\/detail\? script-path=https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844, requires-body=false, timeout=10, tag=强制请求完整频道配置
+
+response if ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/[0-9]+\/[0-9]+(?:\.[0-9]+)+\/bbsallapi\/recommend\/v2\/getRecommendList(?:\?[^\s\x00-\x1f\x7f#\\]*)?$/ && ${request.method} == "GET" && ${response.status} == 200 && ${response.header['Content-Type']} ~= /^application\/json(?:[ \t]*;[ \t]*charset[ \t]*=[ \t]*(?:utf-8|"utf-8"))?$/i then script("https://loon-sunsun.vercel.app/hupu-recommend-lab-r3.js?v=202612221537", {${recommend_lab_r3}}) with enable=${recommend_lab_r3}, requires_body=true, binary_body_mode=true, timeout=5, tag="推荐流广告位实验r3"
 
 [MITM]
 hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com
