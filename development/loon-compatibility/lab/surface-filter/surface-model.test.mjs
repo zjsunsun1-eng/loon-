@@ -1,0 +1,51 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {gzipSync} from 'node:zlib';
+import {model} from './surface-model.mjs';
+const enc = new TextEncoder(), dec = new TextDecoder();
+const ordinary = {id:'view', type:'post', text:'中文、荐读、广告 🧪'};
+const promo = {id:'insert',type:'fixture-promo',paid:true,slot:'feed-insert'};
+const pin = {id:'pin',type:'comment',paid:true,slot:'comments',pinned:true,text:'官方购买链接'};
+const feed = {fixture:true,schema:1,surface:'feed',items:[ordinary,promo,pin],selectedId:'view',nextCursor:'abc',unknown:{keep:true}};
+const enable = {enabled:true};
+function msg(p=feed, changes={}) {
+  const body = p instanceof Uint8Array ? p : enc.encode(JSON.stringify(p));
+  return {method:'GET',route:'fixture-feed',status:200,headers:{'Content-Type':'application/json; charset=UTF-8','Content-Length':String(body.length),'x-Fixture':'preserved'},body,...changes};
+}
+function pass(title,mkt,reason,opts=enable) {
+  test(title,()=>{const x=mkt();const r=model(x,opts);assert.equal(r.changed,false);assert.equal(r.reason,reason);assert.equal(r.body,x.body);assert.equal(r.headers,x.headers);});
+}
+test('strict positive: only target removed, order, pin, cursor and unknown metadata kept',()=>{const source=msg();const r=model(source,enable);assert.equal(r.changed,true);assert.deepEqual(JSON.parse(dec.decode(r.body)),{...feed,items:[ordinary,pin]});assert.equal(JSON.parse(dec.decode(source.body)).items.length,3);assert.equal(r.headers['Content-Length'],String(r.body.length));assert.equal(r.headers['x-Fixture'],'preserved');});
+test('multiple promotions and no mutation of input',()=>{let x=msg({...feed,items:[promo,{...promo,id:'insert2'},ordinary]});let r=model(x,enable);assert.deepEqual(JSON.parse(dec.decode(r.body)).items,[ordinary]);assert.equal(JSON.parse(dec.decode(x.body)).items.length,3);});
+test('idempotent after successful application',()=>{let a=model(msg(),enable), b=model({...msg(),body:a.body,headers:a.headers},enable);assert.equal(b.changed,false);assert.equal(a.body,b.body);});
+test('identity and plain JSON header variant',()=>{let x=msg(feed,{headers:{'CONTENT-TYPE':'application/json','CONTENT-ENCODING':' Identity ',etag:'old','Last-Modified':'old'}});let r=model(x,enable);assert.equal(r.changed,true);assert.equal(r.headers.etag,undefined);assert.equal(r.headers['Last-Modified'],undefined);});
+pass('toggle disabled',()=>msg(),'off',{enabled:false});
+pass('implicit or string toggle never enables',()=>msg(),'off',{enabled:'true'});
+pass('inherited toggle never enables',()=>msg(),'off',Object.create({enabled:true}));
+pass('untargeted endpoint',()=>msg(feed,{route:'fixture-comments'}),'scope');
+pass('POST untouched',()=>msg(feed,{method:'POST'}),'scope');
+pass('206 partial untouched',()=>msg(feed,{status:206}),'scope');
+pass('503 untouched',()=>msg(feed,{status:503}),'scope');
+pass('conservative on string status',()=>msg(feed,{status:'200'}),'scope');
+pass('comment surface untouched',()=>msg({...feed,surface:'comments'}),'schema');
+pass('unknown schema version',()=>msg({...feed,schema:2}),'schema');
+pass('ordinary body and pinned comment with ad-like text untouched',()=>msg({...feed,items:[ordinary,pin]}),'no-match');
+pass('unverified paid field shape',()=>msg({...feed,items:[{...promo,paid:'true'}]}),'no-match');
+pass('wrong promotion slot',()=>msg({...feed,items:[{...promo,slot:'comments'}]}),'no-match');
+pass('empty feed',()=>msg({...feed,items:[]}),'no-match');
+pass('ID collision',()=>msg({...feed,items:[promo,{...ordinary,id:promo.id}]}),'row');
+pass('partially malformed list',()=>msg({...feed,items:[promo,null]}),'row');
+pass('selected ID would dangle',()=>msg({...feed,selectedId:promo.id}),'reference');
+pass('unknown advertised reference schema',()=>msg({...feed,otherRefs:[promo.id]}),'reference');
+pass('gzip representation explicitly skipped',()=>{let b=gzipSync(enc.encode(JSON.stringify(feed)));return msg(b,{headers:{'content-type':'application/json','content-encoding':'gzip'}});},'format');
+pass('non-UTF-8 charset skipped',()=>msg(feed,{headers:{'content-type':'application/json; charset=gbk'}}),'format');
+pass('duplicate conflicting metadata skipped',()=>msg(feed,{headers:{'content-type':'application/json','Content-Type':'text/plain'}}),'invalid');
+pass('declared length mismatch',()=>msg(feed,{headers:{'content-type':'application/json','Content-Length':'10'}}),'length');
+pass('incomplete JSON',()=>msg(enc.encode('{"fixture":true')),'invalid');
+pass('invalid UTF-8',()=>msg(Uint8Array.from([0xc0,0xaf])),'invalid');
+pass('65,537-byte safety cap',()=>msg(new Uint8Array(65537)),'size');
+pass('zero-length body',()=>msg(new Uint8Array()),'size');
+pass('digest-marked representation untouched',()=>msg(feed,{headers:{'content-type':'application/json','Content-Digest':'fixture-marker'}}),'protected');
+pass('partial representation header untouched',()=>msg(feed,{headers:{'content-type':'application/json','content-range':'bytes 0-19/40'}}),'protected');
+test('multibyte length calculated with UTF-8 bytes',()=>{const a=model(msg(),enable);assert.ok(a.body.length>dec.decode(a.body).length);assert.equal(a.headers['Content-Length'],String(a.body.length));});
+test('only insert in feed leaves a valid empty list',()=>{let x=msg({...feed,items:[promo],selectedId:null});let r=model(x,enable);assert.equal(r.changed,true);assert.deepEqual(JSON.parse(dec.decode(r.body)).items,[]);});

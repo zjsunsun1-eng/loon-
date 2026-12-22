@@ -431,3 +431,7 @@ module.exports = {transform, diagnose};
 - [研究目录](third-party-research/phase-1/README.md)：8 个样本、10 份固定上游 JS 报告，腾讯体育为 Rewrite-only。原始与固定版本逐字节一致；不镜像源码。
 - [技术知识库](third-party-research/phase-1/KNOWLEDGE_BASE.md) 与 [官方兼容矩阵](loon-compatibility/MATRIX.md)。每次开发前对照官方文档、App Store 和官方 Build 变更；正式基线仍为 iOS 3.5.4 (1028)。新能力独立测试，不自动上生产。
 - [独立测试](loon-compatibility/lab/RESULTS.md)：Linux Node 28/28、4 条自有 HTTP 合成记录；真实第三方 HAR、iOS 真机和保护相关分支未验证。正式插件、MitM、Vercel 未改。
+
+### 2026-12-22 · Loon 第三方源码后续验证
+
+[最小组件过滤、评论保护与验收](loon-compatibility/lab/surface-filter/README.md)：原创 Linux 34/34；真实 HAR 回放与 iOS 真机待验。项目基线 3.5.4 (1028) 不变，正式插件、权限和部署均未修改。
