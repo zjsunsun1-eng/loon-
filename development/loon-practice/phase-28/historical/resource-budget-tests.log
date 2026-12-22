@@ -1,0 +1,14 @@
+✔ FIFO accepted and constrained across bytes and slots (1.770986ms)
+✔ deadline outcomes and delayed physical release are separate (30.855954ms)
+✔ abort cannot be hidden by earlier abort listener; late reject is cleaned once (0.598174ms)
+✔ close cancels queued jobs and awaits a cooperating active job (0.371371ms)
+✔ real double-hop: large and layered changed, exact protected originals, explicit unavailable (306.224528ms)
+✔ real downstream disconnect and overload safely report or drain (62.135193ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 513.821875

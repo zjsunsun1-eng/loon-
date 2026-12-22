@@ -482,3 +482,6 @@ module.exports = {transform, diagnose};
 
 
 第二十七阶段：[真实本地HTTP链路、信封及性能](loon-practice/phase-27/README.md)。独立21组，双跳两模式各21事务、并发回归；大型体CPU降低但identity峰RSS最高+6.1%，保留baseline默认。真实HAR/iPhone未做；旧待办保留。[第二十八阶段资源预算](loon-practice/phase-28/START.md)。
+
+
+第二十八阶段：[内存与并发预算专项](loon-practice/phase-28/README.md)：独立24组通过、1387系统字节/2424primary对照、12进程960测量；紧凑候选未过RSS与gzip尾延迟冻结阈值。双跳1547短压通过；两次45秒压力分别非预期不可用/观测计数不一致，均不推广，原实现默认。历史真机待办保留。[第二十九阶段](loon-practice/phase-29/START.md)陌生综合实战。

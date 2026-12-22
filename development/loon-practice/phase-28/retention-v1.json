@@ -1,0 +1,1293 @@
+{
+  "protocol": "12 x 4MiB touched buffers; retain only 32 units; independent processes AB/BA, GC diagnostic separately, no production inference",
+  "runs": [
+    {
+      "mode": "view",
+      "node": "v24.24.0",
+      "elapsedMs": 170.45356900000002,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41103360,
+          "heapTotal": 12120064,
+          "heapUsed": 7143856,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40140
+        },
+        {
+          "label": "allocated-0",
+          "rss": 45297664,
+          "heapTotal": 12120064,
+          "heapUsed": 7173088,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 44236
+        },
+        {
+          "label": "allocated-1",
+          "rss": 49491968,
+          "heapTotal": 12120064,
+          "heapUsed": 7174736,
+          "external": 12497115,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 48332
+        },
+        {
+          "label": "allocated-2",
+          "rss": 53686272,
+          "heapTotal": 12120064,
+          "heapUsed": 7176432,
+          "external": 16691419,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 52428
+        },
+        {
+          "label": "allocated-3",
+          "rss": 57880576,
+          "heapTotal": 12120064,
+          "heapUsed": 7178080,
+          "external": 20885723,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 56524
+        },
+        {
+          "label": "allocated-4",
+          "rss": 62074880,
+          "heapTotal": 12120064,
+          "heapUsed": 7179728,
+          "external": 25080027,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 60620
+        },
+        {
+          "label": "allocated-5",
+          "rss": 66269184,
+          "heapTotal": 12120064,
+          "heapUsed": 7181512,
+          "external": 29274331,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 64716
+        },
+        {
+          "label": "allocated-6",
+          "rss": 70463488,
+          "heapTotal": 12120064,
+          "heapUsed": 7183160,
+          "external": 33468635,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 68812
+        },
+        {
+          "label": "allocated-7",
+          "rss": 74657792,
+          "heapTotal": 12120064,
+          "heapUsed": 7185032,
+          "external": 37662939,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 72908
+        },
+        {
+          "label": "allocated-8",
+          "rss": 78852096,
+          "heapTotal": 12120064,
+          "heapUsed": 7228128,
+          "external": 41857243,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 77004
+        },
+        {
+          "label": "allocated-9",
+          "rss": 83046400,
+          "heapTotal": 12120064,
+          "heapUsed": 7202472,
+          "external": 46051547,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 81100
+        },
+        {
+          "label": "allocated-10",
+          "rss": 87240704,
+          "heapTotal": 12120064,
+          "heapUsed": 7204840,
+          "external": 50245851,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 85196
+        },
+        {
+          "label": "allocated-11",
+          "rss": 91435008,
+          "heapTotal": 12120064,
+          "heapUsed": 7206560,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89292
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 91435008,
+          "heapTotal": 12382208,
+          "heapUsed": 7166416,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89292
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 87281664,
+          "heapTotal": 12382208,
+          "heapUsed": 7159648,
+          "external": 54440155,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 89292
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 7.7156389999436215
+        },
+        {
+          "kind": 4,
+          "durationMs": 4.1897070000413805
+        },
+        {
+          "kind": 4,
+          "durationMs": 2.7957450000103563
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "copy",
+      "node": "v24.24.0",
+      "elapsedMs": 59.233239,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41234432,
+          "heapTotal": 12382208,
+          "heapUsed": 7144304,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40268
+        },
+        {
+          "label": "allocated-0",
+          "rss": 45297664,
+          "heapTotal": 12382208,
+          "heapUsed": 7173640,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 44236
+        },
+        {
+          "label": "allocated-1",
+          "rss": 49491968,
+          "heapTotal": 12382208,
+          "heapUsed": 7175392,
+          "external": 12497115,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 48332
+        },
+        {
+          "label": "allocated-2",
+          "rss": 53686272,
+          "heapTotal": 12382208,
+          "heapUsed": 7177192,
+          "external": 16691419,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 52428
+        },
+        {
+          "label": "allocated-3",
+          "rss": 57880576,
+          "heapTotal": 12382208,
+          "heapUsed": 7178944,
+          "external": 20885723,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 56524
+        },
+        {
+          "label": "allocated-4",
+          "rss": 62074880,
+          "heapTotal": 12382208,
+          "heapUsed": 7180696,
+          "external": 25080027,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 60620
+        },
+        {
+          "label": "allocated-5",
+          "rss": 66269184,
+          "heapTotal": 12382208,
+          "heapUsed": 7182584,
+          "external": 29274331,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 64716
+        },
+        {
+          "label": "allocated-6",
+          "rss": 70463488,
+          "heapTotal": 12382208,
+          "heapUsed": 7184592,
+          "external": 33468635,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 68812
+        },
+        {
+          "label": "allocated-7",
+          "rss": 74657792,
+          "heapTotal": 12382208,
+          "heapUsed": 7193736,
+          "external": 37662939,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 72908
+        },
+        {
+          "label": "allocated-8",
+          "rss": 78852096,
+          "heapTotal": 12382208,
+          "heapUsed": 7202920,
+          "external": 41857243,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 77004
+        },
+        {
+          "label": "allocated-9",
+          "rss": 83177472,
+          "heapTotal": 12382208,
+          "heapUsed": 7204544,
+          "external": 46051547,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 81228
+        },
+        {
+          "label": "allocated-10",
+          "rss": 87371776,
+          "heapTotal": 12382208,
+          "heapUsed": 7207016,
+          "external": 50245851,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 85324
+        },
+        {
+          "label": "allocated-11",
+          "rss": 91566080,
+          "heapTotal": 12382208,
+          "heapUsed": 7208840,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89420
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 83251200,
+          "heapTotal": 12382208,
+          "heapUsed": 7166072,
+          "external": 54440155,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 89420
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 45465600,
+          "heapTotal": 12382208,
+          "heapUsed": 7166512,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 89420
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 4.06233899993822
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.7973079999210313
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.8283250000094995
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "string-slice",
+      "node": "v24.24.0",
+      "elapsedMs": 130.656788,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41103360,
+          "heapTotal": 12120064,
+          "heapUsed": 7144032,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40140
+        },
+        {
+          "label": "allocated-0",
+          "rss": 49491968,
+          "heapTotal": 12120064,
+          "heapUsed": 7173296,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 48332
+        },
+        {
+          "label": "allocated-1",
+          "rss": 57880576,
+          "heapTotal": 12120064,
+          "heapUsed": 7174976,
+          "external": 20885723,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 56524
+        },
+        {
+          "label": "allocated-2",
+          "rss": 66269184,
+          "heapTotal": 12120064,
+          "heapUsed": 7176704,
+          "external": 29274331,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 64716
+        },
+        {
+          "label": "allocated-3",
+          "rss": 74657792,
+          "heapTotal": 12120064,
+          "heapUsed": 7178384,
+          "external": 37662939,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 72908
+        },
+        {
+          "label": "allocated-4",
+          "rss": 83046400,
+          "heapTotal": 12120064,
+          "heapUsed": 7180064,
+          "external": 46051547,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 81100
+        },
+        {
+          "label": "allocated-5",
+          "rss": 91435008,
+          "heapTotal": 12120064,
+          "heapUsed": 7181880,
+          "external": 54440155,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 89292
+        },
+        {
+          "label": "allocated-6",
+          "rss": 99823616,
+          "heapTotal": 12120064,
+          "heapUsed": 7183560,
+          "external": 62828763,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 97484
+        },
+        {
+          "label": "allocated-7",
+          "rss": 108212224,
+          "heapTotal": 12120064,
+          "heapUsed": 7184736,
+          "external": 71217371,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 105676
+        },
+        {
+          "label": "allocated-8",
+          "rss": 116600832,
+          "heapTotal": 12120064,
+          "heapUsed": 7202008,
+          "external": 79605979,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-9",
+          "rss": 91336704,
+          "heapTotal": 12120064,
+          "heapUsed": 7142696,
+          "external": 87994587,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-10",
+          "rss": 99725312,
+          "heapTotal": 12120064,
+          "heapUsed": 7145096,
+          "external": 62828763,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-11",
+          "rss": 108113920,
+          "heapTotal": 12120064,
+          "heapUsed": 7146848,
+          "external": 71217371,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 99717120,
+          "heapTotal": 12382208,
+          "heapUsed": 7198808,
+          "external": 71217371,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 62033920,
+          "heapTotal": 12382208,
+          "heapUsed": 7169640,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113868
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 3.772259999997914
+        },
+        {
+          "kind": 8,
+          "durationMs": 0.2668530000373721
+        },
+        {
+          "kind": 4,
+          "durationMs": 1.6715059999842197
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.657500999979675
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.347929000039585
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "string-copy",
+      "node": "v24.24.0",
+      "elapsedMs": 288.77392000000003,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41365504,
+          "heapTotal": 12382208,
+          "heapUsed": 7143912,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40396
+        },
+        {
+          "label": "allocated-0",
+          "rss": 49623040,
+          "heapTotal": 12382208,
+          "heapUsed": 7173496,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 48460
+        },
+        {
+          "label": "allocated-1",
+          "rss": 58011648,
+          "heapTotal": 12382208,
+          "heapUsed": 7175400,
+          "external": 20885723,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 56652
+        },
+        {
+          "label": "allocated-2",
+          "rss": 66400256,
+          "heapTotal": 12382208,
+          "heapUsed": 7177352,
+          "external": 29274331,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 64844
+        },
+        {
+          "label": "allocated-3",
+          "rss": 74919936,
+          "heapTotal": 12382208,
+          "heapUsed": 7187336,
+          "external": 37662939,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 73164
+        },
+        {
+          "label": "allocated-4",
+          "rss": 83439616,
+          "heapTotal": 12382208,
+          "heapUsed": 7189504,
+          "external": 46051547,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 81484
+        },
+        {
+          "label": "allocated-5",
+          "rss": 91828224,
+          "heapTotal": 12382208,
+          "heapUsed": 7191544,
+          "external": 54440155,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 89676
+        },
+        {
+          "label": "allocated-6",
+          "rss": 100216832,
+          "heapTotal": 12382208,
+          "heapUsed": 7193448,
+          "external": 62828763,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 97868
+        },
+        {
+          "label": "allocated-7",
+          "rss": 108605440,
+          "heapTotal": 12382208,
+          "heapUsed": 7194800,
+          "external": 71217371,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 106060
+        },
+        {
+          "label": "allocated-8",
+          "rss": 116994048,
+          "heapTotal": 12382208,
+          "heapUsed": 7204632,
+          "external": 79605979,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 114252
+        },
+        {
+          "label": "allocated-9",
+          "rss": 62205952,
+          "heapTotal": 12382208,
+          "heapUsed": 7149088,
+          "external": 58634459,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 114252
+        },
+        {
+          "label": "allocated-10",
+          "rss": 70594560,
+          "heapTotal": 12382208,
+          "heapUsed": 7151712,
+          "external": 33468635,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 114252
+        },
+        {
+          "label": "allocated-11",
+          "rss": 78983168,
+          "heapTotal": 12382208,
+          "heapUsed": 7153688,
+          "external": 41857243,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 114252
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 62406656,
+          "heapTotal": 12382208,
+          "heapUsed": 7196856,
+          "external": 25080027,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 114252
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 62406656,
+          "heapTotal": 12382208,
+          "heapUsed": 7167888,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 114252
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 3.803483000025153
+        },
+        {
+          "kind": 8,
+          "durationMs": 0.22496000002138317
+        },
+        {
+          "kind": 4,
+          "durationMs": 2.4311939999461174
+        },
+        {
+          "kind": 4,
+          "durationMs": 4.141687999945134
+        },
+        {
+          "kind": 4,
+          "durationMs": 2.544755999930203
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "string-copy",
+      "node": "v24.24.0",
+      "elapsedMs": 229.550235,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41103360,
+          "heapTotal": 12120064,
+          "heapUsed": 7143864,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40140
+        },
+        {
+          "label": "allocated-0",
+          "rss": 49491968,
+          "heapTotal": 12120064,
+          "heapUsed": 7173448,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 48332
+        },
+        {
+          "label": "allocated-1",
+          "rss": 57880576,
+          "heapTotal": 12120064,
+          "heapUsed": 7175352,
+          "external": 20885723,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 56524
+        },
+        {
+          "label": "allocated-2",
+          "rss": 66269184,
+          "heapTotal": 12120064,
+          "heapUsed": 7177304,
+          "external": 29274331,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 64716
+        },
+        {
+          "label": "allocated-3",
+          "rss": 74657792,
+          "heapTotal": 12120064,
+          "heapUsed": 7187288,
+          "external": 37662939,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 72908
+        },
+        {
+          "label": "allocated-4",
+          "rss": 83046400,
+          "heapTotal": 12120064,
+          "heapUsed": 7189456,
+          "external": 46051547,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 81100
+        },
+        {
+          "label": "allocated-5",
+          "rss": 91435008,
+          "heapTotal": 12120064,
+          "heapUsed": 7191496,
+          "external": 54440155,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 89292
+        },
+        {
+          "label": "allocated-6",
+          "rss": 99823616,
+          "heapTotal": 12120064,
+          "heapUsed": 7193400,
+          "external": 62828763,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 97484
+        },
+        {
+          "label": "allocated-7",
+          "rss": 108212224,
+          "heapTotal": 12120064,
+          "heapUsed": 7194800,
+          "external": 71217371,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 105676
+        },
+        {
+          "label": "allocated-8",
+          "rss": 116600832,
+          "heapTotal": 12120064,
+          "heapUsed": 7204632,
+          "external": 79605979,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-9",
+          "rss": 62038016,
+          "heapTotal": 12120064,
+          "heapUsed": 7148816,
+          "external": 58634459,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-10",
+          "rss": 70426624,
+          "heapTotal": 12120064,
+          "heapUsed": 7151440,
+          "external": 33468635,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "allocated-11",
+          "rss": 78815232,
+          "heapTotal": 12120064,
+          "heapUsed": 7153416,
+          "external": 41857243,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 62033920,
+          "heapTotal": 12382208,
+          "heapUsed": 7196856,
+          "external": 25080027,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113868
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 62033920,
+          "heapTotal": 12382208,
+          "heapUsed": 7167888,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113868
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 4.336384000023827
+        },
+        {
+          "kind": 8,
+          "durationMs": 0.30787499994039536
+        },
+        {
+          "kind": 4,
+          "durationMs": 2.3141569999279454
+        },
+        {
+          "kind": 4,
+          "durationMs": 4.122931000078097
+        },
+        {
+          "kind": 4,
+          "durationMs": 2.43023300007917
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "string-slice",
+      "node": "v24.24.0",
+      "elapsedMs": 68.41050200000001,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41230336,
+          "heapTotal": 12382208,
+          "heapUsed": 7143320,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40264
+        },
+        {
+          "label": "allocated-0",
+          "rss": 49487872,
+          "heapTotal": 12382208,
+          "heapUsed": 7172584,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 48328
+        },
+        {
+          "label": "allocated-1",
+          "rss": 57876480,
+          "heapTotal": 12382208,
+          "heapUsed": 7174264,
+          "external": 20885723,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 56520
+        },
+        {
+          "label": "allocated-2",
+          "rss": 66265088,
+          "heapTotal": 12382208,
+          "heapUsed": 7175992,
+          "external": 29274331,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 64712
+        },
+        {
+          "label": "allocated-3",
+          "rss": 74653696,
+          "heapTotal": 12382208,
+          "heapUsed": 7177672,
+          "external": 37662939,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 72904
+        },
+        {
+          "label": "allocated-4",
+          "rss": 83042304,
+          "heapTotal": 12382208,
+          "heapUsed": 7179352,
+          "external": 46051547,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 81096
+        },
+        {
+          "label": "allocated-5",
+          "rss": 91561984,
+          "heapTotal": 12382208,
+          "heapUsed": 7181168,
+          "external": 54440155,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 89416
+        },
+        {
+          "label": "allocated-6",
+          "rss": 99950592,
+          "heapTotal": 12382208,
+          "heapUsed": 7182848,
+          "external": 62828763,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 97608
+        },
+        {
+          "label": "allocated-7",
+          "rss": 108339200,
+          "heapTotal": 12382208,
+          "heapUsed": 7184568,
+          "external": 71217371,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 105800
+        },
+        {
+          "label": "allocated-8",
+          "rss": 116727808,
+          "heapTotal": 12382208,
+          "heapUsed": 7223864,
+          "external": 79605979,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 113992
+        },
+        {
+          "label": "allocated-9",
+          "rss": 91439104,
+          "heapTotal": 12382208,
+          "heapUsed": 7142800,
+          "external": 87994587,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 113992
+        },
+        {
+          "label": "allocated-10",
+          "rss": 99827712,
+          "heapTotal": 12382208,
+          "heapUsed": 7145200,
+          "external": 62828763,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 113992
+        },
+        {
+          "label": "allocated-11",
+          "rss": 108216320,
+          "heapTotal": 12382208,
+          "heapUsed": 7146952,
+          "external": 71217371,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 113992
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 99840000,
+          "heapTotal": 12382208,
+          "heapUsed": 7198568,
+          "external": 71217371,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113992
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 62083072,
+          "heapTotal": 12382208,
+          "heapUsed": 7169472,
+          "external": 12497115,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 113992
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 4.10208900005091
+        },
+        {
+          "kind": 8,
+          "durationMs": 0.21630699990782887
+        },
+        {
+          "kind": 4,
+          "durationMs": 1.0917190000182018
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.5684520000359043
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.1558990000048652
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "copy",
+      "node": "v24.24.0",
+      "elapsedMs": 13.309554000000006,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 41123840,
+          "heapTotal": 12382208,
+          "heapUsed": 7143312,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40160
+        },
+        {
+          "label": "allocated-0",
+          "rss": 45187072,
+          "heapTotal": 12382208,
+          "heapUsed": 7172648,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 44128
+        },
+        {
+          "label": "allocated-1",
+          "rss": 49381376,
+          "heapTotal": 12382208,
+          "heapUsed": 7174400,
+          "external": 12497115,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 48224
+        },
+        {
+          "label": "allocated-2",
+          "rss": 53575680,
+          "heapTotal": 12382208,
+          "heapUsed": 7176200,
+          "external": 16691419,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 52320
+        },
+        {
+          "label": "allocated-3",
+          "rss": 57769984,
+          "heapTotal": 12382208,
+          "heapUsed": 7177952,
+          "external": 20885723,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 56416
+        },
+        {
+          "label": "allocated-4",
+          "rss": 61964288,
+          "heapTotal": 12382208,
+          "heapUsed": 7179704,
+          "external": 25080027,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 60512
+        },
+        {
+          "label": "allocated-5",
+          "rss": 66158592,
+          "heapTotal": 12382208,
+          "heapUsed": 7181592,
+          "external": 29274331,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 64608
+        },
+        {
+          "label": "allocated-6",
+          "rss": 70352896,
+          "heapTotal": 12382208,
+          "heapUsed": 7183600,
+          "external": 33468635,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 68704
+        },
+        {
+          "label": "allocated-7",
+          "rss": 74547200,
+          "heapTotal": 12382208,
+          "heapUsed": 7192744,
+          "external": 37662939,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 72800
+        },
+        {
+          "label": "allocated-8",
+          "rss": 78741504,
+          "heapTotal": 12382208,
+          "heapUsed": 7201928,
+          "external": 41857243,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 76896
+        },
+        {
+          "label": "allocated-9",
+          "rss": 82935808,
+          "heapTotal": 12382208,
+          "heapUsed": 7203552,
+          "external": 46051547,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 80992
+        },
+        {
+          "label": "allocated-10",
+          "rss": 87130112,
+          "heapTotal": 12382208,
+          "heapUsed": 7206024,
+          "external": 50245851,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 85088
+        },
+        {
+          "label": "allocated-11",
+          "rss": 91455488,
+          "heapTotal": 12382208,
+          "heapUsed": 7207848,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89312
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 83120128,
+          "heapTotal": 12382208,
+          "heapUsed": 7166048,
+          "external": 54440155,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 89312
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 45334528,
+          "heapTotal": 12382208,
+          "heapUsed": 7166488,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 89312
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 3.843468999955803
+        },
+        {
+          "kind": 4,
+          "durationMs": 6.589368000044487
+        },
+        {
+          "kind": 4,
+          "durationMs": 11.161502999952063
+        }
+      ],
+      "correct": true
+    },
+    {
+      "mode": "view",
+      "node": "v24.24.0",
+      "elapsedMs": 18.562692,
+      "samples": [
+        {
+          "label": "before",
+          "rss": 40972288,
+          "heapTotal": 12120064,
+          "heapUsed": 7143744,
+          "external": 4108503,
+          "arrayBuffers": 146867,
+          "maxRSSKiB": 40012
+        },
+        {
+          "label": "allocated-0",
+          "rss": 45166592,
+          "heapTotal": 12120064,
+          "heapUsed": 7172976,
+          "external": 8302811,
+          "arrayBuffers": 4341171,
+          "maxRSSKiB": 44108
+        },
+        {
+          "label": "allocated-1",
+          "rss": 49360896,
+          "heapTotal": 12120064,
+          "heapUsed": 7174624,
+          "external": 12497115,
+          "arrayBuffers": 8535475,
+          "maxRSSKiB": 48204
+        },
+        {
+          "label": "allocated-2",
+          "rss": 53555200,
+          "heapTotal": 12120064,
+          "heapUsed": 7176320,
+          "external": 16691419,
+          "arrayBuffers": 12729779,
+          "maxRSSKiB": 52300
+        },
+        {
+          "label": "allocated-3",
+          "rss": 57749504,
+          "heapTotal": 12120064,
+          "heapUsed": 7177968,
+          "external": 20885723,
+          "arrayBuffers": 16924083,
+          "maxRSSKiB": 56396
+        },
+        {
+          "label": "allocated-4",
+          "rss": 61943808,
+          "heapTotal": 12120064,
+          "heapUsed": 7179616,
+          "external": 25080027,
+          "arrayBuffers": 21118387,
+          "maxRSSKiB": 60492
+        },
+        {
+          "label": "allocated-5",
+          "rss": 66138112,
+          "heapTotal": 12120064,
+          "heapUsed": 7181400,
+          "external": 29274331,
+          "arrayBuffers": 25312691,
+          "maxRSSKiB": 64588
+        },
+        {
+          "label": "allocated-6",
+          "rss": 70332416,
+          "heapTotal": 12120064,
+          "heapUsed": 7183048,
+          "external": 33468635,
+          "arrayBuffers": 29506995,
+          "maxRSSKiB": 68684
+        },
+        {
+          "label": "allocated-7",
+          "rss": 74526720,
+          "heapTotal": 12120064,
+          "heapUsed": 7184920,
+          "external": 37662939,
+          "arrayBuffers": 33701299,
+          "maxRSSKiB": 72780
+        },
+        {
+          "label": "allocated-8",
+          "rss": 78721024,
+          "heapTotal": 12120064,
+          "heapUsed": 7195048,
+          "external": 41857243,
+          "arrayBuffers": 37895603,
+          "maxRSSKiB": 76876
+        },
+        {
+          "label": "allocated-9",
+          "rss": 82915328,
+          "heapTotal": 12120064,
+          "heapUsed": 7202360,
+          "external": 46051547,
+          "arrayBuffers": 42089907,
+          "maxRSSKiB": 80972
+        },
+        {
+          "label": "allocated-10",
+          "rss": 87109632,
+          "heapTotal": 12120064,
+          "heapUsed": 7204728,
+          "external": 50245851,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 85068
+        },
+        {
+          "label": "allocated-11",
+          "rss": 91303936,
+          "heapTotal": 12120064,
+          "heapUsed": 7206448,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89164
+        },
+        {
+          "label": "held-after-gc",
+          "rss": 91303936,
+          "heapTotal": 12120064,
+          "heapUsed": 7166416,
+          "external": 54440155,
+          "arrayBuffers": 50478515,
+          "maxRSSKiB": 89164
+        },
+        {
+          "label": "released-after-gc",
+          "rss": 87126016,
+          "heapTotal": 12382208,
+          "heapUsed": 7159952,
+          "external": 54440155,
+          "arrayBuffers": 46284211,
+          "maxRSSKiB": 89164
+        }
+      ],
+      "gc": [
+        {
+          "kind": 4,
+          "durationMs": 4.975918999989517
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.9357079999754205
+        },
+        {
+          "kind": 4,
+          "durationMs": 3.3878290000138804
+        }
+      ],
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "diagnostic only: caller cancel vs server decision, requests may be aborted before origin/gateway receive them; no exact per-id attribution",
+  "all": {
+    "observedUnavailable": 0,
+    "clientAborted": 240,
+    "other": 0
+  },
+  "server": {
+    "pool": {
+      "active": 0,
+      "queued": 0,
+      "reservedBytes": 0,
+      "timers": 0,
+      "peakActive": 1,
+      "peakQueued": 1,
+      "peakReservedBytes": 65536,
+      "closed": true
+    },
+    "lanes": {
+      "regular": {
+        "active": 0,
+        "queued": 0,
+        "reservedBytes": 0,
+        "timers": 0,
+        "peakActive": 0,
+        "peakQueued": 0,
+        "peakReservedBytes": 0,
+        "closed": true
+      },
+      "fault": {
+        "active": 0,
+        "queued": 0,
+        "reservedBytes": 0,
+        "timers": 0,
+        "peakActive": 1,
+        "peakQueued": 1,
+        "peakReservedBytes": 65536,
+        "closed": true
+      }
+    },
+    "reasons": {},
+    "outcomes": {
+      "changed": 0,
+      "pass": 0,
+      "unavailable": 0,
+      "disconnected": 51,
+      "downstreamError": 0
+    },
+    "live": {
+      "origin": 0,
+      "gateway": 0
+    }
+  }
+}

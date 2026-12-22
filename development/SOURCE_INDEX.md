@@ -96,3 +96,6 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 
 第二十七阶段 [HTTP信封、loopback双跳与优化实验](loon-practice/phase-27/README.md)、[官方规范及历史证据](loon-practice/phase-27/FORMAL-HTTP-POLICY.md)，独立原始测试结果及失败版本；未部署，未读新实包。
+
+
+第二十八阶段 [内存与预算源码、冻结门槛、真实双跳日志/失败、独立验收索引](loon-practice/phase-28/README.md)，未替换默认、未执行原始私有HAR/生产/真机。

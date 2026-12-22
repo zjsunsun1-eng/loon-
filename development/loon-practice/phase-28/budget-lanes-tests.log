@@ -1,0 +1,13 @@
+1ce858fccdc3872537bee3472c697915a959c044
+5e6db6dc0ea9153e896b5bdae550afb3c7602174
+42cd944e2be3b6592bce2cb849e4e731c592be64
+✔ fixture lane partitions cannot expand shared limits (1.506185ms)
+✔ live synthetic stalled origin cannot consume admitted regular lane slots; cleanup exact (259.722897ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 433.119187

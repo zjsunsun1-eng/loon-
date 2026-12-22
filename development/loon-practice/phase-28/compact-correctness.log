@@ -1,0 +1,16 @@
+{
+  "node": "v24.24.0",
+  "scope": "Actual isolated Node synthetic correctness, no network, HAR or device",
+  "systems": {
+    "mode": "complete raw+reason P26/P27/P28 system parity, synthetic",
+    "cases": 1387,
+    "node": "v24.24.0"
+  },
+  "primary": {
+    "mode": "exact lexer and selector parity to P26, generated own synthetic fixtures",
+    "comparisons": 2424,
+    "node": "v24.24.0"
+  },
+  "observedUnexpectedCandidateFailures": 0,
+  "timingRetention": "Original worker stdout retained CPU/wall percentile summaries, not per-operation timing. Individual times existed only transiently inside workers; cannot reconstruct them from the log. All memory boundary points were retained. Gate failed explicitly, despite zero test mismatch."
+}

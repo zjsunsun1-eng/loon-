@@ -1,0 +1,151 @@
+{
+  "ok": true,
+  "elapsedMs": 10200.285,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "concurrent": 10,
+  "limits": {
+    "maxActive": 4,
+    "maxQueued": 6,
+    "maxBytes": 655360,
+    "timeoutMs": 240
+  },
+  "fixtures": {
+    "smallBytes": 433,
+    "largeDecodedBytes": 61778
+  },
+  "outcome": {
+    "small": {
+      "changed": 153,
+      "pass": 0,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 0
+    },
+    "large": {
+      "changed": 73,
+      "pass": 0,
+      "declaredUnavailable": 81,
+      "clientDisconnected": 0
+    },
+    "layered": {
+      "changed": 71,
+      "pass": 0,
+      "declaredUnavailable": 83,
+      "clientDisconnected": 0
+    },
+    "conditional": {
+      "changed": 0,
+      "pass": 155,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 0
+    },
+    "partial": {
+      "changed": 0,
+      "pass": 155,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 0
+    },
+    "private": {
+      "changed": 0,
+      "pass": 155,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 0
+    },
+    "bad": {
+      "changed": 0,
+      "pass": 156,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 0
+    },
+    "truncate": {
+      "changed": 0,
+      "pass": 0,
+      "declaredUnavailable": 156,
+      "clientDisconnected": 0
+    },
+    "timeout": {
+      "changed": 0,
+      "pass": 0,
+      "declaredUnavailable": 156,
+      "clientDisconnected": 0
+    },
+    "disconnect": {
+      "changed": 0,
+      "pass": 0,
+      "declaredUnavailable": 0,
+      "clientDisconnected": 153
+    }
+  },
+  "mismatches": 0,
+  "protectedMismatches": 0,
+  "unexpectedUnavailable": 0,
+  "unreportedUnavailable": 0,
+  "sampledResourcePeaks": {
+    "active": 4,
+    "queued": 6,
+    "reservedBytes": 557056
+  },
+  "final": {
+    "pool": {
+      "active": 0,
+      "queued": 0,
+      "reservedBytes": 0,
+      "timers": 0,
+      "peakActive": 4,
+      "peakQueued": 6,
+      "peakReservedBytes": 655360,
+      "closed": true
+    },
+    "outcomes": {
+      "changed": 297,
+      "pass": 621,
+      "unavailable": 476,
+      "disconnected": 153,
+      "downstreamError": 0
+    },
+    "live": {
+      "origin": 0,
+      "gateway": 0
+    }
+  },
+  "processMemory": {
+    "sampleCount": 465,
+    "peakSampledBytes": {
+      "rss": 194580480,
+      "heapUsed": 71319160,
+      "heapTotal": 154202112,
+      "external": 16729107,
+      "arrayBuffers": 12770387
+    },
+    "finalBytes": {
+      "rss": 194580480,
+      "heapTotal": 148172800,
+      "heapUsed": 10053032,
+      "external": 4425834,
+      "arrayBuffers": 472584
+    },
+    "maxRssKiB": 190020
+  },
+  "gc": {
+    "count": 73,
+    "totalMs": 119.317,
+    "maxMs": 11.948
+  },
+  "cpuMs": {
+    "user": 3809.479,
+    "system": 796.804
+  },
+  "latencyMs": {
+    "samples": 1547,
+    "p50": 35.381,
+    "p95": 242.033,
+    "p99": 256.384
+  },
+  "gates": {
+    "exercised": true,
+    "bounds": true,
+    "drained": true,
+    "reported": true
+  }
+}

@@ -1,0 +1,18 @@
+42cd944e2be3b6592bce2cb849e4e731c592be64
+2dcbfc0cb6ee221ee4aaa03d04fc57f9cc06fd63
+559455845a3e9622c9616b4ff87217d3de8895e4
+✔ FIFO accepted and constrained across bytes and slots (1.929775ms)
+✔ deadline outcomes and delayed physical release are separate (31.022304ms)
+✔ abort cannot be hidden by earlier abort listener; late reject is cleaned once (0.95974ms)
+✔ close cancels queued jobs and awaits a cooperating active job (0.429068ms)
+✔ real double-hop: large and layered changed, exact protected originals, explicit unavailable (322.58362ms)
+✔ real downstream disconnect and overload safely report or drain (45.991506ms)
+✔ monotonic publication guard blocks a synchronous worker after deadline before timer callback (25.627012ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 589.639755

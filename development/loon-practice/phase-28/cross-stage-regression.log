@@ -1,0 +1,16 @@
+# P28 known cross-stage rerun
+PIN de46af4c60e3ab2e40f59f233cadf0e2b0c77cc0 — 36 files exact blob SHA checked. v24.24.0; jq-1.7; Linux x86_64. Read-only agent environment denied mktemp/HERE-doc; permitted process argv + scoped in-memory loader verified exact source, jq original filter provided via anonymous Linux memfd. No failed suite. Prior blind examples are now known and NOT new independent blind. Real HTTP only loopback; no new HAR/iPhone. Same-process RSS values cumulative, no comparative claim.
+Extracted verbatim runtime scalars (not full terminal transcript):
+{"mode":"generated-synthetic-system","cases":1024,"target":876,"deleted":876,"missed":0,"protectedOrDisabled":10032,"normalDeleted":0,"unexpected":0,"elapsedMs":223.724654,"p50":0.1446589999999901,"p95":0.45159400000000005,"p99":0.6692140000000109,"rss":67256320,"maxRssKiB":67864,"testGroups":17,"node":"v24.24.0","manifest":"418abd3304b7d1117d5c5ac9e2c595a8970bc71c1fb371ff13c43c74b6def782"}
+END P26 system raw plus property exit 0 elapsedMs 389.799
+{"scope":"synthetic safe-integer subset; CLI typed preflight, no wire equivalence","comparisons":140,"excluded":5,"errors":0,"elapsedMs":723.865362,"node":"v24.24.0","jq":"jq-1.7"}
+END P26 actual jq intersection exit 0 elapsedMs 807.134
+P27 original and integrated wire: tests 5/pass 5/fail 0/skipped 0/raw TAP duration_ms 74.435664; process elapsedMs 156.757 exit 0
+P27 wire-envelope: tests 3/pass 3/fail 0/skipped 0/raw TAP duration_ms 86.330297; process elapsedMs 174.098 exit 0
+Gateway: [{"engine":"baseline","verifiedTransactions":21,"changed":7,"pass":13,"transportUnobservable":1,"failures":0,"elapsedMs":127.378638},{"engine":"optimized","verifiedTransactions":21,"changed":7,"pass":13,"transportUnobservable":1,"failures":0,"elapsedMs":75.61492000000001}], parityPositiveEntities:7.
+Stress [{"engine":"baseline","concurrency":8,"n":128,"errors":0,"elapsedMs":228.77560200000005,"p50":9.753378999999995,"p95":18.251976999999954,"p99":23.142708999999968,"cpuUserMs":254.348,"cpuSystemMs":72.193,"peakRssKiB":68544,"open":{"gateway":0,"origin":0}},{"engine":"optimized","concurrency":8,"n":128,"errors":0,"elapsedMs":175.59108500000002,"p50":8.044048999999973,"p95":14.566107999999986,"p99":15.860433000000057,"cpuUserMs":198.503,"cpuSystemMs":85.046,"peakRssKiB":84540,"open":{"gateway":0,"origin":0}}]
+END P27 real origin/gateway/client exit 0 elapsedMs 721.55
+{"scope":"synthetic strict receipts and parity against independent old scans","cases":1360,"developmentAssertions":17,"node":"v24.24.0"}
+END P27 validator parity exit 0 elapsedMs 541.223
+P27 former blind fixture: five pass:true, disjoint orders, candidate tampering, stale/false no-op, overlap fallback, genuine no-hit. END P27 known fixture rerun, not blind exit 0 elapsedMs 119.78
+P16 candidate TAP 7/7 tests PASS, 0 fail/skipped, duration_ms 26.14718. END P16 historical known fixture rerun exit 0 elapsedMs 120.98.

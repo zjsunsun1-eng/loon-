@@ -1,0 +1,39 @@
+gateway28blind
+verified 1ce858fccdc3872537bee3472c697915a959c044
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "ordinary and large multilayer complete responses transform without losing same-stack evidence",
+      "pass": true
+    },
+    {
+      "name": "conditional, HEAD, partial and redirect complete observations remain exact original wire bodies",
+      "pass": true
+    },
+    {
+      "name": "small positive socket concurrency distinguishes overload from timeout and reclaims physically",
+      "pass": true
+    },
+    {
+      "name": "abort client and oversize complete-or-unavailable do not replay a partial body or poison later request",
+      "pass": true
+    }
+  ]
+}
+
+late28gatewayFixture
+verified 1ce858fccdc3872537bee3472c697915a959c044
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "own planned fault saturation does not affect ordinary lane; unavailable provenance matches safe counts",
+      "pass": true
+    },
+    {
+      "name": "truncation is no-replay with observable provenance; later protected complete and normal stay correctly scoped",
+      "pass": true
+    }
+  ]
+}

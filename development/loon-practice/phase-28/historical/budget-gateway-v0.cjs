@@ -1,0 +1,104 @@
+'use strict';
+// Actual localhost HTTP/1.1 two-hop laboratory. Never accepts arbitrary targets or redirects.
+const http=require('node:http'),z=require('node:zlib'),E=require('../phase-27/envelope.cjs');
+const {createBudget}=require('./resource-budget.cjs');
+const {addAbortListener}=require('node:events');
+const pos=id=>({id,kind:'demo-promo',placement:'lab-paid',pinned:false,essential:false});
+const keep=id=>({id,kind:'story',title:'正常',unknown:{n:null}});
+const BODY=Buffer.from(JSON.stringify({cards:[pos(1),keep(2),{...pos(3),pinned:true}],side:{cards:[keep(4),pos(5)]},footer:{stable:true}}));
+const LARGE=Buffer.from(JSON.stringify({cards:Array.from({length:400},(_,i)=>i%6?{...keep(i),detail:'ordinary-'+i+'-'.repeat(80)}:pos(i)),side:{cards:[keep(800),pos(801)]},footer:{stable:true}}));
+const MULTI=z.brotliCompressSync(z.gzipSync(LARGE));
+const ROUTES=['plain','chunked','gzip','deflate','br','multi','etag','empty','partial','redirect','truncate','bad','no-transform','digest','trailer','private','large','large-multi','stall'];
+const set=new Set(ROUTES),pairs=raw=>{const a=[];for(let i=0;i<raw.length;i+=2)a.push([raw[i],raw[i+1]]);return a;};
+function bind(listener){
+ const sockets=new Set();let requests=0;
+ const server=http.createServer({maxHeaderSize:8192},(req,res)=>{requests++;listener(req,res)});
+ server.on('connection',s=>{sockets.add(s);s.once('close',()=>sockets.delete(s));});
+ return new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',()=>resolve({port:server.address().port,live:()=>sockets.size,requests:()=>requests,close:async()=>{const drains=[...sockets].map(s=>new Promise(ok=>s.once('close',ok)));await Promise.all([new Promise(ok=>{server.close(()=>ok());for(const s of sockets)s.destroy();}),...drains]);}}));});
+}
+function startOrigin(){
+ return bind((req,res)=>{
+  const kind=req.url.slice(1);if(!set.has(kind)||!['GET','HEAD'].includes(req.method)){res.writeHead(404);res.end();return}
+  let b=kind==='large'?LARGE:kind==='large-multi'?MULTI:BODY;res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Vary','Accept-Encoding');
+  res.setHeader('ETag','"origin-v1"');res.setHeader('Cache-Control','public,max-age=60');
+  if(kind==='etag'&&req.headers['if-none-match']==='"origin-v1"'){res.statusCode=304;res.end();return}
+  if(kind==='empty'){res.statusCode=204;res.end();return}
+  if(kind==='partial'){res.statusCode=206;b=BODY.subarray(0,16);res.setHeader('Content-Range','bytes 0-15/'+BODY.length)}
+  if(kind==='redirect'){res.statusCode=302;b=Buffer.alloc(0);res.setHeader('Location','/plain')}
+  if(kind==='large-multi')res.setHeader('Content-Encoding','gzip, br');
+  if(kind==='gzip'){b=z.gzipSync(b);res.setHeader('Content-Encoding','gzip')}
+  if(kind==='deflate'){b=z.deflateSync(b);res.setHeader('Content-Encoding','deflate')}
+  if(kind==='br'){b=z.brotliCompressSync(b);res.setHeader('Content-Encoding','br')}
+  if(kind==='multi'){b=z.brotliCompressSync(z.gzipSync(b));res.setHeader('Content-Encoding','gzip, br')}
+  if(kind==='bad')res.setHeader('Content-Encoding','gzip');
+  if(kind==='no-transform')res.setHeader('Cache-Control','public,no-transform');
+  if(kind==='private')res.setHeader('Cache-Control','private');
+  if(kind==='digest')res.setHeader('Content-Digest','sha-256=:fixture:');
+  if(kind==='chunked'||kind==='trailer'){
+   if(kind==='trailer')res.setHeader('Trailer','X-Lab-End');
+   res.write(b.subarray(0,9));if(kind==='trailer')res.addTrailers({'X-Lab-End':'observed'});res.end(b.subarray(9));return
+  }
+  res.setHeader('Content-Length',String(b.length));
+  if(kind==='stall')return;
+  if(kind==='truncate'){res.write(b.subarray(0,10));const t=setTimeout(()=>res.destroy(),8);res.once('close',()=>clearTimeout(t));return}
+  res.end(b);
+ });
+}
+function request(port,kind,{method='GET',headers={},timeoutMs=1200,maxBytes=262144,signal}={}){
+ if(!set.has(kind)||!['GET','HEAD'].includes(method))return Promise.resolve({ok:false,reason:'route'});
+ return new Promise(resolve=>{
+  let done=false,timer,req,listener,failure=null;
+  const finish=(r)=>{if(done)return;done=true;clearTimeout(timer);listener?.[Symbol.dispose]();resolve(r)};
+  const fail=reason=>{if(done||failure)return;failure=reason;req?.destroy();};
+  req=http.request({hostname:'127.0.0.1',port,path:'/'+kind,method,headers,agent:false,maxHeaderSize:8192},res=>{
+   let n=0,parts=[];
+   res.on('data',c=>{if(done)return;n+=c.length;if(n>maxBytes)fail('limit');else parts.push(c)});
+   res.once('aborted',()=>fail('aborted'));res.once('error',()=>fail('stream-error'));res.once('close',()=>{if(!res.complete)fail('incomplete')});
+   res.once('end',()=>res.complete&&!failure?finish({ok:true,status:res.statusCode,headers:pairs(res.rawHeaders),trailers:pairs(res.rawTrailers),body:Buffer.concat(parts,n)}):fail('incomplete'));
+  });req.once('error',()=>fail('transport-error'));
+  req.once('close',()=>{if(!done)finish({ok:false,reason:failure||'incomplete'});});
+  if(signal)listener=addAbortListener(signal,()=>fail('client-abort'));
+  timer=setTimeout(()=>fail('timeout'),timeoutMs);req.end();
+ });
+}
+async function startBudgetGateway({budget={},config=E.fixtureConfig()}={}){
+ const origin=await startOrigin(),pool=createBudget({maxActive:4,maxQueued:8,maxBytes:786432,timeoutMs:200,...budget});
+ const outcomes={changed:0,pass:0,unavailable:0,disconnected:0,downstreamError:0};
+ function unavailable(res,reason){
+  outcomes.unavailable++;
+  if(res.destroyed)return;
+  res.writeHead(reason==='capacity'?503:502,{'Cache-Control':'no-store','Content-Length':'0','X-Lab-Outcome':'unavailable'});
+  res.end();
+ }
+ const gateway=await bind(async(req,res)=>{
+  const kind=req.url.slice(1);if(!set.has(kind)||!['GET','HEAD'].includes(req.method)){res.writeHead(404);res.end();return;}
+  const rq=pairs(req.rawHeaders),forward={};for(const [k,v] of rq){const n=k.toLowerCase();if(['if-none-match','range','cache-control','accept-encoding'].includes(n))forward[n]=v;}
+  const ctrl=new AbortController();
+  res.once('close',()=>{if(!res.writableFinished)ctrl.abort();});
+  const weight=kind==='large'||kind==='large-multi'?262144:32768;
+  const work=await pool.run(weight,async signal=>{
+   const old=await request(origin.port,kind,{method:req.method,headers:forward,timeoutMs:1000,
+        maxBytes:kind==='large'||kind==='large-multi'?262144:16384,signal});
+   if(!old.ok)return {old};
+   const next=E.transformEnvelope({url:'https://display.example/lab/feed',method:req.method,status:old.status,requestHeaders:rq,
+       headers:old.headers,trailers:old.trailers,body:old.body,complete:true,representation:'entity-coded',writer:'sole-verified'},config);
+   return {old,next};
+  },{signal:ctrl.signal});
+  if(res.destroyed){outcomes.disconnected++;return;}
+  if(work.status!=='ok')return unavailable(res,work.reason);
+  const {old,next}=work.value;
+  if(!old.ok)return unavailable(res,old.reason);
+  const fields=next.headers.filter(([n])=>!['connection','keep-alive','proxy-connection'].includes(n.toLowerCase()));
+  fields.push(['X-Lab-Outcome',next.changed?'changed':'pass']);
+  try{
+   res.writeHead(old.status,fields.flat());
+   if(!next.changed&&old.trailers.length)res.addTrailers(Object.fromEntries(old.trailers));
+   res.end(next.body);
+   outcomes[next.changed?'changed':'pass']++;
+  }catch{outcomes.downstreamError++;res.destroy();}
+ });
+ return {request:(kind,o)=>request(gateway.port,kind,o),originRequest:(kind,o)=>request(origin.port,kind,o),
+  stats:()=>({pool:pool.stats(),outcomes:{...outcomes},live:{origin:origin.live(),gateway:gateway.live()}}),
+  close:async()=>{pool.close();await Promise.all([gateway.close(),origin.close()]);await pool.drain();}};
+}
+module.exports={startBudgetGateway,BODY,LARGE};
