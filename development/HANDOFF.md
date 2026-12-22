@@ -416,3 +416,8 @@ module.exports = {transform, diagnose};
 08:22 上传的包内，目标卡在首页 API 的原始与当前两份正文均存在。它不是仅本地缓存：现行分支要求品牌来源或 `page_info`，该卡两者均未满足，双主题标题实际为「广告」而非「荐读」。
 
 [测试与回滚](snapshots/2026-12-22/weibo-cleanup-0827/README.md)
+
+
+### 2026-12-22 · 第三方技术研究：优酷去广告（杏九）
+
+已收到用户提供的优酷去广告 Loon 配置，并读取作者公开配套 JS（约 53 KB）。研究摘要、来源、架构拆解、可复用设计模式、风险边界及 Dot 后续任务见 [third-party-research/youku-ad-cleaner-xingjiu.md](third-party-research/youku-ad-cleaner-xingjiu.md)。本轮仅归档研究摘要；未复制无明确许可证的第三方完整源码到公开仓库，未修改正式插件、未部署、未真机验证。下一步由 Dot 按研究记录做逐模块静态审计与隔离测试。
