@@ -1,0 +1,17 @@
+✔ actual jq and original JS preserve null/missing/mixed/unknown and target pair (34.218528ms)
+✔ lexical rejection preserves exact original, including duplicate decoded key (1.341457ms)
+✔ actual jq is not a raw-text preserving fallback; duplicate normalized in CLI (8.318656ms)
+✔ bounded property and metamorphic cross-engine matrix, seeded fixtures (220.155524ms)
+✔ minimizes overbroad kind-only candidate to one non-target survivor (8.242345ms)
+✔ invalid options preserve input and do not execute accessor (0.329858ms)
+✔ display filtering does not commute with a separately specified positional limit (0.186492ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 441.531699
+jq-1.7
+--build=x86_64-linux-gnu --prefix=/usr '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' --sysconfdir=/etc --localstatedir=/var --disable-option-checking --disable-silent-rules '--libdir=${prefix}/lib/x86_64-linux-gnu' --runstatedir=/run --disable-maintainer-mode --disable-dependency-tracking --disable-static build_alias=x86_64-linux-gnu 'CFLAGS=-g -O2 -Werror=implicit-function-declaration -ffile-prefix-map=/build/reproducible-path/jq-1.7.1=. -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'

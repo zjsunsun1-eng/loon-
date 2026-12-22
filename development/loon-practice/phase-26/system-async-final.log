@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "timeout settles with exact wire, late callback cannot turn it into a write",
+      "pass": true
+    },
+    {
+      "name": "generation changes while transport pending; concurrent same-wire valid job unaffected",
+      "pass": true
+    },
+    {
+      "name": "invalid config generation/options and failed live dependency never produce rejected promises",
+      "pass": true
+    },
+    {
+      "name": "valid asynchronous result is accepted once, stable after duplicate callback opportunity",
+      "pass": true
+    }
+  ]
+}

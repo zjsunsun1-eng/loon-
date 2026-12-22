@@ -1,0 +1,2333 @@
+{
+  "scope": "Static per-action lexical hints only; not proof of executable grammar, full guards, error safety or equivalence",
+  "catalogCommit": "99e90362d5b67292839f92bb777ee7a785c3f196",
+  "stageStartCommit": "59be0017454d70174d2993dc93e5515d77990f1e",
+  "coverage": "203 response.json.jq statements, no request.json.jq or json.jq_file in formal corpus. Inspected other 25 Rewrite statements as excluded terminal/body/header/legacy actions.",
+  "count": 203,
+  "counts": {
+    "cardinality-or-reduction": 52,
+    "delete": 10,
+    "direct-assignment-lexical": 87,
+    "embedded-json": 4,
+    "explicit-false-condition": 12,
+    "fallback": 25,
+    "function-declare": 27,
+    "has-or-path": 13,
+    "jq-regex": 7,
+    "map": 136,
+    "object-entry-transform": 20,
+    "select": 130,
+    "status-condition": 13,
+    "try-catch-lexical": 17,
+    "type-mention": 187,
+    "update-assignment": 142,
+    "whole-root-constant": 2
+  },
+  "lines": [
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 63,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "jq-regex",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 64,
+      "tags": [
+        "select",
+        "map",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 65,
+      "tags": [
+        "select",
+        "map",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 66,
+      "tags": [
+        "select",
+        "map",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 67,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 68,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 69,
+      "tags": [
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 70,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 71,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 72,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 73,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 77,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 78,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 80,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 82,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 83,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 84,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 85,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 86,
+      "tags": [
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 87,
+      "tags": [
+        "map",
+        "delete",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 89,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 90,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 92,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 93,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 94,
+      "tags": [
+        "update-assignment",
+        "type-mention",
+        "function-declare",
+        "jq-regex"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 95,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 96,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "jq-regex",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 98,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 99,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 100,
+      "tags": [
+        "delete",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 102,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 103,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 104,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 105,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 106,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 107,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 108,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 109,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 110,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 111,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 113,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 114,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 115,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 116,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 117,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 119,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "explicit-false-condition"
+      ]
+    },
+    {
+      "path": "hupu.plugin",
+      "blob": "e94a7a2bd41d3ed70baab1d504448f4b702e1688",
+      "line": 122,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 107,
+      "tags": [
+        "select",
+        "map",
+        "direct-assignment-lexical",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 108,
+      "tags": [
+        "map",
+        "delete",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 114,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 115,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 116,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 117,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 120,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 121,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 122,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 123,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 124,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 125,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 126,
+      "tags": [
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 127,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 128,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 129,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 130,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 131,
+      "tags": [
+        "delete",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 132,
+      "tags": [
+        "delete",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 133,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 134,
+      "tags": [
+        "delete",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 135,
+      "tags": [
+        "select",
+        "map",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 136,
+      "tags": [
+        "select",
+        "map",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 137,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 138,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 139,
+      "tags": [
+        "direct-assignment-lexical",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 140,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 141,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 142,
+      "tags": [
+        "select",
+        "object-entry-transform"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 143,
+      "tags": [
+        "select",
+        "object-entry-transform"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 145,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 146,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 147,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 148,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 149,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 150,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 151,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 152,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 153,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 154,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 155,
+      "tags": [
+        "select",
+        "map",
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 156,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 157,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 158,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 159,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 160,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 161,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 162,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 163,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 164,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 165,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 166,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 167,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 168,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 169,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 170,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 171,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 172,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 173,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 174,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 175,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 176,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 177,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 178,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 179,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 180,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 181,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 182,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 183,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 184,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 185,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 186,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 187,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 188,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 189,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 190,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 191,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 192,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 193,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 194,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 195,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 196,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 197,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 198,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 199,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 200,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 201,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 202,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 203,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 204,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 205,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 206,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "cardinality-or-reduction"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 208,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 209,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "zhibo8.plugin",
+      "blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "line": 211,
+      "tags": [
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "fallback"
+      ]
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "line": 17,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "line": 18,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "line": 19,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "line": 20,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "ithome.plugin",
+      "blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "line": 22,
+      "tags": [
+        "direct-assignment-lexical"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 38,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "embedded-json",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 39,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "embedded-json",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 40,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "embedded-json",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 41,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 42,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention",
+        "jq-regex",
+        "fallback"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 43,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 44,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 45,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "embedded-json",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 46,
+      "tags": [
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "function-declare"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 47,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 48,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 49,
+      "tags": [
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 50,
+      "tags": [
+        "delete",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 52,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 54,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 55,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 57,
+      "tags": [
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 58,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "heybox.plugin",
+      "blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "line": 60,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "line": 9,
+      "tags": [
+        "direct-assignment-lexical"
+      ]
+    },
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "line": 10,
+      "tags": [
+        "direct-assignment-lexical"
+      ]
+    },
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "line": 11,
+      "tags": [
+        "whole-root-constant"
+      ]
+    },
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "line": 12,
+      "tags": [
+        "map"
+      ]
+    },
+    {
+      "path": "daysmatter.plugin",
+      "blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "line": 13,
+      "tags": [
+        "whole-root-constant"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 51,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 52,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 53,
+      "tags": [
+        "select",
+        "map",
+        "delete",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 54,
+      "tags": [
+        "delete",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 55,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "try-catch-lexical",
+        "type-mention",
+        "jq-regex",
+        "fallback",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 56,
+      "tags": [
+        "map",
+        "delete",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 57,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 58,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "jq-regex",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 59,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "fallback",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 60,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 61,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 62,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "function-declare",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "blob": "7a339468d64ec4984917c4d819bda273f36712e3",
+      "line": 63,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "try-catch-lexical",
+        "type-mention",
+        "status-condition"
+      ]
+    },
+    {
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "line": 29,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "line": 30,
+      "tags": [
+        "object-entry-transform",
+        "update-assignment",
+        "direct-assignment-lexical",
+        "type-mention",
+        "jq-regex"
+      ]
+    },
+    {
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "line": 34,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "gamersky.plugin",
+      "blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "line": 36,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention",
+        "has-or-path"
+      ]
+    },
+    {
+      "path": "sunlogin.plugin",
+      "blob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "line": 10,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 33,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 34,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 35,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 36,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 37,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 38,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 39,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 40,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 41,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 42,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 44,
+      "tags": [
+        "direct-assignment-lexical",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 57,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 58,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    },
+    {
+      "path": "manga.plugin",
+      "blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "line": 59,
+      "tags": [
+        "select",
+        "map",
+        "update-assignment",
+        "type-mention"
+      ]
+    }
+  ]
+}

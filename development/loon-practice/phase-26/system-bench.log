@@ -1,0 +1,32 @@
+{
+  "node": "v24.24.0",
+  "scope": "complete synthetic body; process-lifetime maxRSS cumulative, no device",
+  "results": [
+    {
+      "encoding": "identity",
+      "trials": 80,
+      "errors": 0,
+      "targetPerTrial": 153,
+      "wireBytes": 197514,
+      "decodedBytes": 197514,
+      "elapsedMs": 1973.748193,
+      "p50": 19.603871000000026,
+      "p95": 53.871339999999975,
+      "p99": 73.64053399999989,
+      "maxRssKiB": 133340
+    },
+    {
+      "encoding": "gzip",
+      "trials": 80,
+      "errors": 0,
+      "targetPerTrial": 153,
+      "wireBytes": 7197,
+      "decodedBytes": 197514,
+      "elapsedMs": 1794.635327,
+      "p50": 17.633608000000095,
+      "p95": 53.787193000000116,
+      "p99": 65.8403229999999,
+      "maxRssKiB": 224400
+    }
+  ]
+}

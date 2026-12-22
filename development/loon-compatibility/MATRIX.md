@@ -84,3 +84,8 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 ## 第二十五阶段：声明规则语义与跨工具边界
 
 [官方与运行时矩阵](../loon-practice/phase-25/COMPATIBILITY.md)：Rewrite 978/Script 983/Argument 733/DOMAIN-WILDCARD 1008；旧式 Script URL 差异、类型绑定、捕获范围和 Rewrite/Script 抑制。Loon 1028基线不变、1033测试版另列；实际 Node/V8 和 Linux JSC 各32合成夹具，正式规则仅静态审计，iPhone待验。每日官方追踪核验 active。
+
+
+## 第二十六阶段：JSON/jq语义及系统层
+
+[独立矩阵](../loon-practice/phase-26/COMPATIBILITY.md)：jq实际1.7 CLI与Node、Linux JSC合成测试分别记录；Loon jq 实际版本及响应字节语义未实证，1028基线不变。gzip/计时器/存储/crypto为Node宿主实验，不代表Loon。十插件只读203 jq审计；新HAR/iPhone 0；每日官方追踪 active。

@@ -1,0 +1,1 @@
+{"scope":"synthetic safe-integer subset; CLI typed preflight, no wire equivalence","comparisons":140,"excluded":5,"errors":0,"elapsedMs":798.64975,"node":"v24.24.0","jq":"jq-1.7"}

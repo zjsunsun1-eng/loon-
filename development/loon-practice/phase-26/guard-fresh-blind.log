@@ -1,0 +1,17 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "composition is intentionally non-commuting when all-removal guard activates",
+      "pass": true
+    },
+    {
+      "name": "evidence paths can use numeric array positions and null literal but cannot coerce key or boolean",
+      "pass": true
+    },
+    {
+      "name": "misleading keys in unknown sibling never cause a removal and decoded forbidden keys poison whole change",
+      "pass": true
+    }
+  ]
+}

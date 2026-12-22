@@ -1,0 +1,25 @@
+(node:13) TimeoutNaNWarning: NaN is not a number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "timeout settles with exact wire, late callback cannot turn it into a write",
+      "pass": true
+    },
+    {
+      "name": "generation changes while transport pending; concurrent same-wire valid job unaffected",
+      "pass": true
+    },
+    {
+      "name": "invalid config generation/options and failed live dependency never produce rejected promises",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: verified-model-edit\n\ntrue !== false\n\n    at preserved (phase-26/system-async.blind.cjs:13:39)\n    at phase-26/system-async.blind.cjs:34:4\n    at async test (phase-26/system-async.blind.cjs:7:33)\n    at async phase-26/system-async.blind.cjs:31:2"
+    },
+    {
+      "name": "valid asynchronous result is accepted once, stable after duplicate callback opportunity",
+      "pass": true
+    }
+  ]
+}

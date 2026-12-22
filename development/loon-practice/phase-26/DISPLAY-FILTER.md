@@ -1,0 +1,13 @@
+# Original synthetic display transform
+
+`display-filter.cjs` and `display-filter.jq` target only the outer synthetic `items` list. A record needs both exact categorical values; the independent Boolean switches default false. Non-objects, mismatched/missing/nullable fields, sibling arrays, nested data, and survivor sequence remain untouched. No production filters were executed.
+
+The JS guard admits one bounded JSON document (262,144 UTF-16 units, depth from root zero at most 32, at most 16,384 values), unique decoded member keys per object, Unicode scalar strings, and safe integer lexemes excluding negative zero. Decimal/exponent forms are intentionally rejected even if numerically harmless. Invalid or unmatched input returns exact original text; changed input preserves structural semantics, not formatting, key order, string escape or sign/number lexemes. Do not use this for signature-bearing content, sync, payments, account records, or wire-level byte retention. CLI jq alone is not a guard; invoke only for preflighted input, explicitly pass both Boolean flags, and do not substitute CLI output as the no-change fallback.
+
+The fixed filters commute because their independent predicates remove disjoint records and preserve order. That proof does not extend to a positional edit: keep-first before deletion loses the first surviving ordinary record in the two-element witness. A kind-only deletion fails against one ordinary record having a promo-like kind but absent the required marker; the test automatically minimizes this synthetic input.
+
+Run `node --test display-filter.test.cjs` (requires jq), and `node display-filter-bench.cjs` (requires jq and Python3). CLI binary self-reported jq-1.7; build configuration identifies an upstream jq-1.7.1 build path. A duplicate member characterized through jq identity collapses to one field; an unsafe numeric lexeme rounds on JS parse. Neither parser is permitted to decide the archival representation of rejected raw input.
+
+Bench compares warm in-process JS including guard versus cold child jq excluding guard; the reported latency/RSS include different process/startup/allocator baselines and cannot establish relative runtime cost in Loon. Tests were Linux/Node + actual jq CLI, synthetic only. No real HAR or device results.
+
+Official sources: [jq 1.7 manual](https://jqlang.org/manual/v1.7/) documents JSON stream/filter semantics; [Loon Rewrite v2](https://nsloon.app/en/docs/Rewrite/rewrite_v2/) documents inline and file jq actions on valid JSON, and action order. It does not establish that the recorded CLI binary matches an iPhone Loon execution engine.

@@ -90,3 +90,6 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 
 第二十五阶段 [规则语言组件及实际测试](loon-practice/phase-25/README.md)；[正式规则静态索引](loon-practice/phase-25/FORMAL-SURVEY.md)，固定10份配置，不执行输入正则、JS或jq。不修改正式源码。
+
+
+第二十六阶段 [原创内容保护、jq与系统实验](loon-practice/phase-26/README.md)、[冻结十插件审计与历史展示证据](loon-practice/phase-26/FORMAL-JQ-SURVEY.md)。无新增原始HAR、未执行正式jq；仅研究文件。

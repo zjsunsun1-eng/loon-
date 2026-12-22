@@ -1,0 +1,75 @@
+system26blind
+verified f8e3420db1378ebcd6d5f2431618ed0d20e6f241
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "default settings remove both scopes atomically and preserve protected exact field bytes",
+      "pass": true
+    },
+    {
+      "name": "independent explicit false overrides defaults; absent malformed disabled target not required",
+      "pass": true
+    },
+    {
+      "name": "later all-removal aborts earlier valid change; no-hit or disabled later target allows commit",
+      "pass": true
+    },
+    {
+      "name": "near paths and foreign methods/status/writers/rewrite/manifest/generation fail open",
+      "pass": true
+    },
+    {
+      "name": "gzip round-trip and exact wire fallback for corrupt/unsupported or unchanged",
+      "pass": true
+    },
+    {
+      "name": "unsafe duplicate/forbidden/malformed text returns same bytes rather than partial write",
+      "pass": true
+    },
+    {
+      "name": "legacy settings migration retains explicit false with new-side enabled",
+      "pass": true
+    }
+  ]
+}
+
+system26async
+verified f8e3420db1378ebcd6d5f2431618ed0d20e6f241
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "timeout settles with exact wire, late callback cannot turn it into a write",
+      "pass": true
+    },
+    {
+      "name": "generation changes while transport pending; concurrent same-wire valid job unaffected",
+      "pass": true
+    },
+    {
+      "name": "invalid config generation/options and failed live dependency never produce rejected promises",
+      "pass": true
+    },
+    {
+      "name": "valid asynchronous result is accepted once, stable after duplicate callback opportunity",
+      "pass": true
+    }
+  ]
+}
+
+system26asyncfresh
+verified f8e3420db1378ebcd6d5f2431618ed0d20e6f241
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "noninteger, out-of-range and coercible delays cannot reach Node timer normalization",
+      "pass": true
+    },
+    {
+      "name": "closed own-option record rejects unknown and inherited data, and never evaluates getters",
+      "pass": true
+    }
+  ]
+}

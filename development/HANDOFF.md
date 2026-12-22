@@ -476,3 +476,6 @@ module.exports = {transform, diagnose};
 
 
 第二十五阶段：[规则结构解析、范围证明、符号轨迹及只读审计](loon-practice/phase-25/README.md)。双引擎各32，独立27组，正式10份源审计。实际 regex 未进入有限证明子集，不作全域等价主张；真机与P24版本待办保留。下一阶段[变换语义/内容契约](loon-practice/phase-26/START.md)。
+
+
+第二十六阶段：[JSON/jq语义、内容契约、系统级实验](loon-practice/phase-26/README.md)。双引擎各25、独立30组、系统组合17，真机和新HAR未做。十插件203 jq只读审计。两处盲测缺陷已修复，P24/P25及真机待办保留。下一阶段[HTTP响应信封与完整链路](loon-practice/phase-27/START.md)。

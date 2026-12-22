@@ -1,0 +1,18 @@
+PASS settings flag matrix and v1 migration preserve explicit false
+PASS snapshot malformed and invalid bool fail open
+PASS numeric precision raw order/unicode lexemes retained by complete system
+PASS selected missing or all-removal abort earlier edit; disabled avoids shape requirement
+PASS duplicate escaped keys and truncated JSON fail open
+PASS strict route media writer generation and manifest gates
+PASS actual gzip decode and reencode with original wire bytes unchanged on next pass/invalid
+PASS P21 complete multi-frame evidence does not equal single JSON: preserve event order
+PASS P20 single-writer correlation supplies original setting mask once
+PASS P14 modeled body writer disables corresponding script: same veto in orchestration
+PASS P22/P23 contract drift and smallest false-positive witness
+PASS P24 asset evidence distinguishes model function from native load
+PASS lifecycle-success-duplicate-callback
+PASS lifecycle-deadline
+PASS lifecycle-generation
+PASS lifecycle-invalid-generation
+PASS async-options-closed
+{"mode":"generated-synthetic-system","cases":1024,"target":876,"deleted":876,"missed":0,"protectedOrDisabled":10032,"normalDeleted":0,"unexpected":0,"elapsedMs":214.13682999999997,"p50":0.14233500000000276,"p95":0.38287900000000263,"p99":0.6415700000000015,"rss":66355200,"maxRssKiB":65820,"testGroups":17,"node":"v24.24.0","manifest":"418abd3304b7d1117d5c5ac9e2c595a8970bc71c1fb371ff13c43c74b6def782"}

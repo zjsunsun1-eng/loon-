@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "default settings remove both scopes atomically and preserve protected exact field bytes",
+      "pass": true
+    },
+    {
+      "name": "independent explicit false overrides defaults; absent malformed disabled target not required",
+      "pass": true
+    },
+    {
+      "name": "later all-removal aborts earlier valid change; no-hit or disabled later target allows commit",
+      "pass": true
+    },
+    {
+      "name": "near paths and foreign methods/status/writers/rewrite/manifest/generation fail open",
+      "pass": true
+    },
+    {
+      "name": "gzip round-trip and exact wire fallback for corrupt/unsupported or unchanged",
+      "pass": true
+    },
+    {
+      "name": "unsafe duplicate/forbidden/malformed text returns same bytes rather than partial write",
+      "pass": true
+    },
+    {
+      "name": "legacy settings migration retains explicit false with new-side enabled",
+      "pass": true
+    }
+  ]
+}

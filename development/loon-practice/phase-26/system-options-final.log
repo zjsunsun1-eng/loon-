@@ -1,0 +1,13 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "noninteger, out-of-range and coercible delays cannot reach Node timer normalization",
+      "pass": true
+    },
+    {
+      "name": "closed own-option record rejects unknown and inherited data, and never evaluates getters",
+      "pass": true
+    }
+  ]
+}

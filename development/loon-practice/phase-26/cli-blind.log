@@ -1,0 +1,34 @@
+{
+  "node": "v24.24.0",
+  "jq": "jq-1.7",
+  "REPORT": [
+    {
+      "name": "all four flags with separated root marker scope, normal lookalikes, unknown fields and stable survivor order",
+      "pass": true
+    },
+    {
+      "name": "escaping decodes markers exactly, without matching a visually similar or nested token",
+      "pass": true
+    },
+    {
+      "name": "missing/non-array/scalar roots and no actual fields keep byte-exact original",
+      "pass": true
+    },
+    {
+      "name": "strict decoded duplicate keys and excluded numbers/text reject before any CLI invocation",
+      "pass": true
+    },
+    {
+      "name": "capacity limits are conservative: exact root size allowed; overflow/depth/value count fail raw",
+      "pass": true
+    },
+    {
+      "name": "flags absent use false; wrong typed or unrelated options do not trigger filters",
+      "pass": true
+    },
+    {
+      "name": "deterministic varied unseen safe fixtures hold independent property for both engines",
+      "pass": true
+    }
+  ]
+}

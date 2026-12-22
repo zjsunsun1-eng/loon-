@@ -1,0 +1,33 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "exact targeted nested array, raw numeric lexemes and unknown layout preserved across removals",
+      "pass": true
+    },
+    {
+      "name": "both positive evidence and every explicit boolean false protection required",
+      "pass": true
+    },
+    {
+      "name": "entire-body malformed/duplicate/reserved keys force non-commit even after selected records",
+      "pass": true
+    },
+    {
+      "name": "off, unresolved and typed target, zero matches and all removals preserve exact original",
+      "pass": true
+    },
+    {
+      "name": "unique evidence/protection paths and contract bounds safeguard against unconditional or coerced matches",
+      "pass": true
+    },
+    {
+      "name": "UTF-8 byte budget measured exactly, separate array/depth/node fail-open",
+      "pass": true
+    },
+    {
+      "name": "independent selectors compose on protected nonempty array; idempotence preserves changed text",
+      "pass": true
+    }
+  ]
+}
