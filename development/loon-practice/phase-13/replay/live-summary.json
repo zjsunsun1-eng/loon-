@@ -1,0 +1,30 @@
+{
+  "archives": 4,
+  "allExchanges": 787,
+  "it": {
+    "received": 4,
+    "original": 4,
+    "captured": 0,
+    "rejected": 0,
+    "checks": 4,
+    "changedResponses": 4,
+    "removed": 11,
+    "retainedRows": 93,
+    "unchangedLexemes": 93,
+    "idempotenceChecks": 4,
+    "exactOffChecks": 4
+  },
+  "gamersky": {
+    "received": 3,
+    "original": 3,
+    "captured": 0,
+    "rejected": 0,
+    "checks": 3,
+    "changedResponses": 3,
+    "removed": 3,
+    "retainedRows": 81,
+    "unchangedLexemes": 81,
+    "idempotenceChecks": 3,
+    "exactOffChecks": 3
+  }
+}

@@ -1,0 +1,31 @@
+✔ exact context or untouched malformed, close variants, phase, encoding, MIME and writer (1.587659ms)
+✔ exceptions, invalid output, budget all preserve original (1.410141ms)
+✔ preflight enforces version, frozen artifact SHA and development only (1.302338ms)
+✔ single exact route detects rewrite/script, order and competing script (2.50745ms)
+✔ request terminal can affect later response, different paths do not (0.347225ms)
+✔ opaque regex unknown never evaluated or echoed; headers not body writer (0.28418ms)
+✔ known mutually exclusive switches, and caller-provided mute (0.386905ms)
+✔ capability floors are documented minimums, unknowns not admitted (0.288346ms)
+✔ invalid/ambiguous routes, duplicate IDs and row+findings budget (1.697826ms)
+✔ strict flags accept only declared boolean defaults and own overrides (2.458936ms)
+✔ accessor and inherited options never execute or enable (0.389459ms)
+✔ flat adapter filters only the explicit row and preserves old metadata and controls (1.656643ms)
+✔ different synthetic adapter includes numeric slots and nested marker (0.817565ms)
+✔ unknown/missing/untrusted markers, user text, and all non-boolean protect values remain (0.855403ms)
+✔ excluded prototype/constructor paths, sparse, inherited and wrong segment type preserve (0.511052ms)
+✔ prototype keys and duplicate keys, including escaping equivalents, refuse whole input (0.943435ms)
+✔ wrong root, malformed grammar, depth / bytes / nodes / arrays fail open (20.944501ms)
+✔ all-target, empty target, off, unknown option and unchanged source return closest exact input (3.655955ms)
+✔ changed array keeps survivor literal, outside formatting and oversized integer lexemes (0.663152ms)
+✔ adapter metadata is trusted scope; ambiguous selectors or accessors rejected (1.288843ms)
+✔ nested arrays/strings and jq-style large data have bounded structural tree (0.164188ms)
+✔ IT display requires type and badge; editorial/unknown stay exact (2.670345ms)
+✔ Gamersky two known markers must align; unrelated types, truthy string and null stay (1.544334ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.487167

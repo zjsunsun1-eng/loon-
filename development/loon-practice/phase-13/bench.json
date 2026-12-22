@@ -1,0 +1,60 @@
+{
+  "node": "v24.24.0",
+  "environment": "local synthetic Node; retained heap delta is not peak or iPhone memory",
+  "groups": [
+    {
+      "scenario": "positive",
+      "bytes": 4701,
+      "samples": 30,
+      "removed": 60,
+      "p50_ms": 0.1990909999999957,
+      "p95_ms": 0.5103210000000047,
+      "post_gc_heap_delta": -200
+    },
+    {
+      "scenario": "unrelated",
+      "bytes": 4701,
+      "samples": 30,
+      "removed": 0,
+      "p50_ms": 0.0003300000000052705,
+      "p95_ms": 0.004626999999999271,
+      "post_gc_heap_delta": 392
+    },
+    {
+      "scenario": "positive",
+      "bytes": 75051,
+      "samples": 30,
+      "removed": 960,
+      "p50_ms": 2.4121450000000095,
+      "p95_ms": 6.14190099999999,
+      "post_gc_heap_delta": 12320
+    },
+    {
+      "scenario": "unrelated",
+      "bytes": 75051,
+      "samples": 30,
+      "removed": 0,
+      "p50_ms": 0.00020100000000411455,
+      "p95_ms": 0.0007510000000081618,
+      "post_gc_heap_delta": 272
+    },
+    {
+      "scenario": "positive",
+      "bytes": 234511,
+      "samples": 30,
+      "removed": 3000,
+      "p50_ms": 8.675469999999962,
+      "p95_ms": 18.540667999999926,
+      "post_gc_heap_delta": -46480
+    },
+    {
+      "scenario": "unrelated",
+      "bytes": 234511,
+      "samples": 30,
+      "removed": 0,
+      "p50_ms": 0.00037099999997280975,
+      "p95_ms": 0.0007309999999733918,
+      "post_gc_heap_delta": 568
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+test_base64_canonical (test_safe_codecs.CodecTests.test_base64_canonical) ... ok
+test_gzip_exact_output_limit (test_safe_codecs.CodecTests.test_gzip_exact_output_limit) ... ok
+test_gzip_integrity_and_member_policy (test_safe_codecs.CodecTests.test_gzip_integrity_and_member_policy) ... ok
+test_toy_id_uint32_bounds_and_utf8 (test_safe_codecs.CodecTests.test_toy_id_uint32_bounds_and_utf8) ... ok
+test_toy_invalid_inputs (test_safe_codecs.CodecTests.test_toy_invalid_inputs) ... ok
+test_toy_known_layout (test_safe_codecs.CodecTests.test_toy_known_layout) ... ok
+test_toy_valid_reverse_field_order (test_safe_codecs.CodecTests.test_toy_valid_reverse_field_order) ... ok
+test_unknown_formats_do_not_sniff (test_safe_codecs.CodecTests.test_unknown_formats_do_not_sniff) ... ok
+test_utf8_strict_and_capped (test_safe_codecs.CodecTests.test_utf8_strict_and_capped) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
