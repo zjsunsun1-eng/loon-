@@ -122,3 +122,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - 2026-12-22 18:20 微博详情AI观点投票与搜索相关搜索整栏：[真实16响应回放、78合成、源码、回滚](snapshots/2026-12-22/weibo-cleanup-1820/README.md)，[线上30资源回读](snapshots/2026-12-22/weibo-cleanup-1820/DEPLOYMENT-READBACK.json)。18:18:17抓包282交换；两个独立默认开关，保留普通投票和正常搜索结果，真机待验。
 
 - 2026-12-22 18:35 微博综合搜索头部全部指定模块：[8响应实包回放、223合成、源码和回滚](snapshots/2026-12-22/weibo-search-1835/README.md)，[线上30资源回读](snapshots/2026-12-22/weibo-search-1835/DEPLOYMENT-READBACK.json)。18:27:17私包109交换，主导航/普通结果/其它tab/原开关保护，真机待验。
+
+- 2026-12-22 18:52 微博搜索广告、实时讨论底部条及抽奖公示：[80实包开关组合、152合成、源码及回滚](snapshots/2026-12-22/weibo-search-1852/README.md)，[线上30资源回读](snapshots/2026-12-22/weibo-search-1852/DEPLOYMENT-READBACK.json)。18:47:33抓包264交换，首页顶部实时tab、正文视频链接及分页保留，真机待验。
