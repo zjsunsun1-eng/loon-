@@ -29,3 +29,8 @@ app.yinxiang.com/edam/user POST HTTP200，Thrift 二进制响应。JS 先验证 
 
 ## 2026-12-22 19:44 顶部促销入口
 [源码及报告](../snapshots/2026-12-22/yinxiang-topbar-1944/README.md)；顶部实际推广图像已匹配用户截图，精确清空两个顶栏展示配置别名，未扩大MitM；当前用户正常模式可否解密配置域名及客户端渲染待真机验证。底部智能推荐展开为会员升级推广，当前证据未支持安全移除整个原生栏，原样保留。
+
+
+## 2026-12-22 20:39 北京｜印象笔记常态 MitM 精确补充
+用户20:37:46同意仅新增 `config.app.yinxiang.com`。19:51:09 HAR证实旧规则清空2个展示字段，175字段不变；用户实际抓包开/关对照支持普通模式未正常解密。只改插件日期及一个域名；原两开关、jq、JS、其他29资源完整保留。63组离线、公开配置回放及30/30线上匿名字节回读通过。部署 dpl_HVSFZAso1kisc8QR8DxSRJMuib2f，源 a6932ccdc011051ef5fcd981937498bc3cd14718，SHA256 99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9，原版19:44可按目标文件回滚。关闭抓包真机验证待用户确认，底部智能推荐仍无安全证据。
+[源码和证据](../snapshots/2026-12-22/yinxiang-mitm-2039/README.md) · [部署回读](../snapshots/2026-12-22/yinxiang-mitm-2039/DEPLOYMENT-READBACK.json)

@@ -133,3 +133,8 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 ## 2026-12-22 19:44 北京｜印象笔记顶部促销入口
 [源码、证据、63组合成与回滚](snapshots/2026-12-22/yinxiang-topbar-1944/README.md)，[线上30资源回读](snapshots/2026-12-22/yinxiang-topbar-1944/DEPLOYMENT-READBACK.json)。19:33:03/19:41:26实包共418交换确认3份展示配置，实际CDN图像视觉匹配；匿名公开配置jq回放保护175字段、仅2展示字段置空。原开关/JS/MitM不变。生产部署 dpl_42vx1J1ZkVdY9aqoA14QZVkPH7ut，目标SHA256 9bb4b72c4c443259a0cb1368e33cd7a58227435a43bb9d9da559bd12f81b580b。待正常运行MitM及真机确认；底部智能推荐未找到专用展示开关，不修改权益或图谱真实功能。
+
+
+## 2026-12-22 20:39 北京｜印象笔记常态 MitM 精确补充
+用户20:37:46同意仅新增 `config.app.yinxiang.com`。19:51:09 HAR证实旧规则清空2个展示字段，175字段不变；用户实际抓包开/关对照支持普通模式未正常解密。只改插件日期及一个域名；原两开关、jq、JS、其他29资源完整保留。63组离线、公开配置回放及30/30线上匿名字节回读通过。部署 dpl_HVSFZAso1kisc8QR8DxSRJMuib2f，源 a6932ccdc011051ef5fcd981937498bc3cd14718，SHA256 99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9，原版19:44可按目标文件回滚。关闭抓包真机验证待用户确认，底部智能推荐仍无安全证据。
+[源码和证据](snapshots/2026-12-22/yinxiang-mitm-2039/README.md) · [部署回读](snapshots/2026-12-22/yinxiang-mitm-2039/DEPLOYMENT-READBACK.json)
