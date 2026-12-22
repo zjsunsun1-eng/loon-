@@ -208,3 +208,15 @@ Vercel `dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz` READY；30 文件响应 HTTP 200、发
 原订阅 [微博净化](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin) 不变；源码 `e75902c5a4b4a8169ddc93afa91aadfa2b1331c6`、Vercel `dpl_AoTGUmsfrXTgHTxgMDGvci9rdYLj` READY，30 个公开资源 HTTP 200，29 个非目标资产内容不变，官方图标 HTTP 200。关闭 `weibo_feed_rec` 可独立退出；原主文件及回滚部署 `dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz` 保留，不要在其他插件变更后回滚整站。
 
 [开发回滚快照](../snapshots/2026-12-22/weibo-cleanup-0818/README.md)
+
+## 2026-12-22 08:27 北京｜补齐首页显式标记的图文广告
+
+08:22 上传的包内，目标卡在首页 API 的原始与当前两份正文均存在。它不是仅本地缓存：现行分支要求品牌来源或 `page_info`，该卡两者均未满足，双主题标题实际为「广告」而非「荐读」。
+
+仅沿用原默认开启的首页品牌推广开关补一个分支，不新增开关。同一 `container_timeline_hot` HTTP 200 和原有 feed/status、数值 is_ad=1、promotion 和 ad_object 对象门槛不变；新分支还需 ad_state=1、mblogtype=1、两个主题的 content_auth_title 均精确等于「广告」。不按作者、题材、图片或正文删除。旧品牌分支及荐读规则保持逐字相同。
+
+实包通过固定流程读取 147 条交换，对照原始与已处理后的结构；以脱敏字段重建最小样例，jq 1.7 测到新分支去除该结构、保留普通帖/长整数并保持 Apple、联通和荐读规则效果，另有 14 个合成反例。**不是完整原始正文重跑，未作手机真机验收。** 抓包分析只改参数，未编辑 Actions 工作流。
+
+源 `5734073e982dcecba73281bf6afb0568655c63f9`；Vercel `dpl_CrWdpnCW4y5Z89DyCX9UZGRh29iS` READY，原订阅不变。30 个公开资源 HTTP 200，29 个未改资源与发布前的 SHA-1 一致，主插件 SHA-256 `685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5`，官方图标 HTTP 200。回滚点 `dpl_AoTGUmsfrXTgHTxgMDGvci9rdYLj`，仅恢复旧主插件，其他插件有更新后不得回滚整站。
+
+[回滚快照](../snapshots/2026-12-22/weibo-cleanup-0827/README.md)

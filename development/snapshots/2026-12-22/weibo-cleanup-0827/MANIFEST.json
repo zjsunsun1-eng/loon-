@@ -1,0 +1,12 @@
+{
+  "source_commit": "5734073e982dcecba73281bf6afb0568655c63f9",
+  "deployment": "dpl_CrWdpnCW4y5Z89DyCX9UZGRh29iS",
+  "rollback_deployment": "dpl_AoTGUmsfrXTgHTxgMDGvci9rdYLj",
+  "plugin_sha256": "685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5",
+  "verified_files": 30,
+  "unchanged_files": 29,
+  "har_exchanges": 147,
+  "source_variants": 2,
+  "offline_sanitized_negative_cases": 14,
+  "device": "pending"
+}
