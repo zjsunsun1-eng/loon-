@@ -1,0 +1,26 @@
+# Loon 兼容矩阵
+
+更新时间：2026-12-22。项目 iOS 开发基线仍为 **3.5.4 (1028)**。App Store 公共版号为 3.5.4，不公开 Build；[官方 RC](https://t.me/LoonNews/2082) 对 1028 有直接证据。[正式公告](https://t.me/LoonNews/2084) 与 [App Store](https://apps.apple.com/us/app/loon/id1373567447) 分开记证据，不用公开版本卡替代设备的 Build。
+
+| 版本/Build | 能力与官方证据 | 本轮测试 / 兼容决定 |
+|---|---|---|
+| Build 733+ | [Plugin](https://nsloon.app/docs/Plugin/) 的基础 Argument 面板 | 已检查参数模型模拟；旧字符串参数不等于结构化对象，设备未核。 |
+| 3.5.1 (978+) | [Rewrite v2](https://nsloon.app/docs/Rewrite/rewrite_v2/) 的条件、按阶段变量和动作链；[旧 Rewrite](https://nsloon.app/docs/Rewrite/) | 原创插件静态检查。条件/Mock 调度未跑 Loon；旧语法与新语法分文件，不能同时启用。 |
+| 3.5.1 (983+) | [Script v2](https://nsloon.app/docs/Script/script_v2/) 的结构化条件、声明式选项、插件参数对象；[旧 Script](https://nsloon.app/docs/Script/) | Node 只验参数对象/JSON 字符串和响应处理契约，不证明 Loon 匹配、回写及权限。响应需 URL 守卫。 |
+| Build 988+ | [Script API](https://nsloon.app/docs/Script/script_api/) 记载 gzip 引入 Build；同页有 ungzip，未另列它首次引入版本 | Node 的 gzip 有效/坏样本通过；Loon 的工具 API 未真机。 |
+| 3.5.4 (1025、1026) TestFlight | [1025](https://t.me/LoonNews/2080) 公告涉及脚本请求/响应二进制可能丢失的修复；[1026](https://t.me/LoonNews/2081) 后续 RC | 不拉通推断所有尺寸或 HTTP 版本均通过。 |
+| **3.5.4 (1028)** | RC 明确移除 IP Rewrite；原 Plugin 文档仍列出的历史支持项不作为 1028 依据。正式公告介绍插件细粒度权限和脚本记录 | 以此设计，未取得实际 iOS 1028 测试证据。默认不启用实验、不扩大 MitM，不依赖旧 IP Rewrite。 |
+| 3.5.5 (1029/1032/1033) TestFlight | [1029](https://t.me/LoonNews/2098) 规则变化；[1032](https://t.me/LoonNews/2099) 独立 MCP 权限及脚本 HTTP/1.1/HTTP/2 内存调整；[1033](https://t.me/LoonNews/2104) 修部分 HTTP/2 脚本大响应截断 | 新测试版对照研究；不直接升级，不打开 MCP。1028 需额外验证大响应；不能倒推新修复已经在 1028。 |
+
+## API 和权限
+
+- **Plugin/Argument**：插件作用域可声明布尔、数字及字符串，默认/空/false/0 分测；结构化对象只能引用已声明项。Loon 配置载入时的参数快照、用户保存值和脚本存储不是同一层。开关变化要实测重载与回滚。
+- **Rewrite/Script**：可拆 Request/Response；同阶段 HTTP Script 通常只选第一条完整命中。以官方文档核对：请求 Script 条件读到请求 Rewrite 后的值；最终响应条件看原始状态/头。请求早终止则没有两类脚本；请求 body Rewrite/Mock 可使 Request Script 不执行，响应 body Rewrite 可使 Response Script 不执行。Response mock 没有可供依赖的上游响应。声明式条件不能假定可读取 JSON body。上述是文档，不是本轮实测。
+- **Script API / 二进制**：requires_body 等待完整体；binary_body_mode 给字节表示，不自动等完整体。二进制可为 Uint8Array；主动发起的 HTTP API 模式与上下文 body 模式分开。配置 Script timeout 为秒，主动 HTTP API timeout 为毫秒。保证只调用一次结束回调；未改动使用显式空对象透传。遇新版本要实测状态类型、长度重新计算、响应截断和回写。
+- **权限和 MitM**：[官方 MitM 文档](https://nsloon.app/en/docs/MitM/) 仅用于明晰权限边界。3.5.4 五类权限为网络、改请求目标、持久存储、通知、配置访问。不得因研究开启额外权限、添加域名、改变证书/信任或测试第三方敏感业务。独立 HTTP 实验不用 MitM，不调用网络/持久化脚本 API。
+
+## 独立实验和升级流程
+
+本轮 [实验结果](lab/RESULTS.md)：28/28 Linux 检查（含 4 条本地 HTTP 合成记录的一个回放用例），真实第三方 HAR、Loon iOS 3.5.4(1028)、旧 Build、3.5.5 对照均未测。
+
+每次开发前读 [官方文档](https://nsloon.app/docs/)、[官方公告](https://t.me/s/LoonNews)、App Store 和本矩阵；以具体 Build/渠道/日期登记新增、变更、废弃与冲突。先独立 fixture，再模拟、合成或授权回放、实际 iOS；通过才更新手册并讨论正式基线。旧版回滚先停新的实验配置，确认请求直通，再加载单独的旧语法配置；绝不同时启两版。通过了模拟的语法仍只叫静态核对，不能标 iOS 支持。详见 [实验说明](lab/README.md)。

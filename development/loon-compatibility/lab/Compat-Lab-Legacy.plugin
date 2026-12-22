@@ -1,0 +1,6 @@
+#!name = Loon Compatibility Lab (Legacy fallback; off)
+#!desc = Synthetic HTTP-only fixture; enable only one lab configuration
+#!loon_version = 3.5.1(983)
+
+[Script]
+http-response ^http:\/\/192\.0\.2\.10:18283\/loon-lab\/(?:feed|bytes)$ script-path=compat-probe.js,requires-body=true,binary-body-mode=true,timeout=5,argument="{\"lab_enabled\":true}",enable=false,tag=Legacy fixture byte probe

@@ -425,3 +425,9 @@ module.exports = {transform, diagnose};
 ### 2026-12-22 · 第三方插件研究资料集（第一批）
 
 已整理用户上传的 8 份插件配置，并从作者上游 raw URL 成功读取 10 个 JS 文件；腾讯体育为无 JS 的 Rewrite-only 实验。样本目录、JS 入口、文件读取情况、Loon 3.5.4(1028) 开发基线、未来版本跟踪流程及 Dot 执行任务见 [first-batch-plugin-catalog.md](third-party-research/first-batch-plugin-catalog.md)。本仓库仅存研究索引，不镜像未经授权的第三方源码。
+
+## 2026-12-22 · 第三方 Loon 源码研究第一阶段
+
+- [研究目录](third-party-research/phase-1/README.md)：8 个样本、10 份固定上游 JS 报告，腾讯体育为 Rewrite-only。原始与固定版本逐字节一致；不镜像源码。
+- [技术知识库](third-party-research/phase-1/KNOWLEDGE_BASE.md) 与 [官方兼容矩阵](loon-compatibility/MATRIX.md)。每次开发前对照官方文档、App Store 和官方 Build 变更；正式基线仍为 iOS 3.5.4 (1028)。新能力独立测试，不自动上生产。
+- [独立测试](loon-compatibility/lab/RESULTS.md)：Linux Node 28/28、4 条自有 HTTP 合成记录；真实第三方 HAR、iOS 真机和保护相关分支未验证。正式插件、MitM、Vercel 未改。

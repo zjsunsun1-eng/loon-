@@ -1,0 +1,13 @@
+#!name = Loon 1028 Compatibility Lab (HTTP fixture only)
+#!desc = Self-owned synthetic HTTP, no MitM, no storage, no outbound script calls
+#!loon_version = 3.5.4(1028)
+
+[Argument]
+lab_enabled = switch,false,type=boolean,tag=启用隔离测试,desc=默认关闭
+
+[Rewrite]
+request if ${lab_enabled} == true && ${request.method} == "GET" && ${url} ~= /^http:\/\/192\.0\.2\.10:18283\/loon-lab\/headers$/ then request.header.set("X-Loon-Lab", "synthetic")
+response if ${lab_enabled} == true && ${url} ~= /^http:\/\/192\.0\.2\.10:18283\/loon-lab\/mock$/ then response.body.mock("json", "{\"fixture\":true,\"items\":[]}", 200)
+
+[Script]
+response if ${url} ~= /^http:\/\/192\.0\.2\.10:18283\/loon-lab\/(?:feed|bytes)$/ && ${response.status} == 200 then script("compat-probe.js", {${lab_enabled}}) with enable=${lab_enabled}, requires_body=true, binary_body_mode=true, timeout=5, tag="Loon synthetic byte fixture"

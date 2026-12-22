@@ -52,3 +52,8 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 ## 第三方插件研究资料集
 
 - [第一批插件目录与 Dot 学习任务](third-party-research/first-batch-plugin-catalog.md)：星巴克、优酷、天猫、腾讯体育、猫眼、贴吧 Lite、淘宝、知乎；10 个 JS 上游入口已逐一读取确认，Dot 待逐模块审计。项目开发基线为 Loon 3.5.4(1028)，后续版本需按官方变更记录与最小真机验证流程更新。
+
+## 2026-12-22 · 第三方样本研究证据
+
+- [原始入口与逐文件报告](third-party-research/phase-1/README.md)、[固定提交、Git blob 与字节指纹](third-party-research/phase-1/SOURCE_PROVENANCE.json)。
+- [Loon 开发兼容矩阵](loon-compatibility/MATRIX.md)、[原创隔离测试资产](loon-compatibility/lab/README.md)。公开仓库不复制第三方源码；测试资产不进入正式订阅。
