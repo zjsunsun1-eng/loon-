@@ -1,0 +1,22 @@
+✔ ordinary reading and account-related UI rows retained at original indices (2.69962ms)
+✔ sole typed opt-in and no accessor read (0.258721ms)
+✔ startup/loading/recovery/failed or changing frames cannot hide (0.243207ms)
+✔ unknown rules, source, shape, conditions or marker all fail conservative (0.859829ms)
+✔ anchor must be exact, immediately previous, stable, protected and same pane (0.404001ms)
+✔ duplicate node ids block otherwise eligible overlay (0.173402ms)
+✔ same slot-pane two writers and queued collision are ambiguous (0.38425ms)
+✔ disabled independent claim does not conflict; unknown/queued sole writers preserve (0.327796ms)
+✔ different slot is not a competing writer (0.226592ms)
+✔ Duo folded and expanded require opt-in, correct number of panes and stable view (0.397321ms)
+✔ two-pane writer collision confined to affected slot; pane+anchor geometry preserved (0.538474ms)
+✔ does not consult business, media, or protected row payload (0.195255ms)
+✔ fixed output and stable second-render visibility projection (0.342748ms)
+✔ large/invalid lists fail open, no persistent or asynchronous work (0.183447ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 161.415472
