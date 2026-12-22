@@ -43,3 +43,8 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 ## 2026-12-21 06:01 北京｜微博净化 05:55 版补档（不部署）
 
 微博净化：正式地址不变，源码基线 `54c2957a6307dfee53208f156ac0c36bfd0850dd`，现行 3 个运行文件和旧插件、合成测试共 8 个精确字节副本，详见[源码清单](snapshots/2026-12-21/weibo-cleanup-0555/MANIFEST.json)与 [微博净化接手与回滚](snapshots/2026-12-21/weibo-cleanup-0555/README.md)。
+
+
+## 第三方技术研究
+
+- [优酷去广告（杏九）](third-party-research/youku-ad-cleaner-xingjiu.md)：用户提供配置并读取上游公开 JS；初步研究多层过滤、细粒度独立开关、远程设置面板、云控接管及多运行环境适配层。仅技术摘要归档；上游未见明确许可证，未复制完整第三方源码。Dot 后续逐模块审计与隔离测试，不改正式插件。
