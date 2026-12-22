@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "version": "08:27 stable surface; Loon build not exercised",
+  "stable_sha256": "685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5",
+  "runner_sha256": "d229f53ae7b04ebfea68297602916fc32afd55d82478c79650a34d17c7cd04a9",
+  "run_time_utc": "2026-12-22T02:14Z",
+  "runner": "GitHub Actions Ubuntu, jq 1.8.1",
+  "offline_original_responses": 10,
+  "matched_route": "container_timeline_hot",
+  "settings_runs": 640,
+  "semantic_differences": 0,
+  "extra_row_removals_vs_stable": 0,
+  "both_remove_same_rows_all_on": 20,
+  "iphone_runs": 0,
+  "ordinary_timeline_real_responses": 0,
+  "results": [
+    {
+      "capture": "A",
+      "all_on_items_removed_equal_to_stable": 2,
+      "case_responses": 128,
+      "differences": 0,
+      "groups": [
+        {
+          "input": "original",
+          "responses": 2,
+          "route": "hot",
+          "scenarios": 64
+        }
+      ],
+      "no_change_settings_cases": 2,
+      "timing": {
+        "baseline_median_ms": 75.24,
+        "candidate_median_ms": 14.9,
+        "dataset": "original groups; 3 passes per group; jq CLI including startup, not iPhone"
+      },
+      "unusable_feed_responses": 0
+    },
+    {
+      "capture": "B",
+      "all_on_items_removed_equal_to_stable": 1,
+      "case_responses": 64,
+      "differences": 0,
+      "groups": [
+        {
+          "input": "original",
+          "responses": 1,
+          "route": "hot",
+          "scenarios": 64
+        }
+      ],
+      "no_change_settings_cases": 1,
+      "timing": {
+        "baseline_median_ms": 53.55,
+        "candidate_median_ms": 11.55,
+        "dataset": "original groups; 3 passes per group; jq CLI including startup, not iPhone"
+      },
+      "unusable_feed_responses": 0
+    },
+    {
+      "capture": "C",
+      "all_on_items_removed_equal_to_stable": 17,
+      "case_responses": 448,
+      "differences": 0,
+      "groups": [
+        {
+          "input": "original",
+          "responses": 7,
+          "route": "hot",
+          "scenarios": 64
+        }
+      ],
+      "no_change_settings_cases": 7,
+      "timing": {
+        "baseline_median_ms": 415.29,
+        "candidate_median_ms": 78.56,
+        "dataset": "original groups; 3 passes per group; jq CLI including startup, not iPhone"
+      },
+      "unusable_feed_responses": 0
+    }
+  ]
+}

@@ -435,3 +435,7 @@ module.exports = {transform, diagnose};
 ### 2026-12-22 · Loon 第三方源码后续验证
 
 [最小组件过滤、评论保护与验收](loon-compatibility/lab/surface-filter/README.md)：原创 Linux 34/34；真实 HAR 回放与 iOS 真机待验。项目基线 3.5.4 (1028) 不变，正式插件、权限和部署均未修改。
+
+### 2026-12-22 · Loon 第三阶段｜微博真实 A/B
+
+[技术报告](loon-practice/phase-3/README.md)和[长期手册](loon-practice/phase-3/KNOWLEDGE_BASE.md)：真实原始响应 10 条，640/640 等价。旧订阅 SHA 不变。真机、普通首页真实样本和评论链路未验；[第四阶段任务](loon-practice/phase-3/NEXT_STAGE.md)等待用户回复「继续」。

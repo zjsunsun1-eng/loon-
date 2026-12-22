@@ -220,3 +220,7 @@ Vercel `dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz` READY；30 文件响应 HTTP 200、发
 源 `5734073e982dcecba73281bf6afb0568655c63f9`；Vercel `dpl_CrWdpnCW4y5Z89DyCX9UZGRh29iS` READY，原订阅不变。30 个公开资源 HTTP 200，29 个未改资源与发布前的 SHA-1 一致，主插件 SHA-256 `685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5`，官方图标 HTTP 200。回滚点 `dpl_AoTGUmsfrXTgHTxgMDGvci9rdYLj`，仅恢复旧主插件，其他插件有更新后不得回滚整站。
 
 [回滚快照](../snapshots/2026-12-22/weibo-cleanup-0827/README.md)
+
+### 2026-12-22 · 第三阶段离线 A/B
+
+[微博原始响应比较](../loon-practice/phase-3/README.md)：冻结现行 08:27，首页同输入全部 64 个开关按各自原顺序，640/640 等价。历史 04:36 真机失败不撤销；真机未跑，不修改现行插件或部署。

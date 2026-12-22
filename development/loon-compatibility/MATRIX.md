@@ -29,3 +29,9 @@
 
 - [官方 iOS 公告](https://t.me/s/LoonNews) 已复查：可见的 iOS 3.5.5 仍为测试通道 1029/1032/1033；不能将 Mac 告示的 Build 号并入 iOS，也未据此升级基线。仅确认本轮可见官方证据，不推定未知版本。
 - [展示组件安全过滤独立模型](lab/surface-filter/README.md)：Linux 34/34，具体是数据层回归，非 Loon 真机；没有新增权限、默认行为或正式订阅改变。真实 HAR、iOS 1028 和 1033 对照仍未做。
+
+## 第三阶段｜2026-12-22 复查（北京时间）
+
+- [App Store](https://apps.apple.com/us/app/loon/id1373567447) 仍显示 iOS 正式版 **3.5.4**，公开页面不提供 Build；[官方公告](https://t.me/s/LoonNews) 最新可见 iOS 测试版为 [3.5.5 (1033)](https://t.me/LoonNews/2104)。1033 的文档范围是某些 **HTTP/2 Request Script 返回大响应体**的截断，不能扩大说成所有 Response Script 大包都修复。1032 记录内存及独立 MCP 权限，未开启或改权限。继续以 1028 为基线。Mac Build 不纳入比较。
+- [Rewrite](https://nsloon.app/docs/Rewrite/rewrite_v2/) / [Script](https://nsloon.app/docs/Script/script_v2/)：正文阶段互斥、请求改写后的条件与最终响应的原始状态/头分开、URL 保护必须是必要条件；[Script API](https://nsloon.app/docs/Script/script_api/) 的二进制体、完整体选项独立，Loon 负责对改写体重新处理长度/编码等头，不能以 CLI 的字节自行推定。Argument 实际保存值与定义默认分开；配置重载后的类型快照须真机核对。
+- 新长期入口：[每次开发前版本核对](PREFLIGHT.md)。微博 [真实 HAR 回放](../loon-practice/phase-3/README.md) 640/640；属于 GitHub Actions jq 对照，不是 1028 或 1033 真机结果。旧语法/新语法原配置单独保存，不叠装；未改变权限、基线或正式线路。

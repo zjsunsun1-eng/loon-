@@ -59,3 +59,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - [Loon 开发兼容矩阵](loon-compatibility/MATRIX.md)、[原创隔离测试资产](loon-compatibility/lab/README.md)。公开仓库不复制第三方源码；测试资产不进入正式订阅。
 
 - 2026-12-22 续研原创实验：[说明](loon-compatibility/lab/surface-filter/README.md)、[模型](loon-compatibility/lab/surface-filter/surface-model.mjs)、[测试](loon-compatibility/lab/surface-filter/surface-model.test.mjs)。无外部源码、HAR 或正式组件；原始第三方来源仍见第一阶段清单。
+
+- Loon 第三阶段：[原创离线对照代码](loon-practice/phase-3/compare.py)、[脱敏运行日志](loon-practice/phase-3/REPLAY_RESULTS.json)、[报告](loon-practice/phase-3/README.md)、[开发前清单](loon-compatibility/PREFLIGHT.md)。稳定源码仍以 08:27 冻结清单为准；真实原始抓包保留在授权私库，不进入本仓。
