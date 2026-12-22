@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "mode": "authorized HAR offline, stable versus isolated comment-preservation candidate",
+  "stable_sha256": "e8acf6af6cd7c0174ee9835174c72c9031b7336cd1dae1bba56615744aa8d54e",
+  "run_utc": "2026-12-22T02:18Z",
+  "samples": 4,
+  "original_responses": 7,
+  "capture_fallback_responses": 5,
+  "original_comparisons": 112,
+  "fallback_comparisons": 80,
+  "observed_regressions": 0,
+  "original_iron_only_removed_stable": 23,
+  "original_iron_only_removed_candidate": 23,
+  "genuine_target_examples": 0,
+  "genuine_restored": 0,
+  "iphone_device_tests": 0,
+  "independent_acceptance": "offline no-regression pass; effectiveness unproven, promotion blocked",
+  "assets": [
+    {
+      "sample": 1,
+      "original": {
+        "responses": 4,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 12,
+        "candidate_iron_only_removed": 12,
+        "restored_iron_only": 0,
+        "comparisons": 64
+      },
+      "captured": {
+        "responses": 1,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 16
+      },
+      "unusable": 0
+    },
+    {
+      "sample": 2,
+      "original": {
+        "responses": 3,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 11,
+        "candidate_iron_only_removed": 11,
+        "restored_iron_only": 0,
+        "comparisons": 48
+      },
+      "captured": {
+        "responses": 1,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 16
+      },
+      "unusable": 0
+    },
+    {
+      "sample": 3,
+      "original": {
+        "responses": 0,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 0
+      },
+      "captured": {
+        "responses": 0,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 0
+      },
+      "unusable": 0
+    },
+    {
+      "sample": 4,
+      "original": {
+        "responses": 0,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 0
+      },
+      "captured": {
+        "responses": 3,
+        "eligible_original_rows": 0,
+        "stable_iron_only_removed": 0,
+        "candidate_iron_only_removed": 0,
+        "restored_iron_only": 0,
+        "comparisons": 48
+      },
+      "unusable": 0
+    }
+  ],
+  "synthetic_unique": {
+    "responses": 1,
+    "eligible_original_rows": 1,
+    "stable_iron_only_removed": 5,
+    "candidate_iron_only_removed": 4,
+    "restored_iron_only": 1,
+    "comparisons": 16
+  }
+}

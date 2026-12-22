@@ -224,3 +224,5 @@ Vercel `dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz` READY；30 文件响应 HTTP 200、发
 ### 2026-12-22 · 第三阶段离线 A/B
 
 [微博原始响应比较](../loon-practice/phase-3/README.md)：冻结现行 08:27，首页同输入全部 64 个开关按各自原顺序，640/640 等价。历史 04:36 真机失败不撤销；真机未跑，不修改现行插件或部署。
+
+- 2026-12-22 第四阶段：仅对字符串 0 的普通评论风险做隔离 A/B；192 组真实离线无回归，实际有效性样本缺失，iPhone 未验。本轮未改正式订阅。[报告](../loon-practice/phase-4/README.md)。

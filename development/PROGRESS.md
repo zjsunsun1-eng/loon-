@@ -329,3 +329,5 @@
 [测试与回滚](snapshots/2026-12-22/weibo-cleanup-0827/README.md)
 
 - 2026-12-22 Loon 第三阶段：微博 3 份真实抓包、10 条推荐首页原始响应、640 组开关 A/B 无差异；[结果与下一阶段链接](loon-practice/phase-3/README.md)。这是离线验收，不改正式配置，不计真机。
+
+- 微博第四阶段：4 份实包、12 条可解析目标响应、192 组回放无回归；普通评论误删真例和 iPhone 待验，正式版不变。[结果](loon-practice/phase-4/README.md)

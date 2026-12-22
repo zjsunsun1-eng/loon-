@@ -439,3 +439,6 @@ module.exports = {transform, diagnose};
 ### 2026-12-22 · Loon 第三阶段｜微博真实 A/B
 
 [技术报告](loon-practice/phase-3/README.md)和[长期手册](loon-practice/phase-3/KNOWLEDGE_BASE.md)：真实原始响应 10 条，640/640 等价。旧订阅 SHA 不变。真机、普通首页真实样本和评论链路未验；[第四阶段任务](loon-practice/phase-3/NEXT_STAGE.md)等待用户回复「继续」。
+
+### 2026-12-22 · 微博第四阶段：评论候选未到发布门槛
+[真实回放与真机缺口](loon-practice/phase-4/README.md)：192 组无回归，但真实样本没有目标正例；保留隔离，等待实际出现的同帖证据和 iPhone 验收，不进入第五阶段。
