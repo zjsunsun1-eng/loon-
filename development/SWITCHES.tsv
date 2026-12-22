@@ -203,3 +203,4 @@ fee52e068085af62f10b5383d4b06806f8256218	weibo-profile-compat.plugin	2026-12-22 
 fee52e068085af62f10b5383d4b06806f8256218	weibo-profile-compat.plugin	2026-12-22 07:16	3.5.4(1028)	weibo_feed_comment_guide	true	隐藏首页卡片里的快捷评论框（实验）
 fee52e068085af62f10b5383d4b06806f8256218	weibo-profile-compat.plugin	2026-12-22 07:16	3.5.4(1028)	weibo_author_purchase_comment	true	隐藏明确带商业标记的博主购买评论（实验）
 0cece0f00036fa1909a1d71020bc23cc7ea73417	weibo-profile-compat.plugin	2026-12-22 08:02	3.5.4(1028)	weibo_feed_brand_ad	true	隐藏首页品牌推荐广告（实验）
+e75902c5a4b4a8169ddc93afa91aadfa2b1331c6	weibo-profile-compat.plugin	2026-12-22 08:18	3.5.4(1028)	weibo_feed_rec	true	隐藏首页荐读广告卡（实验）

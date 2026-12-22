@@ -1,0 +1,20 @@
+{
+  "source_commit": "e75902c5a4b4a8169ddc93afa91aadfa2b1331c6",
+  "deployment": "dpl_AoTGUmsfrXTgHTxgMDGvci9rdYLj",
+  "rollback_deployment": "dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz",
+  "plugin_sha256": "0b77ba359b157e8141c6346f76ffbfda7d1d7d8011dc894a3298ec9415f34d50",
+  "verified_files": 30,
+  "unchanged": 29,
+  "real_HAR_exchanges": [
+    185,
+    119,
+    139,
+    240
+  ],
+  "real_route_responses": 16,
+  "matched_distinct_exchanges": 4,
+  "matched_response_copies": 8,
+  "brand_regression_distinct_exchanges": 3,
+  "synthetic_negatives": 11,
+  "device": "pending"
+}
