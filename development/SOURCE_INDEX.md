@@ -73,3 +73,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 - [性能回归工具、实包摘要与规范](loon-practice/phase-15/README.md)只在 development；[P16 合成实战](loon-practice/phase-16/START.md)不进入正式发布。
 
 第十七阶段 [设置实验索引](loon-practice/phase-17/README.md) 仅在 development：原生 Generic 预览、配置核心、Node 快照及独立测试，不属于生产插件。
+
+第十八阶段 [参数及恢复组件索引](loon-practice/phase-18/README.md)，包含独立盲测与真实 Linux 子进程记录，全部研究目录，未接入正式插件。

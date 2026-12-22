@@ -1,0 +1,37 @@
+{
+  "node": "v24.24.0",
+  "results": [
+    {
+      "name": "mixed writer lock, stale cross-process read, and stale-token rejection",
+      "pass": true
+    },
+    {
+      "name": "rollback recovery across process death at after-rollback-intent",
+      "pass": true
+    },
+    {
+      "name": "rollback recovery across process death at before-publish",
+      "pass": true
+    },
+    {
+      "name": "rollback recovery across process death at after-active-publish",
+      "pass": true
+    },
+    {
+      "name": "corrupt durable rollback marker does not resurrect either state",
+      "pass": true
+    },
+    {
+      "name": "valid intent can supply missing snapshots, but not missing watermark",
+      "pass": true
+    },
+    {
+      "name": "missing snapshots without a marker never silently restore defaults",
+      "pass": true
+    },
+    {
+      "name": "removed intent after rollback clock commit rejects snapshots below floor",
+      "pass": true
+    }
+  ]
+}

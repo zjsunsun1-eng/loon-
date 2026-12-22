@@ -459,3 +459,5 @@ module.exports = {transform, diagnose};
 [真实案例与结果](loon-practice/phase-16/README.md)：直播吧 v0.1 的球迷群动作在独立盲测未通过；v0.2 撤下该动作后，仅 AI 展示过滤通过独立离线。回退点和全部真机待办保留。[第十七阶段](loon-practice/phase-17/START.md)已经起步。
 
 第十七阶段：原生面板与参数回滚｜[离线验收、失败与真机待办](loon-practice/phase-17/README.md)；[第十八阶段计划](loon-practice/phase-18/START.md)。未改正式版本或权限。
+
+第十八阶段：[跨运行时设置与异常恢复](loon-practice/phase-18/README.md) 独立离线通过。实际 Node/V8 与 Linux JavaScriptCore 对照；冻结 P17 的未确认回滚边界故障已复现，在隔离新原型中修复。真机待验，[第十九阶段](loon-practice/phase-19/START.md)。

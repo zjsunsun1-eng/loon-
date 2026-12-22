@@ -1,0 +1,11 @@
+{
+  "phase": 18,
+  "fixture": "phase18-blind-unrelated-display",
+  "testedGitBlob": "0b6a443b36640eaa378fab5c574c3a053429680c",
+  "node": "v24.24.0",
+  "evidence": "independent preregistered synthetic blind test; no HAR or iPhone",
+  "command": "node parameter-adapter-blind.cjs /absolute/path/to/parameter-adapter.js",
+  "cases": 28,
+  "passed": 28,
+  "failed": []
+}

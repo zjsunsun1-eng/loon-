@@ -51,3 +51,7 @@
 | Linux / Node 24 | [第十七阶段离线记录](../loon-practice/phase-17/README.md)：类型、快照、迁移、故障、进程重启、回滚 | 不等同于 Loon 端能力 |
 
 权限无改动。发布前按 [PREFLIGHT](PREFLIGHT.md) 区分 App Store、TestFlight 与设备 Build；旧语法独立保留，无需安装该实验即可继续旧正式版。
+
+## 第十八阶段：跨引擎与文件恢复
+
+详见 [版本与运行时差异矩阵](../loon-practice/phase-18/COMPATIBILITY.md) 。3.5.4(1028) 基线不变，3.5.5(1033) 单列 TestFlight；旧 Script 不限于字符串，旧插件参数对象仍待实机。Node/V8 与 Linux JavaScriptCoreGTK 各 34/34 合成夹具通过，不等于 iOS/Loon。P18 文件日志仅 Node Linux；前向读旧水位，禁止直接拿新目录降级。仍无新增真机证据。

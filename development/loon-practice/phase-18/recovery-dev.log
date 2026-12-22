@@ -1,0 +1,15 @@
+✔ A1 P17 baseline: killed after current rollback rename and sync, losing current resurrects prior discarded value (248.287085ms)
+✔ B durable rollback intent survives SIGKILL @ after-rollback-intent (477.523915ms)
+✔ B durable rollback intent survives SIGKILL @ after-active-publish (499.069637ms)
+✔ C missing intent + torn current cannot cross rollback floor after marker decision (135.444783ms)
+✔ D malformed rollback intent rejects read and reconcile instead of choosing ambiguous data (194.46441ms)
+✔ E legacy store reads then upgrades; missing both snapshots of used store fails closed (247.259333ms)
+✔ F independent live processes: competing writer loses while writer lock is held (645.579088ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2570.434215

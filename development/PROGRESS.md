@@ -344,3 +344,5 @@
 - 第十六阶段 [离线验收](loon-practice/phase-16/README.md)：真实留出发现一条证据不足的误删风险，撤下球迷群写入，AI-only 回归 16/16，新的独立合成 32/32。未部署，真机 0。
 
 第十七阶段通过独立离线验收，[源码、日志和失败记录](loon-practice/phase-17/README.md)独立归档；没有 HAR 回放或 iPhone 真机验证。虎扑、直播吧旧真机项保留，[下一阶段](loon-practice/phase-18/START.md)为跨运行时兼容与恢复。
+
+第十八阶段：34 个合成参数用例在 Node 与 JSC 各通过，独立参数盲测 28/28，真实 Linux 恢复开发 7/7（含一项旧版失效复现），独立恢复 8/8。详见[报告](loon-practice/phase-18/README.md)，0 HAR/0 真机；[第十九阶段计划](loon-practice/phase-19/START.md)。
