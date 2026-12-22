@@ -142,3 +142,5 @@ GitHub 已有 [虎扑图片实验 plugin](https://github.com/zjsunsun1-eng/loon-
 
 ## 2026-12-22 21:50 北京｜微博详情与推荐流四项净化
 [研发、测试与回滚](snapshots/2026-12-22/weibo-detail-2150/README.md)。21:32:12、21:39:15两份实包，共1591网络记录。定位相关评论228/143组及10条supp评论、推荐关注4/143/30组、汇川内层222广告、首页comment_summary。保留旧开关及MitM；新增两独立默认开关，已有关注/广告沿原开关；真实原始/当前回放无正常内容差异。最终严格补充ad_from_comment===true，31个真实标志均符合，11组末版JS与15组jq合成测试通过。Loon真机待验。
+
+已上线：dpl_2MK3XC1G3rnHxiph2ytcmaiSWatj READY；31/31线上资源字节回读，29旧资源完全不变、只更新微博主插件和新增独立版本JS，带版本参数实读一致。原19:18回滚保留；iPhone真机待验。
