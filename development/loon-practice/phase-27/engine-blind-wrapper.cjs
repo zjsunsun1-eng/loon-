@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const Module=require('node:module');
+const [suiteFile,envelopeFile,mode]=process.argv.slice(2);
+assert(['baseline','optimized'].includes(mode));
+const file=path.resolve(suiteFile);
+const src=fs.readFileSync(file,'utf8');
+const needle='c??fixtureConfig()';
+assert.equal(src.split(needle).length,2);
+const patched=src.replace(needle,()=> 'c??fixtureConfig({engine:'+JSON.stringify(mode)+'})');
+process.argv=[process.execPath,file,path.resolve(envelopeFile)];
+const runner=new Module(file,module);runner.filename=file;runner.paths=Module._nodeModulePaths(path.dirname(file));
+runner._compile(patched,file);

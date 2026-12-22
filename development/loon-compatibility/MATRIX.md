@@ -89,3 +89,8 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 ## 第二十六阶段：JSON/jq语义及系统层
 
 [独立矩阵](../loon-practice/phase-26/COMPATIBILITY.md)：jq实际1.7 CLI与Node、Linux JSC合成测试分别记录；Loon jq 实际版本及响应字节语义未实证，1028基线不变。gzip/计时器/存储/crypto为Node宿主实验，不代表Loon。十插件只读203 jq审计；新HAR/iPhone 0；每日官方追踪 active。
+
+
+## 第二十七阶段：真实 loopback HTTP1.1 与信封
+
+[官方规范矩阵](../loon-practice/phase-27/COMPATIBILITY.md)：Node host transfer decoded/entity-coded、HEAD/304/206/条件和旧验证器独立；Loon Script API正文后处理相关headers，不据此推断精确编码或H2/H3支持。双跳真实本地HTTP1.1不是iPhone；1028基线不变，1033测试版另列。CPU受益、内存未改善，baseline保留，真机待办；每日追踪active。

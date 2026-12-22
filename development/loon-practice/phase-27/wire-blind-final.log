@@ -1,0 +1,21 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "real plain and dechunked bodies agree and collector does not confuse transfer vs content framing",
+      "pass": true
+    },
+    {
+      "name": "wire content compression untouched before independently decoding each declared stack",
+      "pass": true
+    },
+    {
+      "name": "HEAD and conditional 304 have no response body, Range stays partial, redirect not followed",
+      "pass": true
+    },
+    {
+      "name": "collector timeout/body-size/abort are unavailable and never returns truncated payload",
+      "pass": true
+    }
+  ]
+}

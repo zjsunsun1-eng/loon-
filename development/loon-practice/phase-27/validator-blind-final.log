@@ -1,0 +1,25 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "disjoint edits in both orders retain exact prior offsets, raw numerics and non-target bytes",
+      "pass": true
+    },
+    {
+      "name": "maliciously altered candidate cannot reorder, change number/string lexemes or outer siblings",
+      "pass": true
+    },
+    {
+      "name": "tampered deletion count, false no-op and stale/reordered processing poison transaction",
+      "pass": true
+    },
+    {
+      "name": "overlapping paths and repeated target require full independent proof but still complete",
+      "pass": true
+    },
+    {
+      "name": "genuine no-hit and candidate structural no-op classified conservatively",
+      "pass": true
+    }
+  ]
+}

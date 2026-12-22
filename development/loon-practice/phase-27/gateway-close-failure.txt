@@ -1,0 +1,1 @@
+First actual localhost A/B run: assertion failed after server.close callback, live socket counts {gateway:1,origin:0} vs required {gateway:0,origin:0}. Stack at suite (gateway.test.cjs:26:34). The explicit close-event drain corrected the race; see gateway.log for origin/gateway both zero after each run. This is an observed cleanup-check failure, not evidence of a permanent leak.

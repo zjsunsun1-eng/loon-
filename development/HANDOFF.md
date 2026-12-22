@@ -479,3 +479,6 @@ module.exports = {transform, diagnose};
 
 
 第二十六阶段：[JSON/jq语义、内容契约、系统级实验](loon-practice/phase-26/README.md)。双引擎各25、独立30组、系统组合17，真机和新HAR未做。十插件203 jq只读审计。两处盲测缺陷已修复，P24/P25及真机待办保留。下一阶段[HTTP响应信封与完整链路](loon-practice/phase-27/START.md)。
+
+
+第二十七阶段：[真实本地HTTP链路、信封及性能](loon-practice/phase-27/README.md)。独立21组，双跳两模式各21事务、并发回归；大型体CPU降低但identity峰RSS最高+6.1%，保留baseline默认。真实HAR/iPhone未做；旧待办保留。[第二十八阶段资源预算](loon-practice/phase-28/START.md)。

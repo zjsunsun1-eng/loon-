@@ -1,0 +1,16 @@
+✔ complete real entities preserve supported coding and emit exact length of new bytes (47.090828ms)
+✔ cache validators invalidated on changed body; no assumptions for conditional or partial (9.112609ms)
+✔ encoded-vs-invalid evidence and trailers refuse edit without losing original bytes (5.617428ms)
+✔ HTTP/1.1 Content-Length and chunked delivery yield same complete entity (49.519027ms)
+✔ wire collector leaves gzip, deflate and Brotli coded and preserves duplicate fields (39.019112ms)
+✔ HEAD, 304 and 204 no body; 206 stays partial; redirect not followed (33.514704ms)
+✔ trailers remain visible beside dechunked body; no rename of charset (8.979849ms)
+✔ wire faults cannot emit partial envelope and fresh request recovers (34.136889ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 519.914381

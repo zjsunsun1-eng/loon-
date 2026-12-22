@@ -1,0 +1,13 @@
+✔ HTTP/1.1 Content-Length and chunked delivery yield same complete entity (16.643233ms)
+✔ wire collector leaves gzip, deflate and Brotli coded and preserves duplicate fields (13.296397ms)
+✔ HEAD, 304 and 204 no body; 206 stays partial; redirect not followed (5.506825ms)
+✔ trailers remain visible beside dechunked body; no rename of charset (4.629381ms)
+✔ wire faults cannot emit partial envelope and fresh request recovers (33.847445ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.024735

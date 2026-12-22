@@ -1,0 +1,17 @@
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "baseline and optimized yield same precise envelope for varying retained lexemes and stacked coding",
+      "pass": true
+    },
+    {
+      "name": "matching engine-specific manifest is necessary; swapped or unknown engine fails open",
+      "pass": true
+    },
+    {
+      "name": "whole-transaction invalid side and raw no-hit give identical fallback reference preservation",
+      "pass": true
+    }
+  ]
+}

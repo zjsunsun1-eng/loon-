@@ -1,0 +1,235 @@
+{
+  "scope": "actual Node synthetic complete system, exact production-independent P26 baseline and P27 derivative; modules supplied from byte-read-back artifacts to isolated worker or loaded from staged P26; single-lane synchronous apply, process CPU includes runtime GC threads; model is neither Loon nor phone",
+  "systemParity": 1387,
+  "validatorParity": 1360,
+  "measurementBlocks": [
+    [
+      {
+        "variant": "baseline",
+        "encoding": "identity",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 197514,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 18.14607500000011,
+          "p95": 51.144616999999926,
+          "p99": 312.714874
+        },
+        "cpuMs": {
+          "p50": 18.919,
+          "p95": 62.162,
+          "p99": 312.209
+        },
+        "elapsedWithCheckMs": 2321.036447,
+        "totalCpuWithCheckMs": 2511.693,
+        "rssHighWaterBeforeKiB": 88736,
+        "rssPeakLifetimeKiB": 135688
+      },
+      {
+        "variant": "optimized",
+        "encoding": "identity",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 197514,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 12.669257000000016,
+          "p95": 19.441412000000014,
+          "p99": 29.269766000000004
+        },
+        "cpuMs": {
+          "p50": 13.157,
+          "p95": 27.314,
+          "p99": 56.305
+        },
+        "elapsedWithCheckMs": 1240.497233,
+        "totalCpuWithCheckMs": 1359.294,
+        "rssHighWaterBeforeKiB": 76524,
+        "rssPeakLifetimeKiB": 135736
+      },
+      {
+        "variant": "optimized",
+        "encoding": "gzip",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 7197,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 11.83197199999995,
+          "p95": 16.050546999999938,
+          "p99": 18.409020999999996
+        },
+        "cpuMs": {
+          "p50": 12.523,
+          "p95": 23.113,
+          "p99": 35.342
+        },
+        "elapsedWithCheckMs": 1092.4270410000001,
+        "totalCpuWithCheckMs": 1226.65,
+        "rssHighWaterBeforeKiB": 88588,
+        "rssPeakLifetimeKiB": 151720
+      },
+      {
+        "variant": "baseline",
+        "encoding": "gzip",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 7197,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 19.313668000000007,
+          "p95": 25.741813000000036,
+          "p99": 51.27620400000001
+        },
+        "cpuMs": {
+          "p50": 20.083,
+          "p95": 30.184,
+          "p99": 51.437
+        },
+        "elapsedWithCheckMs": 1751.625456,
+        "totalCpuWithCheckMs": 1846.724,
+        "rssHighWaterBeforeKiB": 86812,
+        "rssPeakLifetimeKiB": 150620
+      }
+    ],
+    [
+      {
+        "variant": "optimized",
+        "encoding": "identity",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 197514,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 11.789307000000008,
+          "p95": 20.920709000000045,
+          "p99": 47.49560399999996
+        },
+        "cpuMs": {
+          "p50": 12.266,
+          "p95": 27.835,
+          "p99": 54.104
+        },
+        "elapsedWithCheckMs": 1166.221186,
+        "totalCpuWithCheckMs": 1349.096,
+        "rssHighWaterBeforeKiB": 77360,
+        "rssPeakLifetimeKiB": 141412
+      },
+      {
+        "variant": "baseline",
+        "encoding": "identity",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 197514,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 18.02782900000011,
+          "p95": 38.574254999999994,
+          "p99": 60.33209700000009
+        },
+        "cpuMs": {
+          "p50": 18.847,
+          "p95": 38.616,
+          "p99": 60.837
+        },
+        "elapsedWithCheckMs": 1762.2280339999998,
+        "totalCpuWithCheckMs": 1866.869,
+        "rssHighWaterBeforeKiB": 84860,
+        "rssPeakLifetimeKiB": 133344
+      },
+      {
+        "variant": "baseline",
+        "encoding": "gzip",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 7197,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 19.357993999999962,
+          "p95": 31.273582000000033,
+          "p99": 64.76251200000002
+        },
+        "cpuMs": {
+          "p50": 19.955,
+          "p95": 33.89,
+          "p99": 65.093
+        },
+        "elapsedWithCheckMs": 1920.556658,
+        "totalCpuWithCheckMs": 2007.007,
+        "rssHighWaterBeforeKiB": 90492,
+        "rssPeakLifetimeKiB": 151700
+      },
+      {
+        "variant": "optimized",
+        "encoding": "gzip",
+        "node": "v24.24.0",
+        "platform": "linux",
+        "arch": "x64",
+        "concurrency": 1,
+        "prewarm": 10,
+        "trials": 80,
+        "bytes": 197514,
+        "wireBytes": 7197,
+        "targetPerTrial": 153,
+        "failures": 0,
+        "wallMs": {
+          "p50": 16.468155000000024,
+          "p95": 22.676975999999968,
+          "p99": 25.561778999999888
+        },
+        "cpuMs": {
+          "p50": 17.773,
+          "p95": 28.191,
+          "p99": 33.64
+        },
+        "elapsedWithCheckMs": 1449.9915660000001,
+        "totalCpuWithCheckMs": 1582.006,
+        "rssHighWaterBeforeKiB": 89304,
+        "rssPeakLifetimeKiB": 149832
+      }
+    ]
+  ]
+}

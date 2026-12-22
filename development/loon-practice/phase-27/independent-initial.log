@@ -1,0 +1,95 @@
+env27blind
+verified e80847f7cb83c9033589249c50ed3fc7669c9284
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "known complete response updates precise entity headers, preserves vary and exact protection lexemes",
+      "pass": true
+    },
+    {
+      "name": "exact request/representation scope and statuses are untransformed with both refs preserved",
+      "pass": true
+    },
+    {
+      "name": "all HTTP preconditions, Range and request cache no-transform preserve exact original envelope",
+      "pass": true
+    },
+    {
+      "name": "unsafe response cache, integrity, transformation metadata, sensitive and malformed fields stay untouched",
+      "pass": true
+    },
+    {
+      "name": "duplicate case-insensitive or contradictory representation fields and unsafe content language boundaries",
+      "pass": true
+    },
+    {
+      "name": "entity-coded gzip edits and rewrites length, malformed or contradictory bytes pass exactly",
+      "pass": true
+    },
+    {
+      "name": "malformed or partly valid JSON, invalid UTF-8 and selected side all-removal roll back exact headers and bytes",
+      "pass": true
+    },
+    {
+      "name": "host-dechunked complete entity is rewritten with new byte length; misleading hop/format markers preserve",
+      "pass": true
+    },
+    {
+      "name": "mixed compression stack is rebuilt in declared order and no incorrect stack can modify",
+      "pass": true
+    }
+  ]
+}
+
+opt27blind
+verified c674b7a7d814bec3ba860b2d1dc110a196362a78
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "disjoint edits in both orders retain exact prior offsets, raw numerics and non-target bytes",
+      "pass": true
+    },
+    {
+      "name": "maliciously altered candidate cannot reorder, change number/string lexemes or outer siblings",
+      "pass": true
+    },
+    {
+      "name": "tampered deletion count, false no-op and stale/reordered processing poison transaction",
+      "pass": true
+    },
+    {
+      "name": "overlapping paths and repeated target require full independent proof but still complete",
+      "pass": true
+    },
+    {
+      "name": "genuine no-hit and candidate structural no-op classified conservatively",
+      "pass": true
+    }
+  ]
+}
+
+loop27blind
+verified 3c64dda2c3ce0281e6e032cdb3806b76a198ef74
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "real plain and dechunked bodies agree and collector does not confuse transfer vs content framing",
+      "pass": true
+    },
+    {
+      "name": "wire content compression untouched before independently decoding each declared stack",
+      "pass": true
+    },
+    {
+      "name": "HEAD and conditional 304 have no response body, Range stays partial, redirect not followed",
+      "pass": true
+    },
+    {
+      "name": "collector timeout/body-size/abort are unavailable and never returns truncated payload",
+      "pass": true
+    }
+  ]
+}

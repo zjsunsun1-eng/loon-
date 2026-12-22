@@ -1,0 +1,55 @@
+e80847f7cb83c9033589249c50ed3fc7669c9284
+✖ complete real entities preserve supported coding and emit exact length of new bytes (28.201228ms)
+✖ cache validators invalidated on changed body; no assumptions for conditional or partial (6.642383ms)
+✔ encoded-vs-invalid evidence and trailers refuse edit without losing original bytes (11.836618ms)
+✔ HTTP/1.1 Content-Length and chunked delivery yield same complete entity (24.365859ms)
+✔ wire collector leaves gzip, deflate and Brotli coded and preserves duplicate fields (11.151133ms)
+✔ HEAD, 304 and 204 no body; 206 stays partial; redirect not followed (5.816318ms)
+✔ trailers remain visible beside dechunked body; no rename of charset (2.721597ms)
+✔ wire faults cannot emit partial envelope and fresh request recovers (33.155566ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 6
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 240.757275
+
+✖ failing tests:
+
+test at ../../..<temporary-test-dir>/wire-envelope.test.cjs:8:1
+✖ complete real entities preserve supported coding and emit exact length of new bytes (28.201228ms)
+  AssertionError [ERR_ASSERTION]: plain contract-rollback
+  
+  false !== true
+  
+      at TestContext.<anonymous> (<temporary-test-dir>/wire-envelope.test.cjs:18:5)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../..<temporary-test-dir>/wire-envelope.test.cjs:25:1
+✖ cache validators invalidated on changed body; no assumptions for conditional or partial (6.642383ms)
+  AssertionError [ERR_ASSERTION]: contract-rollback
+  
+  false !== true
+  
+      at TestContext.<anonymous> (<temporary-test-dir>/wire-envelope.test.cjs:28:4)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

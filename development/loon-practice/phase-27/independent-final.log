@@ -1,0 +1,104 @@
+verified 559455845a3e9622c9616b4ff87217d3de8895e4 mode baseline
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "known complete response updates precise entity headers, preserves vary and exact protection lexemes",
+      "pass": true
+    },
+    {
+      "name": "exact request/representation scope and statuses are untransformed with both refs preserved",
+      "pass": true
+    },
+    {
+      "name": "all HTTP preconditions, Range and request cache no-transform preserve exact original envelope",
+      "pass": true
+    },
+    {
+      "name": "unsafe response cache, integrity, transformation metadata, sensitive and malformed fields stay untouched",
+      "pass": true
+    },
+    {
+      "name": "duplicate case-insensitive or contradictory representation fields and unsafe content language boundaries",
+      "pass": true
+    },
+    {
+      "name": "entity-coded gzip edits and rewrites length, malformed or contradictory bytes pass exactly",
+      "pass": true
+    },
+    {
+      "name": "malformed or partly valid JSON, invalid UTF-8 and selected side all-removal roll back exact headers and bytes",
+      "pass": true
+    },
+    {
+      "name": "host-dechunked complete entity is rewritten with new byte length; misleading hop/format markers preserve",
+      "pass": true
+    },
+    {
+      "name": "mixed compression stack is rebuilt in declared order and no incorrect stack can modify",
+      "pass": true
+    }
+  ]
+}
+
+verified 559455845a3e9622c9616b4ff87217d3de8895e4 mode optimized
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "known complete response updates precise entity headers, preserves vary and exact protection lexemes",
+      "pass": true
+    },
+    {
+      "name": "exact request/representation scope and statuses are untransformed with both refs preserved",
+      "pass": true
+    },
+    {
+      "name": "all HTTP preconditions, Range and request cache no-transform preserve exact original envelope",
+      "pass": true
+    },
+    {
+      "name": "unsafe response cache, integrity, transformation metadata, sensitive and malformed fields stay untouched",
+      "pass": true
+    },
+    {
+      "name": "duplicate case-insensitive or contradictory representation fields and unsafe content language boundaries",
+      "pass": true
+    },
+    {
+      "name": "entity-coded gzip edits and rewrites length, malformed or contradictory bytes pass exactly",
+      "pass": true
+    },
+    {
+      "name": "malformed or partly valid JSON, invalid UTF-8 and selected side all-removal roll back exact headers and bytes",
+      "pass": true
+    },
+    {
+      "name": "host-dechunked complete entity is rewritten with new byte length; misleading hop/format markers preserve",
+      "pass": true
+    },
+    {
+      "name": "mixed compression stack is rebuilt in declared order and no incorrect stack can modify",
+      "pass": true
+    }
+  ]
+}
+
+verified 559455845a3e9622c9616b4ff87217d3de8895e4 mode fresh
+{
+  "node": "v24.24.0",
+  "REPORT": [
+    {
+      "name": "baseline and optimized yield same precise envelope for varying retained lexemes and stacked coding",
+      "pass": true
+    },
+    {
+      "name": "matching engine-specific manifest is necessary; swapped or unknown engine fails open",
+      "pass": true
+    },
+    {
+      "name": "whole-transaction invalid side and raw no-hit give identical fallback reference preservation",
+      "pass": true
+    }
+  ]
+}

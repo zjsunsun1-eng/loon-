@@ -1,0 +1,28 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "scope": "HTTP wire plus approved transform",
+  "elapsedMs": 8012.008,
+  "concurrency": 8,
+  "total": 8014,
+  "transportFailures": 1142,
+  "checkedTransformChanges": 4018,
+  "failures": 0,
+  "counts": {
+    "requests": 8014,
+    "connections": 8014,
+    "openSockets": 0
+  },
+  "cpuMs": {
+    "user": 5125.822,
+    "system": 815.432
+  },
+  "processMaxRssKiB": 202308,
+  "latencyMs": {
+    "samples": 8014,
+    "p50": 4.575,
+    "p95": 30.238,
+    "p99": 31.158
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "real local HTTP/1.1 origin→gateway→client, synthetic content; no native Loon/HAR",
+  "results": [
+    {
+      "engine": "baseline",
+      "verifiedTransactions": 21,
+      "changed": 7,
+      "pass": 13,
+      "transportUnobservable": 1,
+      "failures": 0,
+      "elapsedMs": 96.245958
+    },
+    {
+      "engine": "optimized",
+      "verifiedTransactions": 21,
+      "changed": 7,
+      "pass": 13,
+      "transportUnobservable": 1,
+      "failures": 0,
+      "elapsedMs": 58.832299000000006
+    }
+  ],
+  "parityPositiveEntities": 7,
+  "stress": [
+    {
+      "engine": "baseline",
+      "concurrency": 8,
+      "n": 128,
+      "errors": 0,
+      "elapsedMs": 353.836064,
+      "p50": 14.029467000000068,
+      "p95": 26.18802199999999,
+      "p99": 75.20444700000002,
+      "cpuUserMs": 375.426,
+      "cpuSystemMs": 92.474,
+      "peakRssKiB": 70068,
+      "open": {
+        "gateway": 0,
+        "origin": 0
+      }
+    },
+    {
+      "engine": "optimized",
+      "concurrency": 8,
+      "n": 128,
+      "errors": 0,
+      "elapsedMs": 169.325964,
+      "p50": 8.274331999999958,
+      "p95": 11.16542000000004,
+      "p99": 15.926558999999997,
+      "cpuUserMs": 231.277,
+      "cpuSystemMs": 39.487,
+      "peakRssKiB": 85044,
+      "open": {
+        "gateway": 0,
+        "origin": 0
+      }
+    }
+  ],
+  "node": "v24.24.0"
+}
