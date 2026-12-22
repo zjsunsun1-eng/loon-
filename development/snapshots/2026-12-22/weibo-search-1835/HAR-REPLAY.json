@@ -1,0 +1,247 @@
+{
+  "asset_id": 920968837,
+  "size": 17491959,
+  "sha256": "edf13de32f9cb85598abe410599f898d49dc98d6dd37feda6ea4e658737cc3e6",
+  "uploaded_beijing": "2026-12-22 18:27:17",
+  "started_beijing": "2026-12-22 18:26:38",
+  "exchanges": 109,
+  "inspection_job": 157566598027,
+  "first_replay_job": 157568294900,
+  "failed_diagnostic_run": 51035302757,
+  "second_replay_job": 157569711721,
+  "final_replay_job": 157570189692,
+  "replay": [
+    [
+      25,
+      "captured",
+      [
+        [
+          0,
+          [
+            "direct"
+          ]
+        ],
+        [
+          1,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      25,
+      "original",
+      [
+        [
+          0,
+          [
+            "direct"
+          ]
+        ],
+        [
+          1,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      52,
+      "captured",
+      [
+        [
+          0,
+          [
+            "account"
+          ]
+        ],
+        [
+          1,
+          [
+            "direct"
+          ]
+        ],
+        [
+          2,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      52,
+      "original",
+      [
+        [
+          0,
+          [
+            "account"
+          ]
+        ],
+        [
+          1,
+          [
+            "direct"
+          ]
+        ],
+        [
+          2,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      65,
+      "captured",
+      [
+        [
+          0,
+          [
+            "spacer"
+          ]
+        ],
+        [
+          1,
+          [
+            "question"
+          ]
+        ],
+        [
+          2,
+          [
+            "ai_card"
+          ]
+        ]
+      ],
+      0
+    ],
+    [
+      65,
+      "original",
+      [
+        [
+          0,
+          [
+            "spacer"
+          ]
+        ],
+        [
+          1,
+          [
+            "question"
+          ]
+        ],
+        [
+          2,
+          [
+            "ai_card"
+          ]
+        ]
+      ],
+      0
+    ],
+    [
+      82,
+      "captured",
+      [
+        [
+          0,
+          [
+            "direct"
+          ]
+        ],
+        [
+          1,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      82,
+      "original",
+      [
+        [
+          0,
+          [
+            "direct"
+          ]
+        ],
+        [
+          1,
+          [
+            "ai_group"
+          ]
+        ]
+      ],
+      1
+    ]
+  ],
+  "keyword_structure": [
+    {
+      "entry": 25,
+      "shape": {
+        "comprehensive_raw": true,
+        "filter_label_data": {
+          "labels": "list",
+          "style": "dict",
+          "t_value": "int"
+        },
+        "labels_count": 15,
+        "known_keyword": true,
+        "all_label": true
+      }
+    },
+    {
+      "entry": 52,
+      "shape": {
+        "comprehensive_raw": true,
+        "filter_label_data": {
+          "labels": "list",
+          "style": "dict",
+          "t_value": "int"
+        },
+        "labels_count": 15,
+        "known_keyword": true,
+        "all_label": true
+      }
+    },
+    {
+      "entry": 65,
+      "shape": {
+        "comprehensive_raw": true,
+        "filter_label_data": "NoneType",
+        "labels_count": null,
+        "known_keyword": false,
+        "all_label": false
+      }
+    },
+    {
+      "entry": 82,
+      "shape": {
+        "comprehensive_raw": true,
+        "filter_label_data": {
+          "labels": "list",
+          "style": "dict",
+          "t_value": "int"
+        },
+        "labels_count": 15,
+        "known_keyword": true,
+        "all_label": true
+      }
+    }
+  ],
+  "synthetic_jq": 223,
+  "iphone": "pending"
+}
