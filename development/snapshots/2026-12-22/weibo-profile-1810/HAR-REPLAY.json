@@ -1,0 +1,35 @@
+{
+  "asset_id": 920884918,
+  "bytes": 451459,
+  "sha256": "e68c2162c6df29183740ba4c435119181fbcdaaaaf65b78302a1d5bba239151e",
+  "uploaded_beijing": "2026-12-22 18:07:43",
+  "exchanges": 32,
+  "route": "/2/profile/me",
+  "target_id": "100505_-_aibanliao",
+  "path": "items[]",
+  "captured_cards": 2,
+  "original_cards": 13,
+  "original_and_captured_match": 1,
+  "shape": {
+    "header": "object",
+    "body": "object"
+  },
+  "inspection_job": 157552232561,
+  "replay_job": 157553264608,
+  "replay": [
+    [
+      9,
+      "captured",
+      16,
+      8
+    ],
+    [
+      9,
+      "original",
+      16,
+      8
+    ]
+  ],
+  "synthetic_v8": 55,
+  "iphone": "pending"
+}
