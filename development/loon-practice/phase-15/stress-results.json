@@ -1,0 +1,654 @@
+{
+  "schema": "loon-p15-node-stress-v1",
+  "scope": "synthetic Node-only; targeted URL JavaScript models, not actual Rewrite, devices, or native Loon",
+  "environment": {
+    "node": "v24.24.0",
+    "v8": "13.6.233.17-node.66",
+    "platform": "linux",
+    "arch": "x64",
+    "release": "6.18.64",
+    "cpuModel": "AMD EPYC 9V74 80-Core Processor",
+    "cpuLogical": 9
+  },
+  "config": {
+    "cold": 100,
+    "warm": 1100,
+    "route80": 16000,
+    "soak": 12000
+  },
+  "startedAt": "2026-12-22T04:16:09.604Z",
+  "percentile": "nearest rank; p99 with <100 samples equals/approaches maximum",
+  "memory": "Linux process lifetime high water RSS (KiB) including Node; heap is sampled post-call and can miss execution peak. Finite test, not leak proof.",
+  "variants": {
+    "regex": {
+      "cold": {
+        "attempts": 100,
+        "failures": 0,
+        "latency": {
+          "samples": 100,
+          "p50ms": 74.15367300000071,
+          "p95ms": 92.15207899999996,
+          "p99ms": 121.93179599999996
+        },
+        "loadLatency": {
+          "samples": 100,
+          "p50ms": 0.6680500000000009,
+          "p95ms": 1.3237340000000017,
+          "p99ms": 2.788924999999992
+        },
+        "firstCallLatency": {
+          "samples": 100,
+          "p50ms": 1.4704380000000015,
+          "p95ms": 2.444757999999993,
+          "p99ms": 3.117652999999997
+        },
+        "firstCpuLatency": {
+          "samples": 100,
+          "p50ms": 2.586,
+          "p95ms": 3.988,
+          "p99ms": 6.09
+        },
+        "processMaxRssKiB": 38856,
+        "sampledHeapMaxBytes": 9112256,
+        "failureRate": 0
+      },
+      "warm": {
+        "loadMs": 0.609611000000001,
+        "cpuMs": 1841.111,
+        "durationMs": 1638.951477,
+        "routeCount": null,
+        "failures": 0,
+        "attempts": 1100,
+        "latency": {
+          "samples": 1100,
+          "p50ms": 0.07114799999999377,
+          "p95ms": 9.672717999999804,
+          "p99ms": 12.386819000000003
+        },
+        "processMaxRssKiB": 132000,
+        "sampledHeapMaxBytes": 52508896,
+        "sampledRssMaxBytes": 135168000,
+        "startHeapBytes": 10487648,
+        "endHeapBytes": 50225848,
+        "timeline": [],
+        "cases": {
+          "tiny": {
+            "samples": 100,
+            "p50ms": 0.129195999999979,
+            "p95ms": 0.25234100000000126,
+            "p99ms": 0.5094099999998889
+          },
+          "medium": {
+            "samples": 100,
+            "p50ms": 2.155516999999918,
+            "p95ms": 3.292846999999938,
+            "p99ms": 3.9623579999999947
+          },
+          "large": {
+            "samples": 100,
+            "p50ms": 9.935915999999906,
+            "p95ms": 12.907757000000004,
+            "p99ms": 17.554880000000026
+          },
+          "over-budget": {
+            "samples": 100,
+            "p50ms": 0.06931499999996049,
+            "p95ms": 0.11396299999989878,
+            "p99ms": 0.1470520000000306
+          },
+          "no-hit": {
+            "samples": 100,
+            "p50ms": 1.1462020000001303,
+            "p95ms": 2.58491099999992,
+            "p99ms": 3.1080370000000244
+          },
+          "truncated": {
+            "samples": 100,
+            "p50ms": 1.0083039999999528,
+            "p95ms": 2.0740639999999075,
+            "p99ms": 2.5015200000000277
+          },
+          "duplicate-key": {
+            "samples": 100,
+            "p50ms": 0.0166150000000016,
+            "p95ms": 0.030064999999922293,
+            "p99ms": 0.08558999999996786
+          },
+          "empty": {
+            "samples": 100,
+            "p50ms": 0.005988999999999578,
+            "p95ms": 0.008973999999966509,
+            "p99ms": 0.011216000000104032
+          },
+          "would-empty": {
+            "samples": 100,
+            "p50ms": 0.010205000000041764,
+            "p95ms": 0.02304500000002463,
+            "p99ms": 0.07454200000006495
+          },
+          "literal-preservation": {
+            "samples": 100,
+            "p50ms": 0.02237400000001344,
+            "p95ms": 0.06108199999994213,
+            "p99ms": 0.09556399999996756
+          },
+          "off-route-large": {
+            "samples": 100,
+            "p50ms": 0.0002900000001773151,
+            "p95ms": 0.0004800000000386717,
+            "p99ms": 0.0005710000000362925
+          }
+        },
+        "inputBytes": {
+          "tiny": 3843,
+          "medium": 66203,
+          "large": 430675,
+          "over-budget": 618525,
+          "no-hit": 66099,
+          "truncated": 66202,
+          "duplicate-key": 82,
+          "empty": 0,
+          "would-empty": 65,
+          "literal-preservation": 140,
+          "off-route-large": 430675
+        },
+        "totalWallMs": 1766.4665260000002,
+        "failureRate": 0
+      },
+      "route80": {
+        "loadMs": 0.8309360000000012,
+        "cpuMs": 87.398,
+        "durationMs": 50.09035899999999,
+        "routeCount": 80,
+        "failures": 0,
+        "attempts": 16000,
+        "latency": {
+          "samples": 16000,
+          "p50ms": 0.0025339999999971496,
+          "p95ms": 0.004197000000004891,
+          "p99ms": 0.0048479999999955226
+        },
+        "processMaxRssKiB": 61356,
+        "sampledHeapMaxBytes": 13927688,
+        "sampledRssMaxBytes": 62566400,
+        "startHeapBytes": 10486192,
+        "endHeapBytes": 13921088,
+        "timeline": [],
+        "cases": {
+          "first-hit": {
+            "samples": 4000,
+            "p50ms": 0.00008099999999444663,
+            "p95ms": 0.0003200000000020964,
+            "p99ms": 0.0005210000000062109
+          },
+          "last-hit": {
+            "samples": 4000,
+            "p50ms": 0.0027649999999965758,
+            "p95ms": 0.0044469999999989795,
+            "p99ms": 0.006090000000000373
+          },
+          "path-miss": {
+            "samples": 4000,
+            "p50ms": 0.0025440000000003238,
+            "p95ms": 0.0040460000000024365,
+            "p99ms": 0.00482700000000591
+          },
+          "origin-miss": {
+            "samples": 4000,
+            "p50ms": 0.0025239999999939755,
+            "p95ms": 0.003956000000002291,
+            "p99ms": 0.0046870000000041045
+          }
+        },
+        "inputBytes": null,
+        "totalWallMs": 171.40345999999772,
+        "failureRate": 0
+      },
+      "soak": {
+        "loadMs": 0.6436230000000052,
+        "cpuMs": 28070.15,
+        "durationMs": 27742.574095,
+        "routeCount": null,
+        "failures": 0,
+        "attempts": 12000,
+        "latency": {
+          "samples": 12000,
+          "p50ms": 0.9450180000003456,
+          "p95ms": 9.960955999999896,
+          "p99ms": 12.827708000000712
+        },
+        "processMaxRssKiB": 206756,
+        "sampledHeapMaxBytes": 94811312,
+        "sampledRssMaxBytes": 211718144,
+        "startHeapBytes": 10496624,
+        "endHeapBytes": 94811312,
+        "timeline": [
+          {
+            "at": 0,
+            "ms": 50.322208,
+            "rssBytes": 76660736,
+            "heapUsedBytes": 15742976,
+            "processMaxRssKiB": 74864
+          },
+          {
+            "at": 1500,
+            "ms": 3475.703405,
+            "rssBytes": 129794048,
+            "heapUsedBytes": 16012488,
+            "processMaxRssKiB": 131488
+          },
+          {
+            "at": 3000,
+            "ms": 6793.794932,
+            "rssBytes": 133521408,
+            "heapUsedBytes": 30392112,
+            "processMaxRssKiB": 133560
+          },
+          {
+            "at": 4500,
+            "ms": 10363.33412,
+            "rssBytes": 202309632,
+            "heapUsedBytes": 69024656,
+            "processMaxRssKiB": 200000
+          },
+          {
+            "at": 6000,
+            "ms": 13814.100645,
+            "rssBytes": 204730368,
+            "heapUsedBytes": 73689208,
+            "processMaxRssKiB": 201964
+          },
+          {
+            "at": 7500,
+            "ms": 17360.946154,
+            "rssBytes": 206417920,
+            "heapUsedBytes": 78654104,
+            "processMaxRssKiB": 203244
+          },
+          {
+            "at": 9000,
+            "ms": 20818.060810000003,
+            "rssBytes": 208449536,
+            "heapUsedBytes": 84940088,
+            "processMaxRssKiB": 204460
+          },
+          {
+            "at": 10500,
+            "ms": 24255.415382000003,
+            "rssBytes": 209432576,
+            "heapUsedBytes": 88126688,
+            "processMaxRssKiB": 205420
+          }
+        ],
+        "cases": {
+          "tiny": {
+            "samples": 2000,
+            "p50ms": 0.1358460000010382,
+            "p95ms": 0.2672609999999622,
+            "p99ms": 0.60674999999992
+          },
+          "medium": {
+            "samples": 2000,
+            "p50ms": 2.1028279999991355,
+            "p95ms": 3.5791859999990265,
+            "p99ms": 5.3167020000000775
+          },
+          "large": {
+            "samples": 2000,
+            "p50ms": 9.376391000001604,
+            "p95ms": 13.245597000000998,
+            "p99ms": 22.540059000000838
+          },
+          "truncated": {
+            "samples": 2000,
+            "p50ms": 1.0870390000000043,
+            "p95ms": 1.812052000001131,
+            "p99ms": 3.1968889999989187
+          },
+          "duplicate-key": {
+            "samples": 2000,
+            "p50ms": 0.014392000000043481,
+            "p95ms": 0.03219800000010764,
+            "p99ms": 0.13970999999946798
+          },
+          "off-route-large": {
+            "samples": 2000,
+            "p50ms": 0.0002210000020568259,
+            "p95ms": 0.00046000000008916686,
+            "p99ms": 0.0006610000000080163
+          }
+        },
+        "inputBytes": {
+          "tiny": 3843,
+          "medium": 66203,
+          "large": 430675,
+          "over-budget": 618525,
+          "no-hit": 66099,
+          "truncated": 66202,
+          "duplicate-key": 82,
+          "empty": 0,
+          "would-empty": 65,
+          "literal-preservation": 140,
+          "off-route-large": 430675
+        },
+        "totalWallMs": 27884.447374,
+        "failureRate": 0
+      }
+    },
+    "exact": {
+      "cold": {
+        "attempts": 100,
+        "failures": 0,
+        "latency": {
+          "samples": 100,
+          "p50ms": 70.14625999999953,
+          "p95ms": 90.35322899999937,
+          "p99ms": 108.59242899999981
+        },
+        "loadLatency": {
+          "samples": 100,
+          "p50ms": 0.6505530000000022,
+          "p95ms": 1.0173909999999964,
+          "p99ms": 2.6516969999999986
+        },
+        "firstCallLatency": {
+          "samples": 100,
+          "p50ms": 1.3883280000000013,
+          "p95ms": 2.617334999999997,
+          "p99ms": 4.999423000000007
+        },
+        "firstCpuLatency": {
+          "samples": 100,
+          "p50ms": 2.487,
+          "p95ms": 3.741,
+          "p99ms": 5.969
+        },
+        "processMaxRssKiB": 38728,
+        "sampledHeapMaxBytes": 9354376,
+        "failureRate": 0
+      },
+      "warm": {
+        "loadMs": 0.8443659999999937,
+        "cpuMs": 1785.216,
+        "durationMs": 1594.783463,
+        "routeCount": null,
+        "failures": 0,
+        "attempts": 1100,
+        "latency": {
+          "samples": 1100,
+          "p50ms": 0.0641169999998965,
+          "p95ms": 9.635311000000002,
+          "p99ms": 11.753802999999948
+        },
+        "processMaxRssKiB": 132592,
+        "sampledHeapMaxBytes": 49519616,
+        "sampledRssMaxBytes": 133709824,
+        "startHeapBytes": 10486096,
+        "endHeapBytes": 31063144,
+        "timeline": [],
+        "cases": {
+          "tiny": {
+            "samples": 100,
+            "p50ms": 0.1269920000000866,
+            "p95ms": 0.24398899999999912,
+            "p99ms": 0.383179000000041
+          },
+          "medium": {
+            "samples": 100,
+            "p50ms": 2.1032689999999548,
+            "p95ms": 3.4212610000000154,
+            "p99ms": 4.2630719999999656
+          },
+          "large": {
+            "samples": 100,
+            "p50ms": 9.712619000000018,
+            "p95ms": 13.035820000000058,
+            "p99ms": 14.790952999999945
+          },
+          "over-budget": {
+            "samples": 100,
+            "p50ms": 0.060812000000169064,
+            "p95ms": 0.11224000000004253,
+            "p99ms": 0.1358549999999923
+          },
+          "no-hit": {
+            "samples": 100,
+            "p50ms": 1.154404999999997,
+            "p95ms": 2.242699000000016,
+            "p99ms": 3.127977000000101
+          },
+          "truncated": {
+            "samples": 100,
+            "p50ms": 1.0231860000000097,
+            "p95ms": 2.239524999999958,
+            "p99ms": 3.034926999999925
+          },
+          "duplicate-key": {
+            "samples": 100,
+            "p50ms": 0.01377100000001974,
+            "p95ms": 0.043685999999979686,
+            "p99ms": 0.07006599999999708
+          },
+          "empty": {
+            "samples": 100,
+            "p50ms": 0.005559000000175729,
+            "p95ms": 0.010637000000002672,
+            "p99ms": 0.02468700000008539
+          },
+          "would-empty": {
+            "samples": 100,
+            "p50ms": 0.00994500000001608,
+            "p95ms": 0.02772200000003977,
+            "p99ms": 0.0842569999999796
+          },
+          "literal-preservation": {
+            "samples": 100,
+            "p50ms": 0.02400599999998576,
+            "p95ms": 0.07063700000000495,
+            "p99ms": 0.09966099999996914
+          },
+          "off-route-large": {
+            "samples": 100,
+            "p50ms": 0.00187299999993229,
+            "p95ms": 0.003104000000007545,
+            "p99ms": 0.005378000000007432
+          }
+        },
+        "inputBytes": {
+          "tiny": 3843,
+          "medium": 66203,
+          "large": 430675,
+          "over-budget": 618525,
+          "no-hit": 66099,
+          "truncated": 66202,
+          "duplicate-key": 82,
+          "empty": 0,
+          "would-empty": 65,
+          "literal-preservation": 140,
+          "off-route-large": 430675
+        },
+        "totalWallMs": 1724.5737359999985,
+        "failureRate": 0
+      },
+      "route80": {
+        "loadMs": 0.8164739999999995,
+        "cpuMs": 32.492,
+        "durationMs": 9.973793,
+        "routeCount": 80,
+        "failures": 0,
+        "attempts": 16000,
+        "latency": {
+          "samples": 16000,
+          "p50ms": 0.00007100000000548334,
+          "p95ms": 0.00015999999999394277,
+          "p99ms": 0.00029000000000678483
+        },
+        "processMaxRssKiB": 60736,
+        "sampledHeapMaxBytes": 13726512,
+        "sampledRssMaxBytes": 62193664,
+        "startHeapBytes": 10487704,
+        "endHeapBytes": 11868816,
+        "timeline": [],
+        "cases": {
+          "first-hit": {
+            "samples": 4000,
+            "p50ms": 0.00007100000000548334,
+            "p95ms": 0.00015100000000245473,
+            "p99ms": 0.0002910000000042601
+          },
+          "last-hit": {
+            "samples": 4000,
+            "p50ms": 0.00007100000000548334,
+            "p95ms": 0.00017099999999459214,
+            "p99ms": 0.00033100000000274576
+          },
+          "path-miss": {
+            "samples": 4000,
+            "p50ms": 0.0000700000000080081,
+            "p95ms": 0.00015000000000497948,
+            "p99ms": 0.00027100000001212265
+          },
+          "origin-miss": {
+            "samples": 4000,
+            "p50ms": 0.00007099999999127249,
+            "p95ms": 0.00015000000000497948,
+            "p99ms": 0.0002599999999972624
+          }
+        },
+        "inputBytes": null,
+        "totalWallMs": 133.6215740000007,
+        "failureRate": 0
+      },
+      "soak": {
+        "loadMs": 1.0032289999999975,
+        "cpuMs": 29090.652,
+        "durationMs": 28711.435247999998,
+        "routeCount": null,
+        "failures": 0,
+        "attempts": 12000,
+        "latency": {
+          "samples": 12000,
+          "p50ms": 0.9428350000000592,
+          "p95ms": 10.254068999998708,
+          "p99ms": 15.303452000000107
+        },
+        "processMaxRssKiB": 211584,
+        "sampledHeapMaxBytes": 94188288,
+        "sampledRssMaxBytes": 216662016,
+        "startHeapBytes": 10487720,
+        "endHeapBytes": 24239952,
+        "timeline": [
+          {
+            "at": 0,
+            "ms": 48.938299,
+            "rssBytes": 76750848,
+            "heapUsedBytes": 20239840,
+            "processMaxRssKiB": 74952
+          },
+          {
+            "at": 1500,
+            "ms": 3375.798043,
+            "rssBytes": 135258112,
+            "heapUsedBytes": 21658632,
+            "processMaxRssKiB": 136056
+          },
+          {
+            "at": 3000,
+            "ms": 6861.481068,
+            "rssBytes": 138579968,
+            "heapUsedBytes": 35059992,
+            "processMaxRssKiB": 137732
+          },
+          {
+            "at": 4500,
+            "ms": 10817.020946,
+            "rssBytes": 208994304,
+            "heapUsedBytes": 74978944,
+            "processMaxRssKiB": 205760
+          },
+          {
+            "at": 6000,
+            "ms": 14286.182114000001,
+            "rssBytes": 210489344,
+            "heapUsedBytes": 80009568,
+            "processMaxRssKiB": 206820
+          },
+          {
+            "at": 7500,
+            "ms": 17903.891531999998,
+            "rssBytes": 212176896,
+            "heapUsedBytes": 85020112,
+            "processMaxRssKiB": 208100
+          },
+          {
+            "at": 9000,
+            "ms": 21574.869162,
+            "rssBytes": 214413312,
+            "heapUsedBytes": 91362496,
+            "processMaxRssKiB": 209388
+          },
+          {
+            "at": 10500,
+            "ms": 25179.020882999997,
+            "rssBytes": 205840384,
+            "heapUsedBytes": 19115024,
+            "processMaxRssKiB": 210212
+          }
+        ],
+        "cases": {
+          "tiny": {
+            "samples": 2000,
+            "p50ms": 0.13391300000148476,
+            "p95ms": 0.28689400000075693,
+            "p99ms": 0.9496750000002976
+          },
+          "medium": {
+            "samples": 2000,
+            "p50ms": 2.0988849999994272,
+            "p95ms": 3.6632150000004913,
+            "p99ms": 5.241614000000482
+          },
+          "large": {
+            "samples": 2000,
+            "p50ms": 9.419584999999643,
+            "p95ms": 15.760564999999588,
+            "p99ms": 19.8931969999976
+          },
+          "truncated": {
+            "samples": 2000,
+            "p50ms": 1.0978000000013708,
+            "p95ms": 1.9817260000017995,
+            "p99ms": 3.621430999999575
+          },
+          "duplicate-key": {
+            "samples": 2000,
+            "p50ms": 0.018258000000059837,
+            "p95ms": 0.04230400000233203,
+            "p99ms": 0.11950099999921804
+          },
+          "off-route-large": {
+            "samples": 2000,
+            "p50ms": 0.0010419999998703133,
+            "p95ms": 0.002863999999931366,
+            "p99ms": 0.004345999999998185
+          }
+        },
+        "inputBytes": {
+          "tiny": 3843,
+          "medium": 66203,
+          "large": 430675,
+          "over-budget": 618525,
+          "no-hit": 66099,
+          "truncated": 66202,
+          "duplicate-key": 82,
+          "empty": 0,
+          "would-empty": 65,
+          "literal-preservation": 140,
+          "off-route-large": 430675
+        },
+        "totalWallMs": 28854.346426000004,
+        "failureRate": 0
+      }
+    }
+  }
+}

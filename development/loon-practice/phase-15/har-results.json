@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "kind": "authorized original HAR offline replay; not network or iPhone",
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "release": "6.18.64"
+  },
+  "sampleMethod": "120 warm repeated calls per original per path; fixture extraction, disk, and assertions outside timer; repeated calls are not distinct interactions",
+  "corpus": {
+    "archives": 4,
+    "allExchanges": 787,
+    "it": {
+      "received": 4,
+      "original": 4,
+      "captured": 0,
+      "rejected": 0,
+      "checks": 4,
+      "changedResponses": 4,
+      "removed": 11,
+      "retainedRows": 93,
+      "unchangedLexemes": 93,
+      "idempotenceChecks": 4,
+      "exactOffChecks": 4
+    },
+    "gamersky": {
+      "received": 3,
+      "original": 3,
+      "captured": 0,
+      "rejected": 0,
+      "checks": 3,
+      "changedResponses": 3,
+      "removed": 3,
+      "retainedRows": 81,
+      "unchangedLexemes": 81,
+      "idempotenceChecks": 3,
+      "exactOffChecks": 3
+    }
+  },
+  "times": {
+    "it": {
+      "enabled": {
+        "n": 480,
+        "p50Ms": 2.999425000000201,
+        "p95Ms": 3.7877520000001823,
+        "p99Ms": 4.775908999999956,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 143473,
+        "bytesMax": 166573
+      },
+      "off": {
+        "n": 480,
+        "p50Ms": 0.0006109999999353022,
+        "p95Ms": 0.0011110000000371656,
+        "p99Ms": 0.0015420000001995504,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 143473,
+        "bytesMax": 166573
+      },
+      "idempotent": {
+        "n": 480,
+        "p50Ms": 1.2073670000000334,
+        "p95Ms": 1.6793680000000677,
+        "p99Ms": 2.0272810000000163,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 100282,
+        "bytesMax": 105811
+      }
+    },
+    "gamersky": {
+      "enabled": {
+        "n": 360,
+        "p50Ms": 13.45002199999908,
+        "p95Ms": 22.62647399999878,
+        "p99Ms": 36.10958699999992,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 362762,
+        "bytesMax": 369599
+      },
+      "off": {
+        "n": 360,
+        "p50Ms": 0.0020230000009178184,
+        "p95Ms": 0.003394999999727588,
+        "p99Ms": 0.02537800000027346,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 362762,
+        "bytesMax": 369599
+      },
+      "idempotent": {
+        "n": 360,
+        "p50Ms": 6.206793000000289,
+        "p95Ms": 9.539705999999569,
+        "p99Ms": 15.590157999999974,
+        "failures": 0,
+        "failureRate": 0,
+        "bytesMin": 361541,
+        "bytesMax": 368378
+      }
+    }
+  },
+  "failures": 0
+}

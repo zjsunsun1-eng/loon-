@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "scope": "frozen user-owned declarations; no live traffic, no rule execution",
+  "source_commit": "232ecc66cbd0b3b90cc3d09fc7f7752e72bc2607",
+  "plugins": {
+    "daysmatter": {
+      "path": "daysmatter.plugin",
+      "bytes": 1203,
+      "file_sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed",
+      "rule": 0,
+      "rewrite": 5,
+      "script": 0,
+      "argument": 0,
+      "script_contract": {},
+      "timeout_options": {},
+      "distinct_remote_script_urls": 0,
+      "script_scope": "declarations only"
+    },
+    "gamersky": {
+      "path": "gamersky.plugin",
+      "bytes": 4094,
+      "file_sha256": "2642043e770c4fe7983488db655af9631f430859c8f2234feb2e3d29a2bf968e",
+      "rule": 3,
+      "rewrite": 9,
+      "script": 2,
+      "argument": 11,
+      "script_contract": {
+        "response": 2,
+        "body_required_true": 2,
+        "binary_mode_unspecified": 2,
+        "remote_declarations": 2
+      },
+      "timeout_options": {
+        "5": 2
+      },
+      "distinct_remote_script_urls": 1,
+      "script_scope": "declarations only"
+    },
+    "heybox": {
+      "path": "heybox.plugin",
+      "bytes": 9278,
+      "file_sha256": "c981795f001df6a2c240772873985f69b6bf3bf3e71da9ec34e10380144f1df8",
+      "rule": 0,
+      "rewrite": 19,
+      "script": 1,
+      "argument": 23,
+      "script_contract": {
+        "response": 1,
+        "body_required_true": 1,
+        "binary_mode_unspecified": 1,
+        "remote_declarations": 1
+      },
+      "timeout_options": {
+        "5": 1
+      },
+      "distinct_remote_script_urls": 1,
+      "script_scope": "declarations only"
+    },
+    "hupu": {
+      "path": "hupu.plugin",
+      "bytes": 21154,
+      "file_sha256": "824a86e493e453609bddcc0d5607daf89541988c23d3044651faff53435d7cc3",
+      "rule": 0,
+      "rewrite": 49,
+      "script": 1,
+      "argument": 40,
+      "script_contract": {
+        "request": 1,
+        "body_required_false": 1,
+        "binary_mode_unspecified": 1,
+        "remote_declarations": 1,
+        "explicit_version_parameter_declarations": 1
+      },
+      "timeout_options": {
+        "10": 1
+      },
+      "distinct_remote_script_urls": 1,
+      "script_scope": "declarations only"
+    },
+    "ithome": {
+      "path": "ithome.plugin",
+      "bytes": 2182,
+      "file_sha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb",
+      "rule": 0,
+      "rewrite": 6,
+      "script": 0,
+      "argument": 5,
+      "script_contract": {},
+      "timeout_options": {},
+      "distinct_remote_script_urls": 0,
+      "script_scope": "declarations only"
+    },
+    "manga": {
+      "path": "manga.plugin",
+      "bytes": 7348,
+      "file_sha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0",
+      "rule": 0,
+      "rewrite": 24,
+      "script": 0,
+      "argument": 24,
+      "script_contract": {},
+      "timeout_options": {},
+      "distinct_remote_script_urls": null,
+      "script_scope": "uninspected"
+    },
+    "sunlogin": {
+      "path": "sunlogin.plugin",
+      "bytes": 775,
+      "file_sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7",
+      "rule": 0,
+      "rewrite": 1,
+      "script": 0,
+      "argument": 0,
+      "script_contract": {},
+      "timeout_options": {},
+      "distinct_remote_script_urls": 0,
+      "script_scope": "declarations only"
+    },
+    "yinxiang": {
+      "path": "yinxiang.plugin",
+      "bytes": 941,
+      "file_sha256": "bfa48d8dfcb21a752d948a9af8215906b4720aac3a7c8eda51a718e31c13ddb1",
+      "rule": 0,
+      "rewrite": 0,
+      "script": 1,
+      "argument": 2,
+      "script_contract": {
+        "response": 1,
+        "body_required_true": 1,
+        "binary_mode_true": 1,
+        "remote_declarations": 1
+      },
+      "timeout_options": {
+        "5": 1
+      },
+      "distinct_remote_script_urls": 1,
+      "script_scope": "declarations only"
+    },
+    "zhibo8": {
+      "path": "zhibo8.plugin",
+      "bytes": 51946,
+      "file_sha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50",
+      "rule": 2,
+      "rewrite": 102,
+      "script": 1,
+      "argument": 92,
+      "script_contract": {
+        "response": 1,
+        "body_required_true": 1,
+        "binary_mode_unspecified": 1,
+        "remote_declarations": 1
+      },
+      "timeout_options": {
+        "10": 1
+      },
+      "distinct_remote_script_urls": 1,
+      "script_scope": "declarations only"
+    },
+    "weibo": {
+      "path": "development/snapshots/2026-12-22/weibo-cleanup-0827/current/weibo-profile-compat.plugin",
+      "bytes": 14739,
+      "file_sha256": "685eb22dfdd170345f5321cf9575046b381341a20f88cce067ebb7999dd406b5",
+      "rule": 0,
+      "rewrite": 13,
+      "script": 2,
+      "argument": 19,
+      "script_contract": {
+        "response": 2,
+        "body_required_true": 2,
+        "binary_mode_unspecified": 2,
+        "remote_declarations": 2,
+        "explicit_version_parameter_declarations": 2
+      },
+      "timeout_options": {
+        "10": 2
+      },
+      "distinct_remote_script_urls": 2,
+      "script_scope": "declarations only"
+    }
+  },
+  "total": {
+    "rule": 5,
+    "rewrite": 228,
+    "script": 8,
+    "argument": 216,
+    "distinct_remote_script_urls": 7
+  }
+}

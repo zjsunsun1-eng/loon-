@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "scope": "synthetic Node workers and simulated missing source; not Loon, live network or device",
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "bodyBytes": 101322,
+  "resourceNotes": "fixed 1 or 4 inflight messages; per-phase process RSS sampled and process-lifetime high-water cumulative; main-thread heap excludes worker-isolate heap; latency includes local message copy and queues",
+  "injected": [
+    {
+      "fault": "timeout",
+      "tag": "worker-deadline",
+      "original": true,
+      "nextHealthy": true
+    },
+    {
+      "fault": "exit",
+      "tag": "worker-exit",
+      "original": true,
+      "nextHealthy": true
+    },
+    {
+      "fault": "wrong",
+      "tag": "invalid-result",
+      "original": true,
+      "nextHealthy": true
+    }
+  ],
+  "simulatedSource": {
+    "tag": "source-deadline",
+    "original": true,
+    "lateCompletions": 0
+  },
+  "parallel": [
+    {
+      "width": 1,
+      "attempts": 480,
+      "failures": 0,
+      "failureRate": 0,
+      "elapsedMs": 702.2034829999998,
+      "p50Ms": 1.3529989999999543,
+      "p95Ms": 2.3520739999999023,
+      "p99Ms": 3.6540070000000924,
+      "parentSampledHeapBytes": 9930504,
+      "processSampledRssBytes": 87302144,
+      "processLifetimeMaxRssKiB": 85452
+    },
+    {
+      "width": 4,
+      "attempts": 480,
+      "failures": 0,
+      "failureRate": 0,
+      "elapsedMs": 364.09224900000027,
+      "p50Ms": 2.354208000000199,
+      "p95Ms": 4.817258999999922,
+      "p99Ms": 7.5616250000002765,
+      "parentSampledHeapBytes": 10225072,
+      "processSampledRssBytes": 168763392,
+      "processLifetimeMaxRssKiB": 165704
+    }
+  ]
+}

@@ -451,3 +451,6 @@ module.exports = {transform, diagnose};
 
 ### 2026-12-22 · 游民星空第七阶段
 [实战](loon-practice/phase-7/README.md)：63 条原始主响应，1,416 组候选 A/B 一致；另 6 条原有广告 jq 独立回放。正式订阅不动，无 iPhone。[第八阶段 IT 之家](loon-practice/phase-7/NEXT_STAGE.md)。
+
+## 2026-12-22｜第十五阶段与第十六阶段入口
+[第十五阶段](loon-practice/phase-15/README.md)完成独立离线验收：冻结十插件静态盘点、两款授权旧包回放、合成冷启动/内存/故障及回归阈值。全部真机待办保留，无正式变更。下一步 [第十六阶段](loon-practice/phase-16/START.md)用自有合成信息流完成隔离流程。

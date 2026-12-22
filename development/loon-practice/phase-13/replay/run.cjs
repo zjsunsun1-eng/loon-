@@ -15,7 +15,8 @@ function content(src,key='content'){
 const parse=x=>{try{return JSON.parse(x)}catch{return null}};
 const stats=()=>({received:0,original:0,captured:0,rejected:0,checks:0,changedResponses:0,removed:0,retainedRows:0,unchangedLexemes:0,idempotenceChecks:0,exactOffChecks:0});
 const parts=(body,path)=>nodeAt(scanJSON(body),path).entries.map(r=>body.slice(r.start,r.end));
-function exercise(filenames){
+function exercise(filenames,observeOriginal){
+ if(observeOriginal!==undefined&&typeof observeOriginal!=='function')throw Error('observer contract');
  if(!Array.isArray(filenames)||!filenames.length||filenames.length>10)throw Error('provide selected archives');
  const out={archives:filenames.length,allExchanges:0,it:stats(),gamersky:stats()};
  for(const file of filenames){
@@ -65,6 +66,7 @@ function exercise(filenames){
    c.checks++;c.removed+=automatic.removed??0;c.retainedRows+=expected.length;c.unchangedLexemes+=expected.length;
    assert.equal(runLocal({...x,body:automatic.body},on,apply).body,automatic.body);c.idempotenceChecks++;
    assert.equal(runLocal(x,off,apply).body,raw.body);c.exactOffChecks++;
+   if(direct&&observeOriginal)observeOriginal(a.key,{exchange:x,on,off,apply,expected:automatic.body,removed:automatic.removed??0});
   }
  }
  return out;

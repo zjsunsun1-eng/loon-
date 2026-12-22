@@ -1,0 +1,139 @@
+{
+  "loadMs": 0.9997139999999973,
+  "cpuMs": 96690.938,
+  "durationMs": 96469.5258,
+  "routeCount": null,
+  "failures": 0,
+  "attempts": 40000,
+  "latency": {
+    "samples": 40000,
+    "p50ms": 0.9630889999971259,
+    "p95ms": 10.399065999998129,
+    "p99ms": 13.650847999997495
+  },
+  "processMaxRssKiB": 226436,
+  "sampledHeapMaxBytes": 116360736,
+  "sampledRssMaxBytes": 231448576,
+  "startHeapBytes": 10488856,
+  "endHeapBytes": 50922072,
+  "timeline": [
+    {
+      "at": 0,
+      "ms": 53.54273699999999,
+      "rssBytes": 66007040,
+      "heapUsedBytes": 20266136,
+      "processMaxRssKiB": 64460
+    },
+    {
+      "at": 5000,
+      "ms": 11813.101445,
+      "rssBytes": 202215424,
+      "heapUsedBytes": 80535608,
+      "processMaxRssKiB": 197968
+    },
+    {
+      "at": 10000,
+      "ms": 24103.209191,
+      "rssBytes": 199073792,
+      "heapUsedBytes": 21608480,
+      "processMaxRssKiB": 203240
+    },
+    {
+      "at": 15000,
+      "ms": 36396.835664,
+      "rssBytes": 204668928,
+      "heapUsedBytes": 38045896,
+      "processMaxRssKiB": 207168
+    },
+    {
+      "at": 20000,
+      "ms": 48307.759606,
+      "rssBytes": 210518016,
+      "heapUsedBytes": 58349800,
+      "processMaxRssKiB": 210812
+    },
+    {
+      "at": 25000,
+      "ms": 61041.900472999994,
+      "rssBytes": 215662592,
+      "heapUsedBytes": 73190840,
+      "processMaxRssKiB": 214704
+    },
+    {
+      "at": 30000,
+      "ms": 72389.72751,
+      "rssBytes": 221429760,
+      "heapUsedBytes": 89842280,
+      "processMaxRssKiB": 218672
+    },
+    {
+      "at": 35000,
+      "ms": 84404.742574,
+      "rssBytes": 228130816,
+      "heapUsedBytes": 111725232,
+      "processMaxRssKiB": 222784
+    }
+  ],
+  "cases": {
+    "tiny": {
+      "samples": 6667,
+      "p50ms": 0.13451299999724142,
+      "p95ms": 0.291640000003099,
+      "p99ms": 0.7053450000021257
+    },
+    "medium": {
+      "samples": 6667,
+      "p50ms": 2.1610430000000633,
+      "p95ms": 3.595706000000064,
+      "p99ms": 5.535789999999906
+    },
+    "large": {
+      "samples": 6667,
+      "p50ms": 9.731652000002214,
+      "p95ms": 14.235321000000113,
+      "p99ms": 22.877854000005755
+    },
+    "truncated": {
+      "samples": 6667,
+      "p50ms": 1.1063210000065737,
+      "p95ms": 2.038489999991725,
+      "p99ms": 3.602774999999383
+    },
+    "duplicate-key": {
+      "samples": 6666,
+      "p50ms": 0.013620999998238403,
+      "p95ms": 0.02678100000048289,
+      "p99ms": 0.1122590000013588
+    },
+    "off-route-large": {
+      "samples": 6666,
+      "p50ms": 0.0008409999973082449,
+      "p95ms": 0.002132999999957974,
+      "p99ms": 0.003203999999982443
+    }
+  },
+  "inputBytes": {
+    "tiny": 3843,
+    "medium": 66203,
+    "large": 430675,
+    "over-budget": 618525,
+    "no-hit": 66099,
+    "truncated": 66202,
+    "duplicate-key": 82,
+    "empty": 0,
+    "would-empty": 65,
+    "literal-preservation": 140,
+    "off-route-large": 430675
+  },
+  "failureRate": 0,
+  "environment": {
+    "node": "v24.24.0",
+    "v8": "13.6.233.17-node.66",
+    "platform": "linux",
+    "arch": "x64",
+    "release": "6.18.64",
+    "cpuModel": "AMD EPYC 9V74 80-Core Processor",
+    "cpuLogical": 9
+  },
+  "scope": "40000 operations; bounded sequential synthetic exact dispatch; not memory leak proof or device"
+}
