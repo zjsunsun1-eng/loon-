@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T03:11:00.139Z",
-  "check": "baseline_snapshot",
+  "checked_at": "2026-12-23T00:04:26.989Z",
+  "check": "unchanged_verified_sources",
   "baseline": {
     "version": "3.5.4",
     "build": 1028
@@ -53,5 +53,13 @@
     }
   },
   "new_technical_changes": [],
-  "device_validation": "not_run"
+  "device_validation": "not_run",
+  "scheduled_for": "2026-12-23T00:30:00Z",
+  "comparison": {
+    "formal_version_unchanged": true,
+    "testflight_unchanged": true,
+    "docs_fingerprint_equal": 5,
+    "docs_readable": 5,
+    "source_boundary": "App Store current version section 3.5.4 Dec 10, Build not disclosed; Telegram official iOS latest 3.5.5(1033) post 2104; forwarded materials and Mac/tvOS separate; no new official change found. Actual check time rather than nominal scheduled time."
+  }
 }
