@@ -15,7 +15,7 @@
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
 |微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
-|菜鸟净化 2026-12-23 21:32|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|12/14/0/2|缓存修复261实包代表结构/261合成；21:32正式上线；33其他资源不变；真机待验|
+|菜鸟净化 2026-12-23 21:38|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|12/17/0/3|缓存与固定布局合并；JS71断言；21:38正式；真机待验|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -40,3 +40,10 @@
 - 用户21:27真机截图确认会员、钱包、热门活动仍在，分享推广文字消失但固定空卡残留。之前21:23真实接口字段消失不能等同UI消失；重新定位公开页面代码 0.0.43，所载 home chunk SHA-256 `5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da`。页面从 localStorage 和 _root_html 恢复旧状态，再将新响应浅合并至旧状态；删掉键不能覆盖旧缓存。会员、活动、底部横幅有空值渲染保护；钱包容器和分享卡片在前端固定渲染，单靠删除字段不可能保证移除整块。不得将会员等级伪造为其他等级。
 - 复用4个既有开关，会员/底部横幅、钱包、活动的目标属性明确写 null，用新值覆盖缓存；分享数据原规则继续。保留全部12开关、14 Rewrite、0 Script、2 MitM，其他逻辑不变。两次抓包的代表性结构回放261断言通过、独立合成261断言通过（16种开关组合、旧缓存合并、幂等、正常业务保护、未知响应安全回退）。真机验证仍待反馈，固定钱包空壳、分享空位需精确前端改写，额外MitM尚待用户批准，不擅自扩大。
 - 正式订阅不变，21:32部署 `dpl_8YhzjAZLrze765ztA63Kqj72iEC9`，预览 `dpl_46Ft9LYd9Dx4CGwSc7tTjLNcsBsK`；READY/稳定域名200正文一致，34资源仅菜鸟修改、33非目标UID完全不变。原生产 `dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV`（20:30）保持可回滚，原插件快照见 development/snapshots/2026-12-23/cainiao-cache-2132/previous.plugin。
+
+
+## 2026-12-23 21:38 菜鸟固定页面布局修复
+- 21:33重装后用户真机截图确认会员、热门活动、底部横幅和钱包回收推广均已消失，钱包固定整行及分享空卡仍在；用户明确表示未更新21:32版，因此该截图验证的是清空缓存后的20:30规则，不冒充21:32真机验收。21:35–36用户明确同意仅新增 `g.alicdn.com` MitM，同一正式更新合并21:32缓存修复。
+- 原有12开关不变，追加3条精确Rewrite（17总计、0 Script、3 MitM），仅匹配已审公开菜鸟个人页0.0.43的 `p_home-index-d5201a23c41a940da123.js`，其他CDN文件不匹配。钱包组件在完成原有hooks后，仅当数据为空时返回null；分享卡在有真实跳转时才渲染，双布局均避免空格；报告、我的包裹、物流和其他卡不动。复用原独立开关，精确请求删除缓存验证头、响应no-store；无新采集、无外部传输。静态资源若已被WebView/service worker缓存，尚须真实刷新；新文件版本规则不会猜测命中，保持原数据处理回退。
+- 公开CDN源文件SHA-256 `5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da`（只读验证，不重新分发），四种开关组合均通过Node语法检查，共71断言包括精确命中次数、重放不重复修改、正常包裹卡、不同URL/非200不触及、空值渲染。Loon引擎/iPhone实际前端未验，用户反馈为准。
+- 21:38正式 `dpl_BT5fo5vdanxkrvgjjyf9nvvofnVf`，预览 `dpl_DaD2CcPEQ4bghJNji3JigWMbt8R2`，稳定域名200正文一致，34资源仅菜鸟改动，33其他UID不变；回滚 `dpl_8YhzjAZLrze765ztA63Kqj72iEC9`（21:32单文件备份development/snapshots/2026-12-23/cainiao-fixed-ui-2138/previous.plugin），保留旧20:30快照。

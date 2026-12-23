@@ -1,7 +1,7 @@
 #!name=菜鸟净化
-#!date=2026-12-23 21:32
+#!date=2026-12-23 21:38
 #!author=The Last of Us
-#!desc=净化菜鸟开屏广告（含预加载与禁开屏标记）、首页金刚区快捷入口栏与跑腿推广横幅，以及「我的」界面会员横条、分享赚现金、钱包回收推广条、热门活动整区与底部推广横幅；可选隐藏信息流广告、红包推广、未授权淘宝提示、顶部资产栏与非物流订单。保留搜索栏、查包裹/寄退包裹、出库码、常用功能核心入口、物流订单、底部导航及正常包裹列表。各项可独立开关。个人页缓存合并兼容：明确清空已屏蔽推广，固定钱包容器及分享空位以真机为准。
+#!desc=净化菜鸟开屏广告（含预加载与禁开屏标记）、首页金刚区快捷入口栏与跑腿推广横幅，以及「我的」界面会员横条、分享赚现金、钱包回收推广条、热门活动整区与底部推广横幅；可选隐藏信息流广告、红包推广、未授权淘宝提示、顶部资产栏与非物流订单。保留搜索栏、查包裹/寄退包裹、出库码、常用功能核心入口、物流订单、底部导航及正常包裹列表。各项可独立开关。个人页缓存合并兼容：明确清空已屏蔽推广，兼容个人页面0.0.43固定钱包容器、分享卡留白（新增精确前端规则，真机待验）。
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg
 #!loon_version=3.5.4(1028)
 
@@ -46,5 +46,10 @@ response if ${cainiao_profile_order_extra} == true && ${url} ~= /^https:\/\/e2e-
 response if ${cainiao_taobao_auth_tip} == true && ${url} ~= /^https:\/\/netflow-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.batch\.show\.v2\.cn\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.guoguo.nbnetflow.ads.batch.show.v2.cn\") and ((.data | type) == \"object\") and ((.data[\"1018#0\"] | type) == \"array\") then .data[\"1018#0\"] |= map(select(((type == \"object\") and .pitId == \"1018\" and (.materialContentMapper | type) == \"object\" and .materialContentMapper.authType == \"2\") | not)) else . end) catch $root")
 response if ${cainiao_taobao_auth_tip} == true && ${url} ~= /^https:\/\/e2e-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.app\.e2e\.engine\.page\.fetch\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.app.e2e.engine.page.fetch\") and ((.data.data | type) == \"object\") and ((.data.data.modalList.data.data.items | type) == \"array\") then .data.data.modalList.data.data.items |= map(if (type == \"object\") and .pitId == \"1018\" then .adsShowDTOList = [] else . end) else . end) catch $root")
 
+# 固定页面组件：只触及已验证的菜鸟个人页面精确 JS 版本（用户批准 g.alicdn.com MitM）
+request if (${cainiao_profile_wallet} == true || ${cainiao_profile_share_earn} == true) && ${url} ~= /^https:\/\/g\.alicdn\.com\/cn-app-web\/profile\/0\.0\.43\/js\/p_home-index-d5201a23c41a940da123\.js(?:\?|$)/ then request.header.del("If-None-Match") | request.header.del("If-Modified-Since")
+response if ${cainiao_profile_wallet} == true && ${url} ~= /^https:\/\/g\.alicdn\.com\/cn-app-web\/profile\/0\.0\.43\/js\/p_home-index-d5201a23c41a940da123\.js(?:\?|$)/ && ${response.status} == 200 then response.body.replace(/(\(0,w\.B3\)\("my-wallet-exp"\)\}\),\[\]\),)d\.length\?/, "$1r==null?null:d.length?") | response.header.set("Cache-Control", "no-store")
+response if ${cainiao_profile_share_earn} == true && ${url} ~= /^https:\/\/g\.alicdn\.com\/cn-app-web\/profile\/0\.0\.43\/js\/p_home-index-d5201a23c41a940da123\.js(?:\?|$)/ && ${response.status} == 200 then response.body.replace(/,(\(0,o\.tZ\)\("div",\{style:ce\.card,onClick:function\(\)\{var e;S\("my-packages-share-clk"[\s\S]{1,700}?m\.subtitle\)\|\|""\}\)\]\}\)\}\))(?=,\(0,o\.tZ\)\("div",\{style:ce\.card,onClick:function\(\)\{var e;S\("my-packages-report-clk")/, ",(m&&m.link?$1:null)") | response.body.replace(/,(\(0,o\.BX\)\("div",\{style:ce\.cardLarge,onClick:function\(\)\{var e;S\("my-packages-share-clk"[\s\S]{1,900}?m\.importPackageIcon,alt:""\}\)\]\}\))(?=\]\}\)\}\)\},se=function)/, ",(m&&m.link?$1:null)") | response.header.set("Cache-Control", "no-store")
+
 [Mitm]
-hostname = e2e-mtop.cainiao.com, netflow-mtop.cainiao.com
+hostname = e2e-mtop.cainiao.com, netflow-mtop.cainiao.com, g.alicdn.com

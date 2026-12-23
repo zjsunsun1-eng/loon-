@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
+  "production_deployment": "dpl_BT5fo5vdanxkrvgjjyf9nvvofnVf",
   "records": [
     {
       "id": "hupu",
@@ -1654,14 +1654,14 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-23 21:32",
-      "version": "2026-12-23 21:32",
+      "date": "2026-12-23 21:38",
+      "version": "2026-12-23 21:38",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "b0687abf9ebcc597f4f36bf3c903b8451a5550b3",
-      "sha256": "ba0d6df5ae80d5f3c1c93583d4db79bab4936afb918c524961f7473ce1676dcc",
+      "git_blob": "d700812f441c60650672e7d5d5e51eece471ba9c",
+      "sha256": "4611b31c525e4a3ed4d88fa86634c977d4acf4efcc0d43fd85f73fe491daf02c",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；21:27真机反馈、缓存兼容",
+      "source_commit_note": "与登记表同一原子提交；已批准新增精确前端规则",
       "dependencies": [],
       "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
@@ -1727,20 +1727,21 @@
           "declaration": "cainiao_taobao_auth_tip = switch,false,tag=隐藏未授权淘宝包裹提示卡（默认关）"
         }
       ],
-      "rewrite_count": 14,
+      "rewrite_count": 17,
       "script_count": 0,
       "rule_count": 0,
       "mitm": [
         "e2e-mtop.cainiao.com",
-        "netflow-mtop.cainiao.com"
+        "netflow-mtop.cainiao.com",
+        "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/cainiao-cache-2132/evidence.json",
-      "validation": "双实包代表结构261断言、合成261断言；34资源正式回读一致，真机待反馈",
-      "known_issues": "固定钱包和分享空位需前端规则，额外MitM等待用户批准",
+      "test_evidence": "development/snapshots/2026-12-23/cainiao-fixed-ui-2138/evidence.json",
+      "validation": "旧缓存修复261实包代表结构/261合成，前端CDN实际JS71断言，真机待验",
+      "known_issues": "静态资源缓存和新版本路径可能未命中，正常规则保守回退",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV",
-      "rollback_note": "20:30版本单文件恢复优先，快照 development/snapshots/2026-12-23/cainiao-cache-2132/previous.plugin",
+      "rollback": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
+      "rollback_note": "21:32缓存修复版，单文件恢复优先",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]

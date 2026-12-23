@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-fixed-ui-20261223-2135",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "23ad75836e12d8bdcbb20e413c813e7d8170998c",
   "resources": [
     "cainiao.plugin",
@@ -15,22 +15,31 @@
   "goal": "用户21:35–36明确批准 g.alicdn.com，合并钱包固定整行与分享空卡，保留正常业务",
   "completed": [
     "21:33重装确认会员、活动、底部横幅已消失；钱包仅剩空壳",
-    "实际公开前端JS四组开关语法测试、71断言通过"
+    "实际公开前端JS四组开关语法测试、71断言通过",
+    "21:38正式发布及34文件回读",
+    "源码、测试、旧版回滚记录"
   ],
   "tests": [
-    "实际原始公开JS版本0.0.43"
+    "development/snapshots/2026-12-23/cainiao-fixed-ui-2138/evidence.json",
+    "development/snapshots/2026-12-23/cainiao-fixed-ui-2138/test.cjs"
   ],
   "risks": [
     "仅精确已证静态版本命中，缓存或新版本仍需真机观察"
   ],
-  "next": "合并正式发布及回读",
-  "updated_at": "2026-12-23T13:38:04.681Z",
+  "next": "用户更新Loon后真实查看钱包、空卡；若旧缓存或文件未命中再针对证据维护",
+  "updated_at": "2026-12-23T13:39:19.526Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "23ad75836e12d8bdcbb20e413c813e7d8170998c",
       "at": "2026-12-23T13:38:04.681Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "12fa1f0d98d1de1d874d0fb6e6e103e86ed85158",
+      "at": "2026-12-23T13:39:19.526Z"
     }
   ]
 }

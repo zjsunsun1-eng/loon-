@@ -1,0 +1,27 @@
+{
+  "user_approval": "2026-12-23 21:35–36+08:00, exact new host g.alicdn.com for Cainiao profile",
+  "public_source": "https://g.alicdn.com/cn-app-web/profile/0.0.43/js/p_home-index-d5201a23c41a940da123.js",
+  "source_sha256": "5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da",
+  "original_capture": "21:23:03",
+  "device_evidence": "21:33 reinstall showed earlier 20:30 data cleanup; not 21:32 or 21:38 acceptance",
+  "test": {
+    "assertions": 71,
+    "switch_combos": 4,
+    "node_syntax": true
+  },
+  "online": {
+    "n": 34,
+    "delta": [
+      {
+        "path": "src/cainiao.plugin",
+        "uid": "8c7e1f4c749c97777b7b22c1d83add715f73c6d3"
+      }
+    ],
+    "status": 200,
+    "exact": true
+  },
+  "preview": "dpl_DaD2CcPEQ4bghJNji3JigWMbt8R2",
+  "production": "dpl_BT5fo5vdanxkrvgjjyf9nvvofnVf",
+  "rollback": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
+  "device": "pending on 21:38; no claims of real engine test"
+}
