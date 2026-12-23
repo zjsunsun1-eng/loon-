@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "cainiao-minimal-20261223-2142",
+  "plugin": "cainiao",
+  "owner": "dot",
+  "status": "in_progress",
+  "baseline": "10d4e918765be22e1861b67efc0c3dbe91d93e73",
+  "goal": "按用户21:42指示默认移除个人页资产栏及非物流订单，维持正常业务",
+  "resources": [
+    "cainiao.plugin",
+    "development/plugins/cainiao.md",
+    "PROJECT-STATE.md",
+    "HANDOVER.md",
+    "PLUGIN-REGISTRY.md"
+  ],
+  "completed": [
+    "实际CDN源码确认资产固定组件，订单由数据动态映射",
+    "81 JS与44 jq断言通过"
+  ],
+  "next": "正式发布与回读",
+  "risks": [
+    "当前网页版本固定；若已缓存需要刷新，真机待验"
+  ],
+  "updated_at": "2026-12-23T13:44:02.616Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "10d4e918765be22e1861b67efc0c3dbe91d93e73",
+      "at": "2026-12-23T13:44:02.616Z"
+    }
+  ]
+}
