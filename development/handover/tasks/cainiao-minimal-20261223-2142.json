@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-minimal-20261223-2142",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "10d4e918765be22e1861b67efc0c3dbe91d93e73",
   "goal": "按用户21:42指示默认移除个人页资产栏及非物流订单，维持正常业务",
   "resources": [
@@ -15,19 +15,27 @@
   ],
   "completed": [
     "实际CDN源码确认资产固定组件，订单由数据动态映射",
-    "81 JS与44 jq断言通过"
+    "81 JS与44 jq断言通过",
+    "用户21:44改为独立测试版本，原正式订阅恢复21:38相同字节，前次临时极简部署撤回",
+    "释放正式插件协作锁，Gemini可继续正式开发"
   ],
-  "next": "正式发布与回读",
+  "next": "Dot 在独立测试文件和订阅完成三个圈中模块，禁止覆盖正式源码或正式资源",
   "risks": [
     "当前网页版本固定；若已缓存需要刷新，真机待验"
   ],
-  "updated_at": "2026-12-23T13:44:02.616Z",
+  "updated_at": "2026-12-23T13:46:10.383Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "10d4e918765be22e1861b67efc0c3dbe91d93e73",
       "at": "2026-12-23T13:44:02.616Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "08114f83fe8fe5b527cbf44fb43fdea39c1b9e59",
+      "at": "2026-12-23T13:46:10.383Z"
     }
   ]
 }
