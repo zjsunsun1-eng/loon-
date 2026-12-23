@@ -1,0 +1,20 @@
+{
+  "gemini_commit": "35ab06f4d85b8427ca6db586b0e0af5b9d651286",
+  "capture_upload_beijing": "2026-12-23 20:15:03",
+  "compat_index_commit": "668b160209c994a658953886e1ed9a0a780ce32f",
+  "gemini_offline_tests": "14/14 reported in handoff; not repeated",
+  "preview": "dpl_GqQsXe8wAmY49M2v81W2Y9tGQuhm",
+  "production": "dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV",
+  "old_production": "dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2",
+  "online_http": 200,
+  "text_equal": true,
+  "other_resources_unchanged": 33,
+  "total": 34,
+  "old_uid": "3f15ba68560644f5cfdec53f177d686a12585143",
+  "new_uid": "5eaaffaf8442aae846f1dd5ad45e164403a73a57",
+  "switches": 12,
+  "rewrite": 14,
+  "script": 0,
+  "mitm": 2,
+  "device": "pending"
+}

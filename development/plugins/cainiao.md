@@ -2,7 +2,7 @@
 
 - **插件名**：`菜鸟净化`
 - **文件**：`cainiao.plugin`（纯 Loon 3.5.4 `response.json.jq` 实现，无外部 JS 依赖）
-- **发布状态**：**待小菲菲通过 Vercel (`loon-sunsun`) 发布上线并完成真机验收**
+- **发布状态**：**正式已上线，真机待使用验证**：[一键添加到 Loon](https://www.nsloon.com/openloon/import?plugin=https://loon-sunsun.vercel.app/cainiao.plugin)
 - **抓包来源**：
   - 最新：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927845349`（北京时间 `2026-12-23 20:15:03` 上传，`18,911,627` bytes，兼容总索引 commit `668b160209c994a658953886e1ed9a0a780ce32f`）
   - 基线：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927405211`（北京时间 `2026-12-23 18:43` 上传，`26,527,149` bytes，兼容总索引 commit `48f541fba014ee783f0118126ab2a3362fb4973d`）
@@ -42,3 +42,7 @@
    - 开屏广告是否消失（若客户端有本地缓存开屏图，需清一次缓存或等待下一次请求刷新）；
    - 「我的」页面会员横条、分享赚现金、绿色回收、热门活动整区与底部补贴推广卡已消失，且头像/出库码/常用驿站/包裹账单/物流订单正常；
    - 首页金刚区快捷入口与跑腿横幅保持隐藏，顶部搜索栏与底部导航正常。
+
+## 正式发布记录
+
+- 2026-12-23 20:45：菜鸟净化正式更新（插件20:30），Gemini 交接 `35ab06f4d85b8427ca6db586b0e0af5b9d651286`，使用其20:15上传抓包（18,911,627字节，兼容索引 `668b160209c994a658953886e1ed9a0a780ce32f`），沿用14/14 jq离线验收，不重复；恢复原图标，净化规则原样。12开关/14 Rewrite/0 Script/2精确MitM；开屏及我的页面推广默认净化。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 `dpl_GqQsXe8wAmY49M2v81W2Y9tGQuhm`、正式 `dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV` 均READY/HTTP200且全文一致，稳定域名指向正式，34资源中仅菜鸟UID变化。回滚旧20:07正式部署 `dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2` 或单文件恢复 `5c3d7dbdee37b7039fc955486ad4466485bb5887`。真机冷启动与我的页待用户使用验证。

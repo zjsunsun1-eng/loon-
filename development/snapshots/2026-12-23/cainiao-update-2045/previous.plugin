@@ -1,0 +1,28 @@
+#!name=菜鸟净化
+#!date=2026-12-23 19:57
+#!author=The Last of Us
+#!desc=净化菜鸟包裹管理首页金刚区快捷入口栏与跑腿推广横幅，可选关闭首页信息流广告与红包推广；保留搜索栏、查包裹/寄退包裹标签栏、底部导航及正常包裹列表。各项可独立开关。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+cainiao_home_icons = switch,true,tag=隐藏首页金刚区快捷入口栏
+
+cainiao_home_banner = switch,true,tag=隐藏首页跑腿推广横幅
+
+cainiao_feed_ads = switch,true,tag=隐藏首页信息流广告（实验）
+
+cainiao_red_packet_ad = switch,true,tag=隐藏首页红包推广活动（实验）
+
+cainiao_taobao_auth_tip = switch,false,tag=隐藏未授权淘宝包裹提示卡（默认关）
+
+[Rewrite]
+response if ${cainiao_home_icons} == true && ${url} ~= /^https:\/\/e2e-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.app\.e2e\.engine\.page\.fetch\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.app.e2e.engine.page.fetch\") and ((.data.data | type) == \"array\") then .data.data |= map(select(((type == \"object\") and .key == \"app\" and (.config | type) == \"object\" and .config.type == \"icons_2025\") | not)) else . end) catch $root")
+response if ${cainiao_home_banner} == true && ${url} ~= /^https:\/\/e2e-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.app\.e2e\.engine\.page\.fetch\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq("def is_errand_banner: (type == \"object\") and ((.pitId == \"2489\") or ((.materialContentMapper | type) == \"object\" and ((.materialContentMapper.type == \"banner\") or (((.materialContentMapper.linkUrl | type) == \"string\") and (.materialContentMapper.linkUrl | contains(\"running-man\")))))); . as $root | try (if (.api == \"mtop.cainiao.app.e2e.engine.page.fetch\") and ((.data.data | type) == \"array\") then .data.data |= map(if (type == \"object\") and .key == \"todo\" and (.config | type) == \"object\" and .config.type == \"banner_area_2025\" and ((.data.data.items | type) == \"array\") then . as $old | .data.data.items |= map(select(is_errand_banner | not)) | if (($old.data.data.items | length) > 0) and ((.data.data.items | length) == 0) then empty else . end else . end) else . end) catch $root")
+response if ${cainiao_feed_ads} == true && ${url} ~= /^https:\/\/netflow-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.index\.cn\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq("def is_fly_ad: (type == \"object\") and (.materialContentMapper | type) == \"object\" and ((.materialContentMapper.class == \"com.cainiao.adx.api.domain.response.FlyAd\") or (.materialContentMapper.templateCode == \"feeds_sdk_server_bidding_ad\") or (((.materialContentMapper.adItemDetail | type) == \"object\") and (.materialContentMapper.adItemDetail.adSourceDesc == \"广告\"))); . as $root | try (if (.api == \"mtop.cainiao.guoguo.nbnetflow.ads.index.cn\") and ((.data.result | type) == \"array\") then .data.result |= map(select(is_fly_ad | not)) else . end) catch $root")
+response if ${cainiao_red_packet_ad} == true && ${url} ~= /^https:\/\/netflow-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.batch\.show\.v2\.cn\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.guoguo.nbnetflow.ads.batch.show.v2.cn\") and ((.data | type) == \"object\") and ((.data[\"2114#0\"] | type) == \"array\") then .data[\"2114#0\"] |= map(select(((type == \"object\") and (.materialContentMapper | type) == \"object\" and .materialContentMapper.activityId == \"feedsRedPacketActivity\") | not)) else . end) catch $root")
+response if ${cainiao_taobao_auth_tip} == true && ${url} ~= /^https:\/\/netflow-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.batch\.show\.v2\.cn\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.guoguo.nbnetflow.ads.batch.show.v2.cn\") and ((.data | type) == \"object\") and ((.data[\"1018#0\"] | type) == \"array\") then .data[\"1018#0\"] |= map(select(((type == \"object\") and .pitId == \"1018\" and (.materialContentMapper | type) == \"object\" and .materialContentMapper.authType == \"2\") | not)) else . end) catch $root")
+response if ${cainiao_taobao_auth_tip} == true && ${url} ~= /^https:\/\/e2e-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.app\.e2e\.engine\.page\.fetch\/1\.0(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if (.api == \"mtop.cainiao.app.e2e.engine.page.fetch\") and ((.data.data | type) == \"object\") and ((.data.data.modalList.data.data.items | type) == \"array\") then .data.data.modalList.data.data.items |= map(if (type == \"object\") and .pitId == \"1018\" then .adsShowDTOList = [] else . end) else . end) catch $root")
+
+[Mitm]
+hostname = e2e-mtop.cainiao.com, netflow-mtop.cainiao.com

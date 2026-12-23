@@ -1,7 +1,7 @@
 # 共享项目状态（开发当日更新，不代替实际查询）
 初始工程盘点基准：`187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba`（2026-12-23 08:04 北京）。GitHub 现行开发状态以实际最新 main 及任务记录为准。
 - 30阶段大规模训练结束，不重开P31；每日官方版本跟踪沿用原有任务。Loon正式3.5.4/项目基线1028，官方试版3.5.5(1033)，仅特定HTTP/2 request-script大体修复；不将其扩展为所有大包修复。参见 development/loon-compatibility/MATRIX.md。
-- 主 Vercel: loon-sunsun 33个线上源文件，当前 READY dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK；漫画独立。**本接管工程不触发发布，不改变线上资源。**
+- 主 Vercel: loon-sunsun 34个线上源文件，当前 READY dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV；漫画独立。**本接管工程不触发发布，不改变线上资源。**
 - 最新已归档微博13:52最新微博快捷评论框正式修复、印象笔记20:39精确MitM、奇游加速器06:16线上候选（未转正）、虎扑06:59合并0.2.0。具体生产源与根目录有差异（见注册表），不能仅凭 root 或旧日期发布。
 - [已知问题](KNOWN-ISSUES.md) 为待验收/已知故障汇总；原 [PROGRESS](development/PROGRESS.md) 与 [HANDOFF](development/HANDOFF.md) 保留逐轮历史。
 - [任务记录](development/handover/tasks/) 是协作开发标记，不以真机待验证误称正在写代码。当前尚无已声明的新插件代码修改；取得最新远端锁后方可工作。抓包助手另仓库，不混入本插件部署。
@@ -19,3 +19,6 @@
 
 ## 2026-12-23 20:07 菜鸟净化首次正式
 - 2026-12-23 20:07：菜鸟净化首次正式发布，Gemini 交付 commit 463cfaa77ab7849618638601bc7246c45259bffe；18:43上传原始 HAR 26,527,149字节、兼容索引48f541fba014ee783f0118126ab2a3362fb4973d。沿用其9/9 jq离线验收，不复跑；正式仅追加Apple CDN 512×512图标和19:57元数据，5开关/6 Rewrite/0 Script/2精确MitM不改。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 dpl_6WZnCpUs83FZGabdb7e7R7mfFS4G、正式 dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2 均READY/HTTP200且全文一致，主域名指向正式，34资源仅新增cainiao.plugin，原33 UID完全不变。Git blob 7a3d0210d6eabff5d85a6d6531e5f91ec0154ac4、SHA-256 eb6a2d0ba5506cdb8cf6fa581aa306ab9f0179bd511489c4f0617d1af65d3574；首次发布，回滚优先用户停用菜鸟或单文件恢复（无旧菜鸟文件），旧生产 dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK 备份；真机待使用反馈，不重复专项验证。证据 development/snapshots/2026-12-23/cainiao-release/evidence.json。
+
+## 2026-12-23 20:45 菜鸟净化正式更新
+- 2026-12-23 20:45：菜鸟净化正式更新（插件20:30），Gemini 交接 `35ab06f4d85b8427ca6db586b0e0af5b9d651286`，使用其20:15上传抓包（18,911,627字节，兼容索引 `668b160209c994a658953886e1ed9a0a780ce32f`），沿用14/14 jq离线验收，不重复；恢复原图标，净化规则原样。12开关/14 Rewrite/0 Script/2精确MitM；开屏及我的页面推广默认净化。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 `dpl_GqQsXe8wAmY49M2v81W2Y9tGQuhm`、正式 `dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV` 均READY/HTTP200且全文一致，稳定域名指向正式，34资源中仅菜鸟UID变化。回滚旧20:07正式部署 `dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2` 或单文件恢复 `5c3d7dbdee37b7039fc955486ad4466485bb5887`。真机冷启动与我的页待用户使用验证。
