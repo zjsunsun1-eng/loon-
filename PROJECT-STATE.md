@@ -1,11 +1,15 @@
 # 共享项目状态（开发当日更新，不代替实际查询）
 初始工程盘点基准：`187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba`（2026-12-23 08:04 北京）。GitHub 现行开发状态以实际最新 main 及任务记录为准。
 - 30阶段大规模训练结束，不重开P31；每日官方版本跟踪沿用原有任务。Loon正式3.5.4/项目基线1028，官方试版3.5.5(1033)，仅特定HTTP/2 request-script大体修复；不将其扩展为所有大包修复。参见 development/loon-compatibility/MATRIX.md。
-- 主 Vercel: loon-sunsun 33个线上源文件，最新只读 READY dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK；漫画独立。**本接管工程不触发发布，不改变线上资源。**
-- 最新已归档微博21:50四项整块净化、印象笔记20:39精确MitM、奇游加速器06:16线上候选（未转正）、虎扑06:59合并0.2.0。具体生产源与根目录有差异（见注册表），不能仅凭 root 或旧日期发布。
+- 主 Vercel: loon-sunsun 33个线上源文件，当前 READY dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe；漫画独立。**本接管工程不触发发布，不改变线上资源。**
+- 最新已归档微博13:46最新微博同步净化正式版、印象笔记20:39精确MitM、奇游加速器06:16线上候选（未转正）、虎扑06:59合并0.2.0。具体生产源与根目录有差异（见注册表），不能仅凭 root 或旧日期发布。
 - [已知问题](KNOWN-ISSUES.md) 为待验收/已知故障汇总；原 [PROGRESS](development/PROGRESS.md) 与 [HANDOFF](development/HANDOFF.md) 保留逐轮历史。
 - [任务记录](development/handover/tasks/) 是协作开发标记，不以真机待验证误称正在写代码。当前尚无已声明的新插件代码修改；取得最新远端锁后方可工作。抓包助手另仓库，不混入本插件部署。
 
 ## 2026-12-23 13:30 微博最新微博同步净化（独立线上测试，未转正）
 - [候选/基线/工具/回放证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-latest-1330)；[测试订阅](https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin)。
 - 上传13:29:51，282请求；四条原推荐专用规则扩展精准最新接口，80单规则+10链式实包、168离线断言通过。最新3广告+12荐读+6组标签清理，75正常状态保留；快捷评论未知类型不扩判，热评实样未出现，待真机。旧测试资源保留，正式21:50字节不变；禁叠加，关闭测试恢复正式，未批准不转正。
+
+## 2026-12-23 13:46 微博正式发布（13:49 线上验收）
+- 用户明确要求普通净化直接发布正式版、异常回滚；最新政策见 [RELEASE-AND-ROLLBACK](https://github.com/zjsunsun1-eng/loon-/blob/main/RELEASE-AND-ROLLBACK.md)。13:30候选已转正，原[正式订阅](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)不变。
+- [正式源码、旧版备份与33项线上回读](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-promote-1346)；正式 dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe READY，前部署 dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK；32非目标资源不变，168离线断言再次通过；13:29:51上传的90项实包回放沿用（规则完全相同）。真机待使用反馈，不再阻塞普通发布，未知快捷评论与热评实样缺口保留。旧测试仅历史，禁叠加；回滚单文件优先。

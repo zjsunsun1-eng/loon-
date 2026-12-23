@@ -2,10 +2,10 @@
   "schema": 1,
   "id": "weibo-promote-20261223-1346",
   "plugin": "weibo",
-  "owner": "dot",
-  "status": "active",
+  "owner": null,
+  "status": "complete",
   "baseline": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
-  "last_checkpoint_head": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
+  "last_checkpoint_head": "aab3e7b470aefa53a8c89cc01b3b04e2a233a8bb",
   "resources": [
     "development/snapshots/2026-12-23/weibo-promote-1346",
     "development/plugins/weibo-detail-ad.md",
@@ -22,20 +22,32 @@
   ],
   "goal": "按13:46最新用户授权发布已验收普通净化改动到原正式订阅；冻结旧生产部署与32个非目标资源，写回档案",
   "completed": [
-    "新发布准则已更新，正式生产33资源全部SHA1确认"
+    "发布规则已同步",
+    "正式插件新版本上线",
+    "33线上资源全文校验，仅目标变化",
+    "旧版可独立回滚，证据并入源档"
   ],
-  "tests": [],
+  "tests": [
+    "development/snapshots/2026-12-23/weibo-promote-1346/verification.json",
+    "development/snapshots/2026-12-23/weibo-latest-1330/test.py"
+  ],
   "risks": [
     "真机未验收，未知快捷评论和热评实样缺口保持不变"
   ],
-  "next": "候选规则精确对比和离线回归，Vercel只替换目标文件，线上回读后归档",
-  "updated_at": "2026-12-23T05:48:04.233Z",
+  "next": "正常使用反馈；若出现异常按目标插件回滚",
+  "updated_at": "2026-12-23T05:49:52.809Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
       "at": "2026-12-23T05:48:04.233Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "aab3e7b470aefa53a8c89cc01b3b04e2a233a8bb",
+      "at": "2026-12-23T05:49:52.809Z"
     }
   ]
 }

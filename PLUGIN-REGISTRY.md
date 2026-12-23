@@ -13,7 +13,7 @@
 |哔哩哔哩漫画净化 2026-12-11 18:17|[正式/现行](https://b-manga-clean.vercel.app/manga.plugin)|[源码](manga.plugin) · [档案](development/plugins/manga.md)|24/24/0/1|phase12 14合成；未证Duo横幅/布局；Duo布局、横幅、付费购买保护|
 |印象笔记净化 2026-12-22 20:39|[正式/现行](https://loon-sunsun.vercel.app/yinxiang.plugin)|[源码](development/snapshots/2026-12-22/yinxiang-mitm-2039/candidate.plugin) · [档案](development/plugins/yinxiang.md)|2/1/1/2|12/22 20:39 63离线、175字段保护、30线上资源回读；智能推荐原生/远端未证；关抓包待真机，根plugin过期|
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
-|微博净化 2026-12-22 21:50|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/21/2/1|12/22 21:50 两份HAR共1591交换，11 JS+15 jq回归，31线上资源回读；真机待验；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
+|微博净化 2026-12-23 13:46|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/21/2/1|12/23 13:46 最新微博4条路由同步，90实包+168离线，33线上资源回读；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -24,3 +24,7 @@
 ## 2026-12-23 13:30 微博最新微博同步净化（独立线上测试，未转正）
 - [候选/基线/工具/回放证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-latest-1330)；[测试订阅](https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin)。
 - 上传13:29:51，282请求；四条原推荐专用规则扩展精准最新接口，80单规则+10链式实包、168离线断言通过。最新3广告+12荐读+6组标签清理，75正常状态保留；快捷评论未知类型不扩判，热评实样未出现，待真机。旧测试资源保留，正式21:50字节不变；禁叠加，关闭测试恢复正式，未批准不转正。
+
+## 2026-12-23 13:46 微博正式发布（13:49 线上验收）
+- 用户明确要求普通净化直接发布正式版、异常回滚；最新政策见 [RELEASE-AND-ROLLBACK](https://github.com/zjsunsun1-eng/loon-/blob/main/RELEASE-AND-ROLLBACK.md)。13:30候选已转正，原[正式订阅](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)不变。
+- [正式源码、旧版备份与33项线上回读](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-promote-1346)；正式 dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe READY，前部署 dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK；32非目标资源不变，168离线断言再次通过；13:29:51上传的90项实包回放沿用（规则完全相同）。真机待使用反馈，不再阻塞普通发布，未知快捷评论与热评实样缺口保留。旧测试仅历史，禁叠加；回滚单文件优先。

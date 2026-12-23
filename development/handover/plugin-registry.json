@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK",
+  "production_deployment": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
   "records": [
     {
       "id": "hupu",
@@ -1439,13 +1439,13 @@
     {
       "id": "weibo",
       "name": "微博净化",
-      "date": "2026-12-22 21:50",
-      "version": "2026-12-22 21:50",
+      "date": "2026-12-23 13:46",
+      "version": "2026-12-23 13:46",
       "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
-      "source": "development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin",
-      "git_blob": "27a576b1ba007a2b378739947c17659b903a08f8",
-      "sha256": "a46f266a93c9fec1395f0b5c028fea17ba901fafa2ca40a4ee6d30682ac4b024",
-      "source_last_commit": "e2aa206a3a902aaffaa7973a3c81ae80563db34d",
+      "source": "development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin",
+      "git_blob": "53df17973f70bacae45ec2f240f4f8e98454d3db",
+      "sha256": "b51ff8f22c2a889ca8c3b4ab90fad777e6aa9d0a3f54074882fe5e38f2df4923",
+      "source_last_commit": null,
       "dependencies": [
         "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
         "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js"
@@ -1464,7 +1464,7 @@
         {
           "key": "weibo_feed_hot_comment",
           "default": true,
-          "declaration": "weibo_feed_hot_comment = switch,true,tag=隐藏首页推荐流热评整栏（实验）"
+          "declaration": "weibo_feed_hot_comment = switch,true,tag=隐藏首页推荐及最新微博热评整栏（实验）"
         },
         {
           "key": "weibo_search_ads",
@@ -1499,17 +1499,17 @@
         {
           "key": "weibo_feed_activity_chips",
           "default": true,
-          "declaration": "weibo_feed_activity_chips = switch,true,tag=隐藏首页推荐流底部全部标签（实验）"
+          "declaration": "weibo_feed_activity_chips = switch,true,tag=隐藏首页推荐及最新微博底部全部标签（实验）"
         },
         {
           "key": "weibo_feed_rec",
           "default": true,
-          "declaration": "weibo_feed_rec = switch,true,tag=隐藏首页荐读广告卡（实验）"
+          "declaration": "weibo_feed_rec = switch,true,tag=隐藏首页推荐及最新微博荐读广告卡（实验）"
         },
         {
           "key": "weibo_feed_brand_ad",
           "default": true,
-          "declaration": "weibo_feed_brand_ad = switch,true,tag=隐藏首页品牌推荐广告（实验）"
+          "declaration": "weibo_feed_brand_ad = switch,true,tag=隐藏首页推荐及最新微博品牌推荐广告（实验）"
         },
         {
           "key": "weibo_detail_fan_banner",
@@ -1608,14 +1608,14 @@
       "mitm": [
         "api.weibo.cn"
       ],
-      "test_evidence": "development/snapshots/2026-12-22/weibo-detail-2150/",
-      "validation": "12/22 21:50 两份HAR共1591交换，11 JS+15 jq回归，31线上资源回读；真机待验",
-      "known_issues": "正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈",
+      "test_evidence": "development/snapshots/2026-12-23/weibo-latest-1330/",
+      "validation": "90实包/168离线，13:46正式版差异10行、33线上资源逐字节回读；真机未验",
+      "known_issues": "未知快捷评论类型保留、热评实样未出现；真机使用反馈，根旧版不得覆盖",
       "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
       "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
-      "release_status": "production_compatibility_subscription",
-      "rollback": null,
-      "rollback_evidence": "development/snapshots/2026-12-22/weibo-detail-2150/",
+      "release_status": "production_direct_maintenance_pending_device_feedback",
+      "rollback": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK",
+      "rollback_evidence": "development/snapshots/2026-12-23/weibo-promote-1346/README.md",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "dependency_integrity": [
         {
@@ -1629,18 +1629,27 @@
           "blob": "f472a2ab366fa529f40c8a72c2274131176d9841"
         }
       ],
-      "rollback_file": "development/snapshots/2026-12-22/weibo-detail-2150/rollback.plugin",
-      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use.",
-      "current_test": {
+      "rollback_file": "development/snapshots/2026-12-23/weibo-promote-1346/rollback.plugin",
+      "rollback_note": "只替换目标插件为前版，保留最新其他资源；整站回滚前核对无其他新改动",
+      "previous_formal": {
+        "version": "2026-12-22 21:50",
+        "source": "development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin",
+        "git_blob": "27a576b1ba007a2b378739947c17659b903a08f8",
+        "sha256": "a46f266a93c9fec1395f0b5c028fea17ba901fafa2ca40a4ee6d30682ac4b024",
+        "source_last_commit": "e2aa206a3a902aaffaa7973a3c81ae80563db34d",
+        "deployment": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK"
+      },
+      "previous_test": {
         "version": "2026-12-23 13:30",
         "url": "https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin",
         "source": "development/snapshots/2026-12-23/weibo-latest-1330/candidate.plugin",
         "report": "development/snapshots/2026-12-23/weibo-latest-1330/README.md",
         "sha256": "d0f8fd25493bce237ec3919ce5245baf5a76e06386f95af8a40211b045dcc838",
         "deployment": "dpl_92U1pEeKKVjNRRLMDuHLAgvhk8qc",
-        "status": "online_test_pending_device",
-        "formal_unchanged": true
-      }
+        "status": "promoted_archive_not_for_install",
+        "formal_unchanged": false
+      },
+      "source_commit_note": "正式源码与登记表同一原子提交；按该路径 Git log 或 blob 精确定位。候选来源 a80eff550130f9b99a64a0eba4b2137db0db7aed。"
     }
   ]
 }
