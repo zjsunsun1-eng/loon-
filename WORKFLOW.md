@@ -28,3 +28,6 @@
 - 抓包助手现有手机直传保存原始 HAR 至专用私库 `zjsunsun1-eng/loon-har-assistant` 的未发布 Draft Release；不改原始接口、请求/响应结构、字段及正文，不默认额外加密、脱敏、匿名化、字段哈希或转换。Dot、Gemini 和其他开发者仅使用原有合法私库权限；不得将原始抓包、凭据或私人信息写入本公开工程、插件源码、日志及发布资源。
 - 用户要求开发时，优先直接取最新已上传的原始附件；工具不能直接读大文件时，按需触发一次原始字节分片索引（可完整拼回原始 HAR，已存在索引则复用），无定时轮询、无自动脱敏 Actions。核对上传时间、原始附件 ID、体积和完整性 SHA-256，不强制重复审核。
 - 双方固定接管说明：[抓包助手私库读取入口](https://github.com/zjsunsun1-eng/loon-har-assistant/blob/main/handoff/DIRECT-HAR-BRIDGE.md)。旧加密档案不删除，原插件发布流程不变。
+
+### 2026-12-23 19:37 后：受限 AI 的纯文本兼容读取
+Gemini 已实测 get_commit 小体积多行 JSON 成功。适用所有 APP：原始抓包仍保存在专用私库，先直读或读原始分片；只有宿主不支持二进制/大文件时按需自动生成私库 `compat-inbox/v1/<UUID>/index.json`。已有索引复用。使用私库统一入口的通用转换工具与单文件小提交索引，不手工筛接口；真 URI、实际非敏感 JSON 字段及代表性响应结构保留，认证信息不进入兼容样本。原件不改，0定时任务、常规生成0 Actions、不扩大授权，不将原始或兼容数据复制到本公开仓库。按 sample index 选目标接口，page index 找 get_commit SHA；不要求读取所有页面，不以代表样本冒充完整原件。二进制及非JSON仍读原始。详细规范：[私库统一读取入口](https://github.com/zjsunsun1-eng/loon-har-assistant/blob/main/handoff/DIRECT-HAR-BRIDGE.md)。
