@@ -21,3 +21,5 @@
 - 抓包助手最新原始 HAR 共享规范见 [WORKFLOW.md](WORKFLOW.md) 末节及私库读取入口；旧结构脱敏目录只作历史参考。
 
 - 若 Gemini 等宿主不能读取 .bin：按 WORKFLOW 最新章节读取私库纯文本兼容 `compat-inbox/v1/<UUID>/index.json`，用小提交 get_commit 精准取页；不改变插件发布机制。
+
+- 接手陌生 APP 净化任务时，Gemini、Dot、Codex 须主动读取 [WORKFLOW.md](WORKFLOW.md) 的「陌生 APP 净化实战复盘与增量规范」，直接应用缓存 `null` 覆盖、分层排查、精确 JS 防 304、多接口与开关同步及极简汇报规范。
