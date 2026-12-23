@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2",
+  "production_deployment": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
   "records": [
     {
       "id": "hupu",
@@ -1654,18 +1654,23 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-23 19:57",
-      "version": "2026-12-23 19:57",
+      "date": "2026-12-23 21:32",
+      "version": "2026-12-23 21:32",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "7a3d0210d6eabff5d85a6d6531e5f91ec0154ac4",
-      "sha256": "eb6a2d0ba5506cdb8cf6fa581aa306ab9f0179bd511489c4f0617d1af65d3574",
+      "git_blob": "b0687abf9ebcc597f4f36bf3c903b8451a5550b3",
+      "sha256": "ba0d6df5ae80d5f3c1c93583d4db79bab4936afb918c524961f7473ce1676dcc",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；Gemini规则基线463cfaa77ab7849618638601bc7246c45259bffe",
+      "source_commit_note": "与登记表同一原子提交；21:27真机反馈、缓存兼容",
       "dependencies": [],
       "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
       "switches": [
+        {
+          "key": "cainiao_splash_ads",
+          "default": true,
+          "declaration": "cainiao_splash_ads = switch,true,tag=屏蔽开屏广告（含预加载与禁开屏标记）"
+        },
         {
           "key": "cainiao_home_icons",
           "default": true,
@@ -1687,25 +1692,55 @@
           "declaration": "cainiao_red_packet_ad = switch,true,tag=隐藏首页红包推广活动（实验）"
         },
         {
+          "key": "cainiao_profile_vip",
+          "default": true,
+          "declaration": "cainiao_profile_vip = switch,true,tag=隐藏「我的」会员横条与底部推广横幅"
+        },
+        {
+          "key": "cainiao_profile_share_earn",
+          "default": true,
+          "declaration": "cainiao_profile_share_earn = switch,true,tag=隐藏「我的」分享赚现金"
+        },
+        {
+          "key": "cainiao_profile_wallet",
+          "default": true,
+          "declaration": "cainiao_profile_wallet = switch,true,tag=隐藏「我的」钱包回收推广条"
+        },
+        {
+          "key": "cainiao_profile_activity",
+          "default": true,
+          "declaration": "cainiao_profile_activity = switch,true,tag=隐藏「我的」热门活动整区"
+        },
+        {
+          "key": "cainiao_profile_asset",
+          "default": false,
+          "declaration": "cainiao_profile_asset = switch,false,tag=隐藏「我的」顶部资产栏（积分/超时享/卡券/寄件优惠，默认关）"
+        },
+        {
+          "key": "cainiao_profile_order_extra",
+          "default": false,
+          "declaration": "cainiao_profile_order_extra = switch,false,tag=隐藏「我的」购物与回收订单（默认关）"
+        },
+        {
           "key": "cainiao_taobao_auth_tip",
           "default": false,
           "declaration": "cainiao_taobao_auth_tip = switch,false,tag=隐藏未授权淘宝包裹提示卡（默认关）"
         }
       ],
-      "rewrite_count": 6,
+      "rewrite_count": 14,
       "script_count": 0,
       "rule_count": 0,
       "mitm": [
         "e2e-mtop.cainiao.com",
         "netflow-mtop.cainiao.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/cainiao-release/evidence.json",
-      "validation": "Gemini 9/9 jq；Dot核对仅图标和时间元数据、线上34/34 UID，原33不变；真机待使用反馈",
-      "known_issues": "信息流/红包实验；未授权淘宝提示默认关闭；真机待验",
+      "test_evidence": "development/snapshots/2026-12-23/cainiao-cache-2132/evidence.json",
+      "validation": "双实包代表结构261断言、合成261断言；34资源正式回读一致，真机待反馈",
+      "known_issues": "固定钱包和分享空位需前端规则，额外MitM等待用户批准",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK",
-      "rollback_note": "首次发布，无旧菜鸟文件；优先停用或只移除菜鸟；旧整站回滚须先确认其他资源",
+      "rollback": "dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV",
+      "rollback_note": "20:30版本单文件恢复优先，快照 development/snapshots/2026-12-23/cainiao-cache-2132/previous.plugin",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]

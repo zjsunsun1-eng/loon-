@@ -15,7 +15,7 @@
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
 |微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
-|菜鸟净化 2026-12-23 20:30|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|12/14/0/2|Gemini 14/14 jq；20:45正式上线，33其他资源不变；真机待使用反馈|
+|菜鸟净化 2026-12-23 21:32|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|12/14/0/2|缓存修复261实包代表结构/261合成；21:32正式上线；33其他资源不变；真机待验|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -33,3 +33,10 @@
 
 ## 2026-12-23 13:52 微博最新流快捷评论框结构变体正式修复
 - 13:51截图确认快捷评论框残留。13:29:51上传282请求，最新75处缺失 comment_guide_type 而具有启用/非空提示/扩展结构（截图同提示11处）；原默认开关复用、两接口互斥、30项实包/104项合成断言通过、其他类型保留。29开关、22 Rewrite、2 Script、1 MitM。原订阅不变，[源码、证据、回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-comment-guide-1352)；dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK READY，32其他源UID稳定、目标和两个脚本在线字节一致；回滚dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe。真机修复后待使用反馈。
+ 
+
+
+## 2026-12-23 21:32 菜鸟个人页缓存修复
+- 用户21:27真机截图确认会员、钱包、热门活动仍在，分享推广文字消失但固定空卡残留。之前21:23真实接口字段消失不能等同UI消失；重新定位公开页面代码 0.0.43，所载 home chunk SHA-256 `5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da`。页面从 localStorage 和 _root_html 恢复旧状态，再将新响应浅合并至旧状态；删掉键不能覆盖旧缓存。会员、活动、底部横幅有空值渲染保护；钱包容器和分享卡片在前端固定渲染，单靠删除字段不可能保证移除整块。不得将会员等级伪造为其他等级。
+- 复用4个既有开关，会员/底部横幅、钱包、活动的目标属性明确写 null，用新值覆盖缓存；分享数据原规则继续。保留全部12开关、14 Rewrite、0 Script、2 MitM，其他逻辑不变。两次抓包的代表性结构回放261断言通过、独立合成261断言通过（16种开关组合、旧缓存合并、幂等、正常业务保护、未知响应安全回退）。真机验证仍待反馈，固定钱包空壳、分享空位需精确前端改写，额外MitM尚待用户批准，不擅自扩大。
+- 正式订阅不变，21:32部署 `dpl_8YhzjAZLrze765ztA63Kqj72iEC9`，预览 `dpl_46Ft9LYd9Dx4CGwSc7tTjLNcsBsK`；READY/稳定域名200正文一致，34资源仅菜鸟修改、33非目标UID完全不变。原生产 `dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV`（20:30）保持可回滚，原插件快照见 development/snapshots/2026-12-23/cainiao-cache-2132/previous.plugin。

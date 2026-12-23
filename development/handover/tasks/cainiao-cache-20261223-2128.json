@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-cache-20261223-2128",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "9ff361eae3eabb6b279007a5603542ef6b2b44f1",
   "resources": [
     "cainiao.plugin",
@@ -16,22 +16,32 @@
   "goal": "21:27真机仍展示会员、钱包和活动；修复页面缓存合并，必要时经批准处理固定渲染控件",
   "completed": [
     "真实接口与公开页面代码确认旧缓存浅合并",
-    "261项代表性数据和缓存合并回归已过"
+    "261项代表性数据和缓存合并回归已过",
+    "21:32缓存修复正式上线，34资源核对仅目标变化",
+    "合成用例与回滚保存"
   ],
   "tests": [
-    "本机jq与实际页面缓存机制"
+    "development/snapshots/2026-12-23/cainiao-cache-2132/evidence.json",
+    "development/snapshots/2026-12-23/cainiao-cache-2132/replay.py"
   ],
   "risks": [
-    "钱包固定渲染、分享卡片固定占位；需要用户许可额外精确MitM"
+    "前端固定模块不能由接口完全移除",
+    "用户未批准新增MitM前不扩大"
   ],
-  "next": "正常发布缓存清除修复；如获许可合并精确前端规则",
-  "updated_at": "2026-12-23T13:31:47.850Z",
+  "next": "真机确认缓存修复；固定钱包、分享空位等待用户许可前端路径精确MitM",
+  "updated_at": "2026-12-23T13:33:35.381Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "9ff361eae3eabb6b279007a5603542ef6b2b44f1",
       "at": "2026-12-23T13:31:47.850Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "46614c2dac37e5aeccced447cceb0160130ec1d0",
+      "at": "2026-12-23T13:33:35.381Z"
     }
   ]
 }

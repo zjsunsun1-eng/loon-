@@ -1,0 +1,31 @@
+{
+  "capture": "2026-12-23 21:23:03+08:00",
+  "structures": "20:15 s0026 +21:23 s0003 representative; no raw user records exported",
+  "source_analysis": {
+    "public_html": "https://page.cainiao.com/cn-app-web/profile/index.html",
+    "release": "0.0.43",
+    "chunk_url": "https://g.alicdn.com/cn-app-web/profile/0.0.43/js/p_home-index-d5201a23c41a940da123.js",
+    "sha256": "5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da",
+    "root_cause": "localStorage cache + shallow merge prior state; fixed wallet and share tile markup"
+  },
+  "assertions": {
+    "captured_representative": 261,
+    "synthetic": 261
+  },
+  "online": {
+    "count": 34,
+    "changes": [
+      {
+        "path": "src/cainiao.plugin",
+        "uid": "177fc6e9de6dfdd43133451f53ac07b519d26aff"
+      }
+    ],
+    "status": 200,
+    "exact": true
+  },
+  "preview": "dpl_46Ft9LYd9Dx4CGwSc7tTjLNcsBsK",
+  "production": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
+  "rollback": "dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV",
+  "device": "previous version failed actual screenshot; new pending",
+  "actions": "none requested"
+}
