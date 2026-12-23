@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "cainiao-cache-20261223-2128",
+  "plugin": "cainiao",
+  "owner": "dot",
+  "status": "in_progress",
+  "baseline": "9ff361eae3eabb6b279007a5603542ef6b2b44f1",
+  "resources": [
+    "cainiao.plugin",
+    "development/plugins/cainiao.md",
+    "PROJECT-STATE.md",
+    "HANDOVER.md",
+    "PLUGIN-REGISTRY.md",
+    "development/handover/plugin-registry.json"
+  ],
+  "goal": "21:27真机仍展示会员、钱包和活动；修复页面缓存合并，必要时经批准处理固定渲染控件",
+  "completed": [
+    "真实接口与公开页面代码确认旧缓存浅合并",
+    "261项代表性数据和缓存合并回归已过"
+  ],
+  "tests": [
+    "本机jq与实际页面缓存机制"
+  ],
+  "risks": [
+    "钱包固定渲染、分享卡片固定占位；需要用户许可额外精确MitM"
+  ],
+  "next": "正常发布缓存清除修复；如获许可合并精确前端规则",
+  "updated_at": "2026-12-23T13:31:47.850Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "9ff361eae3eabb6b279007a5603542ef6b2b44f1",
+      "at": "2026-12-23T13:31:47.850Z"
+    }
+  ]
+}
