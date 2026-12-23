@@ -66,7 +66,7 @@ git push origin main
 python3 development/handover/handover.py confirm --task weibo-example-001 --owner ai-b
 ```
 
-B 同样 checkpoint/handoff，A 再次拉取并按 resume 流程接回。任务 ID 保持不变，源码与档案累积保存。结束后 `complete --task ... --owner ... --completed ... --tests ... --risks ... --next ...` 并提交推送；只有完成且远端验证后才释放占用。状态 complete 不等于真机验收或正式发布，真机和转正必须另外记录与授权。
+B 同样 checkpoint/handoff，A 再次拉取并按 resume 流程接回。任务 ID 保持不变，源码与档案累积保存。结束后 `complete --task ... --owner ... --completed ... --tests ... --risks ... --next ...` 并提交推送；只有完成且远端验证后才释放占用。状态 complete 不等于真机验收或正式发布，真机与正式发布单独记录；普通净化修复依最新用户长期授权直接正式，高风险仍需必要授权。
 
 ## 4. 无 GitHub 写权限：补丁流程
 
@@ -89,3 +89,6 @@ python3 development/handover/handover.py patch --base <完整基线SHA> > handov
 - 不具备远端写权限模式：本地提交、生成补丁、另一 clone `git apply --check` 与应用，远端原 SHA 未改变；dirty tree 补丁拒绝。
 
 这是独立工作区**流程模拟**，不是真实 Claude/Gemini 实测，不替代真实陌生 HAR、插件业务、iPhone 真机、实际 GitHub 授权验证。Git 自身权限与可信协作规则仍是最终约束。
+
+## 最新发布流程（2026-12-23 13:46）
+2026-12-23 13:46 北京用户最新指示：今后普通、方向明确、可回滚的净化修复，完成离线回归、实包可用证据、正常业务保护、独立开关和旧版备份后，直接更新原正式订阅；不要求用户添加测试订阅或事前真机验收，不重复询问普通发布授权。真机仍未验证时如实标注，反馈异常按单插件恢复上一版。重大重构、高风险、缺证或不可安全回滚的修改仍内部隔离验证，必要时另经用户确认；不盲目发布、不绕过平台授权。正式订阅地址不变、非目标文件及依赖不变。此政策覆盖此前 V1.0 强制真机验收和逐次转正批准的普通发布条款；训练、安全、互斥、其他项目及历史报告不变。

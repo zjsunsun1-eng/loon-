@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "weibo-promote-20261223-1346",
+  "plugin": "weibo",
+  "owner": "dot",
+  "status": "active",
+  "baseline": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
+  "last_checkpoint_head": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
+  "resources": [
+    "development/snapshots/2026-12-23/weibo-promote-1346",
+    "development/plugins/weibo-detail-ad.md",
+    "development/handover/plugin-registry.json",
+    "HANDOVER.md",
+    "PROJECT-STATE.md",
+    "PLUGIN-REGISTRY.md",
+    "development/HANDOFF.md",
+    "development/PROGRESS.md",
+    "development/SOURCE_INDEX.md",
+    "development/TEST_HISTORY.md",
+    "development/DEPLOYMENT.md",
+    "KNOWN-ISSUES.md"
+  ],
+  "goal": "按13:46最新用户授权发布已验收普通净化改动到原正式订阅；冻结旧生产部署与32个非目标资源，写回档案",
+  "completed": [
+    "新发布准则已更新，正式生产33资源全部SHA1确认"
+  ],
+  "tests": [],
+  "risks": [
+    "真机未验收，未知快捷评论和热评实样缺口保持不变"
+  ],
+  "next": "候选规则精确对比和离线回归，Vercel只替换目标文件，线上回读后归档",
+  "updated_at": "2026-12-23T05:48:04.233Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "a80eff550130f9b99a64a0eba4b2137db0db7aed",
+      "at": "2026-12-23T05:48:04.233Z"
+    }
+  ]
+}
