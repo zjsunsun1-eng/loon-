@@ -22,3 +22,9 @@
 
 ## 2026-12-23 20:45 菜鸟净化正式更新
 - 2026-12-23 20:45：菜鸟净化正式更新（插件20:30），Gemini 交接 `35ab06f4d85b8427ca6db586b0e0af5b9d651286`，使用其20:15上传抓包（18,911,627字节，兼容索引 `668b160209c994a658953886e1ed9a0a780ce32f`），沿用14/14 jq离线验收，不重复；恢复原图标，净化规则原样。12开关/14 Rewrite/0 Script/2精确MitM；开屏及我的页面推广默认净化。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 `dpl_GqQsXe8wAmY49M2v81W2Y9tGQuhm`、正式 `dpl_9A9XVzgAJ4zcqiw7hRuSzRXZKsmV` 均READY/HTTP200且全文一致，稳定域名指向正式，34资源中仅菜鸟UID变化。回滚旧20:07正式部署 `dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2` 或单文件恢复 `5c3d7dbdee37b7039fc955486ad4466485bb5887`。真机冷启动与我的页待用户使用验证。
+
+
+## 2026-12-23 21:23 新抓包诊断（只读，未改变正式规则）
+- 21:23:03 上传完成，23,332,255 字节，292 个原始请求；自动兼容索引提交 `1a40c01dbe97b96dde18add572c9e52934c2c296`，该私有仓库保留原始数据。首次新版自动触发工作流成功，单次 Linux job 132 秒（按整分钟向上取整约3分钟，非账单）。
+- 对照同接口 `e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0`：20:15 样本 s0026 存在 `wallet`、`activity`、`banner`、`vip` 和 `packageArea-share`；21:23 样本 s0003（HTTP 200，JSON，原始条目31，兼容页1–3）没有这些字段，保留 `header`、`asset`、`content`、`order`、`packageArea-report`；物流、购物、回收订单仍保持默认可见。观察结果与20:30规则预期一致。
+- 用户之前的截图显示时间20:18，早于20:45正式发布。不得用旧截图认定20:30版本失效。现有证据只证明最新捕获接口结构符合净化预期，不证明UI实时显示，也不单独证明过滤动作因果。等待用户确认当前界面，若残留再定位缓存、页面来源、接口变体或本地控件；不盲目改规则。当前正式订阅、源码、MitM、部署均未变化。
