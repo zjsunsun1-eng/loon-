@@ -1,0 +1,29 @@
+{
+  "test_commit": "95a72e6dc1b32f05186d7a3de8a385422da14380",
+  "test_sha256": "85e0da93876adf9757ed6d8c1f41f7a4f34d9b57cd6e5e981cc6bd22d199af0c",
+  "source_changes": "name/date/description only, complete rule portion identical",
+  "formal_sha256": "938ab9d69232d7211c4e22931f65cc942a8614e55e32c64d0a2a44d096e96854",
+  "formal_git_blob": "26a1444cbbd3b111211454b4793b021ee6960867",
+  "device_feedback": "2026-12-23 22:00+08:00 user verified test works, Gemini does not",
+  "approval": "22:02:38 user requested promotion",
+  "preview": "dpl_G8KY59SZSsFGuM43Yj7hLJSHDveJ",
+  "production": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+  "rollback": "dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ",
+  "online": {
+    "state": "READY",
+    "alias": [
+      "loon-sunsun.vercel.app",
+      "loon-sunsun-zjsunsun1-4902.vercel.app"
+    ],
+    "n": 34,
+    "delta": [
+      {
+        "path": "src/cainiao.plugin",
+        "uid": "bcbe60526138c14dce3e5d9d63cb160f3a647299"
+      }
+    ],
+    "status": 200,
+    "exact": true
+  },
+  "test_reused": 481
+}

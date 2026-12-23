@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-promote-20261223-2202",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "d18fad77110547a9f34fb8246089e4a1db6ba279",
   "resources": [
     "cainiao.plugin",
@@ -15,19 +15,31 @@
   ],
   "goal": "22:02用户明确批准真机对照通过的Dot极简测试版转正，原订阅不变",
   "completed": [
-    "读取正式与固定测试源码，规则段逐字节一致，仅正式名称、日期和验收描述元数据更新"
+    "读取正式与固定测试源码，规则段逐字节一致，仅正式名称、日期和验收描述元数据更新",
+    "预览正式均READY/HTTP200、非目标33原UID一致",
+    "回滚资料与试验文件完整保留"
   ],
-  "next": "正式发布与回读，归档Gemini回滚",
+  "next": "用户更新正式插件正常使用；非目标业务如有异常最小回滚",
   "risks": [
     "网页前端资源版本固定，后续变化按真实证据维护；不重复离线验收"
   ],
-  "updated_at": "2026-12-23T14:03:13.326Z",
+  "updated_at": "2026-12-23T14:04:56.797Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "d18fad77110547a9f34fb8246089e4a1db6ba279",
       "at": "2026-12-23T14:03:13.326Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "9426112d07078c583260ba63d4dc94649c92cfa5",
+      "at": "2026-12-23T14:04:56.797Z"
     }
+  ],
+  "tests": [
+    "development/snapshots/2026-12-23/cainiao-dot-promote-2203/evidence.json",
+    "development/tests/cainiao-dot-2146/evidence.json"
   ]
 }

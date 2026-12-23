@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ",
+  "production_deployment": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
   "records": [
     {
       "id": "hupu",
@@ -1654,14 +1654,14 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-23 21:47",
-      "version": "2026-12-23 21:47",
+      "date": "2026-12-23 22:03",
+      "version": "2026-12-23 22:03",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "711565b8b0cab8d9380b62d9f8c671bcb1eb364a",
-      "sha256": "3112bd93d797e6c34072bea24a91a3922d53903d2305de8883128e50142f760d",
-      "source_last_commit": "e6169472d2c855b568fa106063bda378246b4f12",
-      "source_commit_note": "Gemini原样提交，用户明确批准作为正式版对比",
+      "git_blob": "26a1444cbbd3b111211454b4793b021ee6960867",
+      "sha256": "938ab9d69232d7211c4e22931f65cc942a8614e55e32c64d0a2a44d096e96854",
+      "source_last_commit": null,
+      "source_commit_note": "与登记表同一原子提交；获用户批准的Dot真机通过测试版，仅元数据变更",
       "dependencies": [],
       "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
@@ -1697,24 +1697,9 @@
           "declaration": "cainiao_profile_vip = switch,true,tag=隐藏「我的」会员横条与底部推广横幅"
         },
         {
-          "key": "cainiao_profile_asset",
-          "default": true,
-          "declaration": "cainiao_profile_asset = switch,true,tag=隐藏「我的」顶部资产栏（积分/超时享/卡券/寄件优惠）"
-        },
-        {
           "key": "cainiao_profile_share_earn",
           "default": true,
           "declaration": "cainiao_profile_share_earn = switch,true,tag=隐藏「我的」分享赚现金"
-        },
-        {
-          "key": "cainiao_profile_package_cards",
-          "default": true,
-          "declaration": "cainiao_profile_package_cards = switch,true,tag=隐藏「我的」我的包裹与包裹账单卡片"
-        },
-        {
-          "key": "cainiao_profile_order",
-          "default": true,
-          "declaration": "cainiao_profile_order = switch,true,tag=隐藏「我的」我的订单整区"
         },
         {
           "key": "cainiao_profile_wallet",
@@ -1727,31 +1712,47 @@
           "declaration": "cainiao_profile_activity = switch,true,tag=隐藏「我的」热门活动整区"
         },
         {
+          "key": "cainiao_profile_asset_clean",
+          "default": true,
+          "declaration": "cainiao_profile_asset_clean = switch,true,tag=隐藏「我的」顶部资产栏（积分/超时享/卡券/寄件优惠）"
+        },
+        {
           "key": "cainiao_profile_order_extra",
           "default": false,
-          "declaration": "cainiao_profile_order_extra = switch,false,tag=仅隐藏「我的」购物与回收订单（关闭整区隐藏时可用）"
+          "declaration": "cainiao_profile_order_extra = switch,false,tag=单独隐藏「我的」购物与回收订单（仅在整个订单模块关闭净化时使用）"
         },
         {
           "key": "cainiao_taobao_auth_tip",
           "default": false,
           "declaration": "cainiao_taobao_auth_tip = switch,false,tag=隐藏未授权淘宝包裹提示卡（默认关）"
+        },
+        {
+          "key": "cainiao_profile_package_cards_clean",
+          "default": true,
+          "declaration": "cainiao_profile_package_cards_clean = switch,true,tag=隐藏「我的」包裹/账单卡片整排（不影响首页查包裹）"
+        },
+        {
+          "key": "cainiao_profile_orders_all_clean",
+          "default": true,
+          "declaration": "cainiao_profile_orders_all_clean = switch,true,tag=隐藏「我的订单」整个模块（仅界面）"
         }
       ],
-      "rewrite_count": 16,
+      "rewrite_count": 20,
       "script_count": 0,
       "rule_count": 0,
       "mitm": [
         "e2e-mtop.cainiao.com",
-        "netflow-mtop.cainiao.com"
+        "netflow-mtop.cainiao.com",
+        "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/cainiao-gemini-compare-2155/evidence.json",
-      "validation": "用户批准原样对照，Vercel 34资源及正文一致，Gemini新版真机待验，交接无测试数量",
-      "known_issues": "未继承已验证缓存与固定前端补丁；用户知情并选择对比",
+      "test_evidence": "development/snapshots/2026-12-23/cainiao-dot-promote-2203/evidence.json",
+      "validation": "用户22:00真机对比确认Dot测试版正确，既有481前端断言，转正仅元数据改变，34资源回读一致",
+      "known_issues": "前端精确0.0.43版本；后续页面改版需新证据；未全验业务点击",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
-      "release_status": "production_user_authorized_comparison_pending_device_feedback",
-      "rollback": "dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K",
-      "rollback_note": "21:38 Dot 正式单文件可恢复；Dot独立极简测试另存，不改原正式URL",
-      "icon_url": null
+      "release_status": "production_device_visual_pass",
+      "rollback": "dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ",
+      "rollback_note": "Gemini21:47对照版单文件恢复；另保留21:38已验回滚",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]
 }

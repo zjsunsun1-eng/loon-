@@ -15,7 +15,7 @@
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
 |微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
-|菜鸟净化 2026-12-23 21:47|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|14/16/0/2|Gemini原样对比版；21:55正式；Dot独立测试保留，真机待验|
+|菜鸟净化 2026-12-23 22:03|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|14/20/0/3|Dot极简真机对比通过，22:03正式转正，规则不改|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -57,3 +57,9 @@
 - 21:23:03原始上传已完成；21:25兼容处理完成。源抓包23,332,255字节，索引 `1a40c01dbe97b96dde18add572c9e52934c2c296`。20:30去数据，21:33重装后仍有钱包/空卡；21:38 Dot前端补丁在21:40截图确认整行/空卡消失。
 - 预览 `dpl_EpzC5mScEL5beEVBHVDYr665rjAj`、正式 `dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ` READY，稳定URL200正文与Gemini提交完全一致，34资源只改菜鸟，其余33 UID不变。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin 。旧21:38可恢复部署 `dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K`，原源码备份development/snapshots/2026-12-23/cainiao-gemini-compare-2155/previous.plugin。前版完整档案仍在固定提交 `10d4e918765be22e1861b67efc0c3dbe91d93e73`；不因本次对比丢失经验。
 - Dot独立测试版保持 `95a72e6dc1b32f05186d7a3de8a385422da14380`，订阅 https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/development/tests/cainiao-dot-minimal.plugin （测试时只启用一版）。该测试版481实际JS断言，单独保留，不合并正式版；待用户对比后决定采用或继续优化。
+
+
+## 2026-12-23 22:03 Dot 极简正式版转正
+- 用户22:00真机明确确认Dot测试版去除正确、Gemini原样版去不掉；22:02明确授权Dot测试版转为正式。不重复既有测试，源自独立测试提交 `95a72e6dc1b32f05186d7a3de8a385422da14380`，测试文件、原SHA与订阅保留。正式仅更新名称、时间、验收描述元数据；[Argument]及后续规则字节完全一致。
+- 14个开关、20条Rewrite、0 Script、3个用户已批准的MitM；默认去掉个人页顶部资产栏、包裹/账单卡及订单整块，用精确已验前端JS规则处理固定布局；其他正常业务接口不改。既有实际源文件32组合481断言、用户真机视觉对照通过；实际业务点击未全验。未来若变体改变按证据再维护，非目标域名路径不匹配。
+- 正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin 不变；预览 `dpl_G8KY59SZSsFGuM43Yj7hLJSHDveJ`、正式 `dpl_2AaEUbGwbE723nH5LhEkUboJGy1w` READY，稳定域名HTTP200全文一致，34资源中只改变菜鸟，33非目标UID不变。Gemini 21:47 原样回滚点 `dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ`、源提交 `e6169472d2c855b568fa106063bda378246b4f12`，单文件备份 development/snapshots/2026-12-23/cainiao-dot-promote-2203/previous-gemini.plugin；21:38旧Dot已验版本也保留。测试订阅单独保留，不与正式叠加。
