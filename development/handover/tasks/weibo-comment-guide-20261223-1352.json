@@ -2,10 +2,10 @@
   "schema": 1,
   "id": "weibo-comment-guide-20261223-1352",
   "plugin": "weibo",
-  "owner": "dot",
-  "status": "active",
+  "owner": null,
+  "status": "complete",
   "baseline": "5d67a542f55e9ae166aebdfd2e6fc387d1de2216",
-  "last_checkpoint_head": "5d67a542f55e9ae166aebdfd2e6fc387d1de2216",
+  "last_checkpoint_head": "734bb328a0fcb417aa92f83a35241aa51242b30f",
   "resources": [
     "development/snapshots/2026-12-23/weibo-comment-guide-1352",
     "development/plugins/weibo-detail-ad.md",
@@ -21,19 +21,32 @@
     "KNOWN-ISSUES.md"
   ],
   "goal": "根据13:51真机截图修复最新微博快捷评论框残留，只处理已证字段变体，普通正式发布、可回滚",
-  "completed": [],
-  "tests": [],
+  "completed": [
+    "实包精确定位缺字段的75处变体",
+    "已有开关精确修复、30实包及104离线回归",
+    "正式订阅上线和回读、回滚源码归档"
+  ],
+  "tests": [
+    "development/snapshots/2026-12-23/weibo-comment-guide-1352/evidence.json",
+    "development/snapshots/2026-12-23/weibo-comment-guide-1352/test-guide.py"
+  ],
   "risks": [
     "非标准type需精确验证，保护真实评论内容"
   ],
-  "next": "复核13:29:51实包字段、实现同开关精确最新路由变体、回归发布",
-  "updated_at": "2026-12-23T05:53:05.379Z",
+  "next": "用户日常真机反馈；必要时单文件回滚",
+  "updated_at": "2026-12-23T05:55:07.950Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "5d67a542f55e9ae166aebdfd2e6fc387d1de2216",
       "at": "2026-12-23T05:53:05.379Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "734bb328a0fcb417aa92f83a35241aa51242b30f",
+      "at": "2026-12-23T05:55:07.950Z"
     }
   ]
 }

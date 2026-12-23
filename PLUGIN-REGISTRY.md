@@ -13,7 +13,7 @@
 |哔哩哔哩漫画净化 2026-12-11 18:17|[正式/现行](https://b-manga-clean.vercel.app/manga.plugin)|[源码](manga.plugin) · [档案](development/plugins/manga.md)|24/24/0/1|phase12 14合成；未证Duo横幅/布局；Duo布局、横幅、付费购买保护|
 |印象笔记净化 2026-12-22 20:39|[正式/现行](https://loon-sunsun.vercel.app/yinxiang.plugin)|[源码](development/snapshots/2026-12-22/yinxiang-mitm-2039/candidate.plugin) · [档案](development/plugins/yinxiang.md)|2/1/1/2|12/22 20:39 63离线、175字段保护、30线上资源回读；智能推荐原生/远端未证；关抓包待真机，根plugin过期|
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
-|微博净化 2026-12-23 13:46|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/21/2/1|12/23 13:46 最新微博4条路由同步，90实包+168离线，33线上资源回读；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
+|微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -28,3 +28,6 @@
 ## 2026-12-23 13:46 微博正式发布（13:49 线上验收）
 - 用户明确要求普通净化直接发布正式版、异常回滚；最新政策见 [RELEASE-AND-ROLLBACK](https://github.com/zjsunsun1-eng/loon-/blob/main/RELEASE-AND-ROLLBACK.md)。13:30候选已转正，原[正式订阅](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)不变。
 - [正式源码、旧版备份与33项线上回读](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-promote-1346)；正式 dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe READY，前部署 dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK；32非目标资源不变，168离线断言再次通过；13:29:51上传的90项实包回放沿用（规则完全相同）。真机待使用反馈，不再阻塞普通发布，未知快捷评论与热评实样缺口保留。旧测试仅历史，禁叠加；回滚单文件优先。
+
+## 2026-12-23 13:52 微博最新流快捷评论框结构变体正式修复
+- 13:51截图确认快捷评论框残留。13:29:51上传282请求，最新75处缺失 comment_guide_type 而具有启用/非空提示/扩展结构（截图同提示11处）；原默认开关复用、两接口互斥、30项实包/104项合成断言通过、其他类型保留。29开关、22 Rewrite、2 Script、1 MitM。原订阅不变，[源码、证据、回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-comment-guide-1352)；dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK READY，32其他源UID稳定、目标和两个脚本在线字节一致；回滚dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe。真机修复后待使用反馈。

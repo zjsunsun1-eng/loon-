@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
+  "production_deployment": "dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK",
   "records": [
     {
       "id": "hupu",
@@ -1439,12 +1439,12 @@
     {
       "id": "weibo",
       "name": "微博净化",
-      "date": "2026-12-23 13:46",
-      "version": "2026-12-23 13:46",
+      "date": "2026-12-23 13:52",
+      "version": "2026-12-23 13:52",
       "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
-      "source": "development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin",
-      "git_blob": "53df17973f70bacae45ec2f240f4f8e98454d3db",
-      "sha256": "b51ff8f22c2a889ca8c3b4ab90fad777e6aa9d0a3f54074882fe5e38f2df4923",
+      "source": "development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin",
+      "git_blob": "72dd802dc6cf1ad9d534ae0adbab910b4c8742fe",
+      "sha256": "4ef47eaa2259dbe2442a8fc2d3c058272db2c42cd50d718f137fb2cb6752ccdb",
       "source_last_commit": null,
       "dependencies": [
         "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
@@ -1602,20 +1602,20 @@
           "declaration": "detail_ad = switch,true,tag=去掉正文与评论间广告（实验）"
         }
       ],
-      "rewrite_count": 21,
+      "rewrite_count": 22,
       "script_count": 2,
       "rule_count": 0,
       "mitm": [
         "api.weibo.cn"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/weibo-latest-1330/",
-      "validation": "90实包/168离线，13:46正式版差异10行、33线上资源逐字节回读；真机未验",
-      "known_issues": "未知快捷评论类型保留、热评实样未出现；真机使用反馈，根旧版不得覆盖",
+      "test_evidence": "development/snapshots/2026-12-23/weibo-comment-guide-1352/evidence.json",
+      "validation": "13:51真机反馈；13:29:51实包30项/104合成，目标及两依赖公开字节一致，33源UID仅目标变化；修复后真机待反馈",
+      "known_issues": "未知其他类型保留；热评实样尚未出现；不要使用根旧版",
       "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
       "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK",
-      "rollback_evidence": "development/snapshots/2026-12-23/weibo-promote-1346/README.md",
+      "rollback": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
+      "rollback_evidence": "development/snapshots/2026-12-23/weibo-comment-guide-1352/README.md",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "dependency_integrity": [
         {
@@ -1629,15 +1629,15 @@
           "blob": "f472a2ab366fa529f40c8a72c2274131176d9841"
         }
       ],
-      "rollback_file": "development/snapshots/2026-12-23/weibo-promote-1346/rollback.plugin",
-      "rollback_note": "只替换目标插件为前版，保留最新其他资源；整站回滚前核对无其他新改动",
+      "rollback_file": "development/snapshots/2026-12-23/weibo-comment-guide-1352/rollback.plugin",
+      "rollback_note": "优先仅替换目标文件，不整站回滚",
       "previous_formal": {
-        "version": "2026-12-22 21:50",
-        "source": "development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin",
-        "git_blob": "27a576b1ba007a2b378739947c17659b903a08f8",
-        "sha256": "a46f266a93c9fec1395f0b5c028fea17ba901fafa2ca40a4ee6d30682ac4b024",
-        "source_last_commit": "e2aa206a3a902aaffaa7973a3c81ae80563db34d",
-        "deployment": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK"
+        "version": "2026-12-23 13:46",
+        "source": "development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin",
+        "git_blob": "53df17973f70bacae45ec2f240f4f8e98454d3db",
+        "sha256": "b51ff8f22c2a889ca8c3b4ab90fad777e6aa9d0a3f54074882fe5e38f2df4923",
+        "deployment": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
+        "source_last_commit": "734bb328a0fcb417aa92f83a35241aa51242b30f"
       },
       "previous_test": {
         "version": "2026-12-23 13:30",
@@ -1649,7 +1649,7 @@
         "status": "promoted_archive_not_for_install",
         "formal_unchanged": false
       },
-      "source_commit_note": "正式源码与登记表同一原子提交；按该路径 Git log 或 blob 精确定位。候选来源 a80eff550130f9b99a64a0eba4b2137db0db7aed。"
+      "source_commit_note": "当前正式源码与登记表同一原子提交，按路径git log或blob精确定位。"
     }
   ]
 }
