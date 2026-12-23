@@ -1,0 +1,13 @@
+{
+  "baseline": "340d45a7bded05c8d6769392186e97fde0006b15",
+  "official_stable_restored": "dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K",
+  "official_stable_exact": true,
+  "test_switches": 14,
+  "rewrites": 20,
+  "actual_cdn_sha256": "5d6369159470b748427bd3b68279a0498b57470e4b35cecac40ebb68b85554da",
+  "frontend_assertions": 481,
+  "combinations": 32,
+  "previous_asset_order_jq_assertions": 44,
+  "device": "pending test",
+  "plugin_sha256": "85e0da93876adf9757ed6d8c1f41f7a4f34d9b57cd6e5e981cc6bd22d199af0c"
+}
