@@ -1736,10 +1736,10 @@
         "g.alicdn.com"
       ],
       "test_evidence": "development/snapshots/2026-12-23/cainiao-fixed-ui-2138/evidence.json",
-      "validation": "旧缓存修复261实包代表结构/261合成，前端CDN实际JS71断言，真机待验",
-      "known_issues": "静态资源缓存和新版本路径可能未命中，正常规则保守回退",
+      "validation": "21:40真机截图确认固定钱包和空卡消失、两个正常包裹卡自动扩展；71前端断言、既有缓存261+261；无实际业务点击测试",
+      "known_issues": "版本更新时需核对精确前端路径、缓存；当前目标模块真机截图通过",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
-      "release_status": "production_direct_maintenance_pending_device_feedback",
+      "release_status": "production_device_visual_pass",
       "rollback": "dpl_8YhzjAZLrze765ztA63Kqj72iEC9",
       "rollback_note": "21:32缓存修复版，单文件恢复优先",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
