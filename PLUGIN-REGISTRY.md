@@ -15,6 +15,8 @@
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
 |微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
+|菜鸟净化 2026-12-23 19:57|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|5/6/0/2|Gemini 9/9 jq；首次正式发布，33其他资源不变；真机待使用反馈|
+
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
 - 测试/回滚清单继续使用 [部署档案](development/DEPLOYMENT.md)、[源码历史](development/SOURCE_INDEX.md)、[逐轮交接](development/HANDOFF.md) 和 Git。旧测试即使 READY 也不是建议安装：虎扑 forum/player-tags/reply-sort/stability/transport、vip-card/image-size/topic-clean/search-hint/video-tab 各测试域名保留于档案；抖音 V3独立测试回滚后效果未证，URL https://douyin-clean-test.vercel.app/douyin.plugin，源码 development/tests/douyin-v3.plugin 与 douyin-v3-card.js；视频播放须保护。漫画横幅两测试地址不可混同。

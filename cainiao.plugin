@@ -1,7 +1,8 @@
 #!name=菜鸟净化
-#!date=2026-12-23 19:50
+#!date=2026-12-23 19:57
 #!author=The Last of Us
 #!desc=净化菜鸟包裹管理首页金刚区快捷入口栏与跑腿推广横幅，可选关闭首页信息流广告与红包推广；保留搜索栏、查包裹/寄退包裹标签栏、底部导航及正常包裹列表。各项可独立开关。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg
 #!loon_version=3.5.4(1028)
 
 [Argument]

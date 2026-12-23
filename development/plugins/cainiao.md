@@ -2,7 +2,7 @@
 
 - **插件名**：`菜鸟净化`
 - **文件**：`cainiao.plugin`（纯 Loon 3.5.4 `response.json.jq` 实现，无外部 JS 依赖）
-- **发布状态**：**待小菲菲通过 Vercel (`loon-sunsun`) 发布上线并完成真机验收**
+- **发布状态**：**正式已上线；真机待使用反馈**：[安装](https://loon-sunsun.vercel.app/cainiao.plugin)
 - **抓包来源**：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927405211`（北京时间 `2026-12-23 18:43` 上传，`26,527,149` bytes，兼容总索引 commit `48f541fba014ee783f0118126ab2a3362fb4973d`）
 - **安全说明**：本插件及本档案不含任何原始抓包、Cookie、Token 或个人数据。
 
@@ -33,3 +33,6 @@
    - 首页金刚区快捷入口行与「20元券 免费叫跑腿」横幅已消失且无空白占位；
    - 顶部搜索栏、`查包裹 / 寄退包裹·0` 标签栏、底部 5 个导航 tab 与正常包裹列表完整可用；
    - 若出现异常，可单独关闭对应实验开关快速定位。
+
+## 首次正式发布记录
+- 2026-12-23 20:07：菜鸟净化首次正式发布，Gemini 交付 commit 463cfaa77ab7849618638601bc7246c45259bffe；18:43上传原始 HAR 26,527,149字节、兼容索引48f541fba014ee783f0118126ab2a3362fb4973d。沿用其9/9 jq离线验收，不复跑；正式仅追加Apple CDN 512×512图标和19:57元数据，5开关/6 Rewrite/0 Script/2精确MitM不改。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 dpl_6WZnCpUs83FZGabdb7e7R7mfFS4G、正式 dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2 均READY/HTTP200且全文一致，主域名指向正式，34资源仅新增cainiao.plugin，原33 UID完全不变。Git blob 7a3d0210d6eabff5d85a6d6531e5f91ec0154ac4、SHA-256 eb6a2d0ba5506cdb8cf6fa581aa306ab9f0179bd511489c4f0617d1af65d3574；首次发布，回滚优先用户停用菜鸟或单文件恢复（无旧菜鸟文件），旧生产 dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK 备份；真机待使用反馈，不重复专项验证。证据 development/snapshots/2026-12-23/cainiao-release/evidence.json。
