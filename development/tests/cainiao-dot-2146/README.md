@@ -14,3 +14,7 @@
 公开源文件只读取，不分发其原文： https://g.alicdn.com/cn-app-web/profile/0.0.43/js/p_home-index-d5201a23c41a940da123.js 。本地复现：`node test.cjs /path/to/original.js ../cainiao-dot-minimal.plugin`。
 
 独立测试订阅 https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/development/tests/cainiao-dot-minimal.plugin ，测试时暂停正式插件，勿叠加。原稳定订阅不变，用户后续比较两个结果再决定采用哪一版。
+
+
+### 2026-12-23 22:00 真机对照结论
+用户反馈：「你的能正确去掉，Gemini 的去不掉。」Dot独立测试版目标净化通过用户反馈；Gemini原样正式版未达目标。对照依据：Gemini14开关/16 Rewrite/2 MitM，只删除响应字段；Dot14开关/20 Rewrite/3 MitM，额外明确null覆盖旧缓存，并在已授权精确CDN JS路径中添加固定组件不渲染、卡片和订单去除、设置缓存头及去除条件请求头。技术原因已通过21:27/21:33/21:40实机截图、公开实际脚本及后续用户对照结果佐证；不能以此推断所有其他APP同样适用。用户反馈确认视觉结果，未执行所有正常业务主动点击测试。正式订阅目前仍为Gemini21:47，Dot测试原样保留，待用户决定转正，不擅自覆盖。

@@ -51,3 +51,7 @@
 - 21:23:03原始上传已完成；21:25兼容处理完成。源抓包23,332,255字节，索引 `1a40c01dbe97b96dde18add572c9e52934c2c296`。20:30去数据，21:33重装后仍有钱包/空卡；21:38 Dot前端补丁在21:40截图确认整行/空卡消失。
 - 预览 `dpl_EpzC5mScEL5beEVBHVDYr665rjAj`、正式 `dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ` READY，稳定URL200正文与Gemini提交完全一致，34资源只改菜鸟，其余33 UID不变。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin 。旧21:38可恢复部署 `dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K`，原源码备份development/snapshots/2026-12-23/cainiao-gemini-compare-2155/previous.plugin。前版完整档案仍在固定提交 `10d4e918765be22e1861b67efc0c3dbe91d93e73`；不因本次对比丢失经验。
 - Dot独立测试版保持 `95a72e6dc1b32f05186d7a3de8a385422da14380`，订阅 https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/development/tests/cainiao-dot-minimal.plugin （测试时只启用一版）。该测试版481实际JS断言，单独保留，不合并正式版；待用户对比后决定采用或继续优化。
+
+
+### 2026-12-23 22:00 真机对照结论
+用户反馈：「你的能正确去掉，Gemini 的去不掉。」Dot独立测试版目标净化通过用户反馈；Gemini原样正式版未达目标。对照依据：Gemini14开关/16 Rewrite/2 MitM，只删除响应字段；Dot14开关/20 Rewrite/3 MitM，额外明确null覆盖旧缓存，并在已授权精确CDN JS路径中添加固定组件不渲染、卡片和订单去除、设置缓存头及去除条件请求头。技术原因已通过21:27/21:33/21:40实机截图、公开实际脚本及后续用户对照结果佐证；不能以此推断所有其他APP同样适用。用户反馈确认视觉结果，未执行所有正常业务主动点击测试。正式订阅目前仍为Gemini21:47，Dot测试原样保留，待用户决定转正，不擅自覆盖。
