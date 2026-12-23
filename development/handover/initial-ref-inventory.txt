@@ -1,0 +1,9 @@
+origin/main 187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba
+origin/research/hupu-cloinhc-stage2-20261222 9e67415b4bba03e500900d698bb0fff51f8bd7b6
+origin/research/hupu-recommend-r3-20261222 57c2dfd0bd816082caffb9538ad88fca5d6263bb
+origin/test/hupu-compat-20261222 896a4afca1d31517c1b0f58aa88f408716c26a1d
+origin/test/weibo-comment-iron-fan 4f850cae8343f2db5dda2b9fe560f0615c9f343e
+origin/test/weibo-detail-ad-20261219 449dd9887c2cbe0032102b96f6d0cb254690f4fe
+origin/test/weibo-detail-ad-v4-20261219 3f17157a21a66c6b84430d6caaa9c5d6fa833f2c
+origin/test/weibo-profile-circled-blocks f199302bc8608c0d9004c255fd730d68bb308b5e
+origin/test/weibo-profile-more-row 94ea927d5f2b3c2b97a8d1c4b5aa236cbd3f5948

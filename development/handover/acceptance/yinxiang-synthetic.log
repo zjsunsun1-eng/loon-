@@ -1,0 +1,2 @@
+SYNTHETIC ONLY: old test.py calls its input public-config; here it is a generated fixture, not historical HTTP response.
+public config replay changed 2 keys, protected 4 ; synthetic groups 63 ; existing switches and script unchanged; one exact MITM hostname added

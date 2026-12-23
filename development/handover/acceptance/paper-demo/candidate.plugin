@@ -1,0 +1,10 @@
+#!name = Paper Demo APP 净化（合成测试，不可上线）
+#!date=2026-12-23 08:06
+#!loon_version=3.5.4(1028)
+#!desc = 虚构域名与合成 HAR 实验；脚本 URL 不可下载，禁止导入生产。
+[Argument]
+hide_demo = switch,true,tag=隐藏书架推广整卡（实验）
+[Script]
+response if ${hide_demo} == true && ${url} ~= /^https:\/\/api\.paper-demo\.invalid\/v1\/shelf$/ && ${request.method} == "GET" && ${response.status} == 200 then script("https://paper-demo.invalid/candidate.js?v=202612230806", {${hide_demo}}) with requires_body=true, timeout=5, tag="合成书架过滤"
+[Mitm]
+hostname = api.paper-demo.invalid

@@ -1,0 +1,7 @@
+# 共享项目状态（开发当日更新，不代替实际查询）
+初始工程盘点基准：`187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba`（2026-12-23 08:04 北京）。GitHub 现行开发状态以实际最新 main 及任务记录为准。
+- 30阶段大规模训练结束，不重开P31；每日官方版本跟踪沿用原有任务。Loon正式3.5.4/项目基线1028，官方试版3.5.5(1033)，仅特定HTTP/2 request-script大体修复；不将其扩展为所有大包修复。参见 development/loon-compatibility/MATRIX.md。
+- 主 Vercel: loon-sunsun 33个线上源文件，最新只读 READY dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK；漫画独立。**本接管工程不触发发布，不改变线上资源。**
+- 最新已归档微博21:50四项整块净化、印象笔记20:39精确MitM、奇游加速器06:16线上候选（未转正）、虎扑06:59合并0.2.0。具体生产源与根目录有差异（见注册表），不能仅凭 root 或旧日期发布。
+- [已知问题](KNOWN-ISSUES.md) 为待验收/已知故障汇总；原 [PROGRESS](development/PROGRESS.md) 与 [HANDOFF](development/HANDOFF.md) 保留逐轮历史。
+- [任务记录](development/handover/tasks/) 是协作开发标记，不以真机待验证误称正在写代码。当前尚无已声明的新插件代码修改；取得最新远端锁后方可工作。抓包助手另仓库，不混入本插件部署。

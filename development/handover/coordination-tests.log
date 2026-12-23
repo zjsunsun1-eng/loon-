@@ -1,0 +1,17 @@
+test_a_b_a_cold_clones (test_handover.HandoverTests.test_a_b_a_cold_clones) ... ok
+test_empty_and_traversal_resources (test_handover.HandoverTests.test_empty_and_traversal_resources) ... ok
+test_patch_rejects_dirty_tree (test_handover.HandoverTests.test_patch_rejects_dirty_tree) ... ok
+test_read_only_patch_check (test_handover.HandoverTests.test_read_only_patch_check) ... ok
+test_ready_reservation_preserved (test_handover.HandoverTests.test_ready_reservation_preserved) ... ok
+test_record_tamper_rejected (test_handover.HandoverTests.test_record_tamper_rejected) ... ok
+test_same_plugin_and_shared_paths (test_handover.HandoverTests.test_same_plugin_and_shared_paths) ... ok
+test_simultaneous_reservation_nonforce_push_rejected (test_handover.HandoverTests.test_simultaneous_reservation_nonforce_push_rejected) ... ok
+test_stale_checkout_fail_closed (test_handover.HandoverTests.test_stale_checkout_fail_closed) ... ok
+test_tracking_wrong_branch_fails (test_handover.HandoverTests.test_tracking_wrong_branch_fails) ... ok
+test_unpublished_claim_cannot_confirm (test_handover.HandoverTests.test_unpublished_claim_cannot_confirm) ... ok
+test_wrong_owner_and_unexpected_paths (test_handover.HandoverTests.test_wrong_owner_and_unexpected_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.967s
+
+OK

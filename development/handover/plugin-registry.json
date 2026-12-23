@@ -1,0 +1,1636 @@
+{
+  "schema": 1,
+  "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
+  "production_deployment": "dpl_CbGEpFtxFmjWuUQGAtxPmHFFTKGK",
+  "records": [
+    {
+      "id": "hupu",
+      "name": "虎扑净化",
+      "date": "2026-12-23 06:59",
+      "version": "0.2.0",
+      "formal_url": "https://loon-sunsun.vercel.app/hupu.plugin",
+      "source": "hupu.plugin",
+      "git_blob": "8b6294934d9b09843237c22a8745596752fe2760",
+      "sha256": "7eaf467c93f7fc277242a0df696389277c384ea1b977c625cd3d43ef0a820e8b",
+      "source_last_commit": "7f86b1ed7a37d965e71bac443691e14ddd03d0b7",
+      "dependencies": [
+        "hupu_nav_request.js",
+        "hupu-recommend-lab-r3.js"
+      ],
+      "dependency_reference_urls": [
+        "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844",
+        "https://loon-sunsun.vercel.app/hupu-recommend-lab-r3.js?v=202612221537"
+      ],
+      "dossier": "development/plugins/hupu.md",
+      "switches": [
+        {
+          "key": "recommend_lab_r3",
+          "default": true,
+          "declaration": "recommend_lab_r3 = switch,true,tag=隐藏首页推荐流广告位"
+        },
+        {
+          "key": "home_christmas_tab",
+          "default": true,
+          "declaration": "home_christmas_tab = switch,true,tag=隐藏首页圣诞大战活动栏目（实验）"
+        },
+        {
+          "key": "home_ai_workshop",
+          "default": true,
+          "declaration": "home_ai_workshop = switch,true,tag=隐藏首页推荐AI工坊小程序（实验）"
+        },
+        {
+          "key": "wet_list_passthrough",
+          "default": true,
+          "declaration": "wet_list_passthrough = switch,true,tag=湿乎乎帖子列表原样放行（稳定性测试）"
+        },
+        {
+          "key": "forum_tabs",
+          "default": true,
+          "declaration": "forum_tabs = switch,true,tag=隐藏专区额外栏目（实验）"
+        },
+        {
+          "key": "man_city_tabs",
+          "default": true,
+          "declaration": "man_city_tabs = switch,true,tag=曼城隐藏24小时榜及精华（实验）"
+        },
+        {
+          "key": "wet_forum_tabs",
+          "default": true,
+          "declaration": "wet_forum_tabs = switch,true,tag=湿乎乎隐藏24小时榜及精华（实验）"
+        },
+        {
+          "key": "reply_atmosphere",
+          "default": true,
+          "declaration": "reply_atmosphere = switch,true,tag=隐藏评论气氛评分"
+        },
+        {
+          "key": "hide_video",
+          "default": false,
+          "declaration": "hide_video = switch,false,tag=隐藏视频频道"
+        },
+        {
+          "key": "swap_video",
+          "default": true,
+          "declaration": "swap_video = switch,true,tag=交换热榜与视频位置（关闭隐藏后生效）"
+        },
+        {
+          "key": "topic_bg",
+          "default": true,
+          "declaration": "topic_bg = switch,true,tag=隐藏专区背景大图"
+        },
+        {
+          "key": "topic_admin",
+          "default": true,
+          "declaration": "topic_admin = switch,true,tag=隐藏招募版主及专区信息入口"
+        },
+        {
+          "key": "topic_team",
+          "default": true,
+          "declaration": "topic_team = switch,true,tag=隐藏球队资料"
+        },
+        {
+          "key": "global_ad_mock",
+          "default": true,
+          "declaration": "global_ad_mock = switch,true,tag=全局广告快速拦截（实验）"
+        },
+        {
+          "key": "feed_ad",
+          "default": true,
+          "declaration": "feed_ad = switch,true,tag=去除首页信息流广告"
+        },
+        {
+          "key": "reply_ad",
+          "default": true,
+          "declaration": "reply_ad = switch,true,tag=去除帖子回复广告"
+        },
+        {
+          "key": "deep_talk",
+          "default": true,
+          "declaration": "deep_talk = switch,true,tag=隐藏问AI及问深聊"
+        },
+        {
+          "key": "red_badge",
+          "default": true,
+          "declaration": "red_badge = switch,true,tag=隐藏底部红色数字提醒"
+        },
+        {
+          "key": "nba_banner",
+          "default": true,
+          "declaration": "nba_banner = switch,true,tag=隐藏NBA页面轮播横幅"
+        },
+        {
+          "key": "football_banner",
+          "default": true,
+          "declaration": "football_banner = switch,true,tag=隐藏国际足球轮播横幅"
+        },
+        {
+          "key": "nba_shortcuts",
+          "default": true,
+          "declaration": "nba_shortcuts = switch,true,tag=隐藏NBA的AI工坊及游戏入口"
+        },
+        {
+          "key": "football_shortcuts",
+          "default": true,
+          "declaration": "football_shortcuts = switch,true,tag=隐藏国际足球冠军经理及游戏入口"
+        },
+        {
+          "key": "sport_match_ad",
+          "default": true,
+          "declaration": "sport_match_ad = switch,true,tag=隐藏NBA及足球比分下方推广"
+        },
+        {
+          "key": "football_news_ad",
+          "default": true,
+          "declaration": "football_news_ad = switch,true,tag=去除国际足球资讯广告"
+        },
+        {
+          "key": "splash_fast",
+          "default": true,
+          "declaration": "splash_fast = switch,true,tag=优化开屏广告白屏（测试）"
+        },
+        {
+          "key": "article_banner",
+          "default": true,
+          "declaration": "article_banner = switch,true,tag=隐藏文章内已识别的推广图片"
+        },
+        {
+          "key": "article_tags",
+          "default": true,
+          "declaration": "article_tags = switch,true,tag=隐藏文章底部关联标签（测试）"
+        },
+        {
+          "key": "sport_recent",
+          "default": true,
+          "declaration": "sport_recent = switch,true,tag=隐藏查看近期热门比赛"
+        },
+        {
+          "key": "forum_ad",
+          "default": true,
+          "declaration": "forum_ad = switch,true,tag=去除话题区帖子列表广告"
+        },
+        {
+          "key": "search_hot",
+          "default": true,
+          "declaration": "search_hot = switch,true,tag=隐藏搜索热门词"
+        },
+        {
+          "key": "search_hint",
+          "default": true,
+          "declaration": "search_hint = switch,true,tag=隐藏大家都在搜及默认搜索词"
+        },
+        {
+          "key": "search_banner",
+          "default": true,
+          "declaration": "search_banner = switch,true,tag=隐藏搜索推广横幅"
+        },
+        {
+          "key": "forum_banner",
+          "default": true,
+          "declaration": "forum_banner = switch,true,tag=隐藏话题区顶部横幅"
+        },
+        {
+          "key": "search_rank",
+          "default": true,
+          "declaration": "search_rank = switch,true,tag=隐藏搜索热榜内容（测试）"
+        },
+        {
+          "key": "mine_message",
+          "default": true,
+          "declaration": "mine_message = switch,true,tag=隐藏个人中心消息栏"
+        },
+        {
+          "key": "mine_subscribe",
+          "default": true,
+          "declaration": "mine_subscribe = switch,true,tag=隐藏个人中心播客及评分插眼"
+        },
+        {
+          "key": "mine_grids",
+          "default": true,
+          "declaration": "mine_grids = switch,true,tag=隐藏个人中心关注浏览点亮收藏"
+        },
+        {
+          "key": "mine_promo",
+          "default": true,
+          "declaration": "mine_promo = switch,true,tag=隐藏个人中心推广卡片"
+        },
+        {
+          "key": "mine_apps",
+          "default": true,
+          "declaration": "mine_apps = switch,true,tag=隐藏个人中心我的应用"
+        },
+        {
+          "key": "forum_pinned",
+          "default": true,
+          "declaration": "forum_pinned = switch,true,tag=隐藏已识别的专区置顶游戏推广"
+        },
+        {
+          "key": "nba_news_ad",
+          "default": true,
+          "declaration": "nba_news_ad = switch,true,tag=去除NBA资讯分页广告"
+        },
+        {
+          "key": "nba_native_promo",
+          "default": true,
+          "declaration": "nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广"
+        }
+      ],
+      "rewrite_count": 50,
+      "script_count": 2,
+      "rule_count": 0,
+      "mitm": [
+        "goblin.hupu.com",
+        "bbs.mobileapi.hupu.com",
+        "games.mobileapi.hupu.com"
+      ],
+      "test_evidence": "development/snapshots/2026-12-23/hupu-promote-0659/",
+      "validation": "06:59正式0.2.0；原 0.2.0-test 已晋级，不叠加",
+      "known_issues": "湿乎乎/帖子异常；双会员本地未证；合并后真机待验",
+      "protect": "首页、视频、体育频道、正文评论、用户权益",
+      "historical_test_url": "https://hupu-compat-sunsun.vercel.app/hupu-compat-test.plugin",
+      "release_status": "existing_formal",
+      "rollback": "11cc2c68dcb58cc7b9a5696502758a2c4eb7806a",
+      "rollback_evidence": "development/snapshots/2026-12-23/hupu-promote-0659/",
+      "icon_url": "https://loon-sunsun.vercel.app/hupu-icon-clean.png",
+      "dependency_integrity": [
+        {
+          "path": "hupu_nav_request.js",
+          "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645",
+          "blob": "714858f4327ff5613440ef73cb4e8d56d2ab98ac"
+        },
+        {
+          "path": "hupu-recommend-lab-r3.js",
+          "sha256": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160",
+          "blob": "d271d50df0200f330a17a9208a5a5b5ee13eceee"
+        }
+      ],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "zhibo8",
+      "name": "直播吧净化",
+      "date": "2026-12-16 09:05",
+      "version": "2026-12-16 09:05",
+      "formal_url": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+      "source": "zhibo8.plugin",
+      "git_blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+      "sha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50",
+      "source_last_commit": "d9e487badd60718f3090c1f75bb4920d2a439a8d",
+      "dependencies": [
+        "zhibo8_compact.js"
+      ],
+      "dependency_reference_urls": [
+        "https://loon-sunsun.vercel.app/zhibo8_compact.js"
+      ],
+      "dossier": "development/plugins/zhibo8.md",
+      "switches": [
+        {
+          "key": "fangroup",
+          "default": true,
+          "declaration": "fangroup = switch,true,tag=去除直播间球迷群推广（测试）"
+        },
+        {
+          "key": "compact_news_image",
+          "default": true,
+          "declaration": "compact_news_image = switch,true,tag=资讯大图改为普通小图（测试）"
+        },
+        {
+          "key": "follow_icons",
+          "default": true,
+          "declaration": "follow_icons = switch,true,tag=隐藏关注页球队人物栏"
+        },
+        {
+          "key": "follow_feed",
+          "default": true,
+          "declaration": "follow_feed = switch,true,tag=隐藏关注页资讯列表"
+        },
+        {
+          "key": "newsads",
+          "default": true,
+          "declaration": "newsads = switch,true,tag=去除新闻列表广告"
+        },
+        {
+          "key": "mainads",
+          "default": true,
+          "declaration": "mainads = switch,true,tag=去除首页重点广告"
+        },
+        {
+          "key": "reward",
+          "default": true,
+          "declaration": "reward = switch,true,tag=去除直播礼物"
+        },
+        {
+          "key": "tags",
+          "default": true,
+          "declaration": "tags = switch,true,tag=去除新闻标签及话题"
+        },
+        {
+          "key": "activities",
+          "default": true,
+          "declaration": "activities = switch,true,tag=去除赛事快捷入口"
+        },
+        {
+          "key": "audio",
+          "default": true,
+          "declaration": "audio = switch,true,tag=去除语音直播入口"
+        },
+        {
+          "key": "topnotice",
+          "default": true,
+          "declaration": "topnotice = switch,true,tag=去除直播置顶提示"
+        },
+        {
+          "key": "livepromo",
+          "default": true,
+          "declaration": "livepromo = switch,true,tag=去除文字直播推广"
+        },
+        {
+          "key": "expert",
+          "default": true,
+          "declaration": "expert = switch,true,tag=隐藏专家栏目"
+        },
+        {
+          "key": "predict",
+          "default": true,
+          "declaration": "predict = switch,true,tag=隐藏预测栏目"
+        },
+        {
+          "key": "vip",
+          "default": true,
+          "declaration": "vip = switch,true,tag=隐藏会员栏目"
+        },
+        {
+          "key": "prize",
+          "default": true,
+          "declaration": "prize = switch,true,tag=隐藏奖金栏目"
+        },
+        {
+          "key": "hotrank",
+          "default": true,
+          "declaration": "hotrank = switch,true,tag=隐藏战报热榜"
+        },
+        {
+          "key": "playertags",
+          "default": true,
+          "declaration": "playertags = switch,true,tag=隐藏战报球员标签"
+        },
+        {
+          "key": "ratingguide",
+          "default": true,
+          "declaration": "ratingguide = switch,true,tag=隐藏评分提示"
+        },
+        {
+          "key": "words",
+          "default": true,
+          "declaration": "words = switch,true,tag=隐藏热门搜索"
+        },
+        {
+          "key": "ranks",
+          "default": true,
+          "declaration": "ranks = switch,true,tag=隐藏搜索页全部热榜"
+        },
+        {
+          "key": "page_vip",
+          "default": true,
+          "declaration": "page_vip = switch,true,tag=隐藏个人中心会员横幅"
+        },
+        {
+          "key": "games",
+          "default": true,
+          "declaration": "games = switch,true,tag=隐藏个人中心游戏中心"
+        },
+        {
+          "key": "discover",
+          "default": true,
+          "declaration": "discover = switch,true,tag=隐藏个人中心发现"
+        },
+        {
+          "key": "related",
+          "default": true,
+          "declaration": "related = switch,true,tag=隐藏文章相关推荐"
+        },
+        {
+          "key": "page_tags",
+          "default": true,
+          "declaration": "page_tags = switch,true,tag=隐藏文章球队球员标签"
+        },
+        {
+          "key": "commentrank",
+          "default": true,
+          "declaration": "commentrank = switch,true,tag=隐藏热评榜标签（试验）"
+        },
+        {
+          "key": "homegame",
+          "default": true,
+          "declaration": "homegame = switch,true,tag=隐藏首页游戏栏目"
+        },
+        {
+          "key": "splash",
+          "default": true,
+          "declaration": "splash = switch,true,tag=优化后台返回开屏广告"
+        },
+        {
+          "key": "splash_theme",
+          "default": true,
+          "declaration": "splash_theme = switch,true,tag=净化启动主题及弹窗（白闪测试）"
+        },
+        {
+          "key": "replay",
+          "default": true,
+          "declaration": "replay = switch,true,tag=隐藏赛事录像栏目"
+        },
+        {
+          "key": "overview",
+          "default": false,
+          "declaration": "overview = switch,false,tag=隐藏赛事赛况栏目"
+        },
+        {
+          "key": "matchcomment",
+          "default": false,
+          "declaration": "matchcomment = switch,false,tag=隐藏赛事评论栏目"
+        },
+        {
+          "key": "matchrating",
+          "default": false,
+          "declaration": "matchrating = switch,false,tag=隐藏赛事评分栏目"
+        },
+        {
+          "key": "matchdata",
+          "default": false,
+          "declaration": "matchdata = switch,false,tag=隐藏赛事数据栏目"
+        },
+        {
+          "key": "matchreport",
+          "default": false,
+          "declaration": "matchreport = switch,false,tag=隐藏赛事战报栏目"
+        },
+        {
+          "key": "highlights",
+          "default": false,
+          "declaration": "highlights = switch,false,tag=隐藏赛事集锦栏目"
+        },
+        {
+          "key": "matchlive",
+          "default": false,
+          "declaration": "matchlive = switch,false,tag=隐藏赛事直播栏目"
+        },
+        {
+          "key": "matchlineup",
+          "default": true,
+          "declaration": "matchlineup = switch,true,tag=隐藏赛事首发栏目"
+        },
+        {
+          "key": "matchgif",
+          "default": true,
+          "declaration": "matchgif = switch,true,tag=隐藏赛事动图栏目"
+        },
+        {
+          "key": "matchintel",
+          "default": true,
+          "declaration": "matchintel = switch,true,tag=隐藏赛事情报栏目"
+        },
+        {
+          "key": "news2",
+          "default": false,
+          "declaration": "news2 = switch,false,tag=资讯·隐藏热门"
+        },
+        {
+          "key": "news3",
+          "default": false,
+          "declaration": "news3 = switch,false,tag=资讯·隐藏足球"
+        },
+        {
+          "key": "news4",
+          "default": false,
+          "declaration": "news4 = switch,false,tag=资讯·隐藏NBA"
+        },
+        {
+          "key": "news5",
+          "default": true,
+          "declaration": "news5 = switch,true,tag=资讯·隐藏电竞"
+        },
+        {
+          "key": "news6",
+          "default": true,
+          "declaration": "news6 = switch,true,tag=资讯·隐藏中国足球"
+        },
+        {
+          "key": "news7",
+          "default": true,
+          "declaration": "news7 = switch,true,tag=资讯·隐藏中国篮球"
+        },
+        {
+          "key": "news8",
+          "default": true,
+          "declaration": "news8 = switch,true,tag=资讯·隐藏英超"
+        },
+        {
+          "key": "news9",
+          "default": true,
+          "declaration": "news9 = switch,true,tag=资讯·隐藏西甲"
+        },
+        {
+          "key": "news10",
+          "default": true,
+          "declaration": "news10 = switch,true,tag=资讯·隐藏德甲"
+        },
+        {
+          "key": "news11",
+          "default": true,
+          "declaration": "news11 = switch,true,tag=资讯·隐藏意甲"
+        },
+        {
+          "key": "news12",
+          "default": true,
+          "declaration": "news12 = switch,true,tag=资讯·隐藏欧冠"
+        },
+        {
+          "key": "news13",
+          "default": true,
+          "declaration": "news13 = switch,true,tag=资讯·隐藏亚冠精英"
+        },
+        {
+          "key": "news14",
+          "default": true,
+          "declaration": "news14 = switch,true,tag=资讯·隐藏彩经"
+        },
+        {
+          "key": "news15",
+          "default": true,
+          "declaration": "news15 = switch,true,tag=资讯·隐藏法甲"
+        },
+        {
+          "key": "news16",
+          "default": true,
+          "declaration": "news16 = switch,true,tag=资讯·隐藏网球"
+        },
+        {
+          "key": "news17",
+          "default": true,
+          "declaration": "news17 = switch,true,tag=资讯·隐藏斯诺克"
+        },
+        {
+          "key": "news18",
+          "default": true,
+          "declaration": "news18 = switch,true,tag=资讯·隐藏乒乓球"
+        },
+        {
+          "key": "news19",
+          "default": true,
+          "declaration": "news19 = switch,true,tag=资讯·隐藏羽毛球"
+        },
+        {
+          "key": "news20",
+          "default": true,
+          "declaration": "news20 = switch,true,tag=资讯·隐藏中甲"
+        },
+        {
+          "key": "news21",
+          "default": true,
+          "declaration": "news21 = switch,true,tag=资讯·隐藏76人"
+        },
+        {
+          "key": "news22",
+          "default": true,
+          "declaration": "news22 = switch,true,tag=资讯·隐藏湖人"
+        },
+        {
+          "key": "news23",
+          "default": true,
+          "declaration": "news23 = switch,true,tag=资讯·隐藏勇士"
+        },
+        {
+          "key": "news24",
+          "default": true,
+          "declaration": "news24 = switch,true,tag=资讯·隐藏火箭"
+        },
+        {
+          "key": "news25",
+          "default": true,
+          "declaration": "news25 = switch,true,tag=资讯·隐藏骑士"
+        },
+        {
+          "key": "news26",
+          "default": true,
+          "declaration": "news26 = switch,true,tag=资讯·隐藏F1"
+        },
+        {
+          "key": "news27",
+          "default": true,
+          "declaration": "news27 = switch,true,tag=资讯·隐藏开拓者"
+        },
+        {
+          "key": "news28",
+          "default": true,
+          "declaration": "news28 = switch,true,tag=资讯·隐藏精华"
+        },
+        {
+          "key": "news29",
+          "default": true,
+          "declaration": "news29 = switch,true,tag=资讯·隐藏综合"
+        },
+        {
+          "key": "news30",
+          "default": true,
+          "declaration": "news30 = switch,true,tag=资讯·隐藏专题"
+        },
+        {
+          "key": "home2",
+          "default": true,
+          "declaration": "home2 = switch,true,tag=首页·隐藏全部"
+        },
+        {
+          "key": "home3",
+          "default": false,
+          "declaration": "home3 = switch,false,tag=首页·隐藏完赛"
+        },
+        {
+          "key": "home4",
+          "default": true,
+          "declaration": "home4 = switch,true,tag=首页·隐藏专家"
+        },
+        {
+          "key": "home5",
+          "default": true,
+          "declaration": "home5 = switch,true,tag=首页·隐藏全民"
+        },
+        {
+          "key": "home6",
+          "default": false,
+          "declaration": "home6 = switch,false,tag=首页·隐藏足球"
+        },
+        {
+          "key": "home7",
+          "default": false,
+          "declaration": "home7 = switch,false,tag=首页·隐藏NBA"
+        },
+        {
+          "key": "home8",
+          "default": true,
+          "declaration": "home8 = switch,true,tag=首页·隐藏电竞"
+        },
+        {
+          "key": "home9",
+          "default": true,
+          "declaration": "home9 = switch,true,tag=首页·隐藏中国足球"
+        },
+        {
+          "key": "home10",
+          "default": true,
+          "declaration": "home10 = switch,true,tag=首页·隐藏中国篮球"
+        },
+        {
+          "key": "home11",
+          "default": true,
+          "declaration": "home11 = switch,true,tag=首页·隐藏西甲"
+        },
+        {
+          "key": "home12",
+          "default": true,
+          "declaration": "home12 = switch,true,tag=首页·隐藏英超"
+        },
+        {
+          "key": "home13",
+          "default": true,
+          "declaration": "home13 = switch,true,tag=首页·隐藏意甲"
+        },
+        {
+          "key": "home14",
+          "default": true,
+          "declaration": "home14 = switch,true,tag=首页·隐藏欧冠"
+        },
+        {
+          "key": "home15",
+          "default": true,
+          "declaration": "home15 = switch,true,tag=首页·隐藏德甲"
+        },
+        {
+          "key": "home16",
+          "default": true,
+          "declaration": "home16 = switch,true,tag=首页·隐藏法甲"
+        },
+        {
+          "key": "home17",
+          "default": true,
+          "declaration": "home17 = switch,true,tag=首页·隐藏网球"
+        },
+        {
+          "key": "home18",
+          "default": true,
+          "declaration": "home18 = switch,true,tag=首页·隐藏斯诺克"
+        },
+        {
+          "key": "home19",
+          "default": true,
+          "declaration": "home19 = switch,true,tag=首页·隐藏乒乓球"
+        },
+        {
+          "key": "home20",
+          "default": true,
+          "declaration": "home20 = switch,true,tag=首页·隐藏羽毛球"
+        },
+        {
+          "key": "home21",
+          "default": true,
+          "declaration": "home21 = switch,true,tag=首页·隐藏亚冠精英"
+        },
+        {
+          "key": "home22",
+          "default": true,
+          "declaration": "home22 = switch,true,tag=首页·隐藏中甲"
+        },
+        {
+          "key": "home23",
+          "default": true,
+          "declaration": "home23 = switch,true,tag=首页·隐藏中乙"
+        }
+      ],
+      "rewrite_count": 102,
+      "script_count": 1,
+      "rule_count": 2,
+      "mitm": [
+        "s.qiumibao.com",
+        "nc.qiumibao.com",
+        "api.qiumibao.com",
+        "dingshi2.qiumibao.com",
+        "rating.qiumibao.com",
+        "a.qiumibao.com",
+        "search.qiumibao.com",
+        "rn.qiumibao.com",
+        "info-api.qiumibao.com",
+        "headline.qiumibao.com",
+        "newsapi.qiumibao.com"
+      ],
+      "test_evidence": "development/plugins/zhibo8.md",
+      "validation": "历史缩图、球迷群真机确认；其他项分别看报告",
+      "known_issues": "新闻、微信外链、直播、列表样式需按场景保护",
+      "protect": "赛事直播、比分、新闻、图片布局",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "60e33d1822630b3cbaff471fa0646594ace5c8f0",
+      "rollback_evidence": "development/plugins/zhibo8.md",
+      "icon_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png",
+      "dependency_integrity": [
+        {
+          "path": "zhibo8_compact.js",
+          "sha256": "cd63f824eb995dff66740aa9a864ef85c4106734d6c1bdae8b4d8b56d03ffefb",
+          "blob": "e2e55e457269d0e2e2c3589809e57332b98973ce"
+        }
+      ],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "gamersky",
+      "name": "游民星空净化",
+      "date": "2026-12-11 18:17",
+      "version": "2026-12-11 18:17",
+      "formal_url": "https://loon-sunsun.vercel.app/gamersky.plugin",
+      "source": "gamersky.plugin",
+      "git_blob": "4035fcda7d44a1c9d47b28260e8bcc25905d2f6d",
+      "sha256": "2642043e770c4fe7983488db655af9631f430859c8f2234feb2e3d29a2bf968e",
+      "source_last_commit": "0aa114e46f81014cdb7a9672e5348d1650c167fe",
+      "dependencies": [
+        "gamersky.js"
+      ],
+      "dependency_reference_urls": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/gamersky.js"
+      ],
+      "dossier": "development/plugins/gamersky.md",
+      "switches": [
+        {
+          "key": "feed_compat",
+          "default": true,
+          "declaration": "feed_compat = switch,true,tag=列表压缩兼容（刷新修复）"
+        },
+        {
+          "key": "splash",
+          "default": true,
+          "declaration": "splash = switch,true,tag=去除开屏广告"
+        },
+        {
+          "key": "ads",
+          "default": true,
+          "declaration": "ads = switch,true,tag=去除广告接口"
+        },
+        {
+          "key": "related",
+          "default": true,
+          "declaration": "related = switch,true,tag=去除文章相关推荐"
+        },
+        {
+          "key": "hot",
+          "default": true,
+          "declaration": "hot = switch,true,tag=去除正在热销"
+        },
+        {
+          "key": "gamecard",
+          "default": true,
+          "declaration": "gamecard = switch,true,tag=去除文章游戏卡片"
+        },
+        {
+          "key": "banner",
+          "default": true,
+          "declaration": "banner = switch,true,tag=去除推广横幅"
+        },
+        {
+          "key": "buy",
+          "default": true,
+          "declaration": "buy = switch,true,tag=去除购买卡片"
+        },
+        {
+          "key": "collection",
+          "default": true,
+          "declaration": "collection = switch,true,tag=去除全收集工具推广"
+        },
+        {
+          "key": "qq",
+          "default": true,
+          "declaration": "qq = switch,true,tag=去除QQ群推广"
+        },
+        {
+          "key": "post_ad",
+          "default": true,
+          "declaration": "post_ad = switch,true,tag=去除文章底部及关联广告"
+        }
+      ],
+      "rewrite_count": 9,
+      "script_count": 2,
+      "rule_count": 3,
+      "mitm": [
+        "app.gamersky.com",
+        "router.gamersky.com",
+        "router*.gamersky.com"
+      ],
+      "test_evidence": "development/loon-practice/phase-7/README.md",
+      "validation": "phase7真实回放；右侧游戏刷新历史真机确认",
+      "known_issues": "分享/点赞等仍以实际验证为准；根脚本URL映射Vercel",
+      "protect": "正常搜索、游戏刷新、正文、图片和链接",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "076a4a25a878b71b2fba621a389a0e2cf6bf1072",
+      "rollback_evidence": "development/loon-practice/phase-7/README.md",
+      "icon_url": "https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/07e2de268684c4520a8771cf0f3e26e619316eec5",
+      "dependency_integrity": [
+        {
+          "path": "gamersky.js",
+          "sha256": "06136ebb90a40b3a15d3d16eff210219169fa41b5d32fe9241d21524dd22c10f",
+          "blob": "00025b5e551bbbc978219ea08048b09db343c0e3"
+        }
+      ],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "heybox",
+      "name": "小黑盒净化",
+      "date": "2026-12-15 14:22",
+      "version": "2026-12-15 14:22",
+      "formal_url": "https://loon-sunsun.vercel.app/heybox.plugin",
+      "source": "heybox.plugin",
+      "git_blob": "dd5f5aab3846ab2c91dbb9233cf1c818aef299a3",
+      "sha256": "c981795f001df6a2c240772873985f69b6bf3bf3e71da9ec34e10380144f1df8",
+      "source_last_commit": "a8ab7f3f358f462055a2ee45cd521bbcfcebbb0d",
+      "dependencies": [
+        "heybox_store.js"
+      ],
+      "dependency_reference_urls": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/heybox_store.js"
+      ],
+      "dossier": "development/plugins/heybox.md",
+      "switches": [
+        {
+          "key": "activity_card",
+          "default": true,
+          "declaration": "activity_card = switch,true,tag=隐藏文章底部活动标签"
+        },
+        {
+          "key": "search",
+          "default": true,
+          "declaration": "search = switch,true,tag=去除相关搜索"
+        },
+        {
+          "key": "tags",
+          "default": true,
+          "declaration": "tags = switch,true,tag=去除底部标签"
+        },
+        {
+          "key": "lottery",
+          "default": true,
+          "declaration": "lottery = switch,true,tag=去除作者置顶抽奖推广"
+        },
+        {
+          "key": "banner",
+          "default": true,
+          "declaration": "banner = switch,true,tag=去除热点轮播横幅"
+        },
+        {
+          "key": "hot_tabs",
+          "default": true,
+          "declaration": "hot_tabs = switch,true,tag=精简热点频道栏（保留全部）"
+        },
+        {
+          "key": "home_topics",
+          "default": true,
+          "declaration": "home_topics = switch,true,tag=隐藏首页推荐频道图标栏"
+        },
+        {
+          "key": "notify",
+          "default": true,
+          "declaration": "notify = switch,true,tag=隐藏已推荐新内容提示"
+        },
+        {
+          "key": "feed_ads",
+          "default": true,
+          "declaration": "feed_ads = switch,true,tag=去除首页推荐推广"
+        },
+        {
+          "key": "store_header",
+          "default": true,
+          "declaration": "store_header = switch,true,tag=隐藏游戏库顶部轮播推广"
+        },
+        {
+          "key": "store_shortcuts",
+          "default": true,
+          "declaration": "store_shortcuts = switch,true,tag=隐藏游戏库顶部快捷入口"
+        },
+        {
+          "key": "profile_cards",
+          "default": true,
+          "declaration": "profile_cards = switch,true,tag=隐藏个人页游戏横排卡片"
+        },
+        {
+          "key": "search_banner",
+          "default": true,
+          "declaration": "search_banner = switch,true,tag=隐藏搜索页轮播广告"
+        },
+        {
+          "key": "search_found",
+          "default": true,
+          "declaration": "search_found = switch,true,tag=隐藏搜索发现"
+        },
+        {
+          "key": "search_rank",
+          "default": true,
+          "declaration": "search_rank = switch,true,tag=隐藏搜索页热榜"
+        },
+        {
+          "key": "store_recommend",
+          "default": false,
+          "declaration": "store_recommend = switch,false,tag=隐藏为你推荐"
+        },
+        {
+          "key": "store_upcoming",
+          "default": false,
+          "declaration": "store_upcoming = switch,false,tag=隐藏即将上线"
+        },
+        {
+          "key": "store_more",
+          "default": false,
+          "declaration": "store_more = switch,false,tag=隐藏为你推荐更多"
+        },
+        {
+          "key": "store_steam",
+          "default": true,
+          "declaration": "store_steam = switch,true,tag=隐藏Steam促销"
+        },
+        {
+          "key": "store_hot",
+          "default": true,
+          "declaration": "store_hot = switch,true,tag=隐藏黑盒热销"
+        },
+        {
+          "key": "store_wall",
+          "default": true,
+          "declaration": "store_wall = switch,true,tag=隐藏安利墙"
+        },
+        {
+          "key": "store_other",
+          "default": true,
+          "declaration": "store_other = switch,true,tag=隐藏其他游戏库栏目"
+        },
+        {
+          "key": "store_single",
+          "default": true,
+          "declaration": "store_single = switch,true,tag=隐藏游戏库单张大图卡片"
+        }
+      ],
+      "rewrite_count": 19,
+      "script_count": 1,
+      "rule_count": 0,
+      "mitm": [
+        "api.xiaoheihe.cn"
+      ],
+      "test_evidence": "development/loon-practice/phase-6/README.md",
+      "validation": "phase6 HAR1327三处活动卡回放；真机待验",
+      "known_issues": "商城三实验默认关；不要混用相关搜索证据",
+      "protect": "正常游戏列表、搜索、商品与分页",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "182594e8342f5c047919c05203e49cb9a658d7c1",
+      "rollback_evidence": "development/loon-practice/phase-6/README.md",
+      "icon_url": "https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png",
+      "dependency_integrity": [
+        {
+          "path": "heybox_store.js",
+          "sha256": "1cf6d41751bfe23d01c3520a483dc947c3f7fa634a29686a81f6796ba43fdd95",
+          "blob": "95f08e2dd1f6a070cde0fb25a6f926e8beb99a92"
+        }
+      ],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家净化",
+      "date": "2026-12-11 18:18",
+      "version": "2026-12-11 18:18",
+      "formal_url": "https://loon-sunsun.vercel.app/ithome.plugin",
+      "source": "ithome.plugin",
+      "git_blob": "b32aaf7204a600d8205b87dd8d3b56a00f0bac7c",
+      "sha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb",
+      "source_last_commit": "0d7db419a1908060dbde670bc7339265efac17e5",
+      "dependencies": [],
+      "dependency_reference_urls": [],
+      "dossier": "development/plugins/ithome.md",
+      "switches": [
+        {
+          "key": "removeHongbao",
+          "default": true,
+          "declaration": "removeHongbao = switch,true,tag=去除首页红包推广,desc=开启后隐藏对应内容"
+        },
+        {
+          "key": "removeFocus",
+          "default": true,
+          "declaration": "removeFocus = switch,true,tag=去除顶部轮播横幅,desc=开启后隐藏对应内容"
+        },
+        {
+          "key": "removeAds",
+          "default": true,
+          "declaration": "removeAds = switch,true,tag=去除信息流购物广告,desc=开启后隐藏对应内容"
+        },
+        {
+          "key": "removePinned",
+          "default": true,
+          "declaration": "removePinned = switch,true,tag=去除置顶新闻,desc=开启后隐藏对应内容"
+        },
+        {
+          "key": "removeGrade",
+          "default": true,
+          "declaration": "removeGrade = switch,true,tag=去除文章评分,desc=开启后隐藏对应内容"
+        }
+      ],
+      "rewrite_count": 6,
+      "script_count": 0,
+      "rule_count": 0,
+      "mitm": [
+        "napi.ithome.com",
+        "dat.ruanmei.com"
+      ],
+      "test_evidence": "development/loon-practice/phase-8/README.md",
+      "validation": "phase8 32mask离线；旧部分真机证据缺失",
+      "known_issues": "未知商业结构留存",
+      "protect": "正常新闻、红包外普通内容",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "a7336601800aa5a433afd7f19169452047fd8bba",
+      "rollback_evidence": "development/loon-practice/phase-8/README.md",
+      "icon_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/IThome.png",
+      "dependency_integrity": [],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "sunlogin",
+      "name": "向日葵红包提醒净化",
+      "date": "2026-12-11 18:18",
+      "version": "2026-12-11 18:18",
+      "formal_url": "https://loon-sunsun.vercel.app/sunlogin.plugin",
+      "source": "sunlogin.plugin",
+      "git_blob": "31ba2bbb12568fbae9bf84269461fa85afb0128f",
+      "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7",
+      "source_last_commit": "9d965b1e86e2e4d5a105e9089f834faba3a855dc",
+      "dependencies": [],
+      "dependency_reference_urls": [],
+      "dossier": "development/plugins/sunlogin.md",
+      "switches": [],
+      "rewrite_count": 1,
+      "script_count": 0,
+      "rule_count": 0,
+      "mitm": [
+        "slapi.oray.net"
+      ],
+      "test_evidence": "development/loon-practice/phase-10/README.md",
+      "validation": "phase10 12合成，未证明expire_content",
+      "known_issues": "连接、授权及会话保护",
+      "protect": "远控正常连接、认证",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "d4b8e45e4b587f5e6fd6a44a10b8385124eeb35b",
+      "rollback_evidence": "development/loon-practice/phase-10/README.md",
+      "icon_url": "https://images-eds-ssl.xboxlive.com/image?format=source&url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxinnoSST5Nl1suiNh_Kvxn8y0aNx5Z7wie5qvors_G5R3Q2p8zLCmPgHifEfgPahP1soQG6MAn2xkERaYOGvRGM-",
+      "dependency_integrity": [],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "daysmatter",
+      "name": "倒数日去广告",
+      "date": "2026-12-11 18:18",
+      "version": "2026-12-11 18:18",
+      "formal_url": "https://loon-sunsun.vercel.app/daysmatter.plugin",
+      "source": "daysmatter.plugin",
+      "git_blob": "fb4beed543cdbaff73b5cf3d5a22976bcea6e7dd",
+      "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed",
+      "source_last_commit": "97630115f0423b5ae93a9efe9ba14eb522ea2cae",
+      "dependencies": [],
+      "dependency_reference_urls": [],
+      "dossier": "development/plugins/daysmatter.md",
+      "switches": [],
+      "rewrite_count": 5,
+      "script_count": 0,
+      "rule_count": 0,
+      "mitm": [
+        "app-cdn.2q10.com",
+        "idays-cdn.2q10.com",
+        "idaily-cdn.appcloudcdn.com"
+      ],
+      "test_evidence": "development/loon-practice/phase-11/README.md",
+      "validation": "phase11真实HAR历史原档，广告缺样本",
+      "known_issues": "绿色通知未证",
+      "protect": "正常日程、提醒",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": "81fda927cf37f10866f07ce91e32b756910dbb99",
+      "rollback_evidence": "development/loon-practice/phase-11/README.md",
+      "icon_url": "https://pic.yupoo.com/fotomag/FtyZ0Nlq/VPc2T.png",
+      "dependency_integrity": [],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "manga",
+      "name": "哔哩哔哩漫画净化",
+      "date": "2026-12-11 18:17",
+      "version": "2026-12-11 18:17",
+      "formal_url": "https://b-manga-clean.vercel.app/manga.plugin",
+      "source": "manga.plugin",
+      "git_blob": "1f95229a71a24739b928f69bccaf22b2a327a2fd",
+      "sha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0",
+      "source_last_commit": "009a7c609281a98765a3b8bdc2bb3ff042f8f64f",
+      "dependencies": [],
+      "dependency_reference_urls": [],
+      "dossier": "development/plugins/manga.md",
+      "switches": [
+        {
+          "key": "activity",
+          "default": true,
+          "declaration": "activity = switch,true,tag=隐藏活动中心"
+        },
+        {
+          "key": "skin",
+          "default": true,
+          "declaration": "skin = switch,true,tag=隐藏个性装扮"
+        },
+        {
+          "key": "goods",
+          "default": true,
+          "declaration": "goods = switch,true,tag=隐藏我的电子谷"
+        },
+        {
+          "key": "novel",
+          "default": true,
+          "declaration": "novel = switch,true,tag=隐藏看小说"
+        },
+        {
+          "key": "purchased",
+          "default": true,
+          "declaration": "purchased = switch,true,tag=隐藏我的已购"
+        },
+        {
+          "key": "community",
+          "default": true,
+          "declaration": "community = switch,true,tag=隐藏绘星社"
+        },
+        {
+          "key": "welfare",
+          "default": true,
+          "declaration": "welfare = switch,true,tag=隐藏福利中心"
+        },
+        {
+          "key": "mall",
+          "default": true,
+          "declaration": "mall = switch,true,tag=隐藏漫画商城"
+        },
+        {
+          "key": "club",
+          "default": true,
+          "declaration": "club = switch,true,tag=隐藏超漫俱乐部"
+        },
+        {
+          "key": "home_marketing",
+          "default": true,
+          "declaration": "home_marketing = switch,true,tag=隐藏首页活动角标"
+        },
+        {
+          "key": "activity_tab",
+          "default": true,
+          "declaration": "activity_tab = switch,true,tag=隐藏活动标签"
+        },
+        {
+          "key": "bubbles",
+          "default": true,
+          "declaration": "bubbles = switch,true,tag=隐藏气泡推广"
+        },
+        {
+          "key": "common_banner",
+          "default": true,
+          "declaration": "common_banner = switch,true,tag=隐藏通用推广横幅"
+        },
+        {
+          "key": "search_banner",
+          "default": true,
+          "declaration": "search_banner = switch,true,tag=隐藏搜索横幅"
+        },
+        {
+          "key": "season_info",
+          "default": true,
+          "declaration": "season_info = switch,true,tag=隐藏赛季活动信息"
+        },
+        {
+          "key": "empty_recommend",
+          "default": true,
+          "declaration": "empty_recommend = switch,true,tag=隐藏空书架推荐"
+        },
+        {
+          "key": "novel_recommend",
+          "default": true,
+          "declaration": "novel_recommend = switch,true,tag=隐藏书架小说推荐"
+        },
+        {
+          "key": "more_novel",
+          "default": true,
+          "declaration": "more_novel = switch,true,tag=隐藏小说更多推荐"
+        },
+        {
+          "key": "app_init",
+          "default": true,
+          "declaration": "app_init = switch,true,tag=拦截开屏初始化（测试）"
+        },
+        {
+          "key": "flash_list",
+          "default": true,
+          "declaration": "flash_list = switch,true,tag=拦截闪屏列表（测试）"
+        },
+        {
+          "key": "home_newcomer",
+          "default": true,
+          "declaration": "home_newcomer = switch,true,tag=隐藏首页新人标签"
+        },
+        {
+          "key": "home_new",
+          "default": true,
+          "declaration": "home_new = switch,true,tag=隐藏首页新作标签"
+        },
+        {
+          "key": "home_mall",
+          "default": true,
+          "declaration": "home_mall = switch,true,tag=隐藏首页商城标签"
+        },
+        {
+          "key": "free_traffic",
+          "default": true,
+          "declaration": "free_traffic = switch,true,tag=隐藏看漫免流量"
+        }
+      ],
+      "rewrite_count": 24,
+      "script_count": 0,
+      "rule_count": 0,
+      "mitm": [
+        "manga.bilibili.com"
+      ],
+      "test_evidence": "development/loon-practice/phase-12/README.md",
+      "validation": "phase12 14合成；未证Duo横幅/布局",
+      "known_issues": "Duo布局、横幅、付费购买保护",
+      "protect": "漫画阅读、购买/用户权益",
+      "historical_test_url": "https://manga-banner-test.vercel.app/banner.plugin",
+      "release_status": "existing_formal",
+      "rollback": "5debcb0f5056b907025963e76d2852e3aeaf4a1e",
+      "rollback_evidence": "development/loon-practice/phase-12/README.md",
+      "icon_url": "https://b-manga-clean.vercel.app/manga-icon.png",
+      "dependency_integrity": [],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "yinxiang",
+      "name": "印象笔记净化",
+      "date": "2026-12-22 20:39",
+      "version": "2026-12-22 20:39",
+      "formal_url": "https://loon-sunsun.vercel.app/yinxiang.plugin",
+      "source": "development/snapshots/2026-12-22/yinxiang-mitm-2039/candidate.plugin",
+      "git_blob": "32b0d293084ce1666a8e187fb13cfa96de0a9969",
+      "sha256": "99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9",
+      "source_last_commit": "a6932ccdc011051ef5fcd981937498bc3cd14718",
+      "dependencies": [
+        "yinxiang_promo.js"
+      ],
+      "dependency_reference_urls": [
+        "https://loon-sunsun.vercel.app/yinxiang_promo.js"
+      ],
+      "dossier": "development/plugins/yinxiang.md",
+      "switches": [
+        {
+          "key": "hide_banner",
+          "default": true,
+          "declaration": "hide_banner = switch,true,tag=去除首页会员横幅"
+        },
+        {
+          "key": "hide_badge",
+          "default": true,
+          "declaration": "hide_badge = switch,true,tag=隐藏我的推广红点（试验）"
+        }
+      ],
+      "rewrite_count": 1,
+      "script_count": 1,
+      "rule_count": 0,
+      "mitm": [
+        "app.yinxiang.com",
+        "config.app.yinxiang.com"
+      ],
+      "test_evidence": "development/snapshots/2026-12-22/yinxiang-mitm-2039/",
+      "validation": "12/22 20:39 63离线、175字段保护、30线上资源回读",
+      "known_issues": "智能推荐原生/远端未证；关抓包待真机，根plugin过期",
+      "protect": "笔记编辑、同步、认证、会员",
+      "historical_test_url": null,
+      "release_status": "existing_formal",
+      "rollback": null,
+      "rollback_evidence": "development/snapshots/2026-12-22/yinxiang-mitm-2039/",
+      "icon_url": "https://loon-sunsun.vercel.app/yinxiang-icon.png",
+      "dependency_integrity": [
+        {
+          "path": "yinxiang_promo.js",
+          "sha256": "3ea34fe59cd89b1cdc28b281cffd0724628a2492978cdd56c26afbaf11cef721",
+          "blob": "6e3687847019d474e253f1ffb8689d2055584f54"
+        }
+      ],
+      "rollback_file": "development/snapshots/2026-12-22/yinxiang-mitm-2039/rollback.plugin",
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "qiyou",
+      "name": "奇游加速器净化",
+      "date": "2026-12-23 06:16",
+      "version": "2026-12-23 06:16",
+      "formal_url": "https://loon-sunsun.vercel.app/qiyou.plugin",
+      "source": "qiyou.plugin",
+      "git_blob": "8f2d814cdbc8e6dcc3cca23e87e9088b3c4f66e4",
+      "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e",
+      "source_last_commit": "2d99eaf42aa54aa41765d433a119ef277b74f08c",
+      "dependencies": [],
+      "dependency_reference_urls": [],
+      "dossier": "development/plugins/qiyou.md",
+      "switches": [
+        {
+          "key": "home_banner",
+          "default": true,
+          "declaration": "home_banner = switch,true,tag=去除首页横幅广告,desc=关闭立即恢复原接口数据"
+        },
+        {
+          "key": "home_shortcuts",
+          "default": true,
+          "declaration": "home_shortcuts = switch,true,tag=去除首页快捷入口,desc=关闭立即恢复原接口数据"
+        },
+        {
+          "key": "home_hot",
+          "default": true,
+          "declaration": "home_hot = switch,true,tag=去除首页热游推荐（实验）,desc=与热门榜共用接口，若需显示热门榜可关闭此项"
+        },
+        {
+          "key": "profile_banner",
+          "default": true,
+          "declaration": "profile_banner = switch,true,tag=去除个人中心推广横幅,desc=关闭立即恢复原接口数据"
+        },
+        {
+          "key": "profile_tools",
+          "default": true,
+          "declaration": "profile_tools = switch,true,tag=去除个人中心常用工具（实验）,desc=清空服务端工具列表；本地客服入口待真机确认"
+        }
+      ],
+      "rewrite_count": 7,
+      "script_count": 0,
+      "rule_count": 0,
+      "mitm": [
+        "api.qiyou.cn"
+      ],
+      "test_evidence": "development/plugins/qiyou.md",
+      "validation": "12/23 06:16 602真实HAR/672合成；真机待验",
+      "known_issues": "热门榜共享接口、客服本地控件可能保留",
+      "protect": "加速、地区、会员、游戏列表",
+      "historical_test_url": null,
+      "release_status": "online_candidate_pending_device",
+      "rollback": null,
+      "rollback_evidence": "development/plugins/qiyou.md",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/57/b8/2957b83d-0743-cb7d-4cc5-f598b979edfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "dependency_integrity": [],
+      "rollback_file": null,
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    },
+    {
+      "id": "weibo",
+      "name": "微博净化",
+      "date": "2026-12-22 21:50",
+      "version": "2026-12-22 21:50",
+      "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+      "source": "development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin",
+      "git_blob": "27a576b1ba007a2b378739947c17659b903a08f8",
+      "sha256": "a46f266a93c9fec1395f0b5c028fea17ba901fafa2ca40a4ee6d30682ac4b024",
+      "source_last_commit": "e2aa206a3a902aaffaa7973a3c81ae80563db34d",
+      "dependencies": [
+        "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
+        "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js"
+      ],
+      "dependency_reference_urls": [
+        "https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612221810",
+        "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup-v202612222150.js?v=202612222150"
+      ],
+      "dossier": "development/plugins/weibo-detail-ad.md",
+      "switches": [
+        {
+          "key": "weibo_detail_related_comments",
+          "default": true,
+          "declaration": "weibo_detail_related_comments = switch,true,tag=隐藏详情页相关评论整栏（实验）"
+        },
+        {
+          "key": "weibo_feed_hot_comment",
+          "default": true,
+          "declaration": "weibo_feed_hot_comment = switch,true,tag=隐藏首页推荐流热评整栏（实验）"
+        },
+        {
+          "key": "weibo_search_ads",
+          "default": true,
+          "declaration": "weibo_search_ads = switch,true,tag=隐藏搜索结果广告整条"
+        },
+        {
+          "key": "weibo_search_lottery",
+          "default": true,
+          "declaration": "weibo_search_lottery = switch,true,tag=隐藏搜索帖子抽奖公示横条"
+        },
+        {
+          "key": "weibo_search_realtime_floor",
+          "default": true,
+          "declaration": "weibo_search_realtime_floor = switch,true,tag=隐藏综合搜索底部实时微博讨论浮条"
+        },
+        {
+          "key": "weibo_search_top_modules",
+          "default": true,
+          "declaration": "weibo_search_top_modules = switch,true,tag=隐藏综合搜索页头部推荐与AI回答整区"
+        },
+        {
+          "key": "weibo_detail_ai_poll",
+          "default": true,
+          "declaration": "weibo_detail_ai_poll = switch,true,tag=隐藏详情页AI观点总结投票整卡"
+        },
+        {
+          "key": "weibo_search_related",
+          "default": true,
+          "declaration": "weibo_search_related = switch,true,tag=隐藏搜索页相关搜索整栏"
+        },
+        {
+          "key": "weibo_feed_activity_chips",
+          "default": true,
+          "declaration": "weibo_feed_activity_chips = switch,true,tag=隐藏首页推荐流底部全部标签（实验）"
+        },
+        {
+          "key": "weibo_feed_rec",
+          "default": true,
+          "declaration": "weibo_feed_rec = switch,true,tag=隐藏首页荐读广告卡（实验）"
+        },
+        {
+          "key": "weibo_feed_brand_ad",
+          "default": true,
+          "declaration": "weibo_feed_brand_ad = switch,true,tag=隐藏首页品牌推荐广告（实验）"
+        },
+        {
+          "key": "weibo_detail_fan_banner",
+          "default": true,
+          "declaration": "weibo_detail_fan_banner = switch,true,tag=隐藏详情页铁粉参与互动横栏（实验）"
+        },
+        {
+          "key": "weibo_detail_related_author",
+          "default": true,
+          "declaration": "weibo_detail_related_author = switch,true,tag=隐藏详情页相关推荐作者卡（实验）"
+        },
+        {
+          "key": "weibo_feed_comment_guide",
+          "default": true,
+          "declaration": "weibo_feed_comment_guide = switch,true,tag=隐藏首页卡片里的快捷评论框（实验）"
+        },
+        {
+          "key": "weibo_author_purchase_comment",
+          "default": true,
+          "declaration": "weibo_author_purchase_comment = switch,true,tag=隐藏明确带商业标记的博主购买评论（实验）"
+        },
+        {
+          "key": "weibo_post_hot_search",
+          "default": true,
+          "declaration": "weibo_post_hot_search = switch,true,tag=隐藏帖子下方热搜讨论标签（实验）"
+        },
+        {
+          "key": "weibo_post_hot_rank",
+          "default": true,
+          "declaration": "weibo_post_hot_rank = switch,true,tag=隐藏帖子下方热文指数（热文／爆文）（实验）"
+        },
+        {
+          "key": "weibo_post_store",
+          "default": true,
+          "declaration": "weibo_post_store = switch,true,tag=隐藏帖子下方作者橱窗（实验）"
+        },
+        {
+          "key": "weibo_robot_summary",
+          "default": true,
+          "declaration": "weibo_robot_summary = switch,true,tag=隐藏评论列表中的罗伯特总结卡片（实验）"
+        },
+        {
+          "key": "weibo_reply_rec",
+          "default": true,
+          "declaration": "weibo_reply_rec = switch,true,tag=去除二级回复荐读卡片（实验）"
+        },
+        {
+          "key": "weibo_block_tip",
+          "default": true,
+          "declaration": "weibo_block_tip = switch,true,tag=隐藏评论区博主拉黑提示条（实验）"
+        },
+        {
+          "key": "weibo_reply_ad",
+          "default": true,
+          "declaration": "weibo_reply_ad = switch,true,tag=去除二级回复广告（实验）"
+        },
+        {
+          "key": "weibo_profile_ai_companion",
+          "default": true,
+          "declaration": "weibo_profile_ai_companion = switch,true,tag=隐藏「我」页AI角色伴聊推广卡"
+        },
+        {
+          "key": "weibo_profile_promo",
+          "default": false,
+          "declaration": "weibo_profile_promo = switch,false,tag=移除「我」页推广（独立测试）"
+        },
+        {
+          "key": "weibo_profile_circled",
+          "default": false,
+          "declaration": "weibo_profile_circled = switch,false,tag=隐藏快捷入口、最近看过的人和任务区（需打开上方开关）"
+        },
+        {
+          "key": "weibo_profile_more",
+          "default": true,
+          "declaration": "weibo_profile_more = switch,true,tag=隐藏「更多功能」"
+        },
+        {
+          "key": "weibo_iron_fan",
+          "default": true,
+          "declaration": "weibo_iron_fan = switch,true,tag=隐藏评论区「查看我的铁粉关系」（实验）"
+        },
+        {
+          "key": "detail_extras",
+          "default": true,
+          "declaration": "detail_extras = switch,true,tag=隐藏详情热文指数和分享横栏（实验）"
+        },
+        {
+          "key": "detail_ad",
+          "default": true,
+          "declaration": "detail_ad = switch,true,tag=去掉正文与评论间广告（实验）"
+        }
+      ],
+      "rewrite_count": 21,
+      "script_count": 2,
+      "rule_count": 0,
+      "mitm": [
+        "api.weibo.cn"
+      ],
+      "test_evidence": "development/snapshots/2026-12-22/weibo-detail-2150/",
+      "validation": "12/22 21:50 两份HAR共1591交换，11 JS+15 jq回归，31线上资源回读；真机待验",
+      "known_issues": "正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈",
+      "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
+      "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
+      "release_status": "production_compatibility_subscription",
+      "rollback": null,
+      "rollback_evidence": "development/snapshots/2026-12-22/weibo-detail-2150/",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "dependency_integrity": [
+        {
+          "path": "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
+          "sha256": "c253ab80f5a9cb3d77d56afde8d5282c205f4f2ae97f9f5223402e39225ddd53",
+          "blob": "157a14a0ea7f7fed61f42acdbe7c85cd4f60a8aa"
+        },
+        {
+          "path": "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js",
+          "sha256": "01528fb82e753676c6c83f3b8bed2f82d5cbeec6bf66ca815777a38ad14468af",
+          "blob": "f472a2ab366fa529f40c8a72c2274131176d9841"
+        }
+      ],
+      "rollback_file": "development/snapshots/2026-12-22/weibo-detail-2150/rollback.plugin",
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+    }
+  ]
+}

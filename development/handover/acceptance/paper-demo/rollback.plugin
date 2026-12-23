@@ -1,0 +1,4 @@
+#!name = Paper Demo APP 净化（合成回滚）
+#!desc = 不拦截任何请求；禁用或删除候选可等效回滚。
+[Argument]
+hide_demo = switch,false,tag=关闭合成实验

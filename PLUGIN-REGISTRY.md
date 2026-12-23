@@ -1,0 +1,22 @@
+# 现行插件注册表
+初版基线 187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba（Git源码/当前部署树只读检查），主域名33/33资源树 READY；奇游为线上候选、尚未真机转正，其他现行入口以各自证据为准；读取未重新发布。具体开关/默认、精确MitM、脚本URL、源码blob及SHA256见 [机器可读登记表](development/handover/plugin-registry.json)；完整规则直接读各源文件，旧日志不覆盖。数字仅来自当前源，不代替真机。
+
+|插件/版本|正式订阅|源码/档案|开关/Rewrite/Script/MitM|最近验收与已知问题|
+|---|---|---|---|---|
+|虎扑净化 0.2.0|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|42/50/2/3|06:59正式0.2.0；原 0.2.0-test 已晋级，不叠加；湿乎乎/帖子异常；双会员本地未证；合并后真机待验|
+|直播吧净化 2026-12-16 09:05|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|92/102/1/11|历史缩图、球迷群真机确认；其他项分别看报告；新闻、微信外链、直播、列表样式需按场景保护|
+|游民星空净化 2026-12-11 18:17|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|11/9/2/3|phase7真实回放；右侧游戏刷新历史真机确认；分享/点赞等仍以实际验证为准；根脚本URL映射Vercel|
+|小黑盒净化 2026-12-15 14:22|[正式/现行](https://loon-sunsun.vercel.app/heybox.plugin)|[源码](heybox.plugin) · [档案](development/plugins/heybox.md)|23/19/1/1|phase6 HAR1327三处活动卡回放；真机待验；商城三实验默认关；不要混用相关搜索证据|
+|IT之家净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/ithome.plugin)|[源码](ithome.plugin) · [档案](development/plugins/ithome.md)|5/6/0/2|phase8 32mask离线；旧部分真机证据缺失；未知商业结构留存|
+|向日葵红包提醒净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/sunlogin.plugin)|[源码](sunlogin.plugin) · [档案](development/plugins/sunlogin.md)|0/1/0/1|phase10 12合成，未证明expire_content；连接、授权及会话保护|
+|倒数日去广告 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/daysmatter.plugin)|[源码](daysmatter.plugin) · [档案](development/plugins/daysmatter.md)|0/5/0/3|phase11真实HAR历史原档，广告缺样本；绿色通知未证|
+|哔哩哔哩漫画净化 2026-12-11 18:17|[正式/现行](https://b-manga-clean.vercel.app/manga.plugin)|[源码](manga.plugin) · [档案](development/plugins/manga.md)|24/24/0/1|phase12 14合成；未证Duo横幅/布局；Duo布局、横幅、付费购买保护|
+|印象笔记净化 2026-12-22 20:39|[正式/现行](https://loon-sunsun.vercel.app/yinxiang.plugin)|[源码](development/snapshots/2026-12-22/yinxiang-mitm-2039/candidate.plugin) · [档案](development/plugins/yinxiang.md)|2/1/1/2|12/22 20:39 63离线、175字段保护、30线上资源回读；智能推荐原生/远端未证；关抓包待真机，根plugin过期|
+|奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
+|微博净化 2026-12-22 21:50|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-22/weibo-detail-2150/candidate.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/21/2/1|12/22 21:50 两份HAR共1591交换，11 JS+15 jq回归，31线上资源回读；真机待验；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
+
+## 特别说明
+- 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
+- 测试/回滚清单继续使用 [部署档案](development/DEPLOYMENT.md)、[源码历史](development/SOURCE_INDEX.md)、[逐轮交接](development/HANDOFF.md) 和 Git。旧测试即使 READY 也不是建议安装：虎扑 forum/player-tags/reply-sort/stability/transport、vip-card/image-size/topic-clean/search-hint/video-tab 各测试域名保留于档案；抖音 V3独立测试回滚后效果未证，URL https://douyin-clean-test.vercel.app/douyin.plugin，源码 development/tests/douyin-v3.plugin 与 douyin-v3-card.js；视频播放须保护。漫画横幅两测试地址不可混同。
+- 腾讯视频已经停止，旧V1–V4及外部加载器只保留历史（见 [txvideo](development/plugins/txvideo.md)），绝不恢复旧订阅。微信、淘宝、淘宝闪购、壁纸、其他参考并非现行正式插件；同目录对应档案，缺失资料明示。GPT会话测试和连接测试属于辅助工具而非正式净化订阅；[GPT会话](development/plugins/gpt-session/README.md)、[连接测试](连接测试.plugin)。
+- 图标：部分生产二进制未在仓库根文件，保留实际官方/线上URL与历史部署UID；许可不明不重新打包，在线正式资源以已授权读取核对。

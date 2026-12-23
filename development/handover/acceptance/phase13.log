@@ -1,0 +1,45 @@
+✔ exact context or untouched malformed, close variants, phase, encoding, MIME and writer (7.672437ms)
+✔ exceptions, invalid output, budget all preserve original (2.861476ms)
+✔ preflight enforces version, frozen artifact SHA and development only (3.872435ms)
+✔ single exact route detects rewrite/script, order and competing script (12.162361ms)
+✔ request terminal can affect later response, different paths do not (2.070776ms)
+✔ opaque regex unknown never evaluated or echoed; headers not body writer (2.86571ms)
+✔ known mutually exclusive switches, and caller-provided mute (1.913445ms)
+✔ capability floors are documented minimums, unknowns not admitted (0.977984ms)
+✔ invalid/ambiguous routes, duplicate IDs and row+findings budget (3.339098ms)
+✔ strict flags accept only declared boolean defaults and own overrides (5.939752ms)
+✔ accessor and inherited options never execute or enable (2.631726ms)
+✔ flat adapter filters only the explicit row and preserves old metadata and controls (5.535011ms)
+✔ different synthetic adapter includes numeric slots and nested marker (0.724271ms)
+✔ unknown/missing/untrusted markers, user text, and all non-boolean protect values remain (3.929386ms)
+✔ excluded prototype/constructor paths, sparse, inherited and wrong segment type preserve (0.446667ms)
+✔ prototype keys and duplicate keys, including escaping equivalents, refuse whole input (1.115788ms)
+✔ wrong root, malformed grammar, depth / bytes / nodes / arrays fail open (31.92599ms)
+✔ all-target, empty target, off, unknown option and unchanged source return closest exact input (2.180977ms)
+✔ changed array keeps survivor literal, outside formatting and oversized integer lexemes (0.780056ms)
+✔ adapter metadata is trusted scope; ambiguous selectors or accessors rejected (0.318042ms)
+✔ nested arrays/strings and jq-style large data have bounded structural tree (0.159329ms)
+✔ IT display requires type and badge; editorial/unknown stay exact (5.533699ms)
+✔ Gamersky two known markers must align; unrelated types, truthy string and null stay (3.075463ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 541.902786
+test_base64_canonical (test_safe_codecs.CodecTests.test_base64_canonical) ... ok
+test_gzip_exact_output_limit (test_safe_codecs.CodecTests.test_gzip_exact_output_limit) ... ok
+test_gzip_integrity_and_member_policy (test_safe_codecs.CodecTests.test_gzip_integrity_and_member_policy) ... ok
+test_toy_id_uint32_bounds_and_utf8 (test_safe_codecs.CodecTests.test_toy_id_uint32_bounds_and_utf8) ... ok
+test_toy_invalid_inputs (test_safe_codecs.CodecTests.test_toy_invalid_inputs) ... ok
+test_toy_known_layout (test_safe_codecs.CodecTests.test_toy_known_layout) ... ok
+test_toy_valid_reverse_field_order (test_safe_codecs.CodecTests.test_toy_valid_reverse_field_order) ... ok
+test_unknown_formats_do_not_sniff (test_safe_codecs.CodecTests.test_unknown_formats_do_not_sniff) ... ok
+test_utf8_strict_and_capped (test_safe_codecs.CodecTests.test_utf8_strict_and_capped) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
