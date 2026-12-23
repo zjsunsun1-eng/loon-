@@ -2,37 +2,43 @@
 
 - **插件名**：`菜鸟净化`
 - **文件**：`cainiao.plugin`（纯 Loon 3.5.4 `response.json.jq` 实现，无外部 JS 依赖）
-- **发布状态**：**正式已上线；真机待使用反馈**：[安装](https://loon-sunsun.vercel.app/cainiao.plugin)
-- **抓包来源**：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927405211`（北京时间 `2026-12-23 18:43` 上传，`26,527,149` bytes，兼容总索引 commit `48f541fba014ee783f0118126ab2a3362fb4973d`）
+- **发布状态**：**待小菲菲通过 Vercel (`loon-sunsun`) 发布上线并完成真机验收**
+- **抓包来源**：
+  - 最新：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927845349`（北京时间 `2026-12-23 20:15:03` 上传，`18,911,627` bytes，兼容总索引 commit `668b160209c994a658953886e1ed9a0a780ce32f`）
+  - 基线：`zjsunsun1-eng/loon-har-assistant` 私有附件 `asset_id: 927405211`（北京时间 `2026-12-23 18:43` 上传，`26,527,149` bytes，兼容总索引 commit `48f541fba014ee783f0118126ab2a3362fb4973d`）
 - **安全说明**：本插件及本档案不含任何原始抓包、Cookie、Token 或个人数据。
 
 ## 开关与证据映射
 
 | 开关 | 默认 | 目标接口 | 精确匹配结构 | 说明 |
 | --- | --- | --- | --- | --- |
-| `cainiao_home_icons` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch/1.0` (`s0031`) | `.data.data` 数组中 `.key == "app"` 且 `.config.type == "icons_2025"` | 移除截图红圈金刚区快捷入口行（取包裹/寄包裹/裹酱/笔笔返/同城闪送等） |
-| `cainiao_home_banner` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch/1.0` (`s0031`) | `.data.data` 数组中 `.key == "todo"` 且 `.config.type == "banner_area_2025"`，过滤 `pitId == "2489"` / `type == "banner"` / `linkUrl` 含 `running-man` 的条目，清空后移除空模块 | 移除截图红圈跑腿推广横幅（`点击立得20元券 免费叫跑腿`） |
-| `cainiao_feed_ads` | `true` | `POST netflow-mtop.cainiao.com/gw/mtop.cainiao.guoguo.nbnetflow.ads.index.cn/1.0` (`s0010`/`s0011`) | `.data.result[]` 中 `FlyAd` / `feeds_sdk_server_bidding_ad` / `adSourceDesc == "广告"` | 移除首页信息流广告（实验） |
-| `cainiao_red_packet_ad` | `true` | `POST netflow-mtop.cainiao.com/gw/mtop.cainiao.guoguo.nbnetflow.ads.batch.show.v2.cn/1.0` (`s0008`) | `.data["2114#0"][]` 中 `activityId == "feedsRedPacketActivity"` | 移除首页红包推广活动（实验） |
-| `cainiao_taobao_auth_tip` | `false` | `ads.batch.show.v2.cn` (`s0008`) 与 `e2e.engine.page.fetch` (`s0030`) | `pitId == "1018"` (`authType == "2"` / `modalList`) | 可选隐藏未授权淘宝包裹提示卡（默认关闭） |
+| `cainiao_splash_ads` | `true` | `GET netflow-mtop.cainiao.com/gw/mtop.cainiao.guoguo.nbnetflow.ads.show.cn/1.0` (`s0050`/`s0051`) | `pitId == "553"` 下移除 `FlyAd` / `splashAdCategory` / `splash` / `preload_cn_` / `invalid_preloaded_ads`，并将 `forbidSplashAdInfo.forbid` 设为 `"true"` | 屏蔽开屏广告与预加载广告（保留 `pitId == "1287"` 灰度配置） |
+| `cainiao_home_icons` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch/1.0` (`s0031`) | `.data.data` 数组中 `.key == "app"` 且 `.config.type == "icons_2025"` | 移除首页金刚区快捷入口行（取包裹/寄包裹/裹酱/笔笔返/同城闪送等） |
+| `cainiao_home_banner` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch/1.0` (`s0031`) | `.data.data` 数组中 `.key == "todo"` 且 `.config.type == "banner_area_2025"`，过滤 `pitId == "2489"` / `type == "banner"` / `linkUrl` 含 `running-man` 的条目，清空后移除空模块 | 移除首页跑腿推广横幅（`点击立得20元券 免费叫跑腿`） |
+| `cainiao_feed_ads` | `true` | `POST netflow-mtop.cainiao.com/gw/mtop.cainiao.guoguo.nbnetflow.ads.index.cn/1.0` (`s0010`/`s0011` 旧基线) | `.data.result[]` 中 `FlyAd` / `feeds_sdk_server_bidding_ad` / `adSourceDesc == "广告"` | 移除首页信息流广告（实验） |
+| `cainiao_red_packet_ad` | `true` | `ads.batch.show.v2.cn/1.0` (`2114#0`) 与 `ads.show.cn/1.0` (`s0010` `pitId == "2117"`) | `activityId == "feedsRedPacketActivity"` | 移除首页红包推广与浮层活动（实验） |
+| `cainiao_profile_vip` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | `del(.data.data.vip, .data.data.banner)` | 隐藏「我的」`V2 萌新会员` 横条与底部推广横幅（如 `已为您申请包裹超时补贴`） |
+| `cainiao_profile_share_earn` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | `del(.data.data.packageArea.data["packageArea-share"])` | 隐藏「我的」常用功能中的 `分享赚现金`（严格保留 `packageArea-report` 包裹账单） |
+| `cainiao_profile_wallet` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | `del(.data.data.wallet)` | 隐藏「我的」`我的钱包 | 绿色回收` 推广横条 |
+| `cainiao_profile_activity` | `true` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | `del(.data.data.activity)` | 隐藏「我的」`热门活动` 整区（红包乐园、欢乐赢红包、地图寻宝、双11万人团） |
+| `cainiao_profile_asset` | `false` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | `del(.data.data.asset)` | 可选隐藏「我的」顶部 4 图标资产栏（积分商城/超时享/红包卡券/寄件优惠，默认关闭） |
+| `cainiao_profile_order_extra` | `false` | `GET e2e-mtop.cainiao.com/gw/mtop.cainiao.app.e2e.engine.page.fetch.cn/1.0` (`s0026`) | 过滤 `order` 内 `type == "gouwu"` 与 `type == "huishou"` | 可选隐藏「我的订单」中的购物订单与回收订单（默认关闭，保留 `jijian` 物流订单） |
+| `cainiao_taobao_auth_tip` | `false` | `ads.batch.show.v2.cn` 与 `e2e.engine.page.fetch` | `pitId == "1018"` (`authType == "2"` / `modalList`) | 可选隐藏未授权淘宝包裹提示卡（默认关闭） |
 
 ## 正常业务保护
 
-- 保留 `e2e.engine.page.fetch` 中的 `header` (`search_2025`)、`switch` (`1223`) 及底部导航 `2240`~`2249`（`s0032`，因 `.data.data` 为对象而非数组，不会被首页数组规则命中）。
-- 保留 `ads.batch.show.v2.cn` 中的 `1223#0` (`home_switch`) 与 `2459#0` (`Home202510`)。
-- 不拦截、不修改 `caps-mtop.cainiao.com` 包裹管理接口（`querypackagedynlist.cn`、`config.query.cn`、`package.sync`）。
+- **「我的」页面**：保留 `header`（头像、昵称、出库码、设置、常用驿站）、常用功能核心入口（手机号、我的亲友、地址簿、我的客服、我的包裹、`packageArea-report` 包裹账单）、`order` 下的 `jijian` 物流订单，以及默认保留 `asset` 资产栏。
+- **首页与底层**：保留 `header` (`search_2025`)、`switch` (`1223`)、底部导航 `2240`~`2249`、`1223#0` (`home_switch`)、`2459#0` (`Home202510`)、`ads.show.cn` 的 `pitId == "1287"` 灰度配置及 `v1.1` 接口。
+- **包裹接口**：不拦截、不修改 `caps-mtop.cainiao.com` 包裹管理接口（`querypackagedynlist.cn`、`config.query.cn`、`package.sync`）。
 
 ## 离线回归测试（`jq-1.6`）
 
-- 9/9 项离线验证全部通过：`s0031` 金刚区与跑腿横幅精确移除、非跑腿 `todo` 保留、`s0032` 底部导航无损、`s0030` 弹窗默认无损及可选开关仅清 `1018`、`s0010`/`s0011` 仅移除 `FlyAd`、`s0008` 仅清 `2114#0` 红包并保留 `1223#0`/`2459#0`、`s0007` 空响应无损、`s0023` 包裹列表 URL 不被匹配。
+- 14/14 项离线回归测试全部通过：覆盖 `s0050` 开屏广告与预加载 SDK 广告、`s0051` 无效预加载清理与 `forbidSplashAdInfo.forbid = "true"`、`s0010` 红包浮层、`s0011` 灰度保留、`s0025` v1.1 无损、`s0026`「我的」默认与可选开关全组合、既有首页金刚区/跑腿/底部导航/信息流/红包/授权提示规则，以及 `caps-mtop` 包裹接口不命中。
 
 ## 发布与真机验收清单（交小菲菲 / Vercel）
 
-1. 将 `cainiao.plugin` 发布到 `loon-sunsun` 项目（可选补充官方菜鸟 App Store `#!icon=`）。
-2. 真机安装后核对：
-   - 首页金刚区快捷入口行与「20元券 免费叫跑腿」横幅已消失且无空白占位；
-   - 顶部搜索栏、`查包裹 / 寄退包裹·0` 标签栏、底部 5 个导航 tab 与正常包裹列表完整可用；
-   - 若出现异常，可单独关闭对应实验开关快速定位。
-
-## 首次正式发布记录
-- 2026-12-23 20:07：菜鸟净化首次正式发布，Gemini 交付 commit 463cfaa77ab7849618638601bc7246c45259bffe；18:43上传原始 HAR 26,527,149字节、兼容索引48f541fba014ee783f0118126ab2a3362fb4973d。沿用其9/9 jq离线验收，不复跑；正式仅追加Apple CDN 512×512图标和19:57元数据，5开关/6 Rewrite/0 Script/2精确MitM不改。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin；预览 dpl_6WZnCpUs83FZGabdb7e7R7mfFS4G、正式 dpl_7CT5ANCCwZFeKwFh4YNTRvzCv5T2 均READY/HTTP200且全文一致，主域名指向正式，34资源仅新增cainiao.plugin，原33 UID完全不变。Git blob 7a3d0210d6eabff5d85a6d6531e5f91ec0154ac4、SHA-256 eb6a2d0ba5506cdb8cf6fa581aa306ab9f0179bd511489c4f0617d1af65d3574；首次发布，回滚优先用户停用菜鸟或单文件恢复（无旧菜鸟文件），旧生产 dpl_Ft4s1agyufxLJpJXryeBUk3vp1yK 备份；真机待使用反馈，不重复专项验证。证据 development/snapshots/2026-12-23/cainiao-release/evidence.json。
+1. 将更新后的 `cainiao.plugin` 发布到 `loon-sunsun` 项目（`[Mitm]` 主机名无新增，仍为 `e2e-mtop.cainiao.com, netflow-mtop.cainiao.com`）。
+2. 真机安装后建议先杀进程冷启动验证：
+   - 开屏广告是否消失（若客户端有本地缓存开屏图，需清一次缓存或等待下一次请求刷新）；
+   - 「我的」页面会员横条、分享赚现金、绿色回收、热门活动整区与底部补贴推广卡已消失，且头像/出库码/常用驿站/包裹账单/物流订单正常；
+   - 首页金刚区快捷入口与跑腿横幅保持隐藏，顶部搜索栏与底部导航正常。
