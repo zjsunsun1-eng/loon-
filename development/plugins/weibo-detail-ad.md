@@ -232,3 +232,7 @@ Vercel `dpl_DKDnuSMQ9wNeTa4AJUuN1yBp7aAz` READY；30 文件响应 HTTP 200、发
 [研发、测试与回滚](../snapshots/2026-12-22/weibo-detail-2150/README.md)。21:32:12、21:39:15两份实包，共1591网络记录。定位相关评论228/143组及10条supp评论、推荐关注4/143/30组、汇川内层222广告、首页comment_summary。保留旧开关及MitM；新增两独立默认开关，已有关注/广告沿原开关；真实原始/当前回放无正常内容差异。最终严格补充ad_from_comment===true，31个真实标志均符合，11组末版JS与15组jq合成测试通过。Loon真机待验。
 
 已上线：dpl_2MK3XC1G3rnHxiph2ytcmaiSWatj READY；31/31线上资源字节回读，29旧资源完全不变、只更新微博主插件和新增独立版本JS，带版本参数实读一致。原19:18回滚保留；iPhone真机待验。
+
+## 2026-12-23 13:30 微博最新微博同步净化（独立线上测试，未转正）
+- [候选/基线/工具/回放证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-latest-1330)；[测试订阅](https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin)。
+- 上传13:29:51，282请求；四条原推荐专用规则扩展精准最新接口，80单规则+10链式实包、168离线断言通过。最新3广告+12荐读+6组标签清理，75正常状态保留；快捷评论未知类型不扩判，热评实样未出现，待真机。旧测试资源保留，正式21:50字节不变；禁叠加，关闭测试恢复正式，未批准不转正。

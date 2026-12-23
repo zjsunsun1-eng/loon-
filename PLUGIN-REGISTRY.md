@@ -20,3 +20,7 @@
 - 测试/回滚清单继续使用 [部署档案](development/DEPLOYMENT.md)、[源码历史](development/SOURCE_INDEX.md)、[逐轮交接](development/HANDOFF.md) 和 Git。旧测试即使 READY 也不是建议安装：虎扑 forum/player-tags/reply-sort/stability/transport、vip-card/image-size/topic-clean/search-hint/video-tab 各测试域名保留于档案；抖音 V3独立测试回滚后效果未证，URL https://douyin-clean-test.vercel.app/douyin.plugin，源码 development/tests/douyin-v3.plugin 与 douyin-v3-card.js；视频播放须保护。漫画横幅两测试地址不可混同。
 - 腾讯视频已经停止，旧V1–V4及外部加载器只保留历史（见 [txvideo](development/plugins/txvideo.md)），绝不恢复旧订阅。微信、淘宝、淘宝闪购、壁纸、其他参考并非现行正式插件；同目录对应档案，缺失资料明示。GPT会话测试和连接测试属于辅助工具而非正式净化订阅；[GPT会话](development/plugins/gpt-session/README.md)、[连接测试](连接测试.plugin)。
 - 图标：部分生产二进制未在仓库根文件，保留实际官方/线上URL与历史部署UID；许可不明不重新打包，在线正式资源以已授权读取核对。
+
+## 2026-12-23 13:30 微博最新微博同步净化（独立线上测试，未转正）
+- [候选/基线/工具/回放证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-latest-1330)；[测试订阅](https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin)。
+- 上传13:29:51，282请求；四条原推荐专用规则扩展精准最新接口，80单规则+10链式实包、168离线断言通过。最新3广告+12荐读+6组标签清理，75正常状态保留；快捷评论未知类型不扩判，热评实样未出现，待真机。旧测试资源保留，正式21:50字节不变；禁叠加，关闭测试恢复正式，未批准不转正。

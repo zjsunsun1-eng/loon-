@@ -1630,7 +1630,17 @@
         }
       ],
       "rollback_file": "development/snapshots/2026-12-22/weibo-detail-2150/rollback.plugin",
-      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use.",
+      "current_test": {
+        "version": "2026-12-23 13:30",
+        "url": "https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin",
+        "source": "development/snapshots/2026-12-23/weibo-latest-1330/candidate.plugin",
+        "report": "development/snapshots/2026-12-23/weibo-latest-1330/README.md",
+        "sha256": "d0f8fd25493bce237ec3919ce5245baf5a76e06386f95af8a40211b045dcc838",
+        "deployment": "dpl_92U1pEeKKVjNRRLMDuHLAgvhk8qc",
+        "status": "online_test_pending_device",
+        "formal_unchanged": true
+      }
     }
   ]
 }

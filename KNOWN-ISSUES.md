@@ -8,3 +8,7 @@
 - P28大体资源/长压力、P29严格655360预算门槛未通过；P30小体真实双跳不能注销这些失败；真机/原生Loon、HTTP2/3处理以及完整80插件组合未验；P30首次盲样时间前置不完整。
 - 最早聊天部分历史抓包、早期代码和具体失败过程未保存；P2独立报告缺失（相邻研究仍在）。不补造、不重新训练。
 - 印象笔记20:39历史真实公开配置 `public-config.json`（原SHA在snapshot REPRODUCE）未找到，不能声称重新跑过原真实样本。新增 [独立合成替代复现](development/handover/acceptance/yinxiang-synthetic.py)，原报告/原测试未被修改。
+
+## 2026-12-23 13:30 微博最新微博同步净化（独立线上测试，未转正）
+- [候选/基线/工具/回放证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-23/weibo-latest-1330)；[测试订阅](https://loon-weibo-detail-test.vercel.app/weibo-latest-1330.plugin)。
+- 上传13:29:51，282请求；四条原推荐专用规则扩展精准最新接口，80单规则+10链式实包、168离线断言通过。最新3广告+12荐读+6组标签清理，75正常状态保留；快捷评论未知类型不扩判，热评实样未出现，待真机。旧测试资源保留，正式21:50字节不变；禁叠加，关闭测试恢复正式，未批准不转正。

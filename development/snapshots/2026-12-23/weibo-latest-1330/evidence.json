@@ -1,0 +1,26 @@
+{
+  "capture_uploaded_beijing": "2026-12-23 13:29:51",
+  "requests": 282,
+  "timeline_http_exchanges": 5,
+  "original_and_current_bodies": 10,
+  "individual_rule_tests": 80,
+  "combined_chain_tests": 10,
+  "failures": 0,
+  "latest_current": {
+    "normal_posts_preserved": 75,
+    "ad_cards_removed": 3,
+    "recommendation_cards_removed": 12,
+    "tag_groups_removed": 6
+  },
+  "ambiguous_guide_shape": {
+    "normal_posts": 75,
+    "comment_guide_type": "absent_or_other",
+    "placeholder": "nonempty string",
+    "ext": "string",
+    "decision": "保留，尚未证明是既有 type=0 的快捷评论框；不能仅凭 enable_comment_guide=true 判断实际显示"
+  },
+  "synthetic_assertions": 168,
+  "device_test": "pending",
+  "jq_real": "1.8.1",
+  "jq_offline": "1.7"
+}

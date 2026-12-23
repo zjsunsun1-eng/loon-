@@ -2,10 +2,10 @@
   "schema": 1,
   "id": "weibo-latest-20261223-1330",
   "plugin": "weibo",
-  "owner": "dot",
-  "status": "active",
+  "owner": null,
+  "status": "complete",
   "baseline": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
-  "last_checkpoint_head": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
+  "last_checkpoint_head": "4681082033c8307bc1f764794b1d1fa4cc8cd377",
   "resources": [
     "HANDOVER.md",
     "KNOWN-ISSUES.md",
@@ -22,17 +22,31 @@
     "test/weibo-latest-1330"
   ],
   "goal": "最新微博栏目继承此前推荐流净化，保护导航及正常内容，独立测试订阅，正式不变",
-  "completed": [],
-  "tests": [],
-  "risks": [],
-  "next": "读取上传实包，定位最新微博响应及全部适用规则",
-  "updated_at": "2026-12-23T05:30:57.203Z",
+  "completed": [
+    "真实HAR精确定位、独立测试候选开发、回归及线上回读",
+    "用户已收到测试订阅"
+  ],
+  "tests": [
+    "development/snapshots/2026-12-23/weibo-latest-1330/evidence.json",
+    "development/snapshots/2026-12-23/weibo-latest-1330/test.py"
+  ],
+  "risks": [
+    "真实iPhone待验；快捷评论未知type未扩判；热评未出现实样"
+  ],
+  "next": "等待用户真机反馈及转正批准",
+  "updated_at": "2026-12-23T05:36:06.854Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
       "at": "2026-12-23T05:30:57.203Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "4681082033c8307bc1f764794b1d1fa4cc8cd377",
+      "at": "2026-12-23T05:36:06.854Z"
     }
   ]
 }
