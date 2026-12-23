@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "weibo-latest-20261223-1330",
+  "plugin": "weibo",
+  "owner": "dot",
+  "status": "active",
+  "baseline": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
+  "last_checkpoint_head": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
+  "resources": [
+    "HANDOVER.md",
+    "KNOWN-ISSUES.md",
+    "PLUGIN-REGISTRY.md",
+    "PROJECT-STATE.md",
+    "development/DEPLOYMENT.md",
+    "development/HANDOFF.md",
+    "development/PROGRESS.md",
+    "development/SOURCE_INDEX.md",
+    "development/TEST_HISTORY.md",
+    "development/handover/plugin-registry.json",
+    "development/plugins/weibo-detail-ad.md",
+    "development/snapshots/2026-12-23/weibo-latest-1330",
+    "test/weibo-latest-1330"
+  ],
+  "goal": "最新微博栏目继承此前推荐流净化，保护导航及正常内容，独立测试订阅，正式不变",
+  "completed": [],
+  "tests": [],
+  "risks": [],
+  "next": "读取上传实包，定位最新微博响应及全部适用规则",
+  "updated_at": "2026-12-23T05:30:57.203Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "bdc24a872cd3e52c1d09e8195c663e575b4d593e",
+      "at": "2026-12-23T05:30:57.203Z"
+    }
+  ]
+}
