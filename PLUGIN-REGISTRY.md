@@ -15,7 +15,7 @@
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
 |微博净化 2026-12-23 13:52|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|12/23 13:52 缺类型快捷评论变体，30实包+104离线；真机待使用反馈；正式线上不使用根目录旧版，详情/搜索/评论继续按真机反馈|
 
-|菜鸟净化 2026-12-23 21:38|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|12/17/0/3|缓存与固定布局合并；JS71断言；21:38正式；真机待验|
+|菜鸟净化 2026-12-23 21:47|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|14/16/0/2|Gemini原样对比版；21:55正式；Dot独立测试保留，真机待验|
 
 ## 特别说明
 - 微博和印象笔记正式订阅源码为上述精确 snapshot；根目录旧印象笔记不能覆盖线上；微博 profile 与 comment JS 独立配套。虎扑06:59正式源及上一版可见 [晋级快照](development/snapshots/2026-12-23/hupu-promote-0659/README.md)；兼容测试完整分支 test/hupu-compat-20261222 (896a4afc...)。不要同时启用正式与候选。
@@ -50,3 +50,10 @@
 
 
 - **21:40真机截图验收**：相较21:33截图，原固定的「我的钱包」整行消失，分享空卡消失，两个正常包裹卡自动等宽填满；会员、热门活动和底部推广仍无，常用功能、物流/购物/回收订单及顶部资产栏仍可见（后两组原默认保留）。截图视觉确认21:38版目标效果，未执行点击业务测试。Gemini接口定位正确，新增前端补丁解决本地固定渲染；无需继续扩域。截图不公开归档。
+
+
+## 2026-12-23 21:55 Gemini 原样正式发布（用户确认对比）
+- 21:55用户明确接受将Dot前端/缓存修复从正式版撤下，Gemini提交 `e6169472d2c855b568fa106063bda378246b4f12` 原样发布用于对比；GitHub源不改、缺省图标不补、原有Gemini开关和两MitM保持原样。14开关/16 Rewrite/0 Script/2 MitM；Gemini只删接口字段，未继承已验21:38固定布局补丁和缓存null覆盖。已提前告知用户可能重现钱包或空位，实际真机结果未知。未重复审核其代码或测试（最新交接文档未提供可复验测试数量，不能声称通过）。
+- 21:23:03原始上传已完成；21:25兼容处理完成。源抓包23,332,255字节，索引 `1a40c01dbe97b96dde18add572c9e52934c2c296`。20:30去数据，21:33重装后仍有钱包/空卡；21:38 Dot前端补丁在21:40截图确认整行/空卡消失。
+- 预览 `dpl_EpzC5mScEL5beEVBHVDYr665rjAj`、正式 `dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ` READY，稳定URL200正文与Gemini提交完全一致，34资源只改菜鸟，其余33 UID不变。正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin 。旧21:38可恢复部署 `dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K`，原源码备份development/snapshots/2026-12-23/cainiao-gemini-compare-2155/previous.plugin。前版完整档案仍在固定提交 `10d4e918765be22e1861b67efc0c3dbe91d93e73`；不因本次对比丢失经验。
+- Dot独立测试版保持 `95a72e6dc1b32f05186d7a3de8a385422da14380`，订阅 https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/development/tests/cainiao-dot-minimal.plugin （测试时只启用一版）。该测试版481实际JS断言，单独保留，不合并正式版；待用户对比后决定采用或继续优化。

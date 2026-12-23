@@ -1,0 +1,24 @@
+{
+  "source_commit": "e6169472d2c855b568fa106063bda378246b4f12",
+  "user_approved": "2026-12-23 21:55:26+08:00",
+  "source_sha256": "3112bd93d797e6c34072bea24a91a3922d53903d2305de8883128e50142f760d",
+  "git_blob": "711565b8b0cab8d9380b62d9f8c671bcb1eb364a",
+  "preview": "dpl_EpzC5mScEL5beEVBHVDYr665rjAj",
+  "production": "dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ",
+  "rollback": "dpl_6tvvPYvx7aL1814EyB6upMJg5Z7K",
+  "online": {
+    "n": 34,
+    "delta": [
+      {
+        "path": "src/cainiao.plugin",
+        "uid": "afaf92853fd33f545f9dd8aa7e10870473362684"
+      }
+    ],
+    "status": 200,
+    "exact": true
+  },
+  "dot_test_commit": "95a72e6dc1b32f05186d7a3de8a385422da14380",
+  "dot_test_url": "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/development/tests/cainiao-dot-minimal.plugin",
+  "device_result": "pending comparison",
+  "risk": "Previous demonstrated UI cleanup/cache clear not included in Gemini by user choice"
+}
