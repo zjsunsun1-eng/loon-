@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "weibo-feed-ad-20261224-2012",
+  "plugin": "weibo",
+  "owner": null,
+  "status": "complete",
+  "baseline": "4462b06e4362dea2875c615f1ce96c70692b2471",
+  "last_checkpoint_head": "1d49970199882b9f80295f4551e5ea21f134db96",
+  "resources": [
+    "development/snapshots/2026-12-24/weibo-feed-ad-2012"
+  ],
+  "goal": "合并20:07原始HAR确认的微博推荐信息流广告",
+  "completed": [
+    "定位并最小修改",
+    "实包回放和反例",
+    "正式部署35资源回读"
+  ],
+  "tests": [
+    "development/snapshots/2026-12-24/weibo-feed-ad-2012/test.py",
+    "development/snapshots/2026-12-24/weibo-feed-ad-2012/evidence.json"
+  ],
+  "risks": [
+    "真机待反馈；仅精确组合字段"
+  ],
+  "next": "刷新原订阅；必要时同文件回滚",
+  "updated_at": "2026-12-24T12:16:23.402Z"
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+  "production_deployment": "dpl_E9RuwpDrB68Mv2pmgP4fbNa4iinD",
   "records": [
     {
       "id": "hupu",
@@ -1444,13 +1444,13 @@
     {
       "id": "weibo",
       "name": "微博净化",
-      "date": "2026-12-23 13:52",
-      "version": "2026-12-23 13:52",
+      "date": "2026-12-24 20:12",
+      "version": "2026-12-24 20:12",
       "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
-      "source": "development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin",
-      "git_blob": "72dd802dc6cf1ad9d534ae0adbab910b4c8742fe",
-      "sha256": "4ef47eaa2259dbe2442a8fc2d3c058272db2c42cd50d718f137fb2cb6752ccdb",
-      "source_last_commit": null,
+      "source": "development/snapshots/2026-12-24/weibo-feed-ad-2012/formal.plugin",
+      "git_blob": "480bef05b26e360ddb3fadfd62d6b50e1aaa10dc",
+      "sha256": "12b40969c23e896bb507074d8dd9e7ae120c253775b2b5803d7bc5e703c7ead0",
+      "source_last_commit": "1d49970199882b9f80295f4551e5ea21f134db96",
       "dependencies": [
         "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
         "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js"
@@ -1613,14 +1613,14 @@
       "mitm": [
         "api.weibo.cn"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/weibo-comment-guide-1352/evidence.json",
-      "validation": "13:51真机反馈；13:29:51实包30项/104合成，目标及两依赖公开字节一致，33源UID仅目标变化；修复后真机待反馈",
+      "test_evidence": "development/snapshots/2026-12-24/weibo-feed-ad-2012/evidence.json",
+      "validation": "20:07原始HAR 316请求、5推荐响应，新增删5、57幸存项保持、38次jq调用通过；35线上文件全匹配，34非目标不变；真机待反馈",
       "known_issues": "未知其他类型保留；热评实样尚未出现；不要使用根旧版",
       "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
       "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
-      "rollback_evidence": "development/snapshots/2026-12-23/weibo-comment-guide-1352/README.md",
+      "rollback": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+      "rollback_evidence": "development/snapshots/2026-12-24/weibo-feed-ad-2012/README.md",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "dependency_integrity": [
         {
@@ -1634,15 +1634,15 @@
           "blob": "f472a2ab366fa529f40c8a72c2274131176d9841"
         }
       ],
-      "rollback_file": "development/snapshots/2026-12-23/weibo-comment-guide-1352/rollback.plugin",
+      "rollback_file": "development/snapshots/2026-12-24/weibo-feed-ad-2012/formal-before.plugin",
       "rollback_note": "优先仅替换目标文件，不整站回滚",
       "previous_formal": {
-        "version": "2026-12-23 13:46",
-        "source": "development/snapshots/2026-12-23/weibo-promote-1346/formal.plugin",
-        "git_blob": "53df17973f70bacae45ec2f240f4f8e98454d3db",
-        "sha256": "b51ff8f22c2a889ca8c3b4ab90fad777e6aa9d0a3f54074882fe5e38f2df4923",
-        "deployment": "dpl_8kVCQVnVyDsKPEfPABqpWK6cjnxe",
-        "source_last_commit": "734bb328a0fcb417aa92f83a35241aa51242b30f"
+        "version": "2026-12-23 13:52",
+        "source": "development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin",
+        "git_blob": "72dd802dc6cf1ad9d534ae0adbab910b4c8742fe",
+        "sha256": "4ef47eaa2259dbe2442a8fc2d3c058272db2c42cd50d718f137fb2cb6752ccdb",
+        "deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+        "source_last_commit": null
       },
       "previous_test": {
         "version": "2026-12-23 13:30",

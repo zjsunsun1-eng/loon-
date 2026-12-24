@@ -1,0 +1,253 @@
+{
+  "deployment": "dpl_E9RuwpDrB68Mv2pmgP4fbNa4iinD",
+  "previous_deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+  "source_commit": "1d49970199882b9f80295f4551e5ea21f134db96",
+  "assets": [
+    {
+      "file": "bilibili_manga_banner.js",
+      "status": 200,
+      "exact": true,
+      "size": 204,
+      "sha256": "b3707e11890f1acb07433fb93b84eed537bd0b3edf8c4b07e1316c7d210dad4e"
+    },
+    {
+      "file": "bilibili_manga_test.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 399,
+      "sha256": "63df05ff4489e80e5e8d905742f2f2024a4b262c8fd0ad16babe2205d5069a62"
+    },
+    {
+      "file": "cainiao-warm-start-v20261224-r2.js",
+      "status": 200,
+      "exact": true,
+      "size": 2587,
+      "sha256": "0fdff8f06a87c1218d8ac96f854bffc508e32e9480c98ecaf5231508dc190404"
+    },
+    {
+      "file": "cainiao.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 20628,
+      "sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d"
+    },
+    {
+      "file": "daysmatter.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 1203,
+      "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed"
+    },
+    {
+      "file": "gamersky.js",
+      "status": 200,
+      "exact": true,
+      "size": 4056,
+      "sha256": "06136ebb90a40b3a15d3d16eff210219169fa41b5d32fe9241d21524dd22c10f"
+    },
+    {
+      "file": "gamersky.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 4038,
+      "sha256": "290b963c86d3c6e14530825c2fc70c347dd8c2e7b546e37656a1d87c38c2070e"
+    },
+    {
+      "file": "heybox.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 9250,
+      "sha256": "d3f0473f49168fc4443156e934647cc312d2617d714f420183682a5c4df437ce"
+    },
+    {
+      "file": "heybox_store.js",
+      "status": 200,
+      "exact": true,
+      "size": 1851,
+      "sha256": "1cf6d41751bfe23d01c3520a483dc947c3f7fa634a29686a81f6796ba43fdd95"
+    },
+    {
+      "file": "hupu-icon-clean.png",
+      "status": 200,
+      "exact": true,
+      "size": 1588,
+      "sha256": "88874431c479bef1f17df9c4e1dd6dfdb17fdb56b8c307efdafb4c8953c522d7"
+    },
+    {
+      "file": "hupu-icon.jpg",
+      "status": 200,
+      "exact": true,
+      "size": 3729,
+      "sha256": "719927d3683a6485f7881d78eba863308a5ccb2f78d29f299ff314341743bb26"
+    },
+    {
+      "file": "hupu-recommend-lab-r3.js",
+      "status": 200,
+      "exact": true,
+      "size": 10295,
+      "sha256": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160"
+    },
+    {
+      "file": "hupu.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 23096,
+      "sha256": "f3560c905ac51001eceaa1b662bc4d1afa15127a17410598ada6774edab48861"
+    },
+    {
+      "file": "hupu_nav_request.js",
+      "status": 200,
+      "exact": true,
+      "size": 122,
+      "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645"
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "exact": true,
+      "size": 491,
+      "sha256": "988386732a3f053035ddce82b0a72f19439ad62a6ba60bf1d14ba3ee45783345"
+    },
+    {
+      "file": "ithome.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 2182,
+      "sha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb"
+    },
+    {
+      "file": "qiyou.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 4564,
+      "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e"
+    },
+    {
+      "file": "sunlogin.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 775,
+      "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7"
+    },
+    {
+      "file": "weibo-comment-iron-fan.js",
+      "status": 200,
+      "exact": true,
+      "size": 2166,
+      "sha256": "6c4c064afa7f979c8952ae6639f7a00aa70118aa6abc23fc2519bb08e4b6c264"
+    },
+    {
+      "file": "weibo-comment-iron-fan.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 851,
+      "sha256": "872f6354f8857465b1fd251fe55f47744501c9a8005b92c32da3a1402e579077"
+    },
+    {
+      "file": "weibo-comments-banner.js",
+      "status": 200,
+      "exact": true,
+      "size": 2985,
+      "sha256": "f5c4f02e5ca28de026f1af20da59c8f02e01a5c12256976c722963ddab12d4b8"
+    },
+    {
+      "file": "weibo-comments-compat.js",
+      "status": 200,
+      "exact": true,
+      "size": 3153,
+      "sha256": "7e7b82f2c3b79e25222e1299a0e00de27efdb79fc43a89ee865f67f8b4d6d9a0"
+    },
+    {
+      "file": "weibo-comments-purchase-followup-v202612222150.js",
+      "status": 200,
+      "exact": true,
+      "size": 6102,
+      "sha256": "c253ab80f5a9cb3d77d56afde8d5282c205f4f2ae97f9f5223402e39225ddd53"
+    },
+    {
+      "file": "weibo-comments-purchase-followup.js",
+      "status": 200,
+      "exact": true,
+      "size": 5110,
+      "sha256": "e8acf6af6cd7c0174ee9835174c72c9031b7336cd1dae1bba56615744aa8d54e"
+    },
+    {
+      "file": "weibo-comments-purchase.js",
+      "status": 200,
+      "exact": true,
+      "size": 4350,
+      "sha256": "6398af6b319eeb4d29e89eb0eff78fd24c84d633c8f3f175ef6ff2218c2c84e6"
+    },
+    {
+      "file": "weibo-comments-summary.js",
+      "status": 200,
+      "exact": true,
+      "size": 3634,
+      "sha256": "8b6bae899bfce11a0c43894133d2dfb33a9599b39f4bbaf68f80f4eed7831776"
+    },
+    {
+      "file": "weibo-detail-ad.js",
+      "status": 200,
+      "exact": true,
+      "size": 2942,
+      "sha256": "1729746256d208ca89afde08b4b9be4607723e56e2d59e8597d8311221ff945a"
+    },
+    {
+      "file": "weibo-detail-ad.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 2486,
+      "sha256": "d32130e4f4a76405067b74da074b78db5e4d62405c2e3b0f2da812ddef635300"
+    },
+    {
+      "file": "weibo-profile-compat.js",
+      "status": 200,
+      "exact": true,
+      "size": 7176,
+      "sha256": "01528fb82e753676c6c83f3b8bed2f82d5cbeec6bf66ca815777a38ad14468af"
+    },
+    {
+      "file": "weibo-profile-compat.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 27459,
+      "sha256": "12b40969c23e896bb507074d8dd9e7ae120c253775b2b5803d7bc5e703c7ead0"
+    },
+    {
+      "file": "yinxiang-icon.png",
+      "status": 200,
+      "exact": true,
+      "size": 1314,
+      "sha256": "3eefb643f3e04e50ed72d3286a0d687e945d5f1b785dd40cf6e21db040dc9749"
+    },
+    {
+      "file": "yinxiang.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 1922,
+      "sha256": "99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9"
+    },
+    {
+      "file": "yinxiang_promo.js",
+      "status": 200,
+      "exact": true,
+      "size": 1857,
+      "sha256": "3ea34fe59cd89b1cdc28b281cffd0724628a2492978cdd56c26afbaf11cef721"
+    },
+    {
+      "file": "zhibo8.plugin",
+      "status": 200,
+      "exact": true,
+      "size": 51946,
+      "sha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50"
+    },
+    {
+      "file": "zhibo8_compact.js",
+      "status": 200,
+      "exact": true,
+      "size": 575,
+      "sha256": "cd63f824eb995dff66740aa9a864ef85c4106734d6c1bdae8b4d8b56d03ffefb"
+    }
+  ],
+  "unchanged_non_target": 34
+}
