@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "cainiao-warm-start-20261224-0939",
+  "plugin": "cainiao",
+  "owner": "dot",
+  "status": "active",
+  "baseline": "a494fc7bccf3a4e7bb39b04d6c45c37c035e4092",
+  "resources": [
+    "cainiao.plugin",
+    "cainiao-warm-start-v20261224.js",
+    "development/plugins/cainiao.md",
+    "PROJECT-STATE.md",
+    "HANDOVER.md",
+    "PLUGIN-REGISTRY.md",
+    "development/handover/plugin-registry.json",
+    "development/snapshots/2026-12-24/cainiao-warm-start"
+  ],
+  "goal": "热启动闪白屏：仅加速实包验证的二次开屏空广告请求，保护其他净化及正常业务",
+  "completed": [],
+  "next": "本地实包回放与精确范围测试",
+  "risks": [
+    "白屏因果待真机；模式1和未知请求不修改"
+  ],
+  "updated_at": "2026-12-24T01:43:03.398Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "a494fc7bccf3a4e7bb39b04d6c45c37c035e4092",
+      "at": "2026-12-24T01:43:03.398Z"
+    }
+  ],
+  "tests": []
+}
