@@ -136,3 +136,6 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 
 ## 2026-12-24 22:44 北京｜微信两版真机未生效，暂停研究
 用户明确反馈两版均未去掉圈选组件。V1真实getainfo两次命中且ainfos为空仍显示；V2 76项离线通过但无真实/s HTML，原生快速阅读差分及加密链路限制仍待证，真机六项均未去掉；订阅精选未找到明文入口。状态「暂时停止研究，尚未找到有效净化入口」，不是永久无法净化。保留两版源码、证据及回滚，设备停用实验插件即可。新证据或新能力允许复查，其他广告不受限制。详见 development/case-studies/wechat-recap-2026-12-24/README.md；本次仅归档，不部署、不改插件、不触发Actions。
+
+## 2026-12-25 05:00 北京｜ZenMoFiShi 兼容转换重新试验
+用户明确要求重新转换并发布供个人真机验证；上游 [TxvideoAD.snippet](https://github.com/ZenmoFeiShi/Qx/blob/main/TxvideoAD.snippet) 与 [Txvideoad.js](https://github.com/ZenmoFeiShi/Qx/blob/051d63e2f5e17aabcf051dfdb7dc0c75a6a125c8/Txvideoad.js) 核对：脚本 blob b5cd570d3db7f0eb2a6d08de9729ee38d2039a89，和 12月15日失败案例完全相同。此次没有新协议证据，只因用户明确授权在新版 Loon 3.5.5 复测，不代表旧失败已解决。复用旧自有兼容适配器（原作不再分发，运行时仅加载作者固定SHA源码，长度/FNV校验，首次需要GitHub访问并本地缓存；读取失败原样放行，保留青少年保护），源作者明确仅供自用。Loon 官方文档确认 binary-body-mode 对应 Uint8Array body，而 QX 原作 bodyBytes 需桥接。保留原范围2个域名规则、5个入口、4个MITM主机；测试版独立 URL，不覆盖其他插件，不恢复旧 txvideo.plugin。7项合成测试通过（缓存文本、下载、本地缓存、失败/篡改回退、无效JCE、合成开屏RPC二进制、未知请求透传），没有新HAR或真机测试。Vercel dpl_BtBysMXGdqQdssFfPhbzoKnCBL2P READY；40文件树中原38项UID均不变；新增插件与适配器线上HTTP200全文一致。旧部署 dpl_DkoGa9Nwbbfr5DByAsPwZovimxoe；停用独立测试即可回滚。订阅 https://loon-sunsun.vercel.app/txvideo-zen-retest-20261225.plugin；[插件源码](txvideo-zen-retest-20261225.plugin)、[适配器](txvideo-zen-retest-20261225.js)；真机待验。禁止启用旧重复净化插件，出现播放异常立即停用。无Actions，无其他项目修改。

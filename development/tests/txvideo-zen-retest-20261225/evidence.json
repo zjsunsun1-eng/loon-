@@ -1,0 +1,26 @@
+{
+  "base": "548d9e706a02e8d2f454628a8bd69f322b32ca32",
+  "source": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/TxvideoAD.snippet",
+  "upstream_commit": "051d63e2f5e17aabcf051dfdb7dc0c75a6a125c8",
+  "upstream_blob": "b5cd570d3db7f0eb2a6d08de9729ee38d2039a89",
+  "tests": [
+    "cached text",
+    "download cache",
+    "fail fails open",
+    "tamper fails open",
+    "invalid JCE passthrough",
+    "splash request binary",
+    "unknown request passthrough"
+  ],
+  "real_har": 0,
+  "device_verified": false,
+  "old_deployment": "dpl_DkoGa9Nwbbfr5DByAsPwZovimxoe",
+  "deployment": "dpl_BtBysMXGdqQdssFfPhbzoKnCBL2P",
+  "old_files_unchanged": 38,
+  "readbacks": {
+    "plugin": 200,
+    "adapter": 200
+  },
+  "subscription": "https://loon-sunsun.vercel.app/txvideo-zen-retest-20261225.plugin",
+  "rollback": "Disable independent candidate."
+}
