@@ -1,0 +1,89 @@
+{
+  "source_file": "1433_1798113896993.har",
+  "uploaded_beijing": "2026-12-24 20:07:27",
+  "size_bytes": 28929117,
+  "sha256": "102686cba2e3bd3727ee555a171984cdf4fb2733e1ba24de490f7a4d296624ae",
+  "request_count": 316,
+  "real_feed_responses": 5,
+  "new_removed": 5,
+  "unchanged_surviving_items": 57,
+  "jq_calls": 38,
+  "matches": [
+    {
+      "request_index": 49,
+      "time": "2026-12-24T20:06:06.463+08:00",
+      "path": "/2/statuses/container_timeline_hot",
+      "before_items": 18,
+      "after_items": 15,
+      "new_removed_indices": [
+        2,
+        8,
+        14
+      ]
+    },
+    {
+      "request_index": 125,
+      "time": "2026-12-24T20:05:38.212+08:00",
+      "path": "/2/statuses/container_timeline_hot",
+      "before_items": 15,
+      "after_items": 15,
+      "new_removed_indices": []
+    },
+    {
+      "request_index": 202,
+      "time": "2026-12-24T20:05:29.094+08:00",
+      "path": "/2/statuses/container_timeline_hot",
+      "before_items": 15,
+      "after_items": 15,
+      "new_removed_indices": []
+    },
+    {
+      "request_index": 251,
+      "time": "2026-12-24T20:05:19.253+08:00",
+      "path": "/2/statuses/container_timeline_hot",
+      "before_items": 7,
+      "after_items": 6,
+      "new_removed_indices": [
+        1
+      ]
+    },
+    {
+      "request_index": 288,
+      "time": "2026-12-24T20:05:06.605+08:00",
+      "path": "/2/statuses/container_timeline_hot",
+      "before_items": 7,
+      "after_items": 6,
+      "new_removed_indices": [
+        2
+      ]
+    }
+  ],
+  "scope": "仅原生jq品牌广告开关的精准分支，无正文、用户或凭证写出；真机待验",
+  "source_schema_example": {
+    "category": "feed",
+    "data": {
+      "item_category": "status",
+      "is_ad": 1,
+      "ad_state": 1,
+      "mblogtype": 1,
+      "mblogtypename": "广告",
+      "readtimetype": "adMblog",
+      "promotion": {},
+      "ad_object": {},
+      "ad_marked": false,
+      "content_auth_info": {
+        "content_auth_title": ""
+      },
+      "content_auth_info_dark": {
+        "content_auth_title": ""
+      },
+      "source": "微博网页版",
+      "text": "测试文本"
+    },
+    "itemExt": {
+      "adCountInfo": {
+        "isAd": true
+      }
+    }
+  }
+}
