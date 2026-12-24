@@ -1,0 +1,72 @@
+{
+  "captures": [
+    {
+      "upload": "2026-12-24 09:36",
+      "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+      "requests": 247,
+      "hits": [
+        63,
+        118
+      ],
+      "primaryNeverRan": 4,
+      "notSelected": 245
+    },
+    {
+      "upload": "2026-12-24 09:57:56",
+      "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+      "requests": 140,
+      "hits": [
+        34,
+        97
+      ],
+      "primaryNeverRan": 4,
+      "notSelected": 138
+    }
+  ],
+  "offline": {
+    "assertions": 41,
+    "negative_fixtures": 12,
+    "device_verified": false,
+    "actual_ui_result": "unknown"
+  },
+  "source": {
+    "plugin_sha256": "6eba74ee9a4417ea0fbb1cf861a8a6faa386d5c361f8c2d5c448f89348fd02ec",
+    "script_sha256": "0fdff8f06a87c1218d8ac96f854bffc508e32e9480c98ecaf5231508dc190404"
+  },
+  "deployment": {
+    "preview": "dpl_8tfFSMrNzANcZPSsi1HA8K5hedYB",
+    "prod": "dpl_AyuGL7xKkVq4UYjQYdKvV8UP6m1Z",
+    "rollback": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+    "verification": {
+      "state": "READY",
+      "alias": [
+        "loon-sunsun.vercel.app",
+        "loon-sunsun-zjsunsun1-4902.vercel.app"
+      ],
+      "total": 35,
+      "delta": [
+        {
+          "path": "src/cainiao-warm-start-v20261224-r2.js",
+          "uid": "c85632ce9047c5878c557d6cc79884426be6cd1f"
+        },
+        {
+          "path": "src/cainiao.plugin",
+          "uid": "30cfd92d246e5345bb217ffa7c46d7a0f14bf571"
+        }
+      ],
+      "readback": [
+        {
+          "path": "cainiao.plugin",
+          "status": 200,
+          "match": true
+        },
+        {
+          "path": "cainiao-warm-start-v20261224-r2.js",
+          "status": 200,
+          "match": true
+        }
+      ]
+    }
+  },
+  "limits": "体积只是前置筛选；未知正文明确保留原头和正文；其他模式绝不处理；实际Loon传输层和UI仍需验证。"
+}

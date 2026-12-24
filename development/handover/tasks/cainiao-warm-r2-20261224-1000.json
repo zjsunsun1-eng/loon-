@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-warm-r2-20261224-1000",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "active",
+  "owner": null,
+  "status": "complete",
   "baseline": "2cee1763f9185558c260bf1aac14b467f46e900a",
   "resources": [
     "cainiao.plugin",
@@ -17,20 +17,31 @@
   ],
   "goal": "用户要求继续，避免V1主开屏415：严格header预筛选+正文核验二次模式",
   "completed": [
-    "两份真实HAR只读检查，主模式体积14KB、次模式10KB；41断言通过"
+    "两份真实HAR header筛选及正文核验，41断言",
+    "35资源回读仅目标文件变化",
+    "已发布可关闭V2，待真机"
   ],
-  "next": "校验正式订阅资源并候选部署",
+  "next": "真机有无闪白/415；如未改善先A/B勿盲改",
   "risks": [
     "体积非业务语义，不单独作为广告判定；新版本不匹配则放行。真机是否仍白屏未知。"
   ],
-  "updated_at": "2026-12-24T02:02:07.416Z",
+  "updated_at": "2026-12-24T02:03:22.882Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "2cee1763f9185558c260bf1aac14b467f46e900a",
       "at": "2026-12-24T02:02:07.416Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "b1cb7ebbfab37421bee383eb2efa347af5ec670d",
+      "at": "2026-12-24T02:03:22.882Z"
     }
   ],
-  "tests": []
+  "tests": [
+    "development/snapshots/2026-12-24/cainiao-warm-r2/evidence.json",
+    "development/snapshots/2026-12-24/cainiao-warm-r2/test.cjs"
+  ]
 }
