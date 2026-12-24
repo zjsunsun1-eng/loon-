@@ -1,9 +1,9 @@
 #!name=虎扑净化
-#!date=2026-12-23 06:59
-#!version=0.2.0
+#!date=2026-12-24 15:57
+#!version=0.2.2
 #!icon=https://loon-sunsun.vercel.app/hupu-icon-clean.png
 #!author=The Last of Us
-#!desc=净化首页推荐、帖子广告和活动频道；默认交换热榜和视频位置，可选隐藏视频频道。
+#!desc=净化首页推荐、帖子广告和活动频道，含热启动即时空响应优化；保留全部原版功能。
 #!loon_version=3.5.4(1028)
 
 [Argument]
@@ -37,6 +37,7 @@ sport_match_ad = switch,true,tag=隐藏NBA及足球比分下方推广
 football_news_ad = switch,true,tag=去除国际足球资讯广告
 
 splash_fast = switch,true,tag=优化开屏广告白屏（测试）
+splash_envelope_test = switch,true,tag=热启动原生即时空响应实验（可一键回滚）
 
 article_banner = switch,true,tag=隐藏文章内已识别的推广图片
 article_tags = switch,true,tag=隐藏文章底部关联标签（测试）
@@ -76,7 +77,8 @@ response if ${topic_team} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\
 response if ${topic_admin} == true && ${url} ~= /^https:\/\/bbs\.mobileapi\.hupu\.com\/\d+\/[\d.]+\/bbsadmin\/v1\/data\/listAdmins(?:\?|$)/i then response.json.jq("if (.data|type)==\"object\" then .data.adminApplicable=0 | .data.adminList=[] | .data.title=\"\" else . end")
 response if ${search_hint} == true && ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d+\/[^/]+\/search\/v2\/hintkeylist(?:\?|$)/i then response.json.jq("if (.result|type)==\"object\" and (.result.list|type)==\"array\" then .result.list=[] else . end")
 # 群友投稿方案：仅模拟广告接口；关闭实验开关恢复原规则。
-response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
+response if ${global_ad_mock} == true && ${splash_fast} == true && ${splash_envelope_test} == true && ${request.method} == "POST" && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:(?!pid=)[^&#]+&)*pid=999(?:&(?!pid=)[^&#]+)*$/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
+response if ${global_ad_mock} == true && ${url} ~= /^https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i && (${splash_envelope_test} == false || ${splash_fast} == false || ${request.method} ~= /^(?!POST$).+$/ || ${url} ~= /^(?!https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:(?!pid=)[^&#]+&)*pid=999(?:&(?!pid=)[^&#]+)*$)https?:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\//i) then response.body.mock("json", `{"ad_code":-41,"show_type":0,"ads":[]}`, 200)
 response if ${global_ad_mock} == false && ${splash_fast} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=999(?:&|$)/i then response.body.mock("json", `{"request_id":"","ad_code":1,"ads":[],"stage_timestamp_map":{}}`, 200)
 response if ${global_ad_mock} == false && ${feed_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:1001|999|5001|16348|16729|1002|1003|1009|5002|16163|16349|16350|16388|14627)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
 response if ${global_ad_mock} == false && ${reply_ad} == true && ${url} ~= /^https:\/\/goblin\.hupu\.com\/\d+\/[\d.]+\/interfaceAd\/getOther\/v3\?(?:[^#]*&)?pid=(?:16751|16016|14621)(?:&|$)/i then response.json.jq("if (.ads|type)==\"array\" then .ads=[] else . end")
