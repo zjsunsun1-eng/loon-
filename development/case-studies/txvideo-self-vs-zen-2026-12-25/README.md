@@ -26,3 +26,7 @@
 - 自动按域名、协议帧、RPC方法、命令ID聚类，先从真实样本推导二进制结构/压缩/封装；比较广告与正常业务的待证模块，再构建自有解析器与独立候选，保留未知字段及异常时透传。
 - 逐层分开回归：旧版成功的首页与正常播放、广告结构的精准命中、JCE长度/列表压缩回读、缓存和重启、避免播放错误、开关及回滚。对空广告列表/客户端等待单变量测试，不按命中数判断成功。真机保留对照，必要时用成功版复核效果而不要求重复测试。
 - 复验命令：node compare.cjs /authorized/path/new.har /authorized/path/sources （sources 中 old-v1.js/old-v2.js/old-v3.js/r2.js 由已知 Git blob、个人备份或授权部署读取；本报告仅记录成功案例和技术方法，不把第三方代码复制进公开GitHub）。这是回放对照工具，不能代替真机；不提交真实HAR。证据见 evidence.json。
+
+
+## 补强：实际协议结构验证
+见 [协议专项能力与验收](protocol-study/PROTOCOL-VALIDATION.md)、[可运行通用解析器](protocol-study/wire.cjs)、[48项测试](protocol-study/tests.log)、[实包结构回放](protocol-study/replay-result.json)。保留旧 compare.cjs 为历史记录；后续不能用字符串消失替代结构验收。

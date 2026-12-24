@@ -34,3 +34,6 @@
 
 ## 2026-12-25 05:29｜腾讯视频 R2 初测通过、自研差距已复盘
 用户报告暂时生效。旧 V1–V3 与 R2 同一1437实包对照：旧各5/124、5份AdResponseInfo均残留，R2 9/124响应、2/124请求、6/24 JCE、1配置改写，共18/274，0异常；旧V4素材规则0命中。完整[技术复盘及可复用测试工具](development/case-studies/txvideo-self-vs-zen-2026-12-25/README.md)。当前R2不修改，等待用户更换APP版本后独立抓包开发；不照搬旧协议，不保证全部广告均已去除。
+
+
+- **腾讯视频二进制协议专项补强**：[完整技术档案与测试](development/case-studies/txvideo-self-vs-zen-2026-12-25/protocol-study/PROTOCOL-VALIDATION.md)：独立 wire/JCE 解析、Any 路径、长度回读、未知字段与失败透传。1437 实包 124 tRPC 响应及124请求回读，6 JCE修改双封套回读，48/48合成；播放/字幕/弹幕/NBA等真机专项仍待新版本独立验收。当前R2冻结。

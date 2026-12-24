@@ -1,0 +1,429 @@
+{
+  "requests": 593,
+  "trpc": {
+    "inputValid": 124,
+    "inputUnsupported": 0,
+    "outputs": {
+      "old-v1": {
+        "valid": 124,
+        "unchanged": 119,
+        "changed": 5,
+        "modifiedValid": 5,
+        "modifiedInvalid": 0,
+        "headerPreserved": 5
+      },
+      "old-v2": {
+        "valid": 124,
+        "unchanged": 119,
+        "changed": 5,
+        "modifiedValid": 5,
+        "modifiedInvalid": 0,
+        "headerPreserved": 5
+      },
+      "old-v3": {
+        "valid": 124,
+        "unchanged": 119,
+        "changed": 5,
+        "modifiedValid": 5,
+        "modifiedInvalid": 0,
+        "headerPreserved": 5
+      },
+      "r2": {
+        "valid": 124,
+        "unchanged": 115,
+        "changed": 9,
+        "modifiedValid": 9,
+        "modifiedInvalid": 0,
+        "headerPreserved": 9
+      }
+    },
+    "structuredAd": [
+      {
+        "i": 142,
+        "input": [
+          {
+            "path": "4.1.2",
+            "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+          }
+        ],
+        "outputs": {
+          "old-v1": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v2": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v3": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "r2": []
+        },
+        "deletionProof": {
+          "retained": 113,
+          "deleted": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "i": 273,
+        "input": [
+          {
+            "path": "4.1.2",
+            "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+          }
+        ],
+        "outputs": {
+          "old-v1": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v2": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v3": [
+            {
+              "path": "4.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "r2": []
+        },
+        "deletionProof": {
+          "retained": 104,
+          "deleted": [
+            [
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "i": 355,
+        "input": [
+          {
+            "path": "8.1.2",
+            "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+          }
+        ],
+        "outputs": {
+          "old-v1": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v2": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v3": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "r2": []
+        },
+        "deletionProof": {
+          "retained": 92,
+          "deleted": [
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "i": 447,
+        "input": [
+          {
+            "path": "8.1.2",
+            "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+          }
+        ],
+        "outputs": {
+          "old-v1": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v2": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v3": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "r2": []
+        },
+        "deletionProof": {
+          "retained": 92,
+          "deleted": [
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "i": 576,
+        "input": [
+          {
+            "path": "8.1.2",
+            "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+          }
+        ],
+        "outputs": {
+          "old-v1": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v2": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "old-v3": [
+            {
+              "path": "8.1.2",
+              "type": "com.tencent.qqlive.protocol.pb.AdResponseInfo"
+            }
+          ],
+          "r2": []
+        },
+        "deletionProof": {
+          "retained": 92,
+          "deleted": [
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1,
+              4,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "r2Requests": {
+      "valid": 124,
+      "modified": 2,
+      "modifiedValid": 2,
+      "bodyPreserved": 2,
+      "invalid": 0
+    }
+  },
+  "jce": {
+    "inputValid": 23,
+    "inputUnsupported": 1,
+    "unsupportedIndexes": [
+      433
+    ],
+    "modified": [
+      {
+        "i": 37,
+        "cmd": 129278,
+        "changedTags": [
+          {
+            "tag": 2,
+            "type": 9,
+            "oldCount": 5,
+            "newCount": 0,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 18,
+        "otherTopPreserved": true
+      },
+      {
+        "i": 79,
+        "cmd": 130273,
+        "changedTags": [
+          {
+            "tag": 2,
+            "type": 9,
+            "oldCount": 2,
+            "newCount": 0,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 10,
+        "otherTopPreserved": true
+      },
+      {
+        "i": 88,
+        "cmd": 129278,
+        "changedTags": [
+          {
+            "tag": 2,
+            "type": 9,
+            "oldCount": 1,
+            "newCount": 0,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 18,
+        "otherTopPreserved": true
+      },
+      {
+        "i": 136,
+        "cmd": 129278,
+        "changedTags": [
+          {
+            "tag": 2,
+            "type": 9,
+            "oldCount": 5,
+            "newCount": 0,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 18,
+        "otherTopPreserved": true
+      },
+      {
+        "i": 255,
+        "cmd": 130273,
+        "changedTags": [
+          {
+            "tag": 2,
+            "type": 9,
+            "oldCount": 2,
+            "newCount": 0,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 10,
+        "otherTopPreserved": true
+      },
+      {
+        "i": 399,
+        "cmd": 126577,
+        "changedTags": [
+          {
+            "tag": 1,
+            "type": 8,
+            "oldCount": 3,
+            "newCount": 2,
+            "retainedChildren": true
+          }
+        ],
+        "preservedFields": 1,
+        "otherTopPreserved": true
+      }
+    ],
+    "unchanged": 18,
+    "invalidModified": []
+  },
+  "business": {
+    "media": {
+      "observed": 20,
+      "responseBodyPresent": 19,
+      "status200or206": 19
+    },
+    "playback/quality": {
+      "observed": 5,
+      "responseBodyPresent": 5,
+      "status200or206": 3
+    }
+  },
+  "errors": []
+}

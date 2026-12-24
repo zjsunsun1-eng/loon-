@@ -1,0 +1,31 @@
+'use strict';
+const test=require('node:test'),a=require('node:assert/strict'),z=require('node:zlib'),w=require('./wire.cjs');
+const cat=(...b)=>Buffer.concat(b),b=(...v)=>Buffer.from(v),s=x=>Buffer.from(x);
+const m=(name,payload)=>cat(w.ld(1,s('type.googleapis.com/'+name)),w.ld(2,payload));
+const ad=m('example.Ad',b(8,1)),normal=m('example.Video',b(8,2)),unknown=cat(w.enc(100n*8n),w.enc(0xffffffffffffffffn));
+function frame(body,flag=0){let h=Buffer.alloc(16);h.writeUInt16BE(0x0930);h[10]=flag;h.writeUInt16BE(2,8);let f=cat(h,b(8,1),body);f.writeUInt32BE(f.length,4);return f;}
+for(let flag of [0,1,128])for(let zip of [false,true])test('frame variant '+flag+' gzip '+zip,()=>{let raw=frame(cat(w.ld(4,ad),w.ld(4,normal),unknown),flag);if(zip)raw=z.gzipSync(raw);let f=w.trpc(raw);let fields=w.proto(f.body);let out=w.trpcBuild(f,cat(...fields.slice(1).map(x=>x.raw)));let v=w.trpc(out);a.deepEqual(w.discover(v.body),[{path:'4',type:'example.Video'}]);a.deepEqual(w.proto(v.body).at(-1).raw,unknown);a.deepEqual(v.header,f.header);});
+test('nested Any exact shape and ordinary string',()=>{let data=cat(w.ld(3,w.ld(9,ad)),w.ld(8,s('type.googleapis.com/example.Ad')),w.ld(7,normal));a.deepEqual(w.discover(data),[{path:'3.9',type:'example.Ad'},{path:'7',type:'example.Video'}]);});
+test('Any field order',()=>a.equal(w.any(w.proto(cat(w.ld(2,b(8,1)),w.ld(1,s('type.googleapis.com/example.Ad'))))).type,'example.Ad'));
+test('duplicate Any URL not accepted',()=>a.equal(w.any(w.proto(cat(ad,w.ld(1,s('type.googleapis.com/example.Ad'))))),null));
+test('unknown fixed32 / fixed64 fields exact',()=>{let data=b(13,1,2,3,4,17,1,2,3,4,5,6,7,8);a.deepEqual(cat(...w.proto(data).map(x=>x.raw)),data)});
+for(let [n,x] of Object.entries({fieldZero:b(0),truncatedVarint:b(8,128),overflow:b(8,255,255,255,255,255,255,255,255,255,2),length:b(10,4,1),fixed:b(13,1),group:b(11,12)}))test('protobuf rejects '+n,()=>{a.throws(()=>w.proto(x));a.strictEqual(w.safe(x,w.proto,()=>{throw Error()}),x)});
+test('invalid Any payload is not accepted',()=>a.throws(()=>w.any(w.proto(m('example.Ad',b(0))))));
+test('malformed frame total fail open',()=>{let x=frame(b(8,1));x.writeUInt32BE(5,4);a.strictEqual(w.safe(x,y=>{w.trpc(y);return b()},w.trpc),x)});
+test('malformed header length',()=>{let x=frame(b(8,1));x.writeUInt16BE(99,8);a.throws(()=>w.trpc(x))});
+test('truncated gzip',()=>a.throws(()=>w.trpc(z.gzipSync(frame(b(8,1))).subarray(0,-5))));
+const str=(tag,v)=>cat(w.jh(tag,6),b(v.length),s(v)),st=(tag,...xs)=>cat(w.jh(tag,10),...xs,w.jh(0,11));
+test('JCE list shrink with unknown siblings',()=>{let u=str(27,'opaque');let raw=cat(w.jlist(2,[st(0,str(1,'advert')),st(0,str(1,'normal'))]),u);let f=w.jce(raw);let out=cat(w.jlist(2,[f[0].children[1].raw]),f[1].raw);let x=w.jce(out);a.equal(x[0].count,1);a.deepEqual(x[0].children[0].raw,f[0].children[1].raw);a.deepEqual(x[1].raw,u)});
+test('JCE map with nested list and exact retained pair',()=>{let raw=w.jlist(4,[str(0,'ad'),w.jlist(1,[str(0,'x')]),str(0,'normal'),st(1,w.jsimple(5,b(1,2)))],true);let f=w.jce(raw)[0];let re=w.jce(w.jlist(4,f.children.slice(2).map(x=>x.raw),true))[0];a.equal(re.count,1);a.deepEqual(re.children[1].raw,f.children[3].raw)});
+test('JCE simple byte list remains opaque',()=>a.deepEqual(w.jce(w.jsimple(19,b(0,255,10)))[0].data,b(0,255,10)));
+test('JCE signed 64 bit',()=>a.equal(w.jce(b(3,255,255,255,255,255,255,255,255))[0].value,-1n));
+test('JCE long string',()=>a.equal(w.jce(cat(b(7,0,0,0,3),s('abc')))[0].data.toString(),'abc'));
+test('JCE floats and doubles preserve bytes',()=>{let x=b(4,1,2,3,4,5,1,2,3,4,5,6,7,8);a.deepEqual(cat(...w.jce(x).map(y=>y.raw)),x)});
+for(let [n,x] of Object.entries({truncatedHead:b(240),badLength:b(6,9,1),negativeCount:b(9,0,255),wrongCountTag:b(9,28),simpleType:b(13,1,12),truncatedSimple:b(13,0,0,3,1),badType:b(14),unclosedStruct:b(10,12),strayEnd:b(11),truncatedMap:b(8,0,1,12),hugeCount:b(9,2,127,255,255,255)}))test('JCE rejects '+n,()=>{a.throws(()=>w.jce(x));a.strictEqual(w.safe(x,w.jce,()=>{throw Error()}),x)});
+function envelope(data){let h=Buffer.alloc(16);h[0]=38;let inner=cat(h,w.jsimple(1,data),str(5,'opaque'),b(40));inner.writeUInt32BE(inner.length,1);let p=Buffer.alloc(72);p[0]=19;p.writeUInt32BE(inner.length,68);let out=cat(p,z.gzipSync(inner),b(3));out.writeUInt32BE(out.length,1);return out;}
+test('double envelope rebuild and other fields byte-exact',()=>{let raw=envelope(cat(w.jlist(2,[st(0,str(1,'x'))]),str(8,'normal'))),f=w.txJce(raw);let out=w.txJceBuild(f,[w.jlist(2,[]),f.fields[1].raw]),r=w.txJce(out);a.equal(r.fields[0].count,0);a.deepEqual(r.fields[1].raw,f.fields[1].raw);a.deepEqual(r.top[1].raw,f.top[1].raw);});
+test('outer/inner mismatch pass through',()=>{let x=envelope(b(12));x.writeUInt32BE(1,68);a.strictEqual(w.safe(x,y=>w.txJceBuild(w.txJce(y),[]),w.txJce),x)});
+test('uncompressed ordinary JCE supported, unknown outer not guessed',()=>{let x=cat(w.jlist(2,[]),str(8,'normal'));a.equal(w.jce(x).length,2);a.throws(()=>w.txJce(x));});
+test('duplicate unknown fields preserve exact order',()=>{let x=cat(str(20,'a'),str(20,'b'));a.deepEqual(cat(...w.jce(x).map(y=>y.raw)),x)});
+test('post-transform decode failure passes original',()=>{let raw=frame(b(8,1));a.strictEqual(w.safe(raw,()=>b(1,2),w.trpc),raw)});
+for(const name of ['Playback','Quality','Seek','Subtitle','Danmaku','NBAHighlights'])test('synthetic business sibling '+name,()=>{let protectedAny=m('example.'+name,b(8,7)),before=cat(w.ld(4,ad),w.ld(4,protectedAny),unknown),fields=w.proto(before);let out=cat(...fields.filter(x=>{if(x.w!==2)return true;return w.any(w.proto(x.data))?.type!=='example.Ad'}).map(x=>x.raw));a.deepEqual(out,cat(w.ld(4,protectedAny),unknown));a.deepEqual(w.discover(out),[{path:'4',type:'example.'+name}]);});
