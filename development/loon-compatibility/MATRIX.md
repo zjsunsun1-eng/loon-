@@ -106,3 +106,8 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 
 ## 第三十阶段：综合毕业验收
 [最终综合总结](../loon-practice/phase-30/README.md)、[能力地图](../loon-practice/phase-30/CAPABILITY-MAP.md)。三合成领域34/34最终独立组与真本机HTTP/1.1，A Linux JSC旧/新fixture、B多层压缩/版本、C有限32KiB工作集655360weighted cap；旧大体内存与45秒/可用性门槛仍未通过。App Store 3.5.4公开不含Build，1028项目基线、1033TestFlight另列；没有新增真机/H2/H3/真实HAR。每日版本追踪保持，不自动建31阶段。
+
+
+## 2026-12-24 · 3.5.5 (1035) TestFlight RC
+
+[官方公告](https://t.me/LoonNews/2113)：临时插件会话、MCP统计及外链导入/并发配置修复；五篇官方文档正文指纹原样。详见[追踪报告](rc1035-2026-12-24.md)；5/5保守模型通过，非Loon原生测试。正式开发基线仍1028，不开启MCP或升级。

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T00:04:26.989Z",
-  "check": "unchanged_verified_sources",
+  "checked_at": "2026-12-24T00:05:41.687Z",
+  "check": "new_testflight_rc",
   "baseline": {
     "version": "3.5.4",
     "build": 1028
@@ -15,10 +15,13 @@
   },
   "testflight": {
     "version": "3.5.5",
-    "build": 1033,
+    "build": 1035,
+    "channel": "iOS TestFlight RC",
     "source": "https://t.me/s/LoonNews",
-    "post": "https://t.me/LoonNews/2104",
-    "note": "可见官方 iOS 测试通道；不自动升基线。"
+    "post": "https://t.me/LoonNews/2113",
+    "publication_label": "15:42 (Telegram公开页显示，日期/时区未核实)",
+    "published_at": null,
+    "note": "正式版仍3.5.4，未调整基线。"
   },
   "docs": {
     "Plugin/": {
@@ -52,14 +55,34 @@
       "normalized_chars": 345
     }
   },
-  "new_technical_changes": [],
+  "new_technical_changes": [
+    "TestFlight 1035 introduces VPN-session temporary plugin install via MCP",
+    "MCP access stats and more config/diagnostic capability",
+    "external import and concurrent config reading fixes"
+  ],
   "device_validation": "not_run",
-  "scheduled_for": "2026-12-23T00:30:00Z",
+  "scheduled_for": "2026-12-24T00:30:00Z",
   "comparison": {
     "formal_version_unchanged": true,
-    "testflight_unchanged": true,
+    "testflight_unchanged": false,
     "docs_fingerprint_equal": 5,
     "docs_readable": 5,
-    "source_boundary": "App Store current version section 3.5.4 Dec 10, Build not disclosed; Telegram official iOS latest 3.5.5(1033) post 2104; forwarded materials and Mac/tvOS separate; no new official change found. Actual check time rather than nominal scheduled time."
-  }
+    "source_boundary": "官方iOS RC公告；无新增Rewrite/Script/Argument API文档差异；非Mac版本。"
+  },
+  "previous_testflight": {
+    "version": "3.5.5",
+    "build": 1033,
+    "source": "https://t.me/s/LoonNews",
+    "post": "https://t.me/LoonNews/2104",
+    "note": "可见官方 iOS 测试通道；不自动升基线。"
+  },
+  "experiment": {
+    "path": "lab/rc1035-session-policy.py",
+    "synthetic_groups": 5,
+    "failures": 0,
+    "cycles": 10000,
+    "model_elapsed_ms": 6.648,
+    "device": false
+  },
+  "report": "rc1035-2026-12-24.md"
 }
