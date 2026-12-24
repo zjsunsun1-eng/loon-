@@ -1,0 +1,340 @@
+{
+  "results": {
+    "old-v1": {
+      "total": 124,
+      "modified": 5,
+      "errors": 0,
+      "byHost": {
+        "i.video.qq.com:response": {
+          "total": 124,
+          "modified": 5
+        }
+      },
+      "modifiedIndexes": [
+        "142R",
+        "273R",
+        "355R",
+        "447R",
+        "576R"
+      ]
+    },
+    "old-v2": {
+      "total": 124,
+      "modified": 5,
+      "errors": 0,
+      "byHost": {
+        "i.video.qq.com:response": {
+          "total": 124,
+          "modified": 5
+        }
+      },
+      "modifiedIndexes": [
+        "142R",
+        "273R",
+        "355R",
+        "447R",
+        "576R"
+      ]
+    },
+    "old-v3": {
+      "total": 124,
+      "modified": 5,
+      "errors": 0,
+      "byHost": {
+        "i.video.qq.com:response": {
+          "total": 124,
+          "modified": 5
+        }
+      },
+      "modifiedIndexes": [
+        "142R",
+        "273R",
+        "355R",
+        "447R",
+        "576R"
+      ]
+    },
+    "r2": {
+      "total": 274,
+      "modified": 18,
+      "errors": 0,
+      "byHost": {
+        "i.video.qq.com:request": {
+          "total": 124,
+          "modified": 2
+        },
+        "i.video.qq.com:response": {
+          "total": 124,
+          "modified": 9
+        },
+        "iacc.qq.com:response": {
+          "total": 24,
+          "modified": 6
+        },
+        "config.ab.qq.com:response": {
+          "total": 1,
+          "modified": 0
+        },
+        "rdelivery.qq.com:response": {
+          "total": 1,
+          "modified": 1
+        }
+      },
+      "modifiedIndexes": [
+        "20Q",
+        "37R",
+        "79R",
+        "88R",
+        "136R",
+        "142R",
+        "255R",
+        "273R",
+        "355R",
+        "370R",
+        "399R",
+        "435R",
+        "447R",
+        "460R",
+        "561R",
+        "564Q",
+        "576R",
+        "592R"
+      ]
+    }
+  },
+  "qualified": 19,
+  "adExamples": [
+    {
+      "i": 142,
+      "header": "000000000000",
+      "size": 233059,
+      "outputs": {
+        "old-v1": {
+          "size": 178179,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v2": {
+          "size": 153569,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v3": {
+          "size": 153569,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "r2": {
+          "size": 151570,
+          "adResponseInfo": false,
+          "outerPaster": false
+        }
+      }
+    },
+    {
+      "i": 273,
+      "header": "000000000000",
+      "size": 302437,
+      "outputs": {
+        "old-v1": {
+          "size": 247552,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v2": {
+          "size": 247552,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v3": {
+          "size": 247552,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "r2": {
+          "size": 246304,
+          "adResponseInfo": false,
+          "outerPaster": false
+        }
+      }
+    },
+    {
+      "i": 355,
+      "header": "000000000000",
+      "size": 429887,
+      "outputs": {
+        "old-v1": {
+          "size": 338601,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v2": {
+          "size": 338601,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v3": {
+          "size": 338601,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "r2": {
+          "size": 335577,
+          "adResponseInfo": false,
+          "outerPaster": false
+        }
+      }
+    },
+    {
+      "i": 447,
+      "header": "000000000000",
+      "size": 349270,
+      "outputs": {
+        "old-v1": {
+          "size": 250493,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v2": {
+          "size": 250493,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v3": {
+          "size": 250493,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "r2": {
+          "size": 248216,
+          "adResponseInfo": false,
+          "outerPaster": false
+        }
+      }
+    },
+    {
+      "i": 576,
+      "header": "000000000000",
+      "size": 247115,
+      "outputs": {
+        "old-v1": {
+          "size": 98915,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v2": {
+          "size": 98915,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "old-v3": {
+          "size": 98915,
+          "adResponseInfo": true,
+          "outerPaster": false
+        },
+        "r2": {
+          "size": 90614,
+          "adResponseInfo": false,
+          "outerPaster": false
+        }
+      }
+    }
+  ],
+  "jce": {
+    "89706": {
+      "total": 1,
+      "changed": 0
+    },
+    "89738": {
+      "total": 1,
+      "changed": 0
+    },
+    "90621": {
+      "total": 1,
+      "changed": 0
+    },
+    "125242": {
+      "total": 2,
+      "changed": 0
+    },
+    "125342": {
+      "total": 1,
+      "changed": 0
+    },
+    "125725": {
+      "total": 1,
+      "changed": 0
+    },
+    "125848": {
+      "total": 1,
+      "changed": 0
+    },
+    "125942": {
+      "total": 1,
+      "changed": 0
+    },
+    "126577": {
+      "total": 1,
+      "changed": 1
+    },
+    "126596": {
+      "total": 1,
+      "changed": 0
+    },
+    "126908": {
+      "total": 1,
+      "changed": 0
+    },
+    "126979": {
+      "total": 1,
+      "changed": 0
+    },
+    "129263": {
+      "total": 1,
+      "changed": 0
+    },
+    "129278": {
+      "total": 5,
+      "changed": 3
+    },
+    "129513": {
+      "total": 2,
+      "changed": 0
+    },
+    "129920": {
+      "total": 1,
+      "changed": 0
+    },
+    "130273": {
+      "total": 2,
+      "changed": 2
+    }
+  },
+  "media": {
+    "oldV4match": 0,
+    "newPattern": 7
+  },
+  "frameGate": {
+    "oldV2StrictZeroHeaderEligible": 19,
+    "nonmatching": 105,
+    "total": 124,
+    "note": "仅说明旧帧头检查过严，不证明被跳过的105份均含广告"
+  },
+  "user_device": {
+    "time": "2026-12-25T05:29:58+08:00",
+    "result": "用户报告暂时生效，未逐项确认每种广告场景"
+  },
+  "har": {
+    "file": "1437_1798146960319.har",
+    "upload": "05:19 CST",
+    "bytes": 69948390,
+    "entries": 593,
+    "sha256": "6dea0151c2103c49107217262486d118a19f35f8ded18893bc1c61a6fce4299c"
+  },
+  "code": {
+    "v1": "85c2e959026a1ec9b2d31faaa57409e420985553",
+    "v2": "1fee53eaf44475beda29282614682655bb55941e",
+    "v3": "d634246e640d479624b094b3e449590c0982a62d",
+    "r2_sha256": "6f8f7bf223044590a36c8b7e252c5cffec5485340e8e7eba804427a50fc72041"
+  }
+}

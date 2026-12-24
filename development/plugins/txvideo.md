@@ -20,3 +20,6 @@
 
 ## 2026-12-25 05:00 北京｜ZenMoFiShi 兼容转换重新试验
 用户明确要求重新转换并发布供个人真机验证；上游 [TxvideoAD.snippet](https://github.com/ZenmoFeiShi/Qx/blob/main/TxvideoAD.snippet) 与 [Txvideoad.js](https://github.com/ZenmoFeiShi/Qx/blob/051d63e2f5e17aabcf051dfdb7dc0c75a6a125c8/Txvideoad.js) 核对：脚本 blob b5cd570d3db7f0eb2a6d08de9729ee38d2039a89，和 12月15日失败案例完全相同。此次没有新协议证据，只因用户明确授权在新版 Loon 3.5.5 复测，不代表旧失败已解决。复用旧自有兼容适配器（原作不再分发，运行时仅加载作者固定SHA源码，长度/FNV校验，首次需要GitHub访问并本地缓存；读取失败原样放行，保留青少年保护），源作者明确仅供自用。Loon 官方文档确认 binary-body-mode 对应 Uint8Array body，而 QX 原作 bodyBytes 需桥接。保留原范围2个域名规则、5个入口、4个MITM主机；测试版独立 URL，不覆盖其他插件，不恢复旧 txvideo.plugin。7项合成测试通过（缓存文本、下载、本地缓存、失败/篡改回退、无效JCE、合成开屏RPC二进制、未知请求透传），没有新HAR或真机测试。Vercel dpl_BtBysMXGdqQdssFfPhbzoKnCBL2P READY；40文件树中原38项UID均不变；新增插件与适配器线上HTTP200全文一致。旧部署 dpl_DkoGa9Nwbbfr5DByAsPwZovimxoe；停用独立测试即可回滚。订阅 https://loon-sunsun.vercel.app/txvideo-zen-retest-20261225.plugin；[插件源码](txvideo-zen-retest-20261225.plugin)、[适配器](txvideo-zen-retest-20261225.js)；真机待验。禁止启用旧重复净化插件，出现播放异常立即停用。无Actions，无其他项目修改。
+
+## 2026-12-25 05:29｜腾讯视频 R2 初测通过、自研差距已复盘
+用户报告暂时生效。旧 V1–V3 与 R2 同一1437实包对照：旧各5/124、5份AdResponseInfo均残留，R2 9/124响应、2/124请求、6/24 JCE、1配置改写，共18/274，0异常；旧V4素材规则0命中。完整[技术复盘及可复用测试工具](development/case-studies/txvideo-self-vs-zen-2026-12-25/README.md)。当前R2不修改，等待用户更换APP版本后独立抓包开发；不照搬旧协议，不保证全部广告均已去除。
