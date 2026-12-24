@@ -25,7 +25,10 @@
     "作者原文已含连接；元数据清空未必隐藏正文链接",
     "其他圈选暂无明文证据"
   ],
-  "next": "待用户真机确认；仅测试订阅，无正式版",
-  "updated_at": "2026-12-24T14:30:26.752Z",
-  "last_checkpoint_head": "4d8133dc49936d1c3a69b9a27f561988e6c1cfd5"
+  "next": "暂时停止研究，尚未找到有效净化入口；有新证据或新能力时可重新验证。",
+  "updated_at": "2026-12-24T14:48:16.724Z",
+  "last_checkpoint_head": "4d8133dc49936d1c3a69b9a27f561988e6c1cfd5",
+  "device_result": "failed_target_removal",
+  "case_study": "development/case-studies/wechat-recap-2026-12-24/README.md",
+  "device_feedback_beijing": "2026-12-24 22:36"
 }

@@ -25,7 +25,10 @@
   "risks": [
     "原生快速阅读没有可改写HTML；真实UI可能仍在；原始HTTP403"
   ],
-  "next": "用户真机反馈；无明文时不得冒称成功",
-  "updated_at": "2026-12-24T14:41:23.785Z",
-  "last_checkpoint_head": "c0b2b3f129085ac3aa650f0d5163140133da5401"
+  "next": "暂时停止研究，尚未找到有效净化入口；有新证据或新能力时可重新验证。",
+  "updated_at": "2026-12-24T14:48:16.724Z",
+  "last_checkpoint_head": "c0b2b3f129085ac3aa650f0d5163140133da5401",
+  "device_result": "failed_target_removal",
+  "case_study": "development/case-studies/wechat-recap-2026-12-24/README.md",
+  "device_feedback_beijing": "2026-12-24 22:44"
 }

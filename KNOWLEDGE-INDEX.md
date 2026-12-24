@@ -23,3 +23,5 @@
 - [虎扑热启动与已有原生Mock的反向研究](development/case-studies/hupu-hot-start-2026-12-24/README.md)：已有即时响应不能重复部署；真实原始协议与现场白屏关联待证，茶话区/湿乎乎保护不变。
 
 - 虎扑0.2.2热启动经验已转正：[真实证据与边界](development/case-studies/hupu-hot-start-2026-12-24/README.md)，保留独立回滚开关、旧版与真机反馈；不再无证试错。
+
+- **微信 V1–V2 失败复盘（2026-12-24）**：[两轮证据、适用边界、复用及回滚](development/case-studies/wechat-recap-2026-12-24/README.md)；元数据清空不等于UI消失，HTML合成测试不等于原生阅读链命中。暂停但可在新证据下重启，不限制其他微信广告或其他App开发。
