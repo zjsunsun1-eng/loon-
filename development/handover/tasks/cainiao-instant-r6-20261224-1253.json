@@ -1,0 +1,10 @@
+{
+  "task": "菜鸟开屏位553即时响应V6",
+  "baseline": "74bd43059aadf5d209946f15c6325ef40983b0f5",
+  "status": "production_device_pending",
+  "source": "cainiao.plugin",
+  "evidence": "development/snapshots/2026-12-24/cainiao-instant-r6/evidence.json",
+  "deployment": "dpl_HfvRmKvi5h21G27sEkBQpjstsaKy",
+  "rollback": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
+  "pending": "用户真机及抓包验证原生Mock；动态缓存跳过风险，关闭即恢复V5"
+}

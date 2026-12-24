@@ -1,0 +1,228 @@
+{
+  "assertions": 835,
+  "requests": 794,
+  "exact_matches": 20,
+  "observed_dynamic_cache_rows": 5,
+  "device_verified": false,
+  "latest_fixture": "1423 entry 47",
+  "captures": [
+    {
+      "capture": "1419_1798076109699(1).har",
+      "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+      "requests": 247,
+      "matched": [
+        {
+          "entry": 56,
+          "http": 200,
+          "observed_ms": 529.0,
+          "original_rows": 1,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 63,
+          "http": 200,
+          "observed_ms": 818.0,
+          "original_rows": 0,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": true
+        },
+        {
+          "entry": 101,
+          "http": 200,
+          "observed_ms": 324.0,
+          "original_rows": 1,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 118,
+          "http": 200,
+          "observed_ms": 857.0,
+          "original_rows": 0,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": true
+        },
+        {
+          "entry": 147,
+          "http": 200,
+          "observed_ms": 154.0,
+          "original_rows": 1,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 224,
+          "http": 200,
+          "observed_ms": 497.0,
+          "original_rows": 1,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        }
+      ],
+      "non_target_show_preserved": [
+        11,
+        74,
+        113,
+        245
+      ]
+    },
+    {
+      "capture": "1420_1798076988584.har",
+      "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+      "requests": 140,
+      "matched": [
+        {
+          "entry": 31,
+          "http": 415,
+          "observed_ms": 290.0,
+          "original_rows": null,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 34,
+          "http": 200,
+          "observed_ms": 30.0,
+          "original_rows": 0,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": true
+        },
+        {
+          "entry": 68,
+          "http": 415,
+          "observed_ms": 156.0,
+          "original_rows": null,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 97,
+          "http": 200,
+          "observed_ms": 83.0,
+          "original_rows": 0,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": true
+        },
+        {
+          "entry": 100,
+          "http": 415,
+          "observed_ms": 306.0,
+          "original_rows": null,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 137,
+          "http": 415,
+          "observed_ms": 272.0,
+          "original_rows": null,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        }
+      ],
+      "non_target_show_preserved": [
+        41,
+        72,
+        105
+      ]
+    },
+    {
+      "capture": "1421_1798081972021(1).har",
+      "sha256": "cefa7f1a61bf23d25caef2bcdec8346ab009f98c072c5d98ca40c43075f1a1bc",
+      "requests": 244,
+      "matched": [
+        {
+          "entry": 5,
+          "http": 200,
+          "observed_ms": 809.0,
+          "original_rows": 6,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 64,
+          "http": 200,
+          "observed_ms": 293.0,
+          "original_rows": 2,
+          "has_dynamic_cache_row": true,
+          "original_exact_empty": false
+        }
+      ],
+      "non_target_show_preserved": [
+        32
+      ]
+    },
+    {
+      "capture": "1422_1798085414168.har",
+      "sha256": "45683f3a1b0070cd6a947f8dd54d573ece0f6195b38cb0cc6f688e81b5ef063a",
+      "requests": 72,
+      "matched": [
+        {
+          "entry": 37,
+          "http": 200,
+          "observed_ms": 345.0,
+          "original_rows": 2,
+          "has_dynamic_cache_row": true,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 47,
+          "http": 200,
+          "observed_ms": 936.0,
+          "original_rows": 1,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 71,
+          "http": 200,
+          "observed_ms": 335.0,
+          "original_rows": 2,
+          "has_dynamic_cache_row": true,
+          "original_exact_empty": false
+        }
+      ],
+      "non_target_show_preserved": [
+        31,
+        65
+      ]
+    },
+    {
+      "capture": "1423_1798087925911.har",
+      "sha256": "098dcbe0ffa5fea15a4d925f9b3106d9e6057f37bce9f4f62d723daf73186102",
+      "requests": 91,
+      "matched": [
+        {
+          "entry": 37,
+          "http": 200,
+          "observed_ms": 268.0,
+          "original_rows": 2,
+          "has_dynamic_cache_row": true,
+          "original_exact_empty": false
+        },
+        {
+          "entry": 47,
+          "http": 200,
+          "observed_ms": 144.0,
+          "original_rows": 0,
+          "has_dynamic_cache_row": false,
+          "original_exact_empty": true
+        },
+        {
+          "entry": 85,
+          "http": 200,
+          "observed_ms": 515.0,
+          "original_rows": 2,
+          "has_dynamic_cache_row": true,
+          "original_exact_empty": false
+        }
+      ],
+      "non_target_show_preserved": [
+        61
+      ]
+    }
+  ],
+  "plugin_sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d",
+  "caution": "Static response does not carry server dynamic cache invalidation; diagnostic only, switch off restores V5; actual native parser/on-device behavior not tested."
+}

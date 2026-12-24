@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
+  "production_deployment": "dpl_HfvRmKvi5h21G27sEkBQpjstsaKy",
   "records": [
     {
       "id": "hupu",
@@ -1654,14 +1654,14 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-24 12:45",
-      "version": "2026-12-24 12:45",
+      "date": "2026-12-24 12:56",
+      "version": "2026-12-24 12:56",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "ac5197a288644f80cb5a8ca054daae8a84939692",
-      "sha256": "b677c57b0b4ece2cc42c1caf5ad0216eb3e433fbd15a9d3f53ac8c9a4d0f2a13",
+      "git_blob": "a2170845dcd8f9c73f560b6c3504c1598a0260f8",
+      "sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；开屏候选不补记录V5",
+      "source_commit_note": "与登记表同一原子提交；原生即时空响应V6",
       "dependencies": [],
       "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
@@ -1685,6 +1685,11 @@
           "key": "cainiao_splash_no_synthetic",
           "default": true,
           "declaration": "cainiao_splash_no_synthetic = switch,true,tag=开屏候选清空不补记录（实验V5）"
+        },
+        {
+          "key": "cainiao_splash_instant_mock",
+          "default": true,
+          "declaration": "cainiao_splash_instant_mock = switch,true,tag=开屏即时空响应（实验V6）"
         },
         {
           "key": "cainiao_home_icons",
@@ -1752,7 +1757,7 @@
           "declaration": "cainiao_profile_orders_all_clean = switch,true,tag=隐藏「我的订单」整个模块（仅界面）"
         }
       ],
-      "rewrite_count": 23,
+      "rewrite_count": 24,
       "script_count": 0,
       "rule_count": 0,
       "mitm": [
@@ -1760,13 +1765,13 @@
         "netflow-mtop.cainiao.com",
         "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-24/cainiao-no-marker-r5/evidence.json",
-      "validation": "167断言，703请求，35资源回读，真机待测",
-      "known_issues": "V4真机仍闪白；V5真机待测；频控单位缺证",
+      "test_evidence": "development/snapshots/2026-12-24/cainiao-instant-r6/evidence.json",
+      "validation": "835断言，794请求，20精确匹配，35资源回读，真机待测",
+      "known_issues": "V5真机仍闪白；V6即时响应是可关闭实验，会跳过上游动态缓存控制；真机待测",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
       "release_status": "production_device_pending",
-      "rollback": "dpl_GaGuzbmJnux9aFwXMThmmd8JPQNW",
-      "rollback_note": "关闭开屏候选清空不补记录（实验V5）恢复V4，其余功能不变",
+      "rollback": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
+      "rollback_note": "关闭开屏即时空响应（实验V6）恢复V5",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]
