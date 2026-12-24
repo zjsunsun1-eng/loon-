@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25T05:24:56+08:00",
+  "status": "independent_test_online_true_device_pending",
+  "har": {
+    "upload_local": "2026-12-25 05:19",
+    "file": "1437_1798146960319.har",
+    "bytes": 69948390,
+    "entries": 593,
+    "original_loader_fetches": 273,
+    "http_status_0": 273,
+    "response_body_empty": 273
+  },
+  "replay": {
+    "entries_matched": 150,
+    "invocations": 274,
+    "changed": 18,
+    "errors": 0,
+    "AdResponseInfo_removed_in_five_responses": true,
+    "scope": "offline replay of exact standalone script; not true-device proof"
+  },
+  "source": {
+    "author": "ZenMoFiShi",
+    "upstream_commit": "051d63e2f5e17aabcf051dfdb7dc0c75a6a125c8",
+    "sha256": "6f8f7bf223044590a36c8b7e252c5cffec5485340e8e7eba804427a50fc72041",
+    "version": "R2",
+    "archival_note": "完整自用移植文件保留于个人私用ZIP及目标部署；公共GitHub仅记录配置、来源、校验和、复现证据，旧兼容加载器为历史回滚资产。"
+  },
+  "deployment": {
+    "id": "dpl_67gR7b3gCfHh8Zf6mjGpdL1QEcis",
+    "previous": "dpl_BtBysMXGdqQdssFfPhbzoKnCBL2P",
+    "state": "READY",
+    "resource_count": 40,
+    "non_target_unchanged": 38,
+    "script_and_plugin_online_200_exact": true,
+    "files": {
+      "src/txvideo-zen-retest-20261225.js": {
+        "sha1": "7466b2ab89bb08266dd2c11cd33d2ce9f8adbf13",
+        "sha256": "6f8f7bf223044590a36c8b7e252c5cffec5485340e8e7eba804427a50fc72041",
+        "bytes": 32441
+      },
+      "src/txvideo-zen-retest-20261225.plugin": {
+        "sha1": "84e60f83d8e2ece636d0f78bfc90c1e63e54de0d",
+        "sha256": "d405ef1a301d4e8e4ee4eecf254c3b5c0749930b47ed9880e49af0a6d00afea1",
+        "bytes": 1658
+      }
+    }
+  },
+  "runtime_external_fetch": false,
+  "github_actions_requested": 0,
+  "rollback": "Disable test; previous bundle preserved. Do not restore previous failing loader without new evidence."
+}
