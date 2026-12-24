@@ -1,12 +1,15 @@
 #!name=菜鸟净化
-#!date=2026-12-23 22:03
+#!date=2026-12-24 09:45
 #!author=The Last of Us
 #!desc=净化菜鸟开屏广告（含预加载与禁开屏标记）、首页金刚区快捷入口栏与跑腿推广横幅，以及「我的」界面会员横条、分享赚现金、钱包回收推广条、热门活动整区与底部推广横幅；默认隐藏信息流广告、红包推广、顶部资产栏、包裹卡片、整个订单模块；未授权淘宝提示默认保留。仅隐藏「我的」页指定界面，实际物流、查包裹/寄退包裹、出库码、四个常用功能、首页包裹与底部导航不受影响。各项可独立开关。个人页缓存合并兼容：明确清空已屏蔽推广，兼容个人页面0.0.43固定钱包容器、分享卡留白（精确前端规则，真机对比通过）。
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg
 #!loon_version=3.5.4(1028)
 
+# 仅加速实包确认的二次开屏空广告请求，其余沿用原响应净化。
 [Argument]
 cainiao_splash_ads = switch,true,tag=屏蔽开屏广告（含预加载与禁开屏标记）
+
+cainiao_warm_start_fast = switch,true,tag=热启动防闪白（实验：仅二次空开屏请求本地返回）
 
 cainiao_home_icons = switch,true,tag=隐藏首页金刚区快捷入口栏
 
@@ -59,6 +62,9 @@ response if ${cainiao_profile_asset_clean} == true && ${url} ~= /^https:\/\/g\.a
 
 response if ${cainiao_profile_package_cards_clean} == true && ${url} ~= /^https:\/\/g\.alicdn\.com\/cn-app-web\/profile\/0\.0\.43\/js\/p_home-index-d5201a23c41a940da123\.js(?:\?|$)/ && ${response.status} == 200 then response.body.replace(/(\(0,o\.tZ\)\(ae,\{\}\),)\(0,o\.tZ\)\(ue,\{\}\)(?=\]\}\))/, "$1null") | response.header.set("Cache-Control", "no-store")
 response if ${cainiao_profile_orders_all_clean} == true && ${url} ~= /^https:\/\/g\.alicdn\.com\/cn-app-web\/profile\/0\.0\.43\/js\/p_home-index-d5201a23c41a940da123\.js(?:\?|$)/ && ${response.status} == 200 then response.body.replace(/(\(0,o\.tZ\)\(se,\{\}\),)\(0,o\.tZ\)\(ve,\{\}\)(?=,\(0,o\.tZ\)\(me,\{\}\))/, "$1null") | response.header.set("Cache-Control", "no-store")
+
+[Script]
+request if ${cainiao_splash_ads} == true && ${cainiao_warm_start_fast} == true && ${request.method} == "POST" && ${url} ~= /^https:\/\/netflow-mtop\.cainiao\.com\/gw\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.show\.cn\/1\.0(?:\?|$)/ then script("https://loon-sunsun.vercel.app/cainiao-warm-start-v20261224.js") with requires_body=true, timeout=2, tag="菜鸟热启动空开屏快速返回"
 
 [Mitm]
 hostname = e2e-mtop.cainiao.com, netflow-mtop.cainiao.com, g.alicdn.com

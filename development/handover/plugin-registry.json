@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+  "production_deployment": "dpl_4WsvNyYcY5ELrQAsfKxo9uJSnn6N",
   "records": [
     {
       "id": "hupu",
@@ -1654,22 +1654,31 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-23 22:03",
-      "version": "2026-12-23 22:03",
+      "date": "2026-12-24 09:45",
+      "version": "2026-12-24 09:45",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "26a1444cbbd3b111211454b4793b021ee6960867",
-      "sha256": "938ab9d69232d7211c4e22931f65cc942a8614e55e32c64d0a2a44d096e96854",
+      "git_blob": "6573188a131ab267cbf85181becd0c4971a95a69",
+      "sha256": "ca1b078d48afb418c758997ee8532dbcb604e3fb1e1531378ce0920c61d295fe",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；获用户批准的Dot真机通过测试版，仅元数据变更",
-      "dependencies": [],
-      "dependency_reference_urls": [],
+      "source_commit_note": "与登记表同一原子提交；只新增明确的二次开屏快速返回",
+      "dependencies": [
+        "cainiao-warm-start-v20261224.js"
+      ],
+      "dependency_reference_urls": [
+        "https://loon-sunsun.vercel.app/cainiao-warm-start-v20261224.js"
+      ],
       "dossier": "development/plugins/cainiao.md",
       "switches": [
         {
           "key": "cainiao_splash_ads",
           "default": true,
           "declaration": "cainiao_splash_ads = switch,true,tag=屏蔽开屏广告（含预加载与禁开屏标记）"
+        },
+        {
+          "key": "cainiao_warm_start_fast",
+          "default": true,
+          "declaration": "cainiao_warm_start_fast = switch,true,tag=热启动防闪白（实验：仅二次空开屏请求本地返回）"
         },
         {
           "key": "cainiao_home_icons",
@@ -1738,20 +1747,20 @@
         }
       ],
       "rewrite_count": 20,
-      "script_count": 0,
+      "script_count": 1,
       "rule_count": 0,
       "mitm": [
         "e2e-mtop.cainiao.com",
         "netflow-mtop.cainiao.com",
         "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/cainiao-dot-promote-2203/evidence.json",
-      "validation": "用户22:00真机对比确认Dot测试版正确，既有481前端断言，转正仅元数据改变，34资源回读一致",
-      "known_issues": "前端精确0.0.43版本；后续页面改版需新证据；未全验业务点击",
+      "test_evidence": "development/snapshots/2026-12-24/cainiao-warm-start/evidence.json",
+      "validation": "547本地断言，247真实请求回放2命中245放行；35资源回读及真机待验",
+      "known_issues": "瞬时白屏可能为原生过渡，先消除确认的二次广告网络等待；精确前端版本保护保持",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
-      "release_status": "production_device_visual_pass",
-      "rollback": "dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ",
-      "rollback_note": "Gemini21:47对照版单文件恢复；另保留21:38已验回滚",
+      "release_status": "production_device_pending",
+      "rollback": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+      "rollback_note": "关闭新增开关即恢复旧行为；旧插件快照可单文件恢复",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]

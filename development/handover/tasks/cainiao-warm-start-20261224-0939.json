@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "cainiao-warm-start-20261224-0939",
   "plugin": "cainiao",
-  "owner": "dot",
-  "status": "active",
+  "owner": null,
+  "status": "complete",
   "baseline": "a494fc7bccf3a4e7bb39b04d6c45c37c035e4092",
   "resources": [
     "cainiao.plugin",
@@ -16,19 +16,32 @@
     "development/snapshots/2026-12-24/cainiao-warm-start"
   ],
   "goal": "热启动闪白屏：仅加速实包验证的二次开屏空广告请求，保护其他净化及正常业务",
-  "completed": [],
-  "next": "本地实包回放与精确范围测试",
+  "completed": [
+    "读取真实HAR并核实精确模式2空响应与延迟",
+    "547断言通过、旧规则及MitM原样",
+    "线上35资源及目标全文回读通过"
+  ],
+  "next": "用户更新正式订阅并观察热启动；真实效果未知时关闭新增独立开关",
   "risks": [
     "白屏因果待真机；模式1和未知请求不修改"
   ],
-  "updated_at": "2026-12-24T01:43:03.398Z",
+  "updated_at": "2026-12-24T01:45:31.751Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "a494fc7bccf3a4e7bb39b04d6c45c37c035e4092",
       "at": "2026-12-24T01:43:03.398Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "6542e8f65cc76c49f3aef95e1f8ff6574a323486",
+      "at": "2026-12-24T01:45:31.751Z"
     }
   ],
-  "tests": []
+  "tests": [
+    "development/snapshots/2026-12-24/cainiao-warm-start/evidence.json",
+    "development/snapshots/2026-12-24/cainiao-warm-start/test.cjs"
+  ]
 }

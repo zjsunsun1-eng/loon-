@@ -33,3 +33,9 @@
 - 用户22:00真机明确确认Dot测试版去除正确、Gemini原样版去不掉；22:02明确授权Dot测试版转为正式。不重复既有测试，源自独立测试提交 `95a72e6dc1b32f05186d7a3de8a385422da14380`，测试文件、原SHA与订阅保留。正式仅更新名称、时间、验收描述元数据；[Argument]及后续规则字节完全一致。
 - 14个开关、20条Rewrite、0 Script、3个用户已批准的MitM；默认去掉个人页顶部资产栏、包裹/账单卡及订单整块，用精确已验前端JS规则处理固定布局；其他正常业务接口不改。既有实际源文件32组合481断言、用户真机视觉对照通过；实际业务点击未全验。未来若变体改变按证据再维护，非目标域名路径不匹配。
 - 正式订阅 https://loon-sunsun.vercel.app/cainiao.plugin 不变；预览 `dpl_G8KY59SZSsFGuM43Yj7hLJSHDveJ`、正式 `dpl_2AaEUbGwbE723nH5LhEkUboJGy1w` READY，稳定域名HTTP200全文一致，34资源中只改变菜鸟，33非目标UID不变。Gemini 21:47 原样回滚点 `dpl_8C3DqHknyexJfNwi1G1i2D1SKTWJ`、源提交 `e6169472d2c855b568fa106063bda378246b4f12`，单文件备份 development/snapshots/2026-12-23/cainiao-dot-promote-2203/previous-gemini.plugin；21:38旧Dot已验版本也保留。测试订阅单独保留，不与正式叠加。
+
+
+## 2026-12-24 09:45 菜鸟热启动防闪白（正式可关闭优化，待真机）
+- 09:36上传实包4,584,226字节、247请求，直接私密附件回读SHA一致；09:35:22与09:35:38二次开屏同一精确POST路径、pit=553、SplashRTB、requestMode=2、无已缓存广告，返回HTTP200完全一致的空result，网络耗时857/818ms。另4次mode1已有禁开屏标记，原样保留。未捕获个人页精确CDN脚本请求。网络延迟是可验证的优化点，不能仅凭HAR认定原生白屏唯一根因。
+- 新增默认开关 cainiao_warm_start_fast 与版本固定请求JS；仅原开屏净化与新开关同时开启、完整已知表单/模式2/无缓存广告形态匹配时本地返回原实包相同空广告成功结构；其余请求原样放行，原14开关、20 Rewrite和3 MitM全部不变。新增1 Script，未扩大MITM，不记录/传输HAR数据与凭证。原模式1和其他广告位置保留。
+- 547项本地断言；247实包请求完整回放仅2命中且与实际响应结构一致，245放行；未知/异常/模式1/不同广告位与域名均放行；真机待反馈。关闭「热启动防闪白」即完整恢复上一版行为，不必停用其他净化。[证据与测试](development/snapshots/2026-12-24/cainiao-warm-start/evidence.json)。主域名稳定订阅不变；预览 dpl_Him45At4tog5caSbyPiz2PdvVcg7、生产 dpl_4WsvNyYcY5ELrQAsfKxo9uJSnn6N READY、两目标HTTP200正文一致、35资源仅菜鸟plugin及新JS变化，原33非目标UID不变。旧生产 dpl_2AaEUbGwbE723nH5LhEkUboJGy1w 和单文件备份保留。未触发Actions。

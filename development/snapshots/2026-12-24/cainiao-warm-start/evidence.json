@@ -1,0 +1,70 @@
+{
+  "capture": {
+    "uploaded_beijing": "2026-12-24 09:36",
+    "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+    "bytes": 4584226,
+    "requests": 247,
+    "capture_span": "09:35:09–09:35:46",
+    "matched": [
+      {
+        "index": 63,
+        "requestMode": 2,
+        "time_ms": 818
+      },
+      {
+        "index": 118,
+        "requestMode": 2,
+        "time_ms": 857
+      }
+    ],
+    "mode1_count": 4,
+    "mode1_forbid_true": 4,
+    "profile_exact_js_requests": 0
+  },
+  "analysis": "Loon modified response present; two exact secondary requests returned identical no-ad success envelope, 818/857ms; not proof of native UI causal behavior. Mode 1 keeps existing remote prohibition.",
+  "offline": {
+    "assertions": 547,
+    "real_har": 247,
+    "local_responses": 2,
+    "passed_through": 245,
+    "negative_fixture_cases": 21,
+    "old_rewrites_identical": true,
+    "old_mitm_identical": true,
+    "old_switches_preserved": 14,
+    "device_verified": false
+  },
+  "source": {
+    "plugin_sha256": "ca1b078d48afb418c758997ee8532dbcb604e3fb1e1531378ce0920c61d295fe",
+    "script_sha256": "83e9bd548e3daa6a99e61881b4580f5a37728727749273513332086cfcd1c359"
+  },
+  "deployment": {
+    "preview": "dpl_Him45At4tog5caSbyPiz2PdvVcg7",
+    "production": "dpl_4WsvNyYcY5ELrQAsfKxo9uJSnn6N",
+    "previous": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+    "files": 35,
+    "unchanged_existing": 33,
+    "delta": [
+      {
+        "path": "src/cainiao-warm-start-v20261224.js",
+        "uid": "4ea93f5d2712f8e149f984f78b63b6982ed6732c"
+      },
+      {
+        "path": "src/cainiao.plugin",
+        "uid": "9909852450a46eb7e935b4ab2be0ddf33b95f197"
+      }
+    ],
+    "readback": [
+      {
+        "p": "cainiao.plugin",
+        "status": 200,
+        "match": true
+      },
+      {
+        "p": "cainiao-warm-start-v20261224.js",
+        "status": 200,
+        "match": true
+      }
+    ]
+  },
+  "rollback": "Disable cainiao_warm_start_fast only; existing original rules remain. Previous plugin and deployment preserved."
+}
