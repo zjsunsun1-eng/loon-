@@ -37,3 +37,6 @@
 
 
 - **腾讯视频二进制协议专项补强**：[完整技术档案与测试](development/case-studies/txvideo-self-vs-zen-2026-12-25/protocol-study/PROTOCOL-VALIDATION.md)：独立 wire/JCE 解析、Any 路径、长度回读、未知字段与失败透传。1437 实包 124 tRPC 响应及124请求回读，6 JCE修改双封套回读，48/48合成；播放/字幕/弹幕/NBA等真机专项仍待新版本独立验收。当前R2冻结。
+
+
+- **墨鱼 QX / Surge 开屏模块迁移学习**：[来源核对、转换计数及缓存经验](development/third-party-research/cuttlefish-qx-surge-2026-12-25.md)。原始两个链接404，改读作者新版配置和冻结的 Walvez 衍生模块；11/11合成，协议正确空结构、预载缓存、最小范围与多客户端语义，不直接导入447个MitM域；无真机结论。
