@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_HfvRmKvi5h21G27sEkBQpjstsaKy",
+  "production_deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
   "records": [
     {
       "id": "hupu",
       "name": "虎扑净化",
-      "date": "2026-12-23 06:59",
-      "version": "0.2.0",
+      "date": "2026-12-24 15:57",
+      "version": "0.2.2",
       "formal_url": "https://loon-sunsun.vercel.app/hupu.plugin",
       "source": "hupu.plugin",
-      "git_blob": "8b6294934d9b09843237c22a8745596752fe2760",
-      "sha256": "7eaf467c93f7fc277242a0df696389277c384ea1b977c625cd3d43ef0a820e8b",
-      "source_last_commit": "7f86b1ed7a37d965e71bac443691e14ddd03d0b7",
+      "git_blob": "50eb1abcb97074f65c07e399a46aff3a1994c085",
+      "sha256": "f3560c905ac51001eceaa1b662bc4d1afa15127a17410598ada6774edab48861",
+      "source_last_commit": "c93cd8b40920d74c9b1ecafcecc6733344ee6c33",
       "dependencies": [
         "hupu_nav_request.js",
         "hupu-recommend-lab-r3.js"
@@ -149,6 +149,11 @@
           "declaration": "splash_fast = switch,true,tag=优化开屏广告白屏（测试）"
         },
         {
+          "key": "splash_envelope_test",
+          "default": true,
+          "declaration": "splash_envelope_test = switch,true,tag=热启动原生即时空响应实验（可一键回滚）"
+        },
+        {
           "key": "article_banner",
           "default": true,
           "declaration": "article_banner = switch,true,tag=隐藏文章内已识别的推广图片"
@@ -234,7 +239,7 @@
           "declaration": "nba_native_promo = switch,true,tag=隐藏NBA资讯娱乐推荐及AI工坊推广"
         }
       ],
-      "rewrite_count": 50,
+      "rewrite_count": 51,
       "script_count": 2,
       "rule_count": 0,
       "mitm": [
@@ -242,14 +247,14 @@
         "bbs.mobileapi.hupu.com",
         "games.mobileapi.hupu.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-23/hupu-promote-0659/",
-      "validation": "06:59正式0.2.0；原 0.2.0-test 已晋级，不叠加",
-      "known_issues": "湿乎乎/帖子异常；双会员本地未证；合并后真机待验",
+      "test_evidence": "development/tests/hupu-hot-start-rebase-2026-12-24/",
+      "validation": "用户真机确认圣诞大战恢复；偶尔轻微闪白，15:57批准转正；35资源回读",
+      "known_issues": "少数热启动轻微闪白，原生渲染原因未证；双会员原生容器未证；保持湿乎乎保护",
       "protect": "首页、视频、体育频道、正文评论、用户权益",
-      "historical_test_url": "https://hupu-compat-sunsun.vercel.app/hupu-compat-test.plugin",
+      "historical_test_url": "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/1283d4d271856122b27a6e297016578e66274cca/development/tests/hupu-hot-start-rebase-2026-12-24/hupu-hot-start-test.plugin",
       "release_status": "existing_formal",
-      "rollback": "11cc2c68dcb58cc7b9a5696502758a2c4eb7806a",
-      "rollback_evidence": "development/snapshots/2026-12-23/hupu-promote-0659/",
+      "rollback": "1283d4d271856122b27a6e297016578e66274cca",
+      "rollback_evidence": "development/snapshots/2026-12-24/hupu-promote-1557/deployment.json",
       "icon_url": "https://loon-sunsun.vercel.app/hupu-icon-clean.png",
       "dependency_integrity": [
         {
@@ -263,8 +268,8 @@
           "blob": "d271d50df0200f330a17a9208a5a5b5ee13eceee"
         }
       ],
-      "rollback_file": null,
-      "rollback_note": "Historical pointer; verify corresponding source/dependency and actual previous deployment before use."
+      "rollback_file": "development/snapshots/2026-12-24/hupu-promote-1557/before/hupu.plugin",
+      "rollback_note": "关闭 splash_envelope_test 即恢复0.2.0规则；需要源码回滚时只替换虎扑插件，不回滚其他资源。"
     },
     {
       "id": "zhibo8",

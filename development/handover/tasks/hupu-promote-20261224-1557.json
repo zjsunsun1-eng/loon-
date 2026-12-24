@@ -1,7 +1,7 @@
 {
   "task_id": "hupu-promote-20261224-1557",
   "plugin": "hupu",
-  "status": "in_progress",
+  "status": "complete",
   "owner": "Dot",
   "baseline": "1283d4d271856122b27a6e297016578e66274cca",
   "scope": "仅虎扑0.2.2-warm-test转正式；保留全部功能；其他35资源仅替换hupu.plugin；不消耗Actions",
@@ -11,5 +11,9 @@
   },
   "candidate_blob": "50eb1abcb97074f65c07e399a46aff3a1994c085",
   "source_candidate": "1283d4d271856122b27a6e297016578e66274cca",
-  "user_approval": "2026-12-24 15:57 北京时间"
+  "user_approval": "2026-12-24 15:57 北京时间",
+  "deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+  "release_source": "c93cd8b40920d74c9b1ecafcecc6733344ee6c33",
+  "verification": "35/35 HTTP200, 34 unchanged, Actions 0; device approved with occasional slight flash",
+  "archive": "development/snapshots/2026-12-24/hupu-promote-1557"
 }

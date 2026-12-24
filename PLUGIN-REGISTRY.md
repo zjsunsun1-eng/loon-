@@ -3,7 +3,7 @@
 
 |插件/版本|正式订阅|源码/档案|开关/Rewrite/Script/MitM|最近验收与已知问题|
 |---|---|---|---|---|
-|虎扑净化 0.2.0|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|42/50/2/3|06:59正式0.2.0；原 0.2.0-test 已晋级，不叠加；湿乎乎/帖子异常；双会员本地未证；合并后真机待验|
+|虎扑净化 0.2.2|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|43/51/2/3|12/24 15:57用户批准测试转正；圣诞大战恢复；偶尔轻微闪白保留已知限制；独立测试勿叠加|
 |直播吧净化 2026-12-16 09:05|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|92/102/1/11|历史缩图、球迷群真机确认；其他项分别看报告；新闻、微信外链、直播、列表样式需按场景保护|
 |游民星空净化 2026-12-11 18:17|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|11/9/2/3|phase7真实回放；右侧游戏刷新历史真机确认；分享/点赞等仍以实际验证为准；根脚本URL映射Vercel|
 |小黑盒净化 2026-12-15 14:22|[正式/现行](https://loon-sunsun.vercel.app/heybox.plugin)|[源码](heybox.plugin) · [档案](development/plugins/heybox.md)|23/19/1/1|phase6 HAR1327三处活动卡回放；真机待验；商城三实验默认关；不要混用相关搜索证据|
@@ -106,3 +106,8 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 
 ## 2026-12-24 13:10 菜鸟 V6 真机初测成功 / 冻结版本
 用户确认初测成功，Dot实读1424：120请求、553三次POST 41/15/33ms，均HTTP200且与V6真实空响应完全一致，415=0；长期稳定性待确认。保持V6（源码5e4a370f1a3132ee7f53507f81dd062fb1f3b693、正式部署dpl_HfvRmKvi5h21G27sEkBQpjstsaKy）无改动；关闭即时Mock独立开关恢复V5。动态缓存控制会被跳过，不宣称一定长期无影响。完整六轮排查、复用规范、真实脱敏证据见 development/case-studies/cainiao-hot-start-2026-12-24/README.md 与 device-1424.json。只归档，不部署、不继续优化、不触发Actions。
+
+
+## 2026-12-24 15:57 北京｜虎扑净化 0.2.2 正式转正
+用户14:59确认圣诞大战开关恢复；15:46反馈偶尔轻微闪白，15:57明确批准测试版转正。直接采用14:54的0.2.2-warm-test（1283d4d…，blob 4d37ae010207771fa068c431017be85a0cb93d7b），只改名称、版本、日期、简介，所有功能配置逐行一致；原42开关、湿乎乎保护、两JS、三MitM保留，新增默认开启 splash_envelope_test，总43开关/51 Rewrite/2 Script/3 MitM。仅精确HTTPS POST getOther/v3 唯一pid=999换用既有备用空响应；关闭新增开关恢复0.2.0行为，其他广告位保持。继承13实包966请求、15680断言及57导航回归，不重复测试。此前4份新HAR对照（13:27–13:40，详见专项案例），偶尔极短闪白不能证实原生视图归因，不宣称完全消除；不继续试错。
+正式订阅 https://loon-sunsun.vercel.app/hupu.plugin 不变；dpl_8wPt8pbMosj6VaSZLpD93C7Dohic READY，35/35线上HTTP200、34非目标资源逐字节一致（包括菜鸟V6/脚本/图标）。源码 c93cd8b40920d74c9b1ecafcecc6733344ee6c33，blob 50eb1abcb97074f65c07e399a46aff3a1994c085，SHA256 f3560c905ac51001eceaa1b662bc4d1afa15127a17410598ada6774edab48861。旧版单文件回滚 development/snapshots/2026-12-24/hupu-promote-1557/before/hupu.plugin；历史测试仍保存，设备关闭/移除独立测试，刷新原正式订阅，避免叠加。发布提交Actions 0次，未触发工作流；无需新HAR。完整证据 development/snapshots/2026-12-24/hupu-promote-1557/deployment.json。
