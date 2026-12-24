@@ -1,0 +1,523 @@
+{
+  "captures": [
+    {
+      "file": "1178_1796991871039.har",
+      "sha256": "7c8f066c3ad8c10dad462d4849e24c4818649b98e77cb693f7d4b033cb3a6656",
+      "bytes": 127326,
+      "requests": 14,
+      "exact_999": [
+        {
+          "index": 2,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 19.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 18.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 11,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 8.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 7.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1179_1796994270051.har",
+      "sha256": "5aa776dbfd40f29daf14bf893db12b19630ac1c634e5188ce7c7b20762e2aeca",
+      "bytes": 120564,
+      "requests": 13,
+      "exact_999": [
+        {
+          "index": 2,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 23.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 23.0,
+            "receive": 0.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 10,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 5.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 4.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1180_1796994592901.har",
+      "sha256": "0b6d8fc3fa4642e28625a541bbfc804802b64d743a3c736745d955c7250d8867",
+      "bytes": 123531,
+      "requests": 14,
+      "exact_999": [
+        {
+          "index": 2,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 18.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 18.0,
+            "receive": 0.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 10,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 6.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 5.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1181_1796994718133.har",
+      "sha256": "13e1fdad79b6ac37143c40d470067798ff3cea8f22f50b6e91e18edb5d727ad6",
+      "bytes": 118494,
+      "requests": 13,
+      "exact_999": [
+        {
+          "index": 2,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 16.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 15.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 10,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 7.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 6.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1187_1796995796238.har",
+      "sha256": "9ab947129ff505b1dd7dfaea5cdd9d1a21de478ae06231309aab6d33742a3843",
+      "bytes": 140398,
+      "requests": 18,
+      "exact_999": [
+        {
+          "index": 5,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 18.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 17.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 14,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 7.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 6.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1197_1796998920859.har",
+      "sha256": "d25dbda84b2008a6e7c483bb652a7272a1c1d936b224be40278d41895f1be541",
+      "bytes": 127174,
+      "requests": 14,
+      "exact_999": [
+        {
+          "index": 2,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 11.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 10.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 10,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 5.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 5.0,
+            "receive": 0.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 0,
+      "wet_177_lists": 0,
+      "http415": 0
+    },
+    {
+      "file": "1322_1797311272795.har",
+      "sha256": "68afe75fd9148a508073058590bf6dc96e64f67850b8677d8558f1d96812d7a4",
+      "bytes": 31802863,
+      "requests": 363,
+      "exact_999": [
+        {
+          "index": 4,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 16.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 15.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 94,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 245.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 245.0,
+            "receive": 0.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 119,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 20.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 16.0,
+            "receive": 4.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 206,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 163.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 162.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 232,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 18.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 17.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        },
+        {
+          "index": 335,
+          "method": "POST",
+          "pid": "999",
+          "status": 200,
+          "time_ms": 194.0,
+          "matches_global_mock": true,
+          "matches_exact_fallback": false,
+          "body_keys": [
+            "ad_code",
+            "show_type",
+            "ads"
+          ],
+          "timing": {
+            "blocked": -1,
+            "dns": -1,
+            "connect": -1,
+            "send": 0,
+            "wait": 193.0,
+            "receive": 1.0,
+            "ssl": -1
+          }
+        }
+      ],
+      "other_getOther": 48,
+      "wet_177_lists": 3,
+      "http415": 0
+    }
+  ],
+  "total_requests": 449,
+  "exact_999": 18,
+  "other_getOther": 48,
+  "wet_177_lists": 3,
+  "all_global_mock": 18,
+  "exact_fallback": 0,
+  "confirmed_unmodified_server_responses": 0,
+  "observed_ms": [
+    19.0,
+    8.0,
+    23.0,
+    5.0,
+    18.0,
+    6.0,
+    16.0,
+    7.0,
+    18.0,
+    7.0,
+    11.0,
+    5.0,
+    16.0,
+    245.0,
+    20.0,
+    163.0,
+    18.0,
+    194.0
+  ],
+  "decision": "no production change; request matched and original current warm-start HAR; timing does not demonstrate upstream wait under mock"
+}

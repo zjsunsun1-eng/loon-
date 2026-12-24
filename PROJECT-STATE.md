@@ -104,3 +104,7 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 
 ## 2026-12-24 13:10 菜鸟 V6 真机初测成功 / 冻结版本
 用户确认初测成功，Dot实读1424：120请求、553三次POST 41/15/33ms，均HTTP200且与V6真实空响应完全一致，415=0；长期稳定性待确认。保持V6（源码5e4a370f1a3132ee7f53507f81dd062fb1f3b693、正式部署dpl_HfvRmKvi5h21G27sEkBQpjstsaKy）无改动；关闭即时Mock独立开关恢复V5。动态缓存控制会被跳过，不宣称一定长期无影响。完整六轮排查、复用规范、真实脱敏证据见 development/case-studies/cainiao-hot-start-2026-12-24/README.md 与 device-1424.json。只归档，不部署、不继续优化、不触发Actions。
+
+
+## 2026-12-24 13:20 虎扑热启动反向研究（只归档）
+[专项案例](development/case-studies/hupu-hot-start-2026-12-24/README.md)：449实际历史请求、18个精确开屏999均为既有全局Mock，12月11日5–23ms，12月15日三次163–245ms但相同Mock；无法证明上游等待。待用户当前启用闪白与停用插件未改写两份HAR。虎扑正式/湿乎乎/菜鸟V6均未改动；未部署，无Actions。

@@ -19,3 +19,5 @@
 - [初始分支 SHA](development/handover/initial-ref-inventory.txt)，不是当前锁状态；实际工作前实时查询。
 
 - **真实实战案例：菜鸟热启动闪白 V1–V6（2026-12-24）**：[完整六轮排查及复用方法](development/case-studies/cainiao-hot-start-2026-12-24/README.md)｜[1424真实验证证据](development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json)。原生精准即时Mock、缓存风险/独立开关/回滚；V6真机初测成功、长期待确认，冻结优化。
+
+- [虎扑热启动与已有原生Mock的反向研究](development/case-studies/hupu-hot-start-2026-12-24/README.md)：已有即时响应不能重复部署；真实原始协议与现场白屏关联待证，茶话区/湿乎乎保护不变。
