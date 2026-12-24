@@ -1,0 +1,14 @@
+{
+  "har": "1434_1798120579274.har",
+  "upload_beijing": "2026-12-24 22:00:04",
+  "bytes": 50058604,
+  "sha256": "1bd92f7cd28c4af6a10e83d31a9a99abc4b17dbb89554b4ce9850bacafde547e",
+  "total_requests": 628,
+  "detail_responses": 12,
+  "profile_responses": 1,
+  "goods_removed": 1,
+  "star_baby_removed": 1,
+  "preserved_page_items": 25,
+  "assertions": 50,
+  "fixture_note": "只在本地读取原始HAR；公开档案仅结构证据、测试代码；真机待验。"
+}

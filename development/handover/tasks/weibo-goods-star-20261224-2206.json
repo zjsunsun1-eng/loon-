@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "weibo-goods-star-20261224-2206",
+  "plugin": "weibo",
+  "owner": "Dot",
+  "status": "in_progress",
+  "baseline": "eed39a5a3f82f73fe13aa31089997357b0743877",
+  "resources": [
+    "development/snapshots/2026-12-24/weibo-goods-star-2206",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin",
+    "Vercel:loon-sunsun/weibo-profile-compat-v202612242206.js"
+  ],
+  "goal": "去除橱窗热卖及微博星宝",
+  "completed": [
+    "精确定位",
+    "50项断言通过",
+    "旧版回滚备份"
+  ],
+  "tests": [
+    "development/snapshots/2026-12-24/weibo-goods-star-2206/test.py",
+    "development/snapshots/2026-12-24/weibo-goods-star-2206/evidence.json"
+  ],
+  "risks": [
+    "真实设备待确认"
+  ],
+  "next": "正式发布及资源回读",
+  "updated_at": "2026-12-24T14:10:02.216Z"
+}
