@@ -9,8 +9,8 @@ enabled = switch,true,type=boolean,tag=启用画质优先
 quality = select,"720P","1080P",type=string,tag=目标清晰度,desc=720P优先；1080P仅请求服务器实际可提供的档位
 
 [Script]
-request if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质请求"
-response if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质观察"
+request if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质请求"
+response if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质观察"
 
 [MitM]
 hostname = svv.video.qq.com, vv.video.qq.com
