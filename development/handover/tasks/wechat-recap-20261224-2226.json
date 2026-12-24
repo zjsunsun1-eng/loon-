@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "wechat-recap-20261224-2226",
   "plugin": "wechat",
-  "owner": "Dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "ddd24ea74910c153127b2fe9edcb1985740ecca2",
   "resources": [
     "development/tests/wechat-recap-20261224-2226",
@@ -13,7 +13,9 @@
   "completed": [
     "实包匹配六条",
     "71断言通过",
-    "独立开关"
+    "独立开关",
+    "隔离测试订阅发布",
+    "37资产回读"
   ],
   "tests": [
     "development/tests/wechat-recap-20261224-2226/test.py",
@@ -23,6 +25,7 @@
     "作者原文已含连接；元数据清空未必隐藏正文链接",
     "其他圈选暂无明文证据"
   ],
-  "next": "发布隔离测试订阅并回读",
-  "updated_at": "2026-12-24T14:29:14.008Z"
+  "next": "待用户真机确认；仅测试订阅，无正式版",
+  "updated_at": "2026-12-24T14:30:26.752Z",
+  "last_checkpoint_head": "4d8133dc49936d1c3a69b9a27f561988e6c1cfd5"
 }

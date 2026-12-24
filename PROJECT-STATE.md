@@ -125,3 +125,7 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 
 ## 2026-12-24 22:06 北京｜微博橱窗热卖与星宝净化
 22:00上传的1434原始HAR，50,058,604字节/628请求；定位详情页橱窗热卖原生 wbox feed_ad 商品组，以及 profile/me 星宝 mine/card5（itemId 100505_-_xb）；独立默认开启两项。12详情+1个人页真实回放，删除各1整卡，25其他顶层项保留，50断言通过；旧功能、MitM和2脚本调用保持，新脚本独立URL避免缓存。31开关/23 Rewrite/2 Script/1 MitM。正式 dpl_Gn8kkLrcXGDJgjjnP2jndm5o2UiY，36资源HTTP200及全文一致，34旧非目标资产不变；初次部署路径重复src已立即修正。旧版备份与[源码、测试、回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-24/weibo-goods-star-2206)；关闭两新开关或只恢复旧插件订阅字节即可回滚。真机待确认，未提交原始HAR，未触发Actions。
+
+
+## 2026-12-24 22:26 北京｜微信净化独立试验
+22:22上传1435（338请求）匹配「近期头条回顾」六条 getainfo 链接元数据。请求原已携带6个链接，不是正文HTML；关闭元数据不保证正文链接消失。精准同一公众号六条匹配、独立默认开关，71断言通过；其他56公众号请求不命中。截图圈选订阅精选、二维码宣传、合集目录仍无可精确改写的明文，保留不误伤业务。测试订阅 https://loon-sunsun.vercel.app/wechat-recap-test.plugin，1开关/1 Rewrite/0 Script/1 MitM；官方图标HTTP200；测试上线 dpl_DYu3fTVESbedBWJQGFW7DHccfSLm，37资产线上字节一致、36既有不变、Actions 0。源码及实包证据（无私密原始HAR）[测试归档](https://github.com/zjsunsun1-eng/loon-/tree/main/development/tests/wechat-recap-20261224-2226)。关闭开关或停用测试插件回滚，未转为正式版，真机待反馈。
