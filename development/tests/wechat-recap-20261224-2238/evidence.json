@@ -1,0 +1,24 @@
+{
+  "har": "1436_1798122896939.har",
+  "upload_beijing": "2026-12-24 22:36:30",
+  "total_requests": 323,
+  "sha256": "490ef2d9f0d6d0d6edada65dd42253f29e2ba168f57db1cf18f75de1e226f859",
+  "v1_device_rule_hits": [
+    {
+      "entry": 79,
+      "matched": true,
+      "returned_ainfos_count": 0
+    },
+    {
+      "entry": 213,
+      "matched": true,
+      "returned_ainfos_count": 0
+    }
+  ],
+  "reward_responses": 2,
+  "reward_replay_assertions": 6,
+  "html_actual_responses": 0,
+  "html_tests": "synthetic only",
+  "public_article_access": "403, no bypass",
+  "limits": "HTML experiment does not hit the observed native fast-read requests; no claims of actual UI removal."
+}

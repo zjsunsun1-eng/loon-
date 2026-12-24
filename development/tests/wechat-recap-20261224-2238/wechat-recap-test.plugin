@@ -1,0 +1,32 @@
+#!name=微信净化（测试）
+#!date=2026-12-24 22:38
+#!author=The Last of Us
+#!desc=公众号界面实验：仅HTML原文与作者金额元数据；独立开关，快速阅读未捕获HTML，效果待真机。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+wechat_article_recap = switch,false,tag=头条链接元数据（真机无效，默认关闭）
+
+wechat_html_recap = switch,true,tag=隐藏正文近期头条回顾（HTML实验）
+
+wechat_html_promo = switch,true,tag=隐藏作者直播二维码宣传（HTML实验）
+
+wechat_html_reward = switch,true,tag=隐藏喜欢作者按钮（HTML实验）
+
+wechat_reward_amounts = switch,true,tag=隐藏作者赞赏金额数据（实验）
+
+wechat_html_album = switch,true,tag=隐藏梦幻大事件目录卡（HTML实验）
+
+wechat_html_ai = switch,true,tag=隐藏AI摘要入口（HTML实验）
+
+[Script]
+response if (${wechat_html_recap} == true || ${wechat_html_promo} == true || ${wechat_html_reward} == true || ${wechat_html_album} == true || ${wechat_html_ai} == true) && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/s(?:\?|$)/ && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/wechat-article-ui-v202612242238.js", {${wechat_html_recap}, ${wechat_html_promo}, ${wechat_html_reward}, ${wechat_html_album}, ${wechat_html_ai}}) with tag="微信公众号HTML界面实验", timeout=10, requires_body=true
+
+[Rewrite]
+response if ${wechat_article_recap} == true && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/mp\/getainfo(?:\?|$)/ && ${response.status} == 200 then response.json.jq("def recap_item:   type == \"object\" and .subject_name == \"如风爱梦幻\" and   .link_type == \"LINK_TYPE_MP_APPMSG\" and .item_show_type == 0 and .service_type == 0 and   (.title | type) == \"string\" and (.title | length) > 0 and   (.url | type) == \"string\" and (.url | startswith(\"https://mp.weixin.qq.com/s?\")); . as $root | try (   if type==\"object\" and .base_resp.ret==0 and (.ainfos|type)==\"array\"      and (.ainfos|length)==6 and all(.ainfos[];recap_item)   then .ainfos=[] else . end ) catch $root")
+
+response if ${wechat_reward_amounts} == true && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/mp\/author(?:\?|$)/ && ${response.status} == 200 then response.json.jq(". as $root | try (if type==\"object\" and .base_resp.ret==0 and (.reward_money|type)==\"array\"   and (.reward_money|length)==6 and all(.reward_money[];type==\"string\")   and (.articles|type)==\"array\" and (.min_price|type)==\"string\" and (.max_price|type)==\"string\"   then .reward_money=[] else . end) catch $root")
+
+[Mitm]
+hostname = mp.weixin.qq.com

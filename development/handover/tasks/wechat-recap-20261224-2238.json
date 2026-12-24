@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "wechat-recap-20261224-2238",
+  "plugin": "wechat",
+  "owner": "Dot",
+  "status": "in_progress",
+  "baseline": "530b88b2361f7a55e04a6066fc10039ea346df09",
+  "resources": [
+    "development/tests/wechat-recap-20261224-2238",
+    "Vercel:loon-sunsun/wechat-recap-test.plugin",
+    "Vercel:loon-sunsun/wechat-article-ui-v202612242238.js"
+  ],
+  "goal": "用户确认V1无效后增加独立HTML显示及赞赏金额元数据实验",
+  "completed": [
+    "两次真实命中确证V1无效",
+    "70合成HTML及6奖励回放断言"
+  ],
+  "tests": [
+    "development/tests/wechat-recap-20261224-2238/test.cjs",
+    "development/tests/wechat-recap-20261224-2238/replay.py",
+    "development/tests/wechat-recap-20261224-2238/evidence.json"
+  ],
+  "risks": [
+    "原生快速阅读没有可改写HTML；真实UI可能仍在；原始HTTP403"
+  ],
+  "next": "更新同一测试订阅及线上回读",
+  "updated_at": "2026-12-24T14:40:27.660Z"
+}
