@@ -1,0 +1,10 @@
+{
+  "task": "菜鸟开屏SDK单变量V4",
+  "baseline": "2e8429fc085350183a45681cc82727ff9dfbd9a1",
+  "status": "production_device_pending",
+  "source": "cainiao.plugin",
+  "evidence": "development/snapshots/2026-12-24/cainiao-sdk-r4/evidence.json",
+  "deployment": "dpl_GaGuzbmJnux9aFwXMThmmd8JPQNW",
+  "rollback": "dpl_4GwHRFJNcn23ey4H69Dr17ZPaykA",
+  "pending": "用户真机单变量验收；频控和mock仅评估未合并"
+}

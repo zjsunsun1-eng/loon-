@@ -1,0 +1,201 @@
+{
+  "status": "offline_shapes_only_no_mock_deployed",
+  "notes": "A/B/C separate variables; B cannot preserve a forbid row and simultaneously make the full result array empty; C bypasses dynamic cache control and is not assumed safe across all modes. V4 only changes 1827 upstream SDK controls.",
+  "captures": [
+    {
+      "capture": "1419_1798076109699.har",
+      "total_requests": 247,
+      "target_post_553": 6,
+      "non_target_show_preserved": 4,
+      "matched": [
+        {
+          "entry": 56,
+          "http": 200,
+          "time_ms": 529.0,
+          "original_rows": 1,
+          "A_cache_and_native_forbid": 1,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 1
+        },
+        {
+          "entry": 63,
+          "http": 200,
+          "time_ms": 818.0,
+          "original_rows": 0,
+          "A_cache_and_native_forbid": 0,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 0
+        },
+        {
+          "entry": 101,
+          "http": 200,
+          "time_ms": 324.0,
+          "original_rows": 1,
+          "A_cache_and_native_forbid": 1,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 1
+        },
+        {
+          "entry": 118,
+          "http": 200,
+          "time_ms": 857.0,
+          "original_rows": 0,
+          "A_cache_and_native_forbid": 0,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 0
+        },
+        {
+          "entry": 147,
+          "http": 200,
+          "time_ms": 154.0,
+          "original_rows": 1,
+          "A_cache_and_native_forbid": 1,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 1
+        },
+        {
+          "entry": 224,
+          "http": 200,
+          "time_ms": 497.0,
+          "original_rows": 1,
+          "A_cache_and_native_forbid": 1,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 1
+        }
+      ]
+    },
+    {
+      "capture": "1420_1798076988584.har",
+      "total_requests": 140,
+      "target_post_553": 6,
+      "non_target_show_preserved": 3,
+      "matched": [
+        {
+          "entry": 31,
+          "http": 415,
+          "protocol_json": false
+        },
+        {
+          "entry": 34,
+          "http": 200,
+          "time_ms": 30.0,
+          "original_rows": 0,
+          "A_cache_and_native_forbid": 0,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 0
+        },
+        {
+          "entry": 68,
+          "http": 415,
+          "protocol_json": false
+        },
+        {
+          "entry": 97,
+          "http": 200,
+          "time_ms": 83.0,
+          "original_rows": 0,
+          "A_cache_and_native_forbid": 0,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 0
+        },
+        {
+          "entry": 100,
+          "http": 415,
+          "protocol_json": false
+        },
+        {
+          "entry": 137,
+          "http": 415,
+          "protocol_json": false
+        }
+      ]
+    },
+    {
+      "capture": "1421_1798081972021(1).har",
+      "total_requests": 244,
+      "target_post_553": 2,
+      "non_target_show_preserved": 1,
+      "matched": [
+        {
+          "entry": 5,
+          "http": 200,
+          "time_ms": 809.0,
+          "original_rows": 6,
+          "A_cache_and_native_forbid": 0,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 0
+        },
+        {
+          "entry": 64,
+          "http": 200,
+          "time_ms": 293.0,
+          "original_rows": 2,
+          "A_cache_and_native_forbid": 2,
+          "B_cache_only": 1,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 1,
+          "C_drops_native_forbid": 1
+        }
+      ]
+    },
+    {
+      "capture": "1422_1798085414168.har",
+      "total_requests": 72,
+      "target_post_553": 3,
+      "non_target_show_preserved": 2,
+      "matched": [
+        {
+          "entry": 37,
+          "http": 200,
+          "time_ms": 345.0,
+          "original_rows": 2,
+          "A_cache_and_native_forbid": 2,
+          "B_cache_only": 1,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 1,
+          "C_drops_native_forbid": 1
+        },
+        {
+          "entry": 47,
+          "http": 200,
+          "time_ms": 936.0,
+          "original_rows": 1,
+          "A_cache_and_native_forbid": 1,
+          "B_cache_only": 0,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 0,
+          "C_drops_native_forbid": 1
+        },
+        {
+          "entry": 71,
+          "http": 200,
+          "time_ms": 335.0,
+          "original_rows": 2,
+          "A_cache_and_native_forbid": 2,
+          "B_cache_only": 1,
+          "C_fixed_empty": 0,
+          "C_drops_dynamic_cache_rows": 1,
+          "C_drops_native_forbid": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "assertions": 795,
+  "details": [
+    {
+      "capture": "1419_1798076109699.har",
+      "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+      "requests": 247,
+      "exact_mshow": 14,
+      "changed_responses": 4,
+      "changed_rules": 20,
+      "sdk_true": 16,
+      "realtime_true": 20,
+      "preload_true": 8
+    },
+    {
+      "capture": "1420_1798076988584.har",
+      "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+      "requests": 140,
+      "exact_mshow": 12,
+      "changed_responses": 4,
+      "changed_rules": 20,
+      "sdk_true": 16,
+      "realtime_true": 20,
+      "preload_true": 8
+    },
+    {
+      "capture": "1421_1798081972021(1).har",
+      "sha256": "cefa7f1a61bf23d25caef2bcdec8346ab009f98c072c5d98ca40c43075f1a1bc",
+      "requests": 244,
+      "exact_mshow": 4,
+      "changed_responses": 1,
+      "changed_rules": 5,
+      "sdk_true": 4,
+      "realtime_true": 5,
+      "preload_true": 2
+    },
+    {
+      "capture": "1422_1798085414168.har",
+      "sha256": "45683f3a1b0070cd6a947f8dd54d573ece0f6195b38cb0cc6f688e81b5ef063a",
+      "requests": 72,
+      "exact_mshow": 6,
+      "changed_responses": 2,
+      "changed_rules": 10,
+      "sdk_true": 8,
+      "realtime_true": 10,
+      "preload_true": 4
+    }
+  ],
+  "device_verified": false,
+  "plugin_sha256": "aa0b777389a51e1d11b2c81b82bdaeb0ea761b6e8e5317e87b486e6112343489",
+  "source": "Cloinhc HupuClean.lpx design inspiration only: native ad status/SDK separation; no copied rules or external SDK domain rejects."
+}
