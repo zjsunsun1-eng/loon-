@@ -1,0 +1,16 @@
+#!name=腾讯视频画质优先（独立测试）
+#!desc=自动档优先请求720P或尝试1080P，服务端权限不变。拒绝或返回较低档时，后续自动请求回退；保留手动选档和原净化插件。
+#!author=Dot
+#!date=2026-12-25
+#!loon_version=3.5.1(983)
+
+[Argument]
+enabled = switch,true,type=boolean,tag=启用画质优先
+quality = select,"720P","1080P",type=string,tag=目标清晰度,desc=720P优先；1080P仅请求服务器实际可提供的档位
+
+[Script]
+request if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质请求"
+response if ${url} ~= /^https?:\/\/(svv|vv)\.video\.qq\.com\/getvinfo(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/txvideo-quality-r1.js", {${enabled}, ${quality}}) with enable=${enabled}, requires_body=true, timeout=5, tag="腾讯视频画质观察"
+
+[MitM]
+hostname = svv.video.qq.com, vv.video.qq.com

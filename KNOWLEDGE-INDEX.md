@@ -40,3 +40,6 @@
 
 
 - **墨鱼 QX / Surge 开屏模块迁移学习**：[来源核对、转换计数及缓存经验](development/third-party-research/cuttlefish-qx-surge-2026-12-25.md)。原始两个链接404，改读作者新版配置和冻结的 Walvez 衍生模块；11/11合成，协议正确空结构、预载缓存、最小范围与多客户端语义，不直接导入447个MitM域；无真机结论。
+
+
+- [腾讯视频独立画质优先 R1](development/case-studies/txvideo-quality-2026-12-25/README.md)：720P/1080P偏好候选、原始自动档请求与真实格式验证，27/27离线，未验证真机；不更改权益或原净化插件。

@@ -1,0 +1,28 @@
+PASS 720 replaces only auto
+PASS 1080 preference, only request
+PASS manual
+PASS duplicate
+PASS wrongType
+PASS wrongUrl
+PASS wrongMethod
+PASS noBody
+PASS switch off
+PASS server lower -> next native request 720
+PASS failure in 720 mode next native automatic untouched
+PASS 1080 approved result stays untouched
+PASS XML selection observed without edit
+PASS interim 100 no failure
+PASS HAR 93 720P
+PASS HAR 93 1080P
+PASS HAR 97 720P
+PASS HAR 97 1080P
+PASS HAR 268 720P
+PASS HAR 268 1080P
+PASS HAR 269 720P
+PASS HAR 269 1080P
+PASS HAR 441 720P
+PASS HAR 441 1080P
+PASS HAR response 97 unchanged; 1080 cooldown
+PASS HAR response 268 unchanged; 1080 cooldown
+PASS HAR response 441 unchanged; 1080 cooldown
+{"total":27,"actualRequestReplays":10,"actualResponseReplays":3,"errors":0}
