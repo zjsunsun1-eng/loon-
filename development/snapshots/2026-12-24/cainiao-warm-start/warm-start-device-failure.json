@@ -1,0 +1,74 @@
+{
+  "capture": {
+    "uploaded_beijing": "2026-12-24 09:57:56",
+    "capture_span": "09:49:51–09:50:14",
+    "bytes": 1774819,
+    "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+    "requests": 140
+  },
+  "findings": {
+    "local_response": [
+      {
+        "index": 34,
+        "status": 200,
+        "time_ms": 30
+      },
+      {
+        "index": 97,
+        "status": 200,
+        "time_ms": 83
+      }
+    ],
+    "primary_regression": [
+      {
+        "index": 31,
+        "status": 415,
+        "requestMode": 1,
+        "content_type_header_absent": true,
+        "modified_request": true,
+        "script_triggered": true
+      },
+      {
+        "index": 68,
+        "status": 415,
+        "requestMode": 1,
+        "content_type_header_absent": true,
+        "modified_request": true,
+        "script_triggered": true
+      },
+      {
+        "index": 100,
+        "status": 415,
+        "requestMode": 1,
+        "content_type_header_absent": true,
+        "modified_request": true,
+        "script_triggered": true
+      },
+      {
+        "index": 137,
+        "status": 415,
+        "requestMode": 1,
+        "content_type_header_absent": true,
+        "modified_request": true,
+        "script_triggered": true
+      }
+    ],
+    "prior_primary": {
+      "count": 4,
+      "status": 200,
+      "forbid_true": true
+    },
+    "user_feedback": "热启动仍闪白，重装APP也一样。",
+    "causality": "模式1请求在实际Loon执行路径中发生415；主模式被修改且Content-Type未记录，旧版同模式正常；具体Loon内部原因及白屏原生根因未确证。"
+  },
+  "rollback": {
+    "production": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+    "removed_preview": "dpl_4WsvNyYcY5ELrQAsfKxo9uJSnn6N",
+    "source": "decf907085d5663927bf59c178c35b9ac2622623",
+    "stable_subscription": "https://loon-sunsun.vercel.app/cainiao.plugin",
+    "status": 200,
+    "exact": true,
+    "unrelated_33_same_uid": true
+  },
+  "next": "真机关闭整个菜鸟插件同场景热启动对照，若仍白屏且无明确新证据则停止调整。"
+}
