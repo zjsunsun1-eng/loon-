@@ -111,3 +111,9 @@ Node/V8 与 Linux JSC 核心各39合成测试；仅 demo HAR 提取、规则投�
 ## 2026-12-24 · 3.5.5 (1035) TestFlight RC
 
 [官方公告](https://t.me/LoonNews/2113)：临时插件会话、MCP统计及外链导入/并发配置修复；五篇官方文档正文指纹原样。详见[追踪报告](rc1035-2026-12-24.md)；5/5保守模型通过，非Loon原生测试。正式开发基线仍1028，不开启MCP或升级。
+
+## 2026-12-25 03:36 北京｜用户提供官方手册入口，正式3.5.5 (1037)补充核对
+- [官方手册](https://nsloon.app/docs/intro/)是长期优先入口。用户提供的URL实际可读；同时检查[插件](https://nsloon.app/docs/Plugin/)、[Rewrite v2](https://nsloon.app/docs/Rewrite/rewrite_v2/)、[Script v2](https://nsloon.app/docs/Script/script_v2/)、[Script API](https://nsloon.app/docs/Script/script_api/)和[MitM](https://nsloon.app/docs/MitM/)。已确认核心契约与既有学习一致；本次不是完整文档字节差异审计，不声称所有页无变更。
+- [官方 Loon News](https://t.me/s/LoonNews)明确公告 iOS 3.5.5 (1037) App Store 正式更新，具130余项MCP工具、独立权限、脱敏与写入记录，重构匹配和MitM。1037 RC同时记录分页、HAR导出、大数据读取与默认20MB单次限制。以上为官方能力声明，并非Dot可实际读取iPhone或已打开对应授权；保持私网/最小权限，不索取用户凭据、不新增连接或任务。
+- 对当前广告研究最实用的是原生Mock在请求尚未发往上游时生成响应。Mock只能使用已有请求变量，不能引用尚不存在的响应头/状态；不能直接根据请求Body做声明式条件；仅可配响应头动作；资源方式或内联方式需按真实数据、性能与版本选择。请求/响应Script在完整体选项下的阶段和二进制表示仍是不同概念。第三方Surge方案必须依此独立转写，捕获和变量不猜测。以上由官方Rewrite/Script文档核对；菜鸟V6是真机初测的现有案例，并不证明所有App的即时Mock都能去白屏。
+- 保留项目已验证旧基线、旧版本回滚及当前正式插件，不凭正式版本号自动升最低支持版本。无新设备或HAR测试，未改变插件、MCP权限、部署、原官方追踪任务及训练安排。
