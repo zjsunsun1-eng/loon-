@@ -1,0 +1,10 @@
+{
+  "task": "菜鸟开屏不合成禁止行V5",
+  "baseline": "905870fa988ae740eb2aaeb6c6547a271add22d3",
+  "status": "production_device_pending",
+  "source": "cainiao.plugin",
+  "evidence": "development/snapshots/2026-12-24/cainiao-no-marker-r5/evidence.json",
+  "deployment": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
+  "rollback": "dpl_GaGuzbmJnux9aFwXMThmmd8JPQNW",
+  "pending": "用户真机单变量验收；无频控或mock变更"
+}

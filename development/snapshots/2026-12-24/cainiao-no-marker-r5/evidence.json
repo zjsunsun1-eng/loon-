@@ -1,0 +1,242 @@
+{
+  "assertions": 167,
+  "captures": [
+    {
+      "capture": "1419_1798076109699(1).har",
+      "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+      "requests": 247,
+      "show": [
+        {
+          "entry": 11,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 56,
+          "raw": 1,
+          "v4": 1,
+          "v5": 1,
+          "native_cache": 0,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 63,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 74,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 101,
+          "raw": 1,
+          "v4": 1,
+          "v5": 1,
+          "native_cache": 0,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 113,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 118,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 147,
+          "raw": 1,
+          "v4": 1,
+          "v5": 1,
+          "native_cache": 0,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 224,
+          "raw": 1,
+          "v4": 1,
+          "v5": 1,
+          "native_cache": 0,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 245,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        }
+      ]
+    },
+    {
+      "capture": "1420_1798076988584.har",
+      "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+      "requests": 140,
+      "show": [
+        {
+          "entry": 34,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 41,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 72,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 97,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 105,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        }
+      ]
+    },
+    {
+      "capture": "1421_1798081972021(1).har",
+      "sha256": "cefa7f1a61bf23d25caef2bcdec8346ab009f98c072c5d98ca40c43075f1a1bc",
+      "requests": 244,
+      "show": [
+        {
+          "entry": 5,
+          "raw": 6,
+          "v4": 1,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 1
+        },
+        {
+          "entry": 32,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 64,
+          "raw": 2,
+          "v4": 2,
+          "v5": 2,
+          "native_cache": 1,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        }
+      ]
+    },
+    {
+      "capture": "1422_1798085414168.har",
+      "sha256": "45683f3a1b0070cd6a947f8dd54d573ece0f6195b38cb0cc6f688e81b5ef063a",
+      "requests": 72,
+      "show": [
+        {
+          "entry": 31,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 37,
+          "raw": 2,
+          "v4": 2,
+          "v5": 2,
+          "native_cache": 1,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 47,
+          "raw": 1,
+          "v4": 1,
+          "v5": 1,
+          "native_cache": 0,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 65,
+          "raw": 0,
+          "v4": 0,
+          "v5": 0,
+          "native_cache": 0,
+          "native_forbid": 0,
+          "synthetic_removed": 0
+        },
+        {
+          "entry": 71,
+          "raw": 2,
+          "v4": 2,
+          "v5": 2,
+          "native_cache": 1,
+          "native_forbid": 1,
+          "synthetic_removed": 0
+        }
+      ]
+    }
+  ],
+  "device_verified": false,
+  "plugin_sha256": "b677c57b0b4ece2cc42c1caf5ad0216eb3e433fbd15a9d3f53ac8c9a4d0f2a13"
+}

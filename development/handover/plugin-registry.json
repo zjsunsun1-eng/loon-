@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_GaGuzbmJnux9aFwXMThmmd8JPQNW",
+  "production_deployment": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
   "records": [
     {
       "id": "hupu",
@@ -1654,14 +1654,14 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-24 12:13",
-      "version": "2026-12-24 12:13",
+      "date": "2026-12-24 12:45",
+      "version": "2026-12-24 12:45",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "37e4160d682ec151d40a9f28b88bb038b2cb29ad",
-      "sha256": "aa0b777389a51e1d11b2c81b82bdaeb0ea761b6e8e5317e87b486e6112343489",
+      "git_blob": "ac5197a288644f80cb5a8ca054daae8a84939692",
+      "sha256": "b677c57b0b4ece2cc42c1caf5ad0216eb3e433fbd15a9d3f53ac8c9a4d0f2a13",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；SDK V4单变量",
+      "source_commit_note": "与登记表同一原子提交；开屏候选不补记录V5",
       "dependencies": [],
       "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
@@ -1680,6 +1680,11 @@
           "key": "cainiao_splash_sdk_block",
           "default": true,
           "declaration": "cainiao_splash_sdk_block = switch,true,tag=关闭开屏SDK直连与竞价预加载（实验V4）"
+        },
+        {
+          "key": "cainiao_splash_no_synthetic",
+          "default": true,
+          "declaration": "cainiao_splash_no_synthetic = switch,true,tag=开屏候选清空不补记录（实验V5）"
         },
         {
           "key": "cainiao_home_icons",
@@ -1747,7 +1752,7 @@
           "declaration": "cainiao_profile_orders_all_clean = switch,true,tag=隐藏「我的订单」整个模块（仅界面）"
         }
       ],
-      "rewrite_count": 22,
+      "rewrite_count": 23,
       "script_count": 0,
       "rule_count": 0,
       "mitm": [
@@ -1755,13 +1760,13 @@
         "netflow-mtop.cainiao.com",
         "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-24/cainiao-sdk-r4/evidence.json",
-      "validation": "795断言、703请求、36 mshow回放、11配置55组修改；35资源回读；真机待测",
-      "known_issues": "V3仍闪白；V4独立开关待真机；禁止同时改变频控及mock",
+      "test_evidence": "development/snapshots/2026-12-24/cainiao-no-marker-r5/evidence.json",
+      "validation": "167断言，703请求，35资源回读，真机待测",
+      "known_issues": "V4真机仍闪白；V5真机待测；频控单位缺证",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
       "release_status": "production_device_pending",
-      "rollback": "dpl_4GwHRFJNcn23ey4H69Dr17ZPaykA",
-      "rollback_note": "关闭开屏SDK直连与竞价预加载（实验V4）完整恢复V3；其余净化不受影响",
+      "rollback": "dpl_GaGuzbmJnux9aFwXMThmmd8JPQNW",
+      "rollback_note": "关闭开屏候选清空不补记录（实验V5）恢复V4，其余功能不变",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]
