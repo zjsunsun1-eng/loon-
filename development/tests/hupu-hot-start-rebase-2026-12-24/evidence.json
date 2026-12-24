@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "real": {
+    "1176_1796987975006.har": {
+      "requests": 111,
+      "target": 0,
+      "non_target": 111
+    },
+    "1177_1796988440946.har": {
+      "requests": 183,
+      "target": 0,
+      "non_target": 183
+    },
+    "1178_1796991871039.har": {
+      "requests": 14,
+      "target": 2,
+      "non_target": 12
+    },
+    "1179_1796994270051.har": {
+      "requests": 13,
+      "target": 2,
+      "non_target": 11
+    },
+    "1180_1796994592901.har": {
+      "requests": 14,
+      "target": 2,
+      "non_target": 12
+    },
+    "1181_1796994718133.har": {
+      "requests": 13,
+      "target": 2,
+      "non_target": 11
+    },
+    "1187_1796995796238.har": {
+      "requests": 18,
+      "target": 2,
+      "non_target": 16
+    },
+    "1197_1796998920859.har": {
+      "requests": 14,
+      "target": 2,
+      "non_target": 12
+    },
+    "1322_1797311272795.har": {
+      "requests": 363,
+      "target": 6,
+      "non_target": 357
+    },
+    "1425_1798089956421.har": {
+      "requests": 47,
+      "target": 4,
+      "non_target": 43
+    },
+    "1427_1798090173537.har": {
+      "requests": 86,
+      "target": 0,
+      "non_target": 86
+    },
+    "1428_1798090333802.har": {
+      "requests": 50,
+      "target": 0,
+      "non_target": 50
+    },
+    "1430_1798090678566.har": {
+      "requests": 40,
+      "target": 0,
+      "non_target": 40
+    }
+  },
+  "real_target": 22,
+  "real_non_target": 944,
+  "synthetic_cases": 14,
+  "assertions": 15680,
+  "changed_rule_hits_across_combinations": 24,
+  "other_rewrite_lines_identical": 50,
+  "existing_switches": 42,
+  "test_switches": 43,
+  "script_and_mitm_identical": true,
+  "formal_sha256": "7eaf467c93f7fc277242a0df696389277c384ea1b977c625cd3d43ef0a820e8b",
+  "test_sha256": "6945683d65fca4c3aaabe62efaec127e45e1adeb584fca0e38483462ad656476",
+  "limitations": "Python evaluates actual changed rewrite condition text, not Loon engine; candidate response shape already in formal opt-in fallback but not independently confirmed native server envelope. No device claim.",
+  "christmas": {
+    "rule_byte_identical_to_online": true,
+    "default_enabled": true,
+    "historical_sanitized_nav_rows": 38,
+    "removed": 1,
+    "survivors": 37,
+    "assertions": 57,
+    "latest_hupu_HAR_no_nav_detail": true,
+    "live_device_verified": false
+  }
+}

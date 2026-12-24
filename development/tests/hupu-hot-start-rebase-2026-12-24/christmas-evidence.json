@@ -1,0 +1,282 @@
+{
+  "nav": {
+    "method": "GET",
+    "status": 200,
+    "path": "/3/8.2.78/bpldeviceapi/device/v1/nav/detail",
+    "topNavVersion": [
+      "0"
+    ],
+    "navs": [
+      {
+        "navId": 72,
+        "name": "视频",
+        "en": "videofeed",
+        "type": "HOME"
+      },
+      {
+        "navId": 1,
+        "name": "热榜",
+        "en": "hotRank",
+        "type": "HOME"
+      },
+      {
+        "navId": 2,
+        "name": "推荐",
+        "en": "buffer",
+        "type": "HOME"
+      },
+      {
+        "navId": 3,
+        "name": "NBA",
+        "en": "nba",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 4,
+        "name": "国际足球",
+        "en": "fifa",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 77,
+        "name": "圣诞大战",
+        "en": "gamexmas",
+        "type": "H5"
+      },
+      {
+        "navId": 64,
+        "name": "AI工坊",
+        "en": "aiai",
+        "type": "H5"
+      },
+      {
+        "navId": 5,
+        "name": "英雄联盟",
+        "en": "lol",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 50,
+        "name": "播客",
+        "en": "latestpodcast",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 60,
+        "name": "评分",
+        "en": "score",
+        "type": "HOME"
+      },
+      {
+        "navId": 6,
+        "name": "综合体育",
+        "en": "commonhotsports",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 7,
+        "name": "中国篮球",
+        "en": "cba",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 10,
+        "name": "无畏契约",
+        "en": "val",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 56,
+        "name": "辩论大赛",
+        "en": "hupuchallenge",
+        "type": "H5"
+      },
+      {
+        "navId": 12,
+        "name": "影视娱乐",
+        "en": "movie",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 15,
+        "name": "恋爱",
+        "en": "love",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 8,
+        "name": "中国足球",
+        "en": "csl",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 9,
+        "name": "王者荣耀",
+        "en": "kog",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 13,
+        "name": "汽车",
+        "en": "cars",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 35,
+        "name": "乒乓球",
+        "en": "pingpong",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 11,
+        "name": "CS2",
+        "en": "ewcsports",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 17,
+        "name": "装备",
+        "en": "equipment",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 16,
+        "name": "动漫",
+        "en": "anime",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 34,
+        "name": "绝地求生",
+        "en": "pubg",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 14,
+        "name": "游戏",
+        "en": "game",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 39,
+        "name": "和平精英",
+        "en": "pubgm",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 24,
+        "name": "预测",
+        "en": "caijing",
+        "type": "H5"
+      },
+      {
+        "navId": 28,
+        "name": "游戏中心",
+        "en": "yxzx",
+        "type": "H5"
+      },
+      {
+        "navId": 69,
+        "name": "选秀日",
+        "en": "hoorahgo",
+        "type": "H5"
+      },
+      {
+        "navId": 25,
+        "name": "主队资讯",
+        "en": "follow",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 18,
+        "name": "英超",
+        "en": "epl",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 19,
+        "name": "西甲",
+        "en": "liga",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 20,
+        "name": "意甲",
+        "en": "seri",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 21,
+        "name": "法甲",
+        "en": "fran",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 22,
+        "name": "德甲",
+        "en": "bund",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 23,
+        "name": "欧冠",
+        "en": "chlg",
+        "type": "CONTENT"
+      },
+      {
+        "navId": 65,
+        "name": "留洋球员",
+        "en": "Formula1",
+        "type": "H5"
+      },
+      {
+        "navId": 76,
+        "name": "三角洲行动",
+        "en": "DeltaForce",
+        "type": "H5"
+      }
+    ]
+  },
+  "replay": {
+    "en": "gamexmas",
+    "name_key": "name",
+    "before": 38,
+    "after": 37,
+    "survivors_exact": true,
+    "jq": "if (.result.topNav.navs|type)==\"array\" then .result.topNav.navs |= map(select(if type==\"object\" then (.en == \"gamexmas\" and .[\"name\"] == \"圣诞大战\") | not else true end)) else . end"
+  },
+  "summary": {
+    "verified": true,
+    "entries": 140,
+    "hupu_json": 49,
+    "exact_title_hits": [
+      {
+        "route": "games.mobileapi.hupu.com/3/8.2.78/bpldeviceapi/device/v1/nav/detail",
+        "path": [
+          "result",
+          "topNav",
+          "navs",
+          5
+        ],
+        "item": {
+          "navId": 77,
+          "name": "圣诞大战",
+          "en": "gamexmas",
+          "type": "H5",
+          "keys": [
+            "en",
+            "isFollow",
+            "jumpLink",
+            "name",
+            "navId",
+            "property",
+            "resource",
+            "type",
+            "usePic"
+          ]
+        }
+      }
+    ],
+    "rules_replayed": 1
+  }
+}
