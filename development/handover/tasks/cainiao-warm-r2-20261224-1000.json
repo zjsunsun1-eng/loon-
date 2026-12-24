@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "cainiao-warm-r2-20261224-1000",
+  "plugin": "cainiao",
+  "owner": "dot",
+  "status": "active",
+  "baseline": "2cee1763f9185558c260bf1aac14b467f46e900a",
+  "resources": [
+    "cainiao.plugin",
+    "cainiao-warm-start-v20261224-r2.js",
+    "development/snapshots/2026-12-24/cainiao-warm-r2",
+    "development/plugins/cainiao.md",
+    "PROJECT-STATE.md",
+    "HANDOVER.md",
+    "PLUGIN-REGISTRY.md",
+    "development/handover/plugin-registry.json"
+  ],
+  "goal": "用户要求继续，避免V1主开屏415：严格header预筛选+正文核验二次模式",
+  "completed": [
+    "两份真实HAR只读检查，主模式体积14KB、次模式10KB；41断言通过"
+  ],
+  "next": "校验正式订阅资源并候选部署",
+  "risks": [
+    "体积非业务语义，不单独作为广告判定；新版本不匹配则放行。真机是否仍白屏未知。"
+  ],
+  "updated_at": "2026-12-24T02:02:07.416Z",
+  "events": [
+    {
+      "action": "claim",
+      "actor": "dot",
+      "head": "2cee1763f9185558c260bf1aac14b467f46e900a",
+      "at": "2026-12-24T02:02:07.416Z"
+    }
+  ],
+  "tests": []
+}
