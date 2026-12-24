@@ -1,0 +1,12 @@
+{
+  "har": "1435_1798122042600.har",
+  "upload_beijing": "2026-12-24 22:22:28",
+  "size_bytes": 24121731,
+  "sha256": "569baa4280ee81f876dba0c7421578725f16651f18d7b9f44189be088fcb15df",
+  "total_requests": 338,
+  "matched_responses": 1,
+  "removed_metadata_entries": 6,
+  "other_mp_requests_out_of_scope": 56,
+  "assertions": 71,
+  "important_limit": "getainfo request itself contains 6 article URLs; it returns metadata, not article HTML. Device may display the original authored links regardless of response rewrite; only test candidate. Other circled modules lack inspectable data."
+}
