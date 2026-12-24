@@ -1,0 +1,10 @@
+{
+  "task": "菜鸟热启动原生禁止展示V3",
+  "baseline": "9d8a9563c27a989ace108b50ee2f240abf860dbc",
+  "status": "production_device_pending",
+  "source": "cainiao.plugin",
+  "evidence": "development/snapshots/2026-12-24/cainiao-native-r3/evidence.json",
+  "deployment": "dpl_4GwHRFJNcn23ey4H69Dr17ZPaykA",
+  "rollback": "dpl_AyuGL7xKkVq4UYjQYdKvV8UP6m1Z",
+  "pending": "等待用户真机反馈；如仍闪白关闭实验，不盲目重试"
+}

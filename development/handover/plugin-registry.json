@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "snapshot": "187716efac5c9fb0e2c797fb7ba3b8aa175ad6ba",
-  "production_deployment": "dpl_AyuGL7xKkVq4UYjQYdKvV8UP6m1Z",
+  "production_deployment": "dpl_4GwHRFJNcn23ey4H69Dr17ZPaykA",
   "records": [
     {
       "id": "hupu",
@@ -1654,20 +1654,16 @@
     {
       "id": "cainiao",
       "name": "菜鸟净化",
-      "date": "2026-12-24 10:04",
-      "version": "2026-12-24 10:04",
+      "date": "2026-12-24 11:23",
+      "version": "2026-12-24 11:23",
       "formal_url": "https://loon-sunsun.vercel.app/cainiao.plugin",
       "source": "cainiao.plugin",
-      "git_blob": "ac9a8670e1ecb68d579c5f52e4dfcdf4c1674b87",
-      "sha256": "6eba74ee9a4417ea0fbb1cf861a8a6faa386d5c361f8c2d5c448f89348fd02ec",
+      "git_blob": "681a0ea3a15db563687e370a262665db50834091",
+      "sha256": "e8416749346f0eddacbf94dd210c11237bdf8f332acebea20baf9662b8b30cb7",
       "source_last_commit": null,
-      "source_commit_note": "与登记表同一原子提交；V2规则层前置筛选后核实正文",
-      "dependencies": [
-        "cainiao-warm-start-v20261224-r2.js"
-      ],
-      "dependency_reference_urls": [
-        "https://loon-sunsun.vercel.app/cainiao-warm-start-v20261224-r2.js"
-      ],
+      "source_commit_note": "与登记表同一原子提交；原生禁止展示 V3",
+      "dependencies": [],
+      "dependency_reference_urls": [],
       "dossier": "development/plugins/cainiao.md",
       "switches": [
         {
@@ -1678,7 +1674,7 @@
         {
           "key": "cainiao_warm_start_fast",
           "default": true,
-          "declaration": "cainiao_warm_start_fast = switch,true,tag=热启动防闪白（实验：二次开屏快速返回V2）"
+          "declaration": "cainiao_warm_start_fast = switch,true,tag=热启动防闪白（实验：原生禁止展示V3）"
         },
         {
           "key": "cainiao_home_icons",
@@ -1746,21 +1742,21 @@
           "declaration": "cainiao_profile_orders_all_clean = switch,true,tag=隐藏「我的订单」整个模块（仅界面）"
         }
       ],
-      "rewrite_count": 20,
-      "script_count": 1,
+      "rewrite_count": 21,
+      "script_count": 0,
       "rule_count": 0,
       "mitm": [
         "e2e-mtop.cainiao.com",
         "netflow-mtop.cainiao.com",
         "g.alicdn.com"
       ],
-      "test_evidence": "development/snapshots/2026-12-24/cainiao-warm-r2/evidence.json",
-      "validation": "41断言，两份387实际请求回放仅4命中，8主开屏绕过脚本；实际手机白屏待确认",
-      "known_issues": "V1 HTTP415已回滚；V2采用当前版本和窄体积预筛选，非语义判定；真机待验",
+      "test_evidence": "development/snapshots/2026-12-24/cainiao-native-r3/evidence.json",
+      "validation": "153断言，631请求范围，18开屏响应回放，35线上资源逐项回读；真机未验",
+      "known_issues": "V2仍闪白，V3合成禁止控制记录是否被客户端采用需实机验证；不改原生双开屏配置与未知缓存ID",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
       "release_status": "production_device_pending",
-      "rollback": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
-      "rollback_note": "关闭热启动防闪白独立开关立即恢复原行为，旧22:03可回滚",
+      "rollback": "dpl_AyuGL7xKkVq4UYjQYdKvV8UP6m1Z",
+      "rollback_note": "关闭热启动防闪白恢复原开屏去广告；旧V2部署和原22:03版本均保留",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
     }
   ]

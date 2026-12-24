@@ -1,0 +1,507 @@
+{
+  "assertions": 153,
+  "details": [
+    {
+      "capture": "1421_1798081972021(1).har",
+      "sha256": "cefa7f1a61bf23d25caef2bcdec8346ab009f98c072c5d98ca40c43075f1a1bc",
+      "requests": 244,
+      "target": [
+        {
+          "entry": 5,
+          "before": 6,
+          "old_after": 0,
+          "new_after": 1,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 6
+        },
+        {
+          "entry": 32,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 64,
+          "before": 2,
+          "old_after": 1,
+          "new_after": 2,
+          "native_cache_rows": 1,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 0
+        }
+      ],
+      "mshow2351": [
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        }
+      ]
+    },
+    {
+      "capture": "1419_1798076109699.har",
+      "sha256": "5e04448a824fb09d22a76e737170d54efbb5d9ca864a19bfed727c7895479cb9",
+      "requests": 247,
+      "target": [
+        {
+          "entry": 11,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 56,
+          "before": 1,
+          "old_after": 1,
+          "new_after": 1,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 63,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 74,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 101,
+          "before": 1,
+          "old_after": 1,
+          "new_after": 1,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 113,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 118,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 147,
+          "before": 1,
+          "old_after": 1,
+          "new_after": 1,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 224,
+          "before": 1,
+          "old_after": 1,
+          "new_after": 1,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 1,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 245,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        }
+      ],
+      "mshow2351": [
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        }
+      ]
+    },
+    {
+      "capture": "1420_1798076988584.har",
+      "sha256": "71d2abb498a690279a6cfb2f72c64b1258c4455d6422c502d29d0f118d51c540",
+      "requests": 140,
+      "target": [
+        {
+          "entry": 34,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 41,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 72,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 97,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        },
+        {
+          "entry": 105,
+          "before": 0,
+          "old_after": 0,
+          "new_after": 0,
+          "native_cache_rows": 0,
+          "native_forbid_rows": 0,
+          "removed_fly_ads": 0
+        }
+      ],
+      "mshow2351": [
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        },
+        {
+          "doubleSplashEnabled": "false",
+          "doubleSplashHotStartEnabled": "false",
+          "realtimeRequestTimeout": "1500"
+        }
+      ]
+    }
+  ],
+  "device_verified": false,
+  "upload": "2026-12-24 11:18:49 +08:00",
+  "baseline": "9d8a9563c27a989ace108b50ee2f240abf860dbc",
+  "source": {
+    "plugin_sha256": "e8416749346f0eddacbf94dd210c11237bdf8f332acebea20baf9662b8b30cb7",
+    "git_blob": "681a0ea3a15db563687e370a262665db50834091"
+  },
+  "deployment": {
+    "production": "dpl_4GwHRFJNcn23ey4H69Dr17ZPaykA",
+    "previous": "dpl_AyuGL7xKkVq4UYjQYdKvV8UP6m1Z",
+    "previous_stable": "dpl_2AaEUbGwbE723nH5LhEkUboJGy1w",
+    "resources": [
+      {
+        "path": "bilibili_manga_banner.js",
+        "sha": "bec382ce3060f43b395efb7edf3c0af7434d1a85",
+        "size": 204,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "bilibili_manga_test.plugin",
+        "sha": "00dd71ed6de4e5fa87c3871611d9aca545f97c9d",
+        "size": 399,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "cainiao-warm-start-v20261224-r2.js",
+        "sha": "c85632ce9047c5878c557d6cc79884426be6cd1f",
+        "size": 2587,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "cainiao.plugin",
+        "sha": "5472ef6b6387e18c15306a3c4df17adafdebb307",
+        "size": 16881,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "daysmatter.plugin",
+        "sha": "884912409dc9be9fd7a3ef26900e9f461895f584",
+        "size": 1203,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "gamersky.js",
+        "sha": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a",
+        "size": 4056,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "gamersky.plugin",
+        "sha": "0e4948798865a9193550bdf39725e19db670918b",
+        "size": 4038,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "heybox.plugin",
+        "sha": "e0c746bac3fc196ee28662e07144a45fa8331e48",
+        "size": 9250,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "heybox_store.js",
+        "sha": "d484ce679599cbe6b5a580569a96c8c7d92aa41e",
+        "size": 1851,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "hupu-icon-clean.png",
+        "sha": "eb7dc1fc9e0d67b7a9c411b361c8bc6998bbfaaf",
+        "size": 1588,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "hupu-icon.jpg",
+        "sha": "86a51dffb48c5644017e555fecbdcfe2b8ba4b17",
+        "size": 3729,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "hupu-recommend-lab-r3.js",
+        "sha": "2c0f7af66945eae2c7e7dbb6f1e379a0afaccc25",
+        "size": 10295,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "hupu.plugin",
+        "sha": "d45bd2168f8200c5856e813f2a5871bb512a2ab7",
+        "size": 22320,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "hupu_nav_request.js",
+        "sha": "9746ef2e2d444c0fff43984fc8b0872fcf94c65f",
+        "size": 122,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "index.html",
+        "sha": "b060d6bc29cbae972c183961ec4ba81eb49a0984",
+        "size": 491,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "ithome.plugin",
+        "sha": "60017d8e4c9d4c93694baf149b26bb866bcb2a9b",
+        "size": 2182,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "qiyou.plugin",
+        "sha": "0814dafc62c03bd138337fe11e53e57ebfd8403a",
+        "size": 4564,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "sunlogin.plugin",
+        "sha": "1fe341f4a765af1b80c003f9a3b80050642fab0d",
+        "size": 775,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comment-iron-fan.js",
+        "sha": "e0066b525a41e83723b88601a01277b7972f5334",
+        "size": 2166,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comment-iron-fan.plugin",
+        "sha": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+        "size": 851,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-banner.js",
+        "sha": "0b6db6055644d74012c28ab424ec496e40a93beb",
+        "size": 2985,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-compat.js",
+        "sha": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+        "size": 3153,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-purchase-followup-v202612222150.js",
+        "sha": "c5d3784696c4a6ff2dd071613817c364fb86c6e2",
+        "size": 6102,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-purchase-followup.js",
+        "sha": "c69d63ede884f75e7bf2985121ad156da2aa5461",
+        "size": 5110,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-purchase.js",
+        "sha": "3292463279cff2291072d84742d98da9e37234be",
+        "size": 4350,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-comments-summary.js",
+        "sha": "4c5960f83678433ffa06a8f18e2bc4d0903b96b1",
+        "size": 3634,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-detail-ad.js",
+        "sha": "fbd084dcc1d5c92efcaa128761c5b521de502653",
+        "size": 2942,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-detail-ad.plugin",
+        "sha": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+        "size": 2486,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-profile-compat.js",
+        "sha": "f7c77975d4946fafd7b6e2d2adc296a20c7d9162",
+        "size": 7176,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "weibo-profile-compat.plugin",
+        "sha": "6038abcda6e678793f16b173f0bcab20658a2baf",
+        "size": 27229,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "yinxiang-icon.png",
+        "sha": "9790399358aef20b0f3fe680cc844a5886351690",
+        "size": 1314,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "yinxiang.plugin",
+        "sha": "ce746d50b9e1533b733e560045243db55fecb9e4",
+        "size": 1922,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "yinxiang_promo.js",
+        "sha": "53bedb5e3e60a73d6452e58ba0790dc743ec3adf",
+        "size": 1857,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "zhibo8.plugin",
+        "sha": "8c236fa1d99d4c87c16c8b060af47f5a3f8d7dfa",
+        "size": 51946,
+        "match": true,
+        "status": 200
+      },
+      {
+        "path": "zhibo8_compact.js",
+        "sha": "37f575dfd3f85471ac26799971b48fd08a0ee843",
+        "size": 575,
+        "match": true,
+        "status": 200
+      }
+    ],
+    "only_plugin_bytes_changed": true
+  },
+  "cache_control": {
+    "mode1_request_cachedAdIds": 10,
+    "mode2_request_cachedAdIds": 9,
+    "each_cachedMaterialIds": 1,
+    "response_invalidCachedAdIds": 0,
+    "response_cachedControlDtoList": 0,
+    "policy": "保留原生缓存控制，不猜填无实证的失效ID；合成非空列表原样通过"
+  }
+}
