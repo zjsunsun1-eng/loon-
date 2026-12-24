@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-24T13:41:00+08:00",
+  "source": "用户提供原始HAR，直接读取完整文件；不依赖Actions或兼容索引",
+  "captures": [
+    {
+      "file": "1425_1798089956421.har",
+      "uploaded_at": "2026-12-24T13:27:46+08:00",
+      "bytes": 1290788,
+      "sha256": "6ea74165235531f7a911a3a67081b972a560cf4c458ced8d9674330a8b872358",
+      "requests": 47,
+      "condition": "虎扑插件开启",
+      "exact_999": [
+        {
+          "ms": 20,
+          "status": 200
+        },
+        {
+          "ms": 14,
+          "status": 200
+        },
+        {
+          "ms": 8,
+          "status": 200
+        },
+        {
+          "ms": 12,
+          "status": 200
+        }
+      ],
+      "response": {
+        "ad_code": -41,
+        "show_type": 0,
+        "ads": []
+      }
+    },
+    {
+      "file": "1427_1798090173537.har",
+      "uploaded_at": "2026-12-24T13:31:37+08:00",
+      "bytes": 18724794,
+      "sha256": "21fbde736b614b52e85cbf7ed56a423052c4f453f4d416443ead0304fa8d08b3",
+      "requests": 86,
+      "condition": "关闭虎扑插件，普通ChatGPT上传后从Library直接完整读取",
+      "exact_999": [],
+      "goblin_requests": 0
+    },
+    {
+      "file": "1428_1798090333802.har",
+      "uploaded_at": "2026-12-24T13:34:49+08:00",
+      "bytes": 2098567,
+      "sha256": "495aab9d7d1df39b695e71e0c36cbb095161f11d2a6a8c68c5c1ac1998efd518",
+      "requests": 50,
+      "condition": "关闭虎扑插件",
+      "exact_999": [],
+      "goblin_requests": 0
+    },
+    {
+      "file": "1430_1798090678566.har",
+      "uploaded_at": "2026-12-24T13:39:13+08:00",
+      "bytes": 355585,
+      "sha256": "9a67f17632ec481ccb1946fa0e0d566395713ed5195dec3b863ea61cbe66080f",
+      "requests": 40,
+      "condition": "虎扑插件开启，global_ad_mock/splash_fast/feed_ad关闭（13:40:11用户确认）",
+      "exact_999": [],
+      "goblin_requests": 0,
+      "device_observation": "13:40:58 用户确认热启动无开屏广告，但仍轻微闪白（很快）",
+      "other_observation": "部分启动服务请求慢/红点429；非开屏证据，不据此改正常业务。"
+    }
+  ],
+  "conclusion": "没有验证真实上游开屏无广告响应；开启的4次均已原生即时Mock，关闭三个开关仍闪白且无可见开屏请求。当前证据不支持照搬菜鸟新Mock解决白屏，不确定是否原生视图/其他流程，保留正式版及所有功能开关，用户恢复三开关。若将来有明显闪白，再据真实带时序/原始协议样本独立诊断。",
+  "changes": {
+    "hupu_plugin": "unchanged",
+    "cainiao_v6": "unchanged",
+    "mitm": "unchanged",
+    "deployment": 0,
+    "actions": 0
+  }
+}
