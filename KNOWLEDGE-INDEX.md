@@ -17,3 +17,5 @@
 - [基线全部1108文件与Git blob/字节](development/handover/baseline-file-inventory.tsv)（原资产，未重复保存正文）。
 - [歷史源码版本路径/Git blob/可复现提交](development/handover/history-source-inventory.tsv)，覆盖已取得分支及Git历史的插件、脚本、工具；P3–30完整阶段文件在基线清单和各阶段目录，细粒度旧版本保留于离线历史映射与Git。
 - [初始分支 SHA](development/handover/initial-ref-inventory.txt)，不是当前锁状态；实际工作前实时查询。
+
+- **真实实战案例：菜鸟热启动闪白 V1–V6（2026-12-24）**：[完整六轮排查及复用方法](development/case-studies/cainiao-hot-start-2026-12-24/README.md)｜[1424真实验证证据](development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json)。原生精准即时Mock、缓存风险/独立开关/回滚；V6真机初测成功、长期待确认，冻结优化。

@@ -1766,13 +1766,15 @@
         "g.alicdn.com"
       ],
       "test_evidence": "development/snapshots/2026-12-24/cainiao-instant-r6/evidence.json",
-      "validation": "835断言，794请求，20精确匹配，35资源回读，真机待测",
-      "known_issues": "V5真机仍闪白；V6即时响应是可关闭实验，会跳过上游动态缓存控制；真机待测",
+      "validation": "835离线断言、794历史请求、35线上资源回读；1424真机120请求，3次开屏41/15/33ms均200/真实空响应，无415；用户初测成功",
+      "known_issues": "长期真机稳定性待确认；V6静态响应跳过服务器动态缓存控制；冻结优化",
       "protect": "搜索、查/寄退包裹标签、底部导航与正常包裹管理接口",
-      "release_status": "production_device_pending",
+      "release_status": "production_device_initial_pass_long_term_pending",
       "rollback": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
       "rollback_note": "关闭开屏即时空响应（实验V6）恢复V5",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg",
+      "case_study": "development/case-studies/cainiao-hot-start-2026-12-24/README.md",
+      "device_evidence": "development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json"
     }
   ]
 }

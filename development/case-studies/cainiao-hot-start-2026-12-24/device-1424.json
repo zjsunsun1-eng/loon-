@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "source": "用户13:10转述独立ChatGPT读取；Dot另从Library实际读取同一原始1424文件并复核。",
+  "uploaded_at_beijing": "2026-12-24 13:09:10",
+  "file": "1424_1798088816413.har",
+  "bytes": 10248751,
+  "sha256": "fd5dd872364fd010d10fb7267e3fdd0964524be583f06c29f201aa7c3ced6186",
+  "requests": 120,
+  "start": "2026-12-24T13:06:56.811+08:00",
+  "end": "2026-12-24T13:07:28.473+08:00",
+  "http415_all": 0,
+  "target": [
+    {
+      "index": 43,
+      "started_at": "2026-12-24T13:07:24.834+08:00",
+      "method": "POST",
+      "pit": "553",
+      "status": 200,
+      "time_ms": 41,
+      "empty_body_match": true
+    },
+    {
+      "index": 51,
+      "started_at": "2026-12-24T13:07:06.085+08:00",
+      "method": "POST",
+      "pit": "553",
+      "status": 200,
+      "time_ms": 15,
+      "empty_body_match": true
+    },
+    {
+      "index": 107,
+      "started_at": "2026-12-24T13:06:58.051+08:00",
+      "method": "POST",
+      "pit": "553",
+      "status": 200,
+      "time_ms": 33,
+      "empty_body_match": true
+    }
+  ],
+  "non_target_show": [
+    {
+      "index": 8,
+      "started_at": "2026-12-24T13:07:28.135+08:00",
+      "method": "GET",
+      "pit": "1028",
+      "status": 200,
+      "time_ms": 70,
+      "empty_body_match": true
+    },
+    {
+      "index": 72,
+      "started_at": "2026-12-24T13:07:01.360+08:00",
+      "method": "GET",
+      "pit": "1028",
+      "status": 200,
+      "time_ms": 86,
+      "empty_body_match": true
+    }
+  ],
+  "comparison_v5_ms": [
+    144,
+    268,
+    515
+  ],
+  "comparison_v6_ms": [
+    41,
+    15,
+    33
+  ],
+  "different_capture_nonpaired": true,
+  "device_feedback": "13:08 用户：好像还真的成功了；13:10确认V6真机初测成功。长期真机稳定性待确认。",
+  "source_commit": "5e4a370f1a3132ee7f53507f81dd062fb1f3b693",
+  "plugin_blob": "a2170845dcd8f9c73f560b6c3504c1598a0260f8",
+  "production_deployment": "dpl_HfvRmKvi5h21G27sEkBQpjstsaKy",
+  "privacy": "仅请求序号、时间、广告位、状态、耗时、布尔结构匹配及文件哈希；原始HAR/账号/凭证/请求体不入共享工程。"
+}

@@ -23,3 +23,5 @@
 - 若 Gemini 等宿主不能读取 .bin：按 WORKFLOW 最新章节读取私库纯文本兼容 `compat-inbox/v1/<UUID>/index.json`，用小提交 get_commit 精准取页；不改变插件发布机制。
 
 - 接手陌生 APP 净化任务时，Gemini、Dot、Codex 须主动读取 [WORKFLOW.md](WORKFLOW.md) 的「陌生 APP 净化实战复盘与增量规范」，直接应用缓存 `null` 覆盖、分层排查、精确 JS 防 304、多接口与开关同步及极简汇报规范。
+
+- **真实实战案例：菜鸟热启动闪白 V1–V6（2026-12-24）**：[完整六轮排查及复用方法](development/case-studies/cainiao-hot-start-2026-12-24/README.md)｜[1424真实验证证据](development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json)。原生精准即时Mock、缓存风险/独立开关/回滚；V6真机初测成功、长期待确认，冻结优化。

@@ -1,10 +1,13 @@
 {
   "task": "菜鸟开屏位553即时响应V6",
   "baseline": "74bd43059aadf5d209946f15c6325ef40983b0f5",
-  "status": "production_device_pending",
+  "status": "production_device_initial_pass_long_term_pending",
   "source": "cainiao.plugin",
   "evidence": "development/snapshots/2026-12-24/cainiao-instant-r6/evidence.json",
   "deployment": "dpl_HfvRmKvi5h21G27sEkBQpjstsaKy",
   "rollback": "dpl_FRe9qMWrCi4ioaxt836HqysJCHiW",
-  "pending": "用户真机及抓包验证原生Mock；动态缓存跳过风险，关闭即恢复V5"
+  "pending": "保持V6不变，等待长期真机稳定性；不继续优化，不触发Actions",
+  "device_evidence": "development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json",
+  "case_study": "development/case-studies/cainiao-hot-start-2026-12-24/README.md",
+  "updated_at": "2026-12-24T05:12:30.915Z"
 }
