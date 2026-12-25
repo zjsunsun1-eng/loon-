@@ -20,3 +20,10 @@
 - 使用现有 V1 回放该已改写抓包：529条、150完整 tRPC、0残余已知目标需再改写、177总开关关闭检查、352非目标保持、45影音资源保持；不是关闭抓包时的真机证据，也不是全部广告归零证明。
 - 值得注意的播放连接：svv.video.qq.com /getvinfo 有5条已完成HTTP/2 200（220–256ms）与3条HTTP/1.1 100-continue（12,938/14,847/29,360ms），后者没有完整最终响应头，记录显示客户端关闭；其中一条与23ms后的H2请求正文完全相同，另两条与同一播放参数组相关。可能是重试/并行连接或客户端等待，不能以连接总寿命认定实际首帧延迟，也不能说V1导致。此域不在 V1 MitM 或 Script 内，实际播放元数据同时包含完整视频、DRM/授权结构，不能盲目改写或将 `al` 音轨列表误认广告。
 - config.ab.qq.com 实包是配置/报告协议，rdelivery 返回密文配置，playproxy 两条资源列表为空；未取得可证实的额外广告模块或可安全处理的缺失域名。先不扩大 MitM、不改当前V1，不封媒体 CDN；保留下一次非抓包场景记录验证。用户另明确今后新插件首版须完成 MitM 覆盖验收，已写入 WORKFLOW/AGENTS/USER-PREFERENCES。
+
+## 2026-12-25｜V2 原生广告缓存与传输实验
+用户要求继续。以1445/1448实包129513原生配置为依据，V2继承全部四个原生开关，新增三个可各自关闭的默认开启实验开关：`feedAdConfig.enableFilterCachedFeedsAd=true`（需feed开启）；`insideVideoAdConfig.enableVideoCache=false`（需video开启，仅广告配置分支）；`splashConfig.isQuicNetworkFrame=false`（需splash开启，仅开屏广告传输）。既有129278列表策略和所有其他字段不变。没有证实这些开关在真机一定控制缓存和广告传输；保持独立订阅可撤销。
+双实包1554条：关闭三个新增开关与V1逐条字节相同；6个129513响应改写精确三字段、48独立组合检查、24截断透传、165播放/影音对照逐字不改；既有逻辑前后等价。V2 MitM仍仅i.video.qq.com、iacc.qq.com。
+另提供独立诊断插件，仅MitM svv.video.qq.com，无Script/Rewrite/Rule，不更改播放请求、响应、DRM或权益；只在V2关闭抓包仍有广告或卡顿时启用单变量对照。证据表明5个H2成功响应和3个100-continue未完成连接，并未证明新增域名会修复。异常关闭诊断插件，即撤回新增解密范围。
+V2订阅 https://loon-sunsun.vercel.app/txvideo-independent-v2.plugin ，诊断 https://loon-sunsun.vercel.app/txvideo-playback-mitm-diagnostic.plugin 。V1及之前版本保持不变，勿叠加两套净化；关闭V2、启用V1回滚。新部署 dpl_3F4ozx3cQw6zxvLxF5x57e377dNR READY，47个资源，原44 UID全部相同，3个新增稳定URL HTTP200且全文一致；无Actions。图标仍未取到已验证地址，未冒用。
+测试：`node development/case-studies/txvideo-independent-2026-12-25/test-v2.cjs /path/1445_1798166400085.har /path/1448_1798167930230.har`，原始HAR只保存在私有库；[回放结果](v2-evidence.json)。真实关闭抓包效果、启动延迟未验。

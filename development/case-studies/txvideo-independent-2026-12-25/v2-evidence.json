@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "time": "2026-12-25",
+  "upload_times_beijing": [
+    "10:53:53",
+    "11:09:03"
+  ],
+  "tests": [
+    {
+      "path": "1445_1798166400085.har",
+      "requests": 1025,
+      "v1Modified": 22,
+      "v2Modified": 22,
+      "newConfig": 4,
+      "oldEquivalence": 1025,
+      "switchChecks": 32,
+      "unchangedPlayback": 111,
+      "malformedChecks": 16
+    },
+    {
+      "path": "1448_1798167930230.har",
+      "requests": 529,
+      "v1Modified": 0,
+      "v2Modified": 2,
+      "newConfig": 2,
+      "oldEquivalence": 529,
+      "switchChecks": 16,
+      "unchangedPlayback": 54,
+      "malformedChecks": 8
+    }
+  ],
+  "changes": [
+    "feedAdConfig.enableFilterCachedFeedsAd false→true",
+    "insideVideoAdConfig.enableVideoCache true→false",
+    "splashConfig.isQuicNetworkFrame true→false"
+  ],
+  "deployment": "dpl_3F4ozx3cQw6zxvLxF5x57e377dNR",
+  "previous": "dpl_GnRqWa9xZMQM9jXmezUpeu41HyzL",
+  "retained_resources": 44,
+  "added_resources": 3,
+  "verified_http200_exact": true,
+  "sha256": {
+    "plugin": "072de7613c2db40d45994ea6e5217143f6d0eb7f8579849fdba0a8b4bd149beb",
+    "script": "5b7789c102f412036ad9ee413b9778f3f7ac3311e096fc9b0192873e748601c5",
+    "diagnostic": "2bfb184dfb8f70870008bd35bc8ad691289560601afc4b82e0e0c9d55730a821"
+  },
+  "true_device": "pending",
+  "actions": 0
+}
