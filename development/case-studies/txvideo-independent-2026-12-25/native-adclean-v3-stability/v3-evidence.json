@@ -1,0 +1,50 @@
+{
+  "input_ipa_sha256": "662a3e0c3041e844fcbf0bbdac19ca9c3619921f74db517f4c5c4f7e8a5507f8",
+  "output_ipa_sha256": "c8e657e0ddaf7963a5a47d32a1d39eb0046a2fedc09e1484b62cb1fcec5e8a4c",
+  "output_bytes": 236956909,
+  "main_binary_sha256": "4668abb0813c26adc619ccc7ef9a266bccb2ee3228982f88e428480623407ce2",
+  "patches": [
+    {
+      "name": "QADSplashSDK +shouldShowColdLaunchSplashWithLaunch",
+      "offset": "0x2d38b74",
+      "before": "80020036",
+      "after": "14000014",
+      "evidence": "Existing reason1 branch 0x2d38bc4. showColdLaunch @2d384e8 evaluates decision; non-10000/10001 invokes launch callback @2d3850c, posts notification and native adSplashFinishWithType:1, releases normal. Does not alter SDK initialization global.",
+      "old_disassembly": [
+        "tbz w0, #0, #0x2d38bc4"
+      ],
+      "new_disassembly": [
+        "b #0x2d38bc4"
+      ]
+    },
+    {
+      "name": "QADSplashSDK +shouldShowHotLaunchSplashWithLaunchFrom:isAudioBackgroundPlaying:",
+      "offset": "0x2d38e28",
+      "before": "80060036",
+      "after": "34000014",
+      "evidence": "Existing no-show reason14 path 0x2d38ef8. Preserves hot launch bookkeeping and request ID reset; then native no-show telemetry and normal return. No change to SDK enablement or cached model factories.",
+      "old_disassembly": [
+        "tbz w0, #0, #0x2d38ef8"
+      ],
+      "new_disassembly": [
+        "b #0x2d38ef8"
+      ]
+    }
+  ],
+  "v1_preroll_preserved": true,
+  "changed_byte_offsets": [
+    "0x2d38b74",
+    "0x2d38b75",
+    "0x2d38b77",
+    "0x2d38e28",
+    "0x2d38e29",
+    "0x2d38e2b"
+  ],
+  "archive_entries": 4793,
+  "crc_test": "passed",
+  "changed_archive_entries": [
+    "Payload/live4iphoneRel.app/live4iphoneRel"
+  ],
+  "requires_resigning": true,
+  "device_validation": "pending"
+}

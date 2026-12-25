@@ -1,0 +1,16 @@
+[
+  {
+    "name": "QADSplashSDK +shouldShowColdLaunchSplashWithLaunch",
+    "offset": "0x2d38b74",
+    "before": "80020036",
+    "after": "14000014",
+    "evidence": "Existing reason1 branch 0x2d38bc4. showColdLaunch @2d384e8 evaluates decision; non-10000/10001 invokes launch callback @2d3850c, posts notification and native adSplashFinishWithType:1, releases normal. Does not alter SDK initialization global."
+  },
+  {
+    "name": "QADSplashSDK +shouldShowHotLaunchSplashWithLaunchFrom:isAudioBackgroundPlaying:",
+    "offset": "0x2d38e28",
+    "before": "80060036",
+    "after": "34000014",
+    "evidence": "Existing no-show reason14 path 0x2d38ef8. Preserves hot launch bookkeeping and request ID reset; then native no-show telemetry and normal return. No change to SDK enablement or cached model factories."
+  }
+]
