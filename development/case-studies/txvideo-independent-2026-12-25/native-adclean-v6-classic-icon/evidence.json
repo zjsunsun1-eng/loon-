@@ -1,0 +1,23 @@
+{
+  "input_sha256": "c9cdece028bbdcbce8c1eb6093ff6b3de5d7013f648c01fc3909368acc3348ec",
+  "output_sha256": "3053c4323598c02b0a2c016ba1f7d9d7b98e332171fcd379aa94ddf801c39078",
+  "output_bytes": 236994153,
+  "old_entries": 4793,
+  "new_entries": 4798,
+  "modified_original_entries": [
+    "Payload/live4iphoneRel.app/Info.plist"
+  ],
+  "new_icons": {
+    "ClassicAppIcon60x60@2x.png": 120,
+    "ClassicAppIcon60x60@3x.png": 180,
+    "ClassicAppIcon76x76@2x~ipad.png": 152,
+    "ClassicAppIcon83.5x83.5@2x~ipad.png": 167,
+    "ClassicAppIcon76x76.png": 76
+  },
+  "executable_sha256": "9b8bd43d125385687dfc61b35ac0afd4de83f10a7525f9327a92ef5ecb4ec6b8",
+  "icon_source_sha256": "f391f27ce71932cfcff0bcd1d29b4aa6725760a7b5d36f06708376136ac0a454",
+  "icon_source": "Official Tencent Video Mac App Store listing, classic white-background flat mark",
+  "static_zip_test": "passed",
+  "device_test": "pending",
+  "version_label": "V6 icon-only, original app version 9.05.10 build 25345 unchanged"
+}
