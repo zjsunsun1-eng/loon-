@@ -1,0 +1,68 @@
+{
+  "capture": {
+    "file": "1445_1798166400085.har",
+    "uploaded_at": "2026-12-25T02:53:53.888289Z",
+    "bytes": 84996182,
+    "sha256": "8b23c115127691c752ac0e722e2b53eeda1913df6b26a4d438f13958013ece5f",
+    "time_range": [
+      "2026-12-25T10:40:03.051+08:00",
+      "2026-12-25T10:41:01.731+08:00"
+    ],
+    "entries": 1025,
+    "app_version": null
+  },
+  "tests": {
+    "total": 1025,
+    "changed": 22,
+    "indices": [
+      15,
+      51,
+      76,
+      79,
+      178,
+      219,
+      294,
+      367,
+      368,
+      372,
+      433,
+      438,
+      482,
+      503,
+      506,
+      831,
+      894,
+      937,
+      938,
+      943,
+      1010,
+      1011
+    ],
+    "pbDecoded": 255,
+    "jceChanged": 6,
+    "adFeedRemoved": 32,
+    "adResponseRemoved": 16,
+    "realVideoAdItemsRemoved": 4,
+    "splashConfigChanged": 4,
+    "unchangedOther": 726,
+    "mediaUnchanged": 76,
+    "allSwitchAndSingleSwitchChecks": 387,
+    "idempotentChanged": 22,
+    "unknownTargets": 0
+  },
+  "readback": {
+    "id": "dpl_GnRqWa9xZMQM9jXmezUpeu41HyzL",
+    "previous": "dpl_FeSw8B8ALMdQCUEDG81xxTCbNL4M",
+    "ready": true,
+    "previous_files_unchanged": 42,
+    "new_files": 2,
+    "plugin_status": 200,
+    "js_status": 200,
+    "old_plugin_status": 200,
+    "plugin_sha256": "7ea6884e60d0f50ca9240a480678fc29fa6f515ee982f6bb4d0de1536af8969b",
+    "js_sha256": "9d520f1b6c0023c102e60c03e9cb6f91597d0eb0405c7586c062d2fa7d2e3e00",
+    "readback_matches": true
+  },
+  "device_verified": false,
+  "created_at": "2026-12-25T03:02:15.928Z"
+}

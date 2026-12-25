@@ -1,0 +1,10 @@
+{
+  "task": "txvideo-independent-20261225-1054",
+  "plugin": "txvideo-independent-v1.plugin",
+  "baseline": "1fc6acc8e2615ad0bec74224367d0c57cbab67d5",
+  "status": "completed_pending_device_test",
+  "updated_at": "2026-12-25T03:02:15.928Z",
+  "scope": "isolated independent plugin; prior production files unchanged",
+  "evidence": "development/case-studies/txvideo-independent-2026-12-25/evidence.json",
+  "rollback": "disable independent V1; old R2 remains available"
+}
