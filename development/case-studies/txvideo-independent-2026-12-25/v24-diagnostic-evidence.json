@@ -1,0 +1,16 @@
+{
+  "version": "V2.4",
+  "local_time": "2026-12-25 12:37 Beijing",
+  "device_observation": "12:34 no V2.3 notification, 12:36 iPhone notifications allowed. Root cause of missing notification not proven.",
+  "change": "Replace local notification with X-Dot-TXV-Diagnostic response header containing command, outcome, byte counts and switch flags; preserve other headers. Explicit switch can disable diagnostic.",
+  "offline": {
+    "requests": 532,
+    "modified": 24,
+    "body_byte_equal": true,
+    "all_original_headers_preserved": true,
+    "disabled_no_header": true
+  },
+  "source": "HAR 1445, 1448, 1451; 532 matched endpoints; raw HAR not archived.",
+  "rollback": "v23-before-header-diagnostic.plugin, prior JS unchanged",
+  "limitations": "Actual Loon runtime pending; body equality tested offline, header copy mock tested."
+}
