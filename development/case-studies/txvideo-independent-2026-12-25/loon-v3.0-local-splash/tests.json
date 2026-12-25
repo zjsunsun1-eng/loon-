@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "name": "1445_1798166400085.har",
+      "requests": 1025
+    },
+    {
+      "name": "1448_1798167930230.har",
+      "requests": 529
+    },
+    {
+      "name": "1451_1798168862545.har",
+      "requests": 125
+    }
+  ],
+  "requests": 1679,
+  "matched": 532,
+  "disabled_equal": 532,
+  "enabled_unchanged": 526,
+  "only_new_field": 6,
+  "isolated_switch": 6,
+  "synthetic_cases": 6,
+  "actual_configs": 6
+}
