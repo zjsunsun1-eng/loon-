@@ -14,3 +14,6 @@ ZIP CRC、4793/4793 条完整及权限、内容差异均通过；仅主 Mach-O �
 原生 AB 配置按 QADTabManager 的 boolValueForKey/integerValueForKey 路径读取，包含真实键 iqad_splash_forbid_splash、iqad_video_vid_free_time_by_second、iqad_video_live_pid_free_time_by_second；低设备禁用选择 disableSplashAdInLowLevelDevice。另外 VBCardRetireManager.loadTABConfig 读取 card_retire_config_v1（enabled/native_cell_classes/vl_card_types），原生 retire gate 跳过构建相应控件。真实读取今天 10:53（1445，1025）、11:09（1448，529）、11:22（1451，125）三份 HAR，共1679请求；按 Content 对原始文本/Base64/gzip 导出的内容搜索上述七个键均 0 命中，config.ab.qq.com/tab/GetTabRemoteConfig 共3对，暂无可证实可控网络入口。现有 V2.9 不改变；不得把原生成功等价为网络层成功，不盲加域名、伪造配置、本地缓存或会员权益。
 
 原始 IPA、HAR、访问凭证、会话资料、截图均不入库，只保留必要技术证据与重建脚本。未触发部署或 GitHub Actions。
+
+## 14:08 真机反馈
+用户实际首次打开 V2 正常且广告去掉，但第二次打开 APP 失败。V2 不满足稳定验收，不应作为正式稳定版。具体表现（闪退/卡启动/签名系统弹窗）未确认，不能将失败直接归因于某个补丁。保留 V1 作为已知片头有效回滚基线。后续迭代分别排查开屏 SDK 原生启动状态、广告卡 nil 及缓存恢复、暂停广告回调等，不重复无证据扩大修改。需要真机复测多次冷启动、热启动、清晰度/跳转、播放页面。
