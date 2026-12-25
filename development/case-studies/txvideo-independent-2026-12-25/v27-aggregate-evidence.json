@@ -1,0 +1,19 @@
+{
+  "version": "V2.7",
+  "local_time": "2026-12-25 12:55 Beijing",
+  "device_observation": "12:54 V2.6 still showed preroll. Rollback failed cache count experiment. Prior V2.4 true-device header confirmed binary parser executed when capture off.",
+  "change": "Use V2.4 core exactly; local persistentStorage probe plus latest play(129278) and config(129513) summaries on subsequent diagnostic response headers. Timestamp UTC+8, protocol outcome and sizes/counts only; no extra network. Diagnostic false stops new headers and writes.",
+  "offline": {
+    "requests": 532,
+    "modified": 24,
+    "play_commands": 9,
+    "config_commands": 6,
+    "other_requests_show_last_play": 502,
+    "byte_equal": true,
+    "disabled_no_header": true,
+    "storage_failure_pass_through": true,
+    "storage_keys": 3
+  },
+  "limitations": "True-device persistence across executions and actual preroll command still need confirmation; no ad fix claimed.",
+  "rollback": "txvideo-independent-v2.4-rollback.plugin retained."
+}

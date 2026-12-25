@@ -1,7 +1,7 @@
-#!name=腾讯视频净化（独立自研 V2.6 片头广告缓存实验版）
-#!desc=2026-12-25 12:52 北京｜撤销V2.5上报QUIC规则；新增广告专用视频缓存容量及有效期实验，保留响应头诊断，保留原净化行为及全部开关。针对2026-12-25新版实包独立开发；精确净化信息流、详情页广告，播放前广告调度及开屏配置。保留正常视频与账号权限。新增原生广告缓存及开屏QUIC配置实验开关；不改播放请求。
+#!name=腾讯视频净化（独立自研 V2.7 汇总诊断版）
+#!desc=2026-12-25 12:55 北京｜撤销无效的缓存限制实验；汇总最近片头广告命令及配置处理结果，保留原净化行为及全部开关。针对2026-12-25新版实包独立开发；精确净化信息流、详情页广告，播放前广告调度及开屏配置。保留正常视频与账号权限。新增原生广告缓存及开屏QUIC配置实验开关；不改播放请求。
 #!author=Dot
-#!date=2026-12-25 12:52 北京时间
+#!date=2026-12-25 12:55 北京时间
 #!loon_version=3.5.4(1028)
 
 [Argument]
@@ -12,10 +12,9 @@ splash = switch,true,type=boolean,tag=关闭开屏广告配置
 
 feedcache = switch,true,type=boolean,tag=过滤本地缓存信息流广告
 videocache = switch,true,type=boolean,tag=关闭视频广告缓存（实验）
-cachelimit = switch,true,type=boolean,tag=清空视频广告缓存限制（实验）
 splashquic = switch,true,type=boolean,tag=关闭开屏广告QUIC传输（实验）
 
-diagnostic = switch,true,type=boolean,tag=响应头诊断（临时）
+diagnostic = switch,true,type=boolean,tag=汇总诊断（临时）
 
 quicheader = switch,true,type=boolean,tag=清除广告接口 QUIC 响应声明（诊断）
 
@@ -26,8 +25,8 @@ AND,((DOMAIN,i.video.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP
 response if ${quicheader} == true && ${url} ~= /^https:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" && ${response.status} == 200 then response.header.set("Alt-Svc", "clear")
 
 [Script]
-response if ${url} ~= /^https?:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.6.js", {${detail}, ${feed}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研信息流V2.6"
-response if ${url} ~= /^https?:\/\/iacc\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.6.js", {${video}, ${splash}, ${feed}, ${feedcache}, ${videocache}, ${cachelimit}, ${splashquic}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研广告调度V2.6"
+response if ${url} ~= /^https?:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.7.js", {${detail}, ${feed}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研信息流V2.7"
+response if ${url} ~= /^https?:\/\/iacc\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.7.js", {${video}, ${splash}, ${feed}, ${feedcache}, ${videocache}, ${splashquic}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研广告调度V2.7"
 
 [MitM]
 hostname = i.video.qq.com, iacc.qq.com
