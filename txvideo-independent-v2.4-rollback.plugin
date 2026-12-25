@@ -1,0 +1,32 @@
+#!name=腾讯视频净化（独立自研 V2.4 响应头诊断版）
+#!desc=2026-12-25 12:37 北京｜原净化规则不变，改为响应头诊断，保留原净化行为及全部开关。针对2026-12-25新版实包独立开发；精确净化信息流、详情页广告，播放前广告调度及开屏配置。保留正常视频与账号权限。新增原生广告缓存及开屏QUIC配置实验开关；不改播放请求。
+#!author=Dot
+#!date=2026-12-25 12:37 北京时间
+#!loon_version=3.5.4(1028)
+
+[Argument]
+detail = switch,true,type=boolean,tag=去详情页广告
+feed = switch,true,type=boolean,tag=去首页和信息流广告
+video = switch,true,type=boolean,tag=去播放前广告
+splash = switch,true,type=boolean,tag=关闭开屏广告配置
+
+feedcache = switch,true,type=boolean,tag=过滤本地缓存信息流广告
+videocache = switch,true,type=boolean,tag=关闭视频广告缓存（实验）
+splashquic = switch,true,type=boolean,tag=关闭开屏广告QUIC传输（实验）
+
+diagnostic = switch,true,type=boolean,tag=响应头诊断（临时）
+
+quicheader = switch,true,type=boolean,tag=清除广告接口 QUIC 响应声明（诊断）
+
+[Rule]
+AND,((DOMAIN,i.video.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP
+
+[Rewrite]
+response if ${quicheader} == true && ${url} ~= /^https:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" && ${response.status} == 200 then response.header.set("Alt-Svc", "clear")
+
+[Script]
+response if ${url} ~= /^https?:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.4.js", {${detail}, ${feed}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研信息流V2.4"
+response if ${url} ~= /^https?:\/\/iacc\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" then script("https://loon-sunsun.vercel.app/txvideo-independent-v2.4.js", {${video}, ${splash}, ${feed}, ${feedcache}, ${videocache}, ${splashquic}, ${diagnostic}}) with requires_body=true, binary_body_mode=true, timeout=10, debug=true, tag="腾讯视频自研广告调度V2.4"
+
+[MitM]
+hostname = i.video.qq.com, iacc.qq.com

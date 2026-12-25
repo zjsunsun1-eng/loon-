@@ -1,7 +1,7 @@
-#!name=腾讯视频净化（独立自研 V2.4 响应头诊断版）
-#!desc=2026-12-25 12:37 北京｜原净化规则不变，改为响应头诊断，保留原净化行为及全部开关。针对2026-12-25新版实包独立开发；精确净化信息流、详情页广告，播放前广告调度及开屏配置。保留正常视频与账号权限。新增原生广告缓存及开屏QUIC配置实验开关；不改播放请求。
+#!name=腾讯视频净化（独立自研 V2.5 QUIC 回落对照版）
+#!desc=2026-12-25 12:48 北京｜保留V2.4诊断，仅新增iacc.rec.qq.com QUIC回落对照，不拒绝其TCP或HTTP业务，保留原净化行为及全部开关。针对2026-12-25新版实包独立开发；精确净化信息流、详情页广告，播放前广告调度及开屏配置。保留正常视频与账号权限。新增原生广告缓存及开屏QUIC配置实验开关；不改播放请求。
 #!author=Dot
-#!date=2026-12-25 12:37 北京时间
+#!date=2026-12-25 12:48 北京时间
 #!loon_version=3.5.4(1028)
 
 [Argument]
@@ -19,6 +19,7 @@ diagnostic = switch,true,type=boolean,tag=响应头诊断（临时）
 quicheader = switch,true,type=boolean,tag=清除广告接口 QUIC 响应声明（诊断）
 
 [Rule]
+AND,((DOMAIN,iacc.rec.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP
 AND,((DOMAIN,i.video.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP
 
 [Rewrite]

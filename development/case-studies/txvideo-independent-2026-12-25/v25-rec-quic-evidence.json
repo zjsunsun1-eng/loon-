@@ -1,0 +1,26 @@
+{
+  "version": "V2.5",
+  "local_time": "2026-12-25 12:48 Beijing",
+  "device_observations": [
+    "12:40 screenshot of V2.4 header: JCE cmd125342 checked binary in=1713/out=1713 removed=0 args=object flags all JCE switches active; capture off. Confirms actual script execution, not ad elimination.",
+    "12:39 ordinary-mode iacc.rec.qq.com QUIC 8.37KB up/7.88KB down, TCP 1.50/4.98KB; 12:43 QUIC 8.35/8.20KB, reported video preroll still present."
+  ],
+  "historical_capture": {
+    "1445": {
+      "upload": "10:53:53",
+      "rec_requests": 72,
+      "report": 70,
+      "get_time": 2
+    },
+    "1448": {
+      "upload": "11:09:03",
+      "rec_requests": 1,
+      "report": 0,
+      "get_time": 1
+    },
+    "note": "All 73 rec responses TPRC magic 0930, small 218/232 bytes HTTP/2. Request service ReportService/ReportJ or GetTimeJ. No proof it directly carries ad creatives. iacc actual ad command 129278 modified in two raw 1445 responses, other samples prior filtered or zero list."
+  },
+  "change": "Exact new DOMAIN iacc.rec.qq.com + PROTOCOL QUIC REJECT-NO-DROP only, testing TCP/HTTP2 fallback. Existing i.video.quic, Rewrite, JS, MitM and all switches byte-for-byte unchanged. Do not block rec HTTP/TCP or media. Not a confirmed fix.",
+  "validation": "One new rule, all script/argument/rewrite/MitM byte-identical; prior 532 real request body equivalence remains unchanged. Real fallback and ad result pending.",
+  "rollback": "txvideo-independent-v2.4-rollback.plugin (separate subscription, disable V2.5 first)"
+}
