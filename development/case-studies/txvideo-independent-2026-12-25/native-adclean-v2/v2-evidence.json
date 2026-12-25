@@ -1,0 +1,77 @@
+{
+  "input_ipa_sha256": "662a3e0c3041e844fcbf0bbdac19ca9c3619921f74db517f4c5c4f7e8a5507f8",
+  "output_ipa_sha256": "2f90623cd2fc6418161dbc33c1e000655ddc3481895d3759aaf819206ddd62b2",
+  "output_bytes": 236956925,
+  "main_binary_sha256": "6932b770c42480236e77e4959d5211cc78970b93f13f28b218cea17db2f1dab0",
+  "patches": [
+    {
+      "name": "QADSplashSDK +isQADSplashEnabled",
+      "offset": "0x2d358e8",
+      "before": "13000052",
+      "after": "13008052",
+      "evidence": "Existing native false result w19=0; cold selector checked at 0x2d38b70/74, hot at 0x2d38854/58. Cold returns SDK disabled reason 1, hot branches to normal disabled result. Retains existing method cleanup.",
+      "old_disassembly": [
+        "eor w19, w0, #1"
+      ],
+      "new_disassembly": [
+        "mov w19, #0"
+      ]
+    },
+    {
+      "name": "QNBUAFeedAdBlockFactory -blockViewModelWithBlockModel:sectionModel:optional: ad blockType 211",
+      "offset": "0xd41fdd0",
+      "before": "e0030054",
+      "after": "e0010054",
+      "evidence": "Native advertising classifier recognizes 0xd3 (211). Existing factory nil path 0xd41fe0c, called by QNBUABlockProvider with nil fallback/iteration; non-ad types unchanged.",
+      "old_disassembly": [
+        "b.eq #0xd41fe4c"
+      ],
+      "new_disassembly": [
+        "b.eq #0xd41fe0c"
+      ]
+    },
+    {
+      "name": "QNBUAFeedAdBlockFactory -blockViewModelWithBlockModel:sectionModel:optional: ad blockType 16",
+      "offset": "0xd41fdf0",
+      "before": "e1000054",
+      "after": "07000014",
+      "evidence": "Original b.ne nil path after cmp 0x10; direct same native nil path for exactly 16. Prior types 211/25/155/161 branched before this site. Provider handles factory nil and iterates without inserting nil, alternative factories still possible.",
+      "old_disassembly": [
+        "b.ne #0xd41fe0c"
+      ],
+      "new_disassembly": [
+        "b #0xd41fe0c"
+      ]
+    },
+    {
+      "name": "QADPauseViewController -canLoadPauseAdWithRequestInfo:",
+      "offset": "0xb66b6e8",
+      "before": "c0030034",
+      "after": "21000014",
+      "evidence": "Native adType=2 dispatcher calls this; unconditional branch to existing blocked path 0xb66b76c. Helper initializes x22, native failure funnel reason 0x1b then converges on common cleanup 0xb66b898. Original no-load semantics; cached pause UI not verified.",
+      "old_disassembly": [
+        "cbz w0, #0xb66b760"
+      ],
+      "new_disassembly": [
+        "b #0xb66b76c"
+      ]
+    }
+  ],
+  "v1_preroll_preserved": true,
+  "changed_byte_offsets": [
+    "0x2d358ea",
+    "0xb66b6e8",
+    "0xb66b6e9",
+    "0xb66b6eb",
+    "0xd41fdd1",
+    "0xd41fdf0",
+    "0xd41fdf3"
+  ],
+  "archive_entries": 4793,
+  "crc_test": "passed",
+  "changed_archive_entries": [
+    "Payload/live4iphoneRel.app/live4iphoneRel"
+  ],
+  "requires_resigning": true,
+  "device_validation": "pending"
+}
