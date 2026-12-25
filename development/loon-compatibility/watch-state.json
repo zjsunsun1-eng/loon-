@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T00:05:41.687Z",
-  "check": "new_testflight_rc",
+  "checked_at": "2026-12-25T00:07:12.579Z",
+  "check": "formal_3.5.5_confirmed_already_known",
   "baseline": {
     "version": "3.5.4",
     "build": 1028
   },
   "formal": {
-    "version": "3.5.4",
-    "build": null,
+    "version": "3.5.5",
+    "build": 1037,
     "source": "https://apps.apple.com/us/app/loon/id1373567447",
-    "publication_label": "Dec 10",
-    "note": "App Store不公开Build；1028另见官方RC。"
+    "build_source": "https://t.me/LoonNews/2116",
+    "publication_label": "2026-12-24（用户当天18:09北京已确认；官方公告页面09:50，时区未核；App Store相对时间不作为精确发布时间）",
+    "published_at": null
   },
   "testflight": {
     "version": "3.5.5",
-    "build": 1035,
+    "build": 1037,
     "channel": "iOS TestFlight RC",
     "source": "https://t.me/s/LoonNews",
-    "post": "https://t.me/LoonNews/2113",
-    "publication_label": "15:42 (Telegram公开页显示，日期/时区未核实)",
-    "published_at": null,
-    "note": "正式版仍3.5.4，未调整基线。"
+    "post": "https://t.me/LoonNews/2115",
+    "publication_label": "07:29（公开页时区未核）",
+    "published_at": null
   },
   "docs": {
     "Plugin/": {
@@ -55,26 +55,26 @@
       "normalized_chars": 345
     }
   },
-  "new_technical_changes": [
-    "TestFlight 1035 introduces VPN-session temporary plugin install via MCP",
-    "MCP access stats and more config/diagnostic capability",
-    "external import and concurrent config reading fixes"
-  ],
-  "device_validation": "not_run",
-  "scheduled_for": "2026-12-24T00:30:00Z",
+  "new_technical_changes": [],
+  "device_validation": "not_run_this_check; prior Codex read-only tool list 8/10, HAR tools not opened, user chose existing Dot upload route.",
+  "scheduled_for": "2026-12-25T00:30:00Z",
   "comparison": {
-    "formal_version_unchanged": true,
+    "formal_version_unchanged": false,
     "testflight_unchanged": false,
-    "docs_fingerprint_equal": 5,
+    "docs_fingerprint_equal": null,
     "docs_readable": 5,
-    "source_boundary": "官方iOS RC公告；无新增Rewrite/Script/Argument API文档差异；非Mac版本。"
+    "docs_direct_fingerprint_success": 0,
+    "source_boundary": "官方五篇可通过公开网页读取，云端curl五篇失败；保留上次成功指纹，不据此宣布正文不变。3.5.5正式版和RC能力已于03:36北京纳入MATRIX，非重复新研究。"
   },
   "previous_testflight": {
     "version": "3.5.5",
-    "build": 1033,
+    "build": 1035,
+    "channel": "iOS TestFlight RC",
     "source": "https://t.me/s/LoonNews",
-    "post": "https://t.me/LoonNews/2104",
-    "note": "可见官方 iOS 测试通道；不自动升基线。"
+    "post": "https://t.me/LoonNews/2113",
+    "publication_label": "15:42 (Telegram公开页显示，日期/时区未核实)",
+    "published_at": null,
+    "note": "正式版仍3.5.4，未调整基线。"
   },
   "experiment": {
     "path": "lab/rc1035-session-policy.py",
@@ -84,5 +84,40 @@
     "model_elapsed_ms": 6.648,
     "device": false
   },
-  "report": "rc1035-2026-12-24.md"
+  "report": "MATRIX.md#2026-12-25-0336-北京用户提供官方手册入口正式355-1037补充核对",
+  "previous_formal": {
+    "version": "3.5.4",
+    "build": null,
+    "source": "https://apps.apple.com/us/app/loon/id1373567447",
+    "publication_label": "Dec 10",
+    "note": "App Store不公开Build；1028另见官方RC。"
+  },
+  "docs_current_check": {
+    "Plugin/": {
+      "url": "https://nsloon.app/docs/Plugin/",
+      "status": "unavailable"
+    },
+    "Rewrite/rewrite_v2/": {
+      "url": "https://nsloon.app/docs/Rewrite/rewrite_v2/",
+      "status": "unavailable"
+    },
+    "Script/script_v2/": {
+      "url": "https://nsloon.app/docs/Script/script_v2/",
+      "status": "unavailable"
+    },
+    "Script/script_api/": {
+      "url": "https://nsloon.app/docs/Script/script_api/",
+      "status": "unavailable"
+    },
+    "MitM/": {
+      "url": "https://nsloon.app/docs/MitM/",
+      "status": "unavailable"
+    }
+  },
+  "formal_notification": {
+    "version": "3.5.5",
+    "status": "already_known_to_user_no_duplicate_notice",
+    "evidence": "用户2026-12-24 18:09北京明确已知正式发布并发起MCP调查，之后决定保留Dot上传方式。",
+    "checked_at": "2026-12-25T00:07:12.579Z"
+  }
 }
