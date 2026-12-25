@@ -1,0 +1,17 @@
+{
+  "version": "V2.6",
+  "local_time": "2026-12-25 12:52 Beijing",
+  "device_observation": "12:50 V2.5 still displayed ads. Reverted only newly added iacc.rec QUIC rule; no claimed ad fix.",
+  "evidence": "Six real config responses cmd129513 in HAR 1445 and 1448: original enableVideoCache=true/maxVideoCacheCount=30/maxVideoCacheExpirtedTime=21; V2.4 changed enableVideoCache false but left counts intact. Normal capture-off preroll continues; local cache cause unproven.",
+  "change": "Under independently toggleable cachelimit and existing video+videocache flags, set only those two observed numeric video ad cache limits to zero; preserve all reward/ad scheduling and playback fields. No new hostname, no new network block, rec QUIC rollback.",
+  "offline": {
+    "checked": 532,
+    "changed_config": 6,
+    "unchanged": 526,
+    "disabled_byte_equal": true,
+    "parent_cache_switch_respected": true,
+    "only_two_numeric_fields_changed": true,
+    "redecode": true
+  },
+  "rollback": "Disable cachelimit yields identical V2.4 output; txvideo-independent-v2.4-rollback.plugin retained. Zero semantics and true device effectiveness unverified."
+}
