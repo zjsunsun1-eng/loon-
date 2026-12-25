@@ -1,0 +1,11 @@
+{
+  "deployment": "dpl_88kcBS3GPdv9Y2SEHFmY142xUw4m",
+  "ready_at": "2026-12-25T04:20:34.220Z",
+  "sha256": "35829d49db36a0b8d52896b52ff9f4d75d342b0c155c3011429f91df2ab87be2",
+  "unchanged_files": 47,
+  "changed_files": 1,
+  "script_unchanged": true,
+  "rule_unchanged": true,
+  "required_user_step": "update main subscription and disable separate diagnostic",
+  "action_runs_expected": 0
+}
