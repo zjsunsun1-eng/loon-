@@ -27,3 +27,6 @@ napi.ithome.com/api/topmenu/getfeeds -> data.list：红包 feedType=10023 + temp
 
 ## 维护说明
 完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
+
+## 2026-12-26 04:30 北京｜IT之家净化红包横幅补漏
+04:27:13 用户私有抓包，75请求、appver955；napi.ithome.com/api/topmenu/getfeeds 的 data.list 21项，目标为 feedType=10004、feedContent.itemType=1、已证实支付宝 YYYY-zfb/banner.html 路径。扩展既有 removeHongbao 默认开启，不新增开关/MitM/脚本，旧10023红包规则保留，非目标20项原样。真实 jq 16组开关+16幂等、16合成边界通过，Loon真机待验证。正式 Vercel dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm READY，原订阅 HTTP200，58资源逐一SHA1回读、57非目标不变；目标SHA256 95a355340cd0d32bfe49a9edecdecbecaf31487d800d9c79d5b5e4916079b8c5，旧部署 dpl_4oZ8XJXy335cHzdFfYim5EBpRncL。回滚单文件或暂关红包开关，不整体回滚其他插件。[脱敏证据、测试和回滚](../snapshots/2026-12-26/ithome-hongbao-0430/README.md)。

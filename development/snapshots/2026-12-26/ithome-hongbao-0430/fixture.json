@@ -1,0 +1,178 @@
+{
+  "success": true,
+  "errorCode": 0,
+  "data": {
+    "stamp": "synthetic-stamp",
+    "hasMore": true,
+    "list": [
+      {
+        "feedType": 10007,
+        "feedContent": {
+          "fixture": "synthetic-other-module"
+        }
+      },
+      {
+        "feedType": 10029,
+        "feedContent": {
+          "fixture": "synthetic-other-module"
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 1",
+          "smallTags": [
+            {
+              "text": "fixture-date"
+            }
+          ]
+        }
+      },
+      {
+        "feedType": 10023,
+        "feedContent": {
+          "templateName": "loginGuidePro"
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 2"
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 3"
+        }
+      },
+      {
+        "feedType": 10004,
+        "feedContent": {
+          "url": "https://img.ithome.com/zuihuimai/static/s11/2026-zfb/banner.html?t=20261226",
+          "itemType": 1,
+          "fullSpan": false,
+          "fixedHeight": false,
+          "noAutoPadding": false,
+          "id": 6,
+          "anchor": null
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 4",
+          "smallTags": [
+            {
+              "text": "视频"
+            }
+          ]
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 5",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 6",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 7",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 8",
+          "smallTags": [
+            {
+              "text": "视频"
+            }
+          ]
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 9",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 10",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 11",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 12",
+          "smallTags": [
+            {
+              "text": "视频"
+            }
+          ]
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 13",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 14",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 15",
+          "smallTags": []
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 16",
+          "smallTags": [
+            {
+              "text": "视频"
+            }
+          ]
+        }
+      },
+      {
+        "feedType": 10000,
+        "feedContent": {
+          "title": "Synthetic news 17",
+          "smallTags": []
+        }
+      }
+    ],
+    "hideFooter": false
+  }
+}
