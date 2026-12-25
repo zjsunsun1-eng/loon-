@@ -1,0 +1,3 @@
+# 豆瓣 7.137.1 搜索精简 V1
+
+2026-12-25 15:14 北京时间。输入用户15:04提供的原 IPA，保留原广告 tweak、120Hz dylib、所有其他资源。用户15:08明确只保留搜索历史，移除发现、实时热门、热门话题。SearchEntranceViewController 两个独立 table：recommendTableView 和 resultTableView。SearchHistoryHeaderView 仅 historyTextArray，独立 tableHeaderView；SearchHotDataSource 独立6 sections，字段 recommendWords/topCollections/subjects/collections/groups/tvGroups/searchTerms/topics/adInfo。保留历史表头构建、重设、搜索结果和生命周期。4处最小ARM64更改（7字节）：6 sections→0；2处历史刷新 reloadSections→reloadData 防止非法索引；footer走原生无footer分支。其他902项资源中仅主程序CRC不同；全ZIP校验通过。未修改登录、签名机制、权限、会员、网络；需用户自行签名真机复测，不能将静态验收误认为真机通过。原IPA保留，可回滚。无原始IPA或敏感记录入库；Library私有交付。

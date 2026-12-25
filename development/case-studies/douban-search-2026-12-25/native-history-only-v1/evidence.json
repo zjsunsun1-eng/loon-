@@ -1,0 +1,76 @@
+{
+  "input_ipa_sha256": "e299dc9a903b237c55d08a1d2a91f77475d4c09e12203017c28dc9c46f60cfde",
+  "output_ipa_sha256": "e03c3962dd153e561d6b857cb5e67e95a5301cd50d71a3fe5bdadee292efa1b1",
+  "output_bytes": 121620359,
+  "original_main_sha256": "e4c5b0afa2541b8d483eb742e470a2408add4d2ed4e815b7faa4a276fe783021",
+  "patched_main_sha256": "642e3f966eab9321c75ff6b0f71d99ca14cfd556aaceeb5a21a6c242ea6a7231",
+  "patches": [
+    {
+      "offset": "0x1f6e6fc",
+      "before": "c0008052",
+      "after": "00008052",
+      "reason": "SearchHotDataSource numberOfSectionsInTableView: 6 recommendation sections -> 0; header is separate",
+      "old_disassembly": [
+        "mov w0, #6"
+      ],
+      "new_disassembly": [
+        "mov w0, #0"
+      ]
+    },
+    {
+      "offset": "0x1f53b90",
+      "before": "24615894",
+      "after": "b4605894",
+      "reason": "search-history update: reloadSections -> reloadData (no invalid section indices)",
+      "old_disassembly": [
+        "bl #0x10356c020"
+      ],
+      "new_disassembly": [
+        "bl #0x10356be60"
+      ]
+    },
+    {
+      "offset": "0x1f541f8",
+      "before": "8a5f5894",
+      "after": "1a5f5894",
+      "reason": "search-history/recommend refresh: reloadSections -> reloadData (no invalid indices)",
+      "old_disassembly": [
+        "bl #0x10356c020"
+      ],
+      "new_disassembly": [
+        "bl #0x10356be60"
+      ]
+    },
+    {
+      "offset": "0x1f5044c",
+      "before": "36060037",
+      "after": "31000014",
+      "reason": "recommendation table footer: existing no-footer path, no extra view allocated",
+      "old_disassembly": [
+        "tbnz w22, #0, #0x101f50510"
+      ],
+      "new_disassembly": [
+        "b #0x101f50510"
+      ]
+    }
+  ],
+  "exact_changed_byte_offsets": [
+    "0x1f5044c",
+    "0x1f5044d",
+    "0x1f5044f",
+    "0x1f53b90",
+    "0x1f53b91",
+    "0x1f541f8",
+    "0x1f6e6fc"
+  ],
+  "archive_entries": 902,
+  "crc_test": "passed",
+  "changed_entries": [
+    "Payload/Frodo.app/Frodo"
+  ],
+  "history_header_preserved": true,
+  "normal_search_results_preserved": true,
+  "existing_dylibs_preserved": true,
+  "requires_resigning": true,
+  "device_validation": "pending"
+}
