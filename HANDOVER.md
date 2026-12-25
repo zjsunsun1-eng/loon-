@@ -160,3 +160,5 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 V1抓包时广告消失，非抓包仍有、个别视频慢；1448实包实证24响应修改、529回放无已知剩余目标。svv播放信息HTTP/1.1未完成连接与H2成功对照，未证明延迟根因或新广告域。保留V1，不盲目扩域；用户要求首次交付前完成精确MitM覆盖验收，已更新统一流程。[诊断档案](development/case-studies/txvideo-independent-2026-12-25/README.md)。
 
 - 2026-12-25 腾讯视频独立 V2：首版V1真机抓包差异，新增3个原生广告配置开关，双实包1554回放，独立svv域名对照插件不改播放；旧版保持，待真机。[技术报告](development/case-studies/txvideo-independent-2026-12-25/README.md).
+
+- 2026-12-25 11:25 腾讯视频：原svv MitM无改善，1451实包所有51条i.video接口有QUIC宣告，替换原辅助诊断为仅该域QUIC回退；不改V2正文/媒体。关闭抓包待真机，禁用诊断可回滚。[档案](development/case-studies/txvideo-independent-2026-12-25/README.md)。

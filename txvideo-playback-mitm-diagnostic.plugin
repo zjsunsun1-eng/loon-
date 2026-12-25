@@ -1,8 +1,14 @@
-#!name=腾讯视频播放域名对照（诊断）
-#!desc=只对已观测的播放信息域名 svv.video.qq.com 启用 MitM，用于对比关闭抓包时的行为；不改写请求、响应、视频或授权。异常立即关闭本插件。
+#!name=腾讯视频 QUIC 对照（诊断 V2）
+#!desc=2026-12-25 11:25 北京。只针对实际广告接口 i.video.qq.com 的 QUIC 连接及 Alt-Svc 协议声明，验证关闭抓包后能否正常净化。不改播放域名、媒体、账号，异常关闭本插件。需配合腾讯视频自研 V2。
 #!author=Dot
 #!date=2026-12-25
 #!loon_version=3.5.4(1028)
 
+[Rule]
+AND,((DOMAIN,i.video.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP
+
+[Rewrite]
+response if ${url} ~= /^https:\/\/i\.video\.qq\.com\/(?:\?[^#]*)?$/ && ${request.method} == "POST" && ${response.status} == 200 then response.header.set("Alt-Svc", "clear")
+
 [MitM]
-hostname = svv.video.qq.com
+hostname = i.video.qq.com

@@ -27,3 +27,8 @@
 另提供独立诊断插件，仅MitM svv.video.qq.com，无Script/Rewrite/Rule，不更改播放请求、响应、DRM或权益；只在V2关闭抓包仍有广告或卡顿时启用单变量对照。证据表明5个H2成功响应和3个100-continue未完成连接，并未证明新增域名会修复。异常关闭诊断插件，即撤回新增解密范围。
 V2订阅 https://loon-sunsun.vercel.app/txvideo-independent-v2.plugin ，诊断 https://loon-sunsun.vercel.app/txvideo-playback-mitm-diagnostic.plugin 。V1及之前版本保持不变，勿叠加两套净化；关闭V2、启用V1回滚。新部署 dpl_3F4ozx3cQw6zxvLxF5x57e377dNR READY，47个资源，原44 UID全部相同，3个新增稳定URL HTTP200且全文一致；无Actions。图标仍未取到已验证地址，未冒用。
 测试：`node development/case-studies/txvideo-independent-2026-12-25/test-v2.cjs /path/1445_1798166400085.har /path/1448_1798167930230.har`，原始HAR只保存在私有库；[回放结果](v2-evidence.json)。真实关闭抓包效果、启动延迟未验。
+
+## 2026-12-25 11:25｜V2 + svv MitM 真机失败；QUIC 单域对照
+11:22:36上传的1451 HAR 32,342,611字节、125请求，实际抓包11:21:06.585–11:21:15.262。用户确认V2与原svv域名诊断并开仍仅抓包时去广告、视频慢。实包中 V2 实际改写6条（i.video 5、iacc 1）；51条i.video根POST均为HTTP/2且响应头`Alt-Svc: quic=":443"; ma=1209600;`。这是服务端提供 QUIC 路径的实证，非抓包状态的QUIC实际流尚未取得。svv三条HTTP/2 200，无改写；此前只增加svv未解决。
+本次只替换原独立诊断订阅为「腾讯视频 QUIC 对照（诊断 V2）」：移除无改善的svv MitM，精确`AND,((DOMAIN,i.video.qq.com),(PROTOCOL,QUIC)),REJECT-NO-DROP`与HTTPS根POST成功响应`Alt-Svc: clear`；仅i.video域名重复声明现有MitM。不拦CDN、其他QQ域名、媒体、正常TCP/HTTP2、账号及授权。目标是排除QUIC绕开HTTP改写的竞争假设；抓包状态的样本不能证明真机关闭抓包后QUIC命中或播放加速。官方规则依据 https://nsloon.app/docs/Rule/logic_rule/ 、https://nsloon.app/docs/Rule/protocol_rule/ 、https://nsloon.app/docs/Policy/ 。125实包URL筛选51目标、74非目标；9合成域名/协议条件核验，不冒称原生引擎实测。
+线上部署 dpl_EyXTqc1VQ7SoaQoeoK8rcNtacm1Q READY；47资源、原46字节UID未变，单一诊断文件HTTP200全文回读，V2净化原样。旧诊断源码见本档案 `svv-mitm-diagnostic-v1.plugin`，不需要恢复可直接关闭诊断。用户更新现有诊断订阅即可，关闭抓包测试；不能承诺一定解决。无Actions。证据：[1451](quic-diagnostic-evidence.json)。

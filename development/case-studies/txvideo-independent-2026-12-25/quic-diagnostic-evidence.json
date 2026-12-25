@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "capture": "1451_1798168862545.har",
+  "upload_beijing": "2026-12-25 11:22:36",
+  "size": 32342611,
+  "requests": 125,
+  "sha256": "fd66bc6c8e5945cafc35612e6197451c5631654dc2d0d4cafd037554f25b5007",
+  "capture_range_beijing": "11:21:06.585–11:21:15.262",
+  "v2_modified": 6,
+  "observed_i_video_qq_com": {
+    "count": 51,
+    "all_http2": true,
+    "alt_svc": "quic=\":443\"; ma=1209600;",
+    "v2_modified": 5
+  },
+  "iacc_qq_com": {
+    "count": 5,
+    "v2_modified": 1
+  },
+  "svv_qq_com": {
+    "count": 3,
+    "http200": 3,
+    "script": 0
+  },
+  "synthetic_protocol_cases": 9,
+  "exact_header_matches": 51,
+  "non_target_requests": 74,
+  "actual_quic_not_captured": true,
+  "rule_scope": "i.video.qq.com exact domain + QUIC only",
+  "deployment": "dpl_EyXTqc1VQ7SoaQoeoK8rcNtacm1Q",
+  "prev": "dpl_3F4ozx3cQw6zxvLxF5x57e377dNR",
+  "resources": 47,
+  "unchanged_resources": 46,
+  "sha256_plugin": "34121678f0c9e0ecbe744ba5ae03dbe3e02258fe19747afa777b3e35236f09fb",
+  "http200_exact": true,
+  "actions": 0,
+  "real_device": "pending"
+}
