@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "actual_capture_off": {
+    "time_beijing": "12:12",
+    "record": 5660,
+    "host": "i.video.qq.com",
+    "service_category": "channel",
+    "http": 200,
+    "elapsed_ms": 1052,
+    "mitm": true,
+    "rewrite_alt_svc_clear": true,
+    "script_tag": "腾讯视频自研信息流V2",
+    "body_unavailable": true,
+    "ad_still_visible": true
+  },
+  "tests": {
+    "requests": 1679,
+    "byte_equivalent": 1679,
+    "modified": 24,
+    "logged": 1679,
+    "parse_or_runtime_errors": 3,
+    "diagnostic_disabled_no_logs": true
+  },
+  "deployment": "dpl_HcgtvTncjxZxhm6rPEtZP94uPj1g",
+  "source_hashes": [
+    {
+      "name": "txvideo-independent-v2.plugin",
+      "sha256": "c3f5d6b630250480698c0f6a6ad7527908c2eeb2c6d470631a578f6376cc5a9a",
+      "size": 1771
+    },
+    {
+      "name": "txvideo-independent-v2.1.js",
+      "sha256": "fb54a19585836c188d2bc398d4cbd90fae919de51d01ccc4f43e36830c13d36c",
+      "size": 11590
+    }
+  ],
+  "rollback": "v2-before-diagnostic.plugin",
+  "raw_har_or_credentials_stored": false
+}

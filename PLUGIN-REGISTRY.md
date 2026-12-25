@@ -149,3 +149,6 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 - 2026-12-25 腾讯视频独立 V2：首版V1真机抓包差异，新增3个原生广告配置开关，双实包1554回放，独立svv域名对照插件不改播放；旧版保持，待真机。[技术报告](development/case-studies/txvideo-independent-2026-12-25/README.md).
 
 - 2026-12-25 11:25 腾讯视频：原svv MitM无改善，1451实包所有51条i.video接口有QUIC宣告，替换原辅助诊断为仅该域QUIC回退；不改V2正文/媒体。关闭抓包待真机，禁用诊断可回滚。[档案](development/case-studies/txvideo-independent-2026-12-25/README.md)。
+
+
+- 2026-12-25 12:18 北京：关闭抓包实机仍有广告。12:12请求5660证实 i.video 的 MitM、QUIC头清除及信息流V2脚本命中（HTTP200、1.052秒，栏目请求）；响应正文未记录，不能据此证明广告删除成功。V2.1同订阅仅增加本地脱敏诊断：类型、长度、命令号、匹配数量、配置变化、异常类型；不记录账号/请求头/正文，无外发。三份实包1679回放输出与V2逐字节相同，24次改写，3个原有解析/运行错误仍透传，诊断开关关闭无日志。Vercel原47资源中46不变、更新插件文件并新增诊断JS，HTTP200逐字节回读。旧V2脚本保留，原插件备份见 `v2-before-diagnostic.plugin`。待关闭抓包真机日志。[证据](development/case-studies/txvideo-independent-2026-12-25/v21-diagnostic-evidence.json)。
