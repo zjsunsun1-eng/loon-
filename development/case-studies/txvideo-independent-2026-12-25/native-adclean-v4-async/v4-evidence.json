@@ -1,0 +1,34 @@
+{
+  "input_ipa_sha256": "662a3e0c3041e844fcbf0bbdac19ca9c3619921f74db517f4c5c4f7e8a5507f8",
+  "output_ipa_sha256": "15769e7c047cd1f819f6f7331012983059f4c7f802c09ace72816c6a7dcb5955",
+  "output_bytes": 236956999,
+  "main_binary_sha256": "c5148c0d917a9e2826455274f39331a2bc4bcdb15fd218d69bb7b35a078c4848",
+  "patches": [
+    {
+      "name": "OVBSplashOrderSelectionManager deferred nonnil result callback",
+      "offset": "0x2cc1fc8",
+      "before": "011140f9",
+      "after": "010080d2",
+      "evidence": "Original normal result block loads selected result into x1; original neighboring native no-order callback @0x2cc1fb0 sets x1=0, both preserve block and branch to callback. Selection manager private queue dispatch_async @0x2cc1aa8 then whole-task completion runMainThread @0x2cc1e34/0x2cc1f7c. SDK native nil result path @0x2d36fa0 status5, @0x2d3710c reset + existing finish type2 and completion. V1 original global/early cold/hot gates retained. Runtime Compose-ready timing remains unverified.",
+      "old_disassembly": [
+        "ldr x1, [x8, #0x20]"
+      ],
+      "new_disassembly": [
+        "mov x1, #0"
+      ]
+    }
+  ],
+  "v1_preroll_preserved": true,
+  "changed_byte_offsets": [
+    "0x2cc1fc9",
+    "0x2cc1fca",
+    "0x2cc1fcb"
+  ],
+  "archive_entries": 4793,
+  "crc_test": "passed",
+  "changed_archive_entries": [
+    "Payload/live4iphoneRel.app/live4iphoneRel"
+  ],
+  "requires_resigning": true,
+  "device_validation": "pending"
+}

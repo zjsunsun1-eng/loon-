@@ -1,0 +1,9 @@
+[
+  {
+    "name": "OVBSplashOrderSelectionManager deferred nonnil result callback",
+    "offset": "0x2cc1fc8",
+    "before": "011140f9",
+    "after": "010080d2",
+    "evidence": "Original normal result block loads selected result into x1; original neighboring native no-order callback @0x2cc1fb0 sets x1=0, both preserve block and branch to callback. Selection manager private queue dispatch_async @0x2cc1aa8 then whole-task completion runMainThread @0x2cc1e34/0x2cc1f7c. SDK native nil result path @0x2d36fa0 status5, @0x2d3710c reset + existing finish type2 and completion. V1 original global/early cold/hot gates retained. Runtime Compose-ready timing remains unverified."
+  }
+]
