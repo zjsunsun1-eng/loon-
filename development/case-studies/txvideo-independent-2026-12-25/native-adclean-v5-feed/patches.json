@@ -1,0 +1,16 @@
+[
+  {
+    "name": "QNBUAFeedAdBlockFactory blockType 211",
+    "offset": "0xd41fdd0",
+    "before": "e0030054",
+    "after": "e0010054",
+    "evidence": "Original cmp w0,#0xd3 b.eq to create ad model 0xd41fe4c; redirect this exact condition to original nil path 0xd41fe0c. Other types unaffected."
+  },
+  {
+    "name": "QNBUAFeedAdBlockFactory blockType 16",
+    "offset": "0xd41fdf0",
+    "before": "e1000054",
+    "after": "07000014",
+    "evidence": "Only reached after other existing cases 211/25/155/161 already branched; original cmp #0x10 and b.ne original nil at 0xd41fe0c. New direct branch for this exact type 16 and unknown types, preserving existing nil behavior. QNBUABlockProvider original nil fallback/iteration. Verify layout and normal cards in real device."
+  }
+]

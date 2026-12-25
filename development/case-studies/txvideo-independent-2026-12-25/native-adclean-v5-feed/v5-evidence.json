@@ -1,0 +1,50 @@
+{
+  "input_ipa_sha256": "15769e7c047cd1f819f6f7331012983059f4c7f802c09ace72816c6a7dcb5955",
+  "output_ipa_sha256": "c9cdece028bbdcbce8c1eb6093ff6b3de5d7013f648c01fc3909368acc3348ec",
+  "output_bytes": 236956951,
+  "main_binary_sha256": "9b8bd43d125385687dfc61b35ac0afd4de83f10a7525f9327a92ef5ecb4ec6b8",
+  "patches": [
+    {
+      "name": "QNBUAFeedAdBlockFactory blockType 211",
+      "offset": "0xd41fdd0",
+      "before": "e0030054",
+      "after": "e0010054",
+      "evidence": "Original cmp w0,#0xd3 b.eq to create ad model 0xd41fe4c; redirect this exact condition to original nil path 0xd41fe0c. Other types unaffected.",
+      "old_disassembly": [
+        "b.eq #0xd41fe4c"
+      ],
+      "new_disassembly": [
+        "b.eq #0xd41fe0c"
+      ]
+    },
+    {
+      "name": "QNBUAFeedAdBlockFactory blockType 16",
+      "offset": "0xd41fdf0",
+      "before": "e1000054",
+      "after": "07000014",
+      "evidence": "Only reached after other existing cases 211/25/155/161 already branched; original cmp #0x10 and b.ne original nil at 0xd41fe0c. New direct branch for this exact type 16 and unknown types, preserving existing nil behavior. QNBUABlockProvider original nil fallback/iteration. Verify layout and normal cards in real device.",
+      "old_disassembly": [
+        "b.ne #0xd41fe0c"
+      ],
+      "new_disassembly": [
+        "b #0xd41fe0c"
+      ]
+    }
+  ],
+  "v1_preroll_preserved": true,
+  "v4_async_splash_preserved": true,
+  "v2_pause_patch_absent": true,
+  "normal_sdk_start_preserved": true,
+  "changed_byte_offsets": [
+    "0xd41fdd1",
+    "0xd41fdf0",
+    "0xd41fdf3"
+  ],
+  "archive_entries": 4793,
+  "crc_test": "passed",
+  "changed_archive_entries": [
+    "Payload/live4iphoneRel.app/live4iphoneRel"
+  ],
+  "requires_resigning": true,
+  "device_validation": "pending"
+}
