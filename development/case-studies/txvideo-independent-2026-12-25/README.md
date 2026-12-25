@@ -14,3 +14,9 @@
 - 129513四个实包明确 splashConfig.splashAdClose=false、enableHotLaunchSplashAd=true，独立开关仅反转这两项；不猜其他配置；真机开屏行为仍未证。未处理未证 iacc.rec、125848、素材CDN、缓存、暂停广告或会员特权。不要将此结果视为全部广告已去除。
 - 测试命令：在仓库根目录执行 `node development/case-studies/txvideo-independent-2026-12-25/test.cjs /path/to/1445_1798166400085.har`，原始HAR只在用户私有文件库。不执行第三方脚本。使用先前自主通用wire.cjs作独立验证器，部署脚本是新编写的 Uint8Array 实现且无外部依赖。
 - [官方 Loon Script API](https://nsloon.app/docs/Script/script_api/)：binary body、gzip/ungzip（build>=988）、response body接口；不是Loon真机实测。
+
+## 2026-12-25 11:10 北京｜真机 V1 首次反馈及抓包状态差异
+- 用户反馈平时仍有广告、开启抓包时广告消失，个别视频加载慢。实际读取 11:09:03 上传的 1448 HAR：58,516,807 字节、529 请求。Loon 记录 V1 两脚本共177次调用（151 + 26），24条 modifiedResponse=true（12 + 12），五个129278调度响应四条已改为3个type3空状态、一条原生空列表，两个129513均为 false/true；实际确认抓包状态的 V1 命中与广告结果。
+- 使用现有 V1 回放该已改写抓包：529条、150完整 tRPC、0残余已知目标需再改写、177总开关关闭检查、352非目标保持、45影音资源保持；不是关闭抓包时的真机证据，也不是全部广告归零证明。
+- 值得注意的播放连接：svv.video.qq.com /getvinfo 有5条已完成HTTP/2 200（220–256ms）与3条HTTP/1.1 100-continue（12,938/14,847/29,360ms），后者没有完整最终响应头，记录显示客户端关闭；其中一条与23ms后的H2请求正文完全相同，另两条与同一播放参数组相关。可能是重试/并行连接或客户端等待，不能以连接总寿命认定实际首帧延迟，也不能说V1导致。此域不在 V1 MitM 或 Script 内，实际播放元数据同时包含完整视频、DRM/授权结构，不能盲目改写或将 `al` 音轨列表误认广告。
+- config.ab.qq.com 实包是配置/报告协议，rdelivery 返回密文配置，playproxy 两条资源列表为空；未取得可证实的额外广告模块或可安全处理的缺失域名。先不扩大 MitM、不改当前V1，不封媒体 CDN；保留下一次非抓包场景记录验证。用户另明确今后新插件首版须完成 MitM 覆盖验收，已写入 WORKFLOW/AGENTS/USER-PREFERENCES。
