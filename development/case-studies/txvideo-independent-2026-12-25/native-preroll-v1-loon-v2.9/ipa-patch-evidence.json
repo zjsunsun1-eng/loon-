@@ -1,0 +1,46 @@
+{
+  "scope": "pre-roll ad type 1 only; preserve other strategy paths",
+  "input_ipa_sha256": "64521fd42228fe791f5da3891fd75426ea84c37aa9307032f0ac7205df0dbd1e",
+  "output_ipa_sha256": "662a3e0c3041e844fcbf0bbdac19ca9c3619921f74db517f4c5c4f7e8a5507f8",
+  "output_ipa_bytes": 236956948,
+  "binary_before_sha256": "2bec597e4c728b49c88849d223ae20845e6ddf1d801b6b993c3420be6963ceb0",
+  "binary_after_sha256": "3b7e93f47e1cf455395614d0516a191a8e3d4cb6ceeb7617984885f94d449a8e",
+  "instruction_offset": "0xb6bc2cc",
+  "original_instruction": "57010036",
+  "patched_instruction": "0a000014",
+  "changed_byte_offsets": [
+    "0xb6bc2cc",
+    "0xb6bc2cd",
+    "0xb6bc2cf"
+  ],
+  "all_zip_entries": 4793,
+  "changed_zip_entries": [
+    "Payload/live4iphoneRel.app/live4iphoneRel"
+  ],
+  "zip_crc_test": "passed",
+  "native_no_ad_branch": "0xb6bc2f4",
+  "non_preroll_branch_guard": [
+    [
+      "0xb6bc230",
+      "bl",
+      "#0xf1467a0"
+    ],
+    [
+      "0xb6bc234",
+      "cmp",
+      "x0, #1"
+    ],
+    [
+      "0xb6bc238",
+      "b.ne",
+      "#0xb6bc274"
+    ],
+    [
+      "0xb6bc23c",
+      "mov",
+      "x0, x21"
+    ]
+  ],
+  "requires_resigning": true,
+  "device_validation": "not performed"
+}
