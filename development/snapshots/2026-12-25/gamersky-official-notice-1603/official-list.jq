@@ -1,0 +1,1 @@
+if type == "object" then if .code == 0 and (.listElements | type) == "array" then .listElements |= map(select(if type == "object" then if .type == "tongZhi_Mulu" and .title == "官方通知" and (.contentUrl | type) == "string" then (.contentUrl | test("[?&]gsAppPageName=tongZhi_GuanFang(&|$)")) | not else true end else true end)) else . end else . end

@@ -1,0 +1,90 @@
+{
+  "capture": "1456_1798185520339.har",
+  "uploaded_beijing": "2026-12-25 15:59:40",
+  "capture_size": 3647217,
+  "request_count": 117,
+  "target_app": "游民星空 6.34.91",
+  "matched": [
+    15,
+    21,
+    26,
+    93
+  ],
+  "other_requests_untouched": 113,
+  "real_samples": 4,
+  "assertions": 105,
+  "tests": "jq 1.7; all pass; 81 interaction combinations plus malformed/missing keys and URL guards",
+  "unread_before": {
+    "code": 0,
+    "error": "",
+    "isNumberVisible": false,
+    "isRedPointVisible": true,
+    "unreadGSNotificationsCount": 1,
+    "unreadGameDiscountCount": 0,
+    "unreadPraisesCount": 0,
+    "unreadRepliesCount": 0,
+    "unreadUserMessagesCount": 0,
+    "unreadsCount": 0
+  },
+  "unread_after": {
+    "code": 0,
+    "error": "",
+    "isNumberVisible": false,
+    "isRedPointVisible": false,
+    "unreadGSNotificationsCount": 0,
+    "unreadGameDiscountCount": 0,
+    "unreadPraisesCount": 0,
+    "unreadRepliesCount": 0,
+    "unreadUserMessagesCount": 0,
+    "unreadsCount": 0
+  },
+  "page_before": [
+    {
+      "type": "tongZhi_Mulu",
+      "title": "回复我的",
+      "contentUrl": "https://app.gamersky.com/oth/versionupgrade/?gsAppPageName=tongZhi_HuiFu",
+      "commentsCountCaption": null
+    },
+    {
+      "type": "tongZhi_Mulu",
+      "title": "收到的赞",
+      "contentUrl": "https://app.gamersky.com/oth/versionupgrade/?gsAppPageName=tongZhi_DianZan",
+      "commentsCountCaption": null
+    },
+    {
+      "type": "tongZhi_Mulu",
+      "title": "游戏折扣",
+      "contentUrl": "https://app.gamersky.com/oth/versionupgrade/?gsAppPageName=tongZhi_YouXiZheKou",
+      "commentsCountCaption": null
+    },
+    {
+      "type": "tongZhi_Mulu",
+      "title": "官方通知",
+      "contentUrl": "https://app.gamersky.com/oth/versionupgrade/?gsAppPageName=tongZhi_GuanFang",
+      "commentsCountCaption": "1"
+    },
+    {
+      "type": "fenGeXian_Cu",
+      "title": "分隔线_粗",
+      "contentUrl": null,
+      "commentsCountCaption": null
+    }
+  ],
+  "page_after": [
+    "回复我的",
+    "收到的赞",
+    "游戏折扣",
+    "分隔线_粗"
+  ],
+  "ws_101": "badgeNotification websocket handshake observed; no frame payload available. Not blocked or altered; future live websocket refresh must be assessed only if device reports red dot.",
+  "old_deployment": "dpl_4pfJJK38vDZsoPT2xWZE3mnDMNBZ",
+  "new_deployment": "dpl_rkPW7BzaB3Rj5HsC26QT4Qe4Gtmw",
+  "tree_files": 58,
+  "untouched_files": 57,
+  "old_online_sha256": "290b963c86d3c6e14530825c2fc70c347dd8c2e7b546e37656a1d87c38c2070e",
+  "new_online_sha256": "724e5a75f997971831076f845f6e616fae8df0af2a0e402f2df745338514c62d",
+  "new_source_sha256": "b4c9786a8549b7648697207e794c70e92e749a5c064a50c5542a6da9eddf4d57",
+  "online_js_sha1": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a",
+  "subscription": "https://loon-sunsun.vercel.app/gamersky.plugin",
+  "device_test": "pending"
+}

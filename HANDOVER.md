@@ -168,3 +168,7 @@ V1抓包时广告消失，非抓包仍有、个别视频慢；1448实包实证24
 
 
 - 2026-12-25 12:20 北京：用户要求合并自研 V2.1 与 QUIC 对照 V2，在插件 `#!date` 字段直接显示北京时间到分钟（不只在描述中）。原订阅升级 V2.2，所有脚本字节和开关保留，单域 QUIC Rule 与 HTTP 响应头 Rewrite 合并，后者单独参数控制；Loon文档未规定Rule使用Argument，故QUIC Rule固定在合并插件中，不虚称开关可禁用该Rule。旧辅助订阅可关闭，仍保留旧文件回滚。线上48资源仅一个plugin改变，HTTP200读回及SHA吻合；待关闭抓包真机诊断。无Actions。
+
+
+## 2026-12-25 16:03 北京｜官方通知/专属红点
+用户15:59实包1456（117请求）定位: notification/getUserUnreadNotificationsInfo 的 unreadGSNotificationsCount=1，其他四类与unreadsCount=0，isRedPointVisible=true；notificationPage/index 中 tongZhi_Mulu 的官方通知（gsAppPageName=tongZhi_GuanFang）为单独目录项。新增默认开启 official_notice 独立开关及2条精确native jq，12开关/11 Rewrite/2 Script/3 MitM；仅清官方未读数，只有其余计数明确为0才清公共红点/数字标志；保留其他业务。真实4响应及105项断言通过，余113请求不匹配；WebSocket badgeNotification握手101无帧证据，不阻断。线上旧订阅不变，Vercel dpl_rkPW7BzaB3Rj5HsC26QT4Qe4Gtmw READY，58文件中57 UID不变；插件HTTP全文回读取SHA256一致，旧JS HTTP回读SHA1一致。原版备份及测试 [记录](development/snapshots/2026-12-25/gamersky-official-notice-1603/evidence.json)，关闭开关或回滚旧部署。真机待核，无额外Actions。

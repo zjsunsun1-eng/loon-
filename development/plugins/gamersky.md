@@ -39,3 +39,7 @@ postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInH
 完整接口正则、字段表达式、JS、图标引用和默认值以以上不可变源码及未来新提交为准。现行线上与 GitHub 有差异时先核对 SOURCE_INDEX.md，不静默覆盖。未找回的早期 HAR、完整源码版本和逐次实测记录为缺失；获得新证据后追加，勿编造。更新本文件与总档案，保留历史。
 
 - 2026-12-22 第七阶段：[入口防护与真实回放](../loon-practice/phase-7/README.md)。现有列表、相关、详情筛选和刷新兼容不动；两份旧实包精确对照通过，没有新增真机结论，未部署。
+
+
+## 2026-12-25 16:03 北京｜官方通知/专属红点
+用户15:59实包1456（117请求）定位: notification/getUserUnreadNotificationsInfo 的 unreadGSNotificationsCount=1，其他四类与unreadsCount=0，isRedPointVisible=true；notificationPage/index 中 tongZhi_Mulu 的官方通知（gsAppPageName=tongZhi_GuanFang）为单独目录项。新增默认开启 official_notice 独立开关及2条精确native jq，12开关/11 Rewrite/2 Script/3 MitM；仅清官方未读数，只有其余计数明确为0才清公共红点/数字标志；保留其他业务。真实4响应及105项断言通过，余113请求不匹配；WebSocket badgeNotification握手101无帧证据，不阻断。线上旧订阅不变，Vercel dpl_rkPW7BzaB3Rj5HsC26QT4Qe4Gtmw READY，58文件中57 UID不变；插件HTTP全文回读取SHA256一致，旧JS HTTP回读SHA1一致。原版备份及测试 [记录](development/snapshots/2026-12-25/gamersky-official-notice-1603/evidence.json)，关闭开关或回滚旧部署。真机待核，无额外Actions。

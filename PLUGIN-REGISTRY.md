@@ -5,7 +5,7 @@
 |---|---|---|---|---|
 |虎扑净化 0.2.2|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|43/51/2/3|12/24 15:57用户批准测试转正；圣诞大战恢复；偶尔轻微闪白保留已知限制；独立测试勿叠加|
 |直播吧净化 2026-12-16 09:05|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|92/102/1/11|历史缩图、球迷群真机确认；其他项分别看报告；新闻、微信外链、直播、列表样式需按场景保护|
-|游民星空净化 2026-12-11 18:17|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|11/9/2/3|phase7真实回放；右侧游戏刷新历史真机确认；分享/点赞等仍以实际验证为准；根脚本URL映射Vercel|
+|游民星空净化 2026-12-25 16:03|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|12/11/2/3|官方通知专属红点真实回放；phase7真实回放；右侧游戏刷新历史真机确认；分享/点赞等仍以实际验证为准；根脚本URL映射Vercel|
 |小黑盒净化 2026-12-15 14:22|[正式/现行](https://loon-sunsun.vercel.app/heybox.plugin)|[源码](heybox.plugin) · [档案](development/plugins/heybox.md)|23/19/1/1|phase6 HAR1327三处活动卡回放；真机待验；商城三实验默认关；不要混用相关搜索证据|
 |IT之家净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/ithome.plugin)|[源码](ithome.plugin) · [档案](development/plugins/ithome.md)|5/6/0/2|phase8 32mask离线；旧部分真机证据缺失；未知商业结构留存|
 |向日葵红包提醒净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/sunlogin.plugin)|[源码](sunlogin.plugin) · [档案](development/plugins/sunlogin.md)|0/1/0/1|phase10 12合成，未证明expire_content；连接、授权及会话保护|
