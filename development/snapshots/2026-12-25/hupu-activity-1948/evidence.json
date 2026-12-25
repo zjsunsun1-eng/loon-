@@ -1,0 +1,47 @@
+{
+  "source": "user Google Drive original HAR 1463_1798199016918.har",
+  "size_bytes": 12209905,
+  "sha256": "2b7823a27db985ed71c95070ef259dd25dcf45985602ae54b193f7e88a87e738",
+  "requests": 324,
+  "capture_start": "2026-12-25T19:43:39.913+08:00",
+  "capture_end": "2026-12-25T19:43:51.329+08:00",
+  "nav": {
+    "method": "GET",
+    "status": 200,
+    "path": "games.mobileapi.hupu.com/3/8.2.81/bpldeviceapi/device/v1/nav/detail",
+    "topNavVersion_request": "0",
+    "navVersion_response": 1712,
+    "before": 38,
+    "after": 37,
+    "target": {
+      "navId": 78,
+      "name": "年度报告",
+      "en": "2026",
+      "type": "H5",
+      "usePic": true,
+      "isFollow": true,
+      "property": {
+        "canCustomize": true,
+        "needRemember": false
+      },
+      "resource": {
+        "daySelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png",
+        "nightSelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png"
+      },
+      "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Fm.hupu.com%2Factivity%2Fepic%2Fannual2026.html"
+    },
+    "previous": {
+      "navId": 77,
+      "en": "gamexmas",
+      "type": "H5",
+      "name": "圣诞大战"
+    },
+    "survivors_exact": true
+  },
+  "tests": {
+    "full_raw_replay": "PASS 38→37, unrelated response exact",
+    "assertions": 56,
+    "sanitized_archive": "public route only; no raw HAR, auth, ids or personal data",
+    "true_device": "pending"
+  }
+}

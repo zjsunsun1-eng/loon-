@@ -1,0 +1,466 @@
+[
+  {
+    "file": "bilibili_manga_banner.js",
+    "uid": "bec382ce3060f43b395efb7edf3c0af7434d1a85",
+    "http": 200,
+    "size": 204,
+    "sha1": "bec382ce3060f43b395efb7edf3c0af7434d1a85",
+    "sha256": "b3707e11890f1acb07433fb93b84eed537bd0b3edf8c4b07e1316c7d210dad4e"
+  },
+  {
+    "file": "bilibili_manga_test.plugin",
+    "uid": "00dd71ed6de4e5fa87c3871611d9aca545f97c9d",
+    "http": 200,
+    "size": 399,
+    "sha1": "00dd71ed6de4e5fa87c3871611d9aca545f97c9d",
+    "sha256": "63df05ff4489e80e5e8d905742f2f2024a4b262c8fd0ad16babe2205d5069a62"
+  },
+  {
+    "file": "cainiao-warm-start-v20261224-r2.js",
+    "uid": "c85632ce9047c5878c557d6cc79884426be6cd1f",
+    "http": 200,
+    "size": 2587,
+    "sha1": "c85632ce9047c5878c557d6cc79884426be6cd1f",
+    "sha256": "0fdff8f06a87c1218d8ac96f854bffc508e32e9480c98ecaf5231508dc190404"
+  },
+  {
+    "file": "cainiao.plugin",
+    "uid": "4effef49c5ee8a11fafb1035fba2040a5919acb8",
+    "http": 200,
+    "size": 20628,
+    "sha1": "4effef49c5ee8a11fafb1035fba2040a5919acb8",
+    "sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d"
+  },
+  {
+    "file": "daysmatter.plugin",
+    "uid": "884912409dc9be9fd7a3ef26900e9f461895f584",
+    "http": 200,
+    "size": 1203,
+    "sha1": "884912409dc9be9fd7a3ef26900e9f461895f584",
+    "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed"
+  },
+  {
+    "file": "gamersky.js",
+    "uid": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a",
+    "http": 200,
+    "size": 4056,
+    "sha1": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a",
+    "sha256": "06136ebb90a40b3a15d3d16eff210219169fa41b5d32fe9241d21524dd22c10f"
+  },
+  {
+    "file": "gamersky.plugin",
+    "uid": "3c58d8b0729a4957efc874dcfc22435c0e352619",
+    "http": 200,
+    "size": 5448,
+    "sha1": "3c58d8b0729a4957efc874dcfc22435c0e352619",
+    "sha256": "724e5a75f997971831076f845f6e616fae8df0af2a0e402f2df745338514c62d"
+  },
+  {
+    "file": "heybox.plugin",
+    "uid": "e0c746bac3fc196ee28662e07144a45fa8331e48",
+    "http": 200,
+    "size": 9250,
+    "sha1": "e0c746bac3fc196ee28662e07144a45fa8331e48",
+    "sha256": "d3f0473f49168fc4443156e934647cc312d2617d714f420183682a5c4df437ce"
+  },
+  {
+    "file": "heybox_store.js",
+    "uid": "d484ce679599cbe6b5a580569a96c8c7d92aa41e",
+    "http": 200,
+    "size": 1851,
+    "sha1": "d484ce679599cbe6b5a580569a96c8c7d92aa41e",
+    "sha256": "1cf6d41751bfe23d01c3520a483dc947c3f7fa634a29686a81f6796ba43fdd95"
+  },
+  {
+    "file": "hupu-icon-clean.png",
+    "uid": "eb7dc1fc9e0d67b7a9c411b361c8bc6998bbfaaf",
+    "http": 200,
+    "size": 1588,
+    "sha1": "eb7dc1fc9e0d67b7a9c411b361c8bc6998bbfaaf",
+    "sha256": "88874431c479bef1f17df9c4e1dd6dfdb17fdb56b8c307efdafb4c8953c522d7"
+  },
+  {
+    "file": "hupu-icon.jpg",
+    "uid": "86a51dffb48c5644017e555fecbdcfe2b8ba4b17",
+    "http": 200,
+    "size": 3729,
+    "sha1": "86a51dffb48c5644017e555fecbdcfe2b8ba4b17",
+    "sha256": "719927d3683a6485f7881d78eba863308a5ccb2f78d29f299ff314341743bb26"
+  },
+  {
+    "file": "hupu-recommend-lab-r3.js",
+    "uid": "2c0f7af66945eae2c7e7dbb6f1e379a0afaccc25",
+    "http": 200,
+    "size": 10295,
+    "sha1": "2c0f7af66945eae2c7e7dbb6f1e379a0afaccc25",
+    "sha256": "5d2e3d847c7f6e72e41e4d0f8e2be8bc7405768f4d5ffedac339cfabc7bfc160"
+  },
+  {
+    "file": "hupu.plugin",
+    "uid": "f1ee2ce258847f738d305707c1cba2285f4d7f11",
+    "http": 200,
+    "size": 23096,
+    "sha1": "f1ee2ce258847f738d305707c1cba2285f4d7f11",
+    "sha256": "f3560c905ac51001eceaa1b662bc4d1afa15127a17410598ada6774edab48861"
+  },
+  {
+    "file": "hupu_nav_request.js",
+    "uid": "9746ef2e2d444c0fff43984fc8b0872fcf94c65f",
+    "http": 200,
+    "size": 122,
+    "sha1": "9746ef2e2d444c0fff43984fc8b0872fcf94c65f",
+    "sha256": "f1a490cc80d87a87a5825bec2a334f49d5f1c7169e1489c85442d8f9ad75f645"
+  },
+  {
+    "file": "index.html",
+    "uid": "b060d6bc29cbae972c183961ec4ba81eb49a0984",
+    "http": 200,
+    "size": 491,
+    "sha1": "b060d6bc29cbae972c183961ec4ba81eb49a0984",
+    "sha256": "988386732a3f053035ddce82b0a72f19439ad62a6ba60bf1d14ba3ee45783345"
+  },
+  {
+    "file": "ithome.plugin",
+    "uid": "60017d8e4c9d4c93694baf149b26bb866bcb2a9b",
+    "http": 200,
+    "size": 2182,
+    "sha1": "60017d8e4c9d4c93694baf149b26bb866bcb2a9b",
+    "sha256": "20e0360bbf04b3f0d16ceb57331a53a3ba86202455e9d277eaa5eaec425c1fbb"
+  },
+  {
+    "file": "qiyou.plugin",
+    "uid": "0814dafc62c03bd138337fe11e53e57ebfd8403a",
+    "http": 200,
+    "size": 4564,
+    "sha1": "0814dafc62c03bd138337fe11e53e57ebfd8403a",
+    "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e"
+  },
+  {
+    "file": "sunlogin.plugin",
+    "uid": "1fe341f4a765af1b80c003f9a3b80050642fab0d",
+    "http": 200,
+    "size": 775,
+    "sha1": "1fe341f4a765af1b80c003f9a3b80050642fab0d",
+    "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7"
+  },
+  {
+    "file": "txvideo-independent-v1.js",
+    "uid": "0d52d760bb44f76237b44a7aab7419921d0263e9",
+    "http": 200,
+    "size": 10227,
+    "sha1": "0d52d760bb44f76237b44a7aab7419921d0263e9",
+    "sha256": "9d520f1b6c0023c102e60c03e9cb6f91597d0eb0405c7586c062d2fa7d2e3e00"
+  },
+  {
+    "file": "txvideo-independent-v1.plugin",
+    "uid": "cfa93505b075477240e79f6cbda554dab42383fe",
+    "http": 200,
+    "size": 1158,
+    "sha1": "cfa93505b075477240e79f6cbda554dab42383fe",
+    "sha256": "7ea6884e60d0f50ca9240a480678fc29fa6f515ee982f6bb4d0de1536af8969b"
+  },
+  {
+    "file": "txvideo-independent-v2.1.js",
+    "uid": "5443257bb505ee33597d528edd8b0ecc82c54403",
+    "http": 200,
+    "size": 11590,
+    "sha1": "5443257bb505ee33597d528edd8b0ecc82c54403",
+    "sha256": "fb54a19585836c188d2bc398d4cbd90fae919de51d01ccc4f43e36830c13d36c"
+  },
+  {
+    "file": "txvideo-independent-v2.3.js",
+    "uid": "8cee5063f4967976b7078471801cc94e93a9600b",
+    "http": 200,
+    "size": 12539,
+    "sha1": "8cee5063f4967976b7078471801cc94e93a9600b",
+    "sha256": "8bebcdb05a9c60ab9019111d03ba70db9c85699eea52a9043bd878f743dcf323"
+  },
+  {
+    "file": "txvideo-independent-v2.4-rollback.plugin",
+    "uid": "751989538543a842c82b8fd205042f66a2ffa66c",
+    "http": 200,
+    "size": 2188,
+    "sha1": "751989538543a842c82b8fd205042f66a2ffa66c",
+    "sha256": "c80a6d438071a702c1b525cfb39b12f1cfd04392d342350468c6b48567de0312"
+  },
+  {
+    "file": "txvideo-independent-v2.4.js",
+    "uid": "d6be443a133d9c615b7247747654cd6d04458a51",
+    "http": 200,
+    "size": 12395,
+    "sha1": "d6be443a133d9c615b7247747654cd6d04458a51",
+    "sha256": "5e8d0b2c20b62d2c83f9b2b7b23055b2896e739751a399b7a47208fe0a4d2082"
+  },
+  {
+    "file": "txvideo-independent-v2.6.js",
+    "uid": "489ed4e115ac9596ea97852c6ff0ede848f393fc",
+    "http": 200,
+    "size": 12930,
+    "sha1": "489ed4e115ac9596ea97852c6ff0ede848f393fc",
+    "sha256": "8488cec55294e5724e9d843f9a70f05c3585c5d23f84bda9c2a603962cd5fc27"
+  },
+  {
+    "file": "txvideo-independent-v2.7-rollback.plugin",
+    "uid": "7fd3ba057b75c7807cb6f47578cd2dd84febb4b1",
+    "http": 200,
+    "size": 2224,
+    "sha1": "7fd3ba057b75c7807cb6f47578cd2dd84febb4b1",
+    "sha256": "6f63046297d0adf8a9570a84845f6223a3bb5ce8cac137f3301eb995a8f59254"
+  },
+  {
+    "file": "txvideo-independent-v2.7.js",
+    "uid": "bf44b2e1640ba5426e07149a121848dc8996316a",
+    "http": 200,
+    "size": 13295,
+    "sha1": "bf44b2e1640ba5426e07149a121848dc8996316a",
+    "sha256": "6e7cd5a56b044c7a06fed209f121f4612f7e105803f0728baa3e3093119f6973"
+  },
+  {
+    "file": "txvideo-independent-v2.8.js",
+    "uid": "b3d591c28309f8d8a2a58fe940dad198e39220c9",
+    "http": 200,
+    "size": 13569,
+    "sha1": "b3d591c28309f8d8a2a58fe940dad198e39220c9",
+    "sha256": "7456a1b21f8f83d0927349f33423986d18b4837b237881d196c865b65dce03f1"
+  },
+  {
+    "file": "txvideo-independent-v2.9-request.js",
+    "uid": "c8a2fda6f52db0600ab333ae2b96adf2f8bb9eac",
+    "http": 200,
+    "size": 1431,
+    "sha1": "c8a2fda6f52db0600ab333ae2b96adf2f8bb9eac",
+    "sha256": "962170b3ae11f7a99121059ca8a52c31ba258533b77e408287bd999902f6d3e7"
+  },
+  {
+    "file": "txvideo-independent-v2.9.js",
+    "uid": "8b57d5639247bd6f9b5aa574750586df201c35e1",
+    "http": 200,
+    "size": 14049,
+    "sha1": "8b57d5639247bd6f9b5aa574750586df201c35e1",
+    "sha256": "477440b770ee0baa520936f71e414c8cc506ce1825410b3c42273f1c67edf1ae"
+  },
+  {
+    "file": "txvideo-independent-v2.js",
+    "uid": "f5a58ec919254ac6db49e5cf4436fe43ffeebe6a",
+    "http": 200,
+    "size": 10661,
+    "sha1": "f5a58ec919254ac6db49e5cf4436fe43ffeebe6a",
+    "sha256": "5b7789c102f412036ad9ee413b9778f3f7ac3311e096fc9b0192873e748601c5"
+  },
+  {
+    "file": "txvideo-independent-v2.plugin",
+    "uid": "0f8206cff370140389c1a86da45ccc336fbbc6b3",
+    "http": 200,
+    "size": 3248,
+    "sha1": "0f8206cff370140389c1a86da45ccc336fbbc6b3",
+    "sha256": "c0c047fcd04dfb91c87904f1c7417e4beaf1859d305d9819c07aec9b33b9b350"
+  },
+  {
+    "file": "txvideo-independent-v3.0.js",
+    "uid": "616190a7b3961279bb058eabf0457abcf6637067",
+    "http": 200,
+    "size": 14282,
+    "sha1": "616190a7b3961279bb058eabf0457abcf6637067",
+    "sha256": "bb757358ff982c60e65c495cd61314dbb9cd446a419366f26b961c23668c8d98"
+  },
+  {
+    "file": "txvideo-playback-mitm-diagnostic.plugin",
+    "uid": "01d3569b11d3fb9d75f3c7580785011a6ee38ec9",
+    "http": 200,
+    "size": 649,
+    "sha1": "01d3569b11d3fb9d75f3c7580785011a6ee38ec9",
+    "sha256": "34121678f0c9e0ecbe744ba5ae03dbe3e02258fe19747afa777b3e35236f09fb"
+  },
+  {
+    "file": "txvideo-quality-r1.js",
+    "uid": "273303857e123f467ecbf358ab02ac88c2b82f4f",
+    "http": 200,
+    "size": 3909,
+    "sha1": "273303857e123f467ecbf358ab02ac88c2b82f4f",
+    "sha256": "4d2ffa66e1e066f627923b9221b9f3bc23983b4005c143bc26ac60e1643699ac"
+  },
+  {
+    "file": "txvideo-quality-r1.plugin",
+    "uid": "539460ffac02ddd4ce839334243ab3d011e5fe56",
+    "http": 200,
+    "size": 1129,
+    "sha1": "539460ffac02ddd4ce839334243ab3d011e5fe56",
+    "sha256": "144ebae62514a487e3b03cb870315d9715f23bbddc0d8a14853ac036407d3ea4"
+  },
+  {
+    "file": "txvideo-zen-retest-20261225.js",
+    "uid": "7466b2ab89bb08266dd2c11cd33d2ce9f8adbf13",
+    "http": 200,
+    "size": 32441,
+    "sha1": "7466b2ab89bb08266dd2c11cd33d2ce9f8adbf13",
+    "sha256": "6f8f7bf223044590a36c8b7e252c5cffec5485340e8e7eba804427a50fc72041"
+  },
+  {
+    "file": "txvideo-zen-retest-20261225.plugin",
+    "uid": "84e60f83d8e2ece636d0f78bfc90c1e63e54de0d",
+    "http": 200,
+    "size": 1658,
+    "sha1": "84e60f83d8e2ece636d0f78bfc90c1e63e54de0d",
+    "sha256": "d405ef1a301d4e8e4ee4eecf254c3b5c0749930b47ed9880e49af0a6d00afea1"
+  },
+  {
+    "file": "wechat-article-ui-v202612242238.js",
+    "uid": "5d6a080200af124ab609950ead002d79140e628c",
+    "http": 200,
+    "size": 4996,
+    "sha1": "5d6a080200af124ab609950ead002d79140e628c",
+    "sha256": "d8705218144149579ad1bbc9c408524759c7578ff2c85127d22485b6f2242cb5"
+  },
+  {
+    "file": "wechat-recap-test.plugin",
+    "uid": "9134f5538613845e056d8e479cbccd2786502343",
+    "http": 200,
+    "size": 2758,
+    "sha1": "9134f5538613845e056d8e479cbccd2786502343",
+    "sha256": "0564fc70b1e559609af6308784b350fb67d4f5b23d5cb961ac798399dba3a8fb"
+  },
+  {
+    "file": "weibo-comment-iron-fan.js",
+    "uid": "e0066b525a41e83723b88601a01277b7972f5334",
+    "http": 200,
+    "size": 2166,
+    "sha1": "e0066b525a41e83723b88601a01277b7972f5334",
+    "sha256": "6c4c064afa7f979c8952ae6639f7a00aa70118aa6abc23fc2519bb08e4b6c264"
+  },
+  {
+    "file": "weibo-comment-iron-fan.plugin",
+    "uid": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+    "http": 200,
+    "size": 851,
+    "sha1": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+    "sha256": "872f6354f8857465b1fd251fe55f47744501c9a8005b92c32da3a1402e579077"
+  },
+  {
+    "file": "weibo-comments-banner.js",
+    "uid": "0b6db6055644d74012c28ab424ec496e40a93beb",
+    "http": 200,
+    "size": 2985,
+    "sha1": "0b6db6055644d74012c28ab424ec496e40a93beb",
+    "sha256": "f5c4f02e5ca28de026f1af20da59c8f02e01a5c12256976c722963ddab12d4b8"
+  },
+  {
+    "file": "weibo-comments-compat.js",
+    "uid": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+    "http": 200,
+    "size": 3153,
+    "sha1": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+    "sha256": "7e7b82f2c3b79e25222e1299a0e00de27efdb79fc43a89ee865f67f8b4d6d9a0"
+  },
+  {
+    "file": "weibo-comments-purchase-followup-v202612222150.js",
+    "uid": "c5d3784696c4a6ff2dd071613817c364fb86c6e2",
+    "http": 200,
+    "size": 6102,
+    "sha1": "c5d3784696c4a6ff2dd071613817c364fb86c6e2",
+    "sha256": "c253ab80f5a9cb3d77d56afde8d5282c205f4f2ae97f9f5223402e39225ddd53"
+  },
+  {
+    "file": "weibo-comments-purchase-followup.js",
+    "uid": "c69d63ede884f75e7bf2985121ad156da2aa5461",
+    "http": 200,
+    "size": 5110,
+    "sha1": "c69d63ede884f75e7bf2985121ad156da2aa5461",
+    "sha256": "e8acf6af6cd7c0174ee9835174c72c9031b7336cd1dae1bba56615744aa8d54e"
+  },
+  {
+    "file": "weibo-comments-purchase.js",
+    "uid": "3292463279cff2291072d84742d98da9e37234be",
+    "http": 200,
+    "size": 4350,
+    "sha1": "3292463279cff2291072d84742d98da9e37234be",
+    "sha256": "6398af6b319eeb4d29e89eb0eff78fd24c84d633c8f3f175ef6ff2218c2c84e6"
+  },
+  {
+    "file": "weibo-comments-summary.js",
+    "uid": "4c5960f83678433ffa06a8f18e2bc4d0903b96b1",
+    "http": 200,
+    "size": 3634,
+    "sha1": "4c5960f83678433ffa06a8f18e2bc4d0903b96b1",
+    "sha256": "8b6bae899bfce11a0c43894133d2dfb33a9599b39f4bbaf68f80f4eed7831776"
+  },
+  {
+    "file": "weibo-detail-ad.js",
+    "uid": "fbd084dcc1d5c92efcaa128761c5b521de502653",
+    "http": 200,
+    "size": 2942,
+    "sha1": "fbd084dcc1d5c92efcaa128761c5b521de502653",
+    "sha256": "1729746256d208ca89afde08b4b9be4607723e56e2d59e8597d8311221ff945a"
+  },
+  {
+    "file": "weibo-detail-ad.plugin",
+    "uid": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+    "http": 200,
+    "size": 2486,
+    "sha1": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+    "sha256": "d32130e4f4a76405067b74da074b78db5e4d62405c2e3b0f2da812ddef635300"
+  },
+  {
+    "file": "weibo-profile-compat-v202612242206.js",
+    "uid": "5a484de85e4e4dab21ac33078862b1bd4e0e0675",
+    "http": 200,
+    "size": 7785,
+    "sha1": "5a484de85e4e4dab21ac33078862b1bd4e0e0675",
+    "sha256": "bec74563c7de365528bfe941b1e472f7508e0ea62533d439702115222ab567cb"
+  },
+  {
+    "file": "weibo-profile-compat.js",
+    "uid": "f7c77975d4946fafd7b6e2d2adc296a20c7d9162",
+    "http": 200,
+    "size": 7176,
+    "sha1": "f7c77975d4946fafd7b6e2d2adc296a20c7d9162",
+    "sha256": "01528fb82e753676c6c83f3b8bed2f82d5cbeec6bf66ca815777a38ad14468af"
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "uid": "bfffa8187d79b5d6e6b6c8f93ceb092903865b7a",
+    "http": 200,
+    "size": 28669,
+    "sha1": "bfffa8187d79b5d6e6b6c8f93ceb092903865b7a",
+    "sha256": "f1f10696ef35fbf59be07dffc7fd039372c35535793a52ea10be0a91a3f9ee7c"
+  },
+  {
+    "file": "yinxiang-icon.png",
+    "uid": "9790399358aef20b0f3fe680cc844a5886351690",
+    "http": 200,
+    "size": 1314,
+    "sha1": "9790399358aef20b0f3fe680cc844a5886351690",
+    "sha256": "3eefb643f3e04e50ed72d3286a0d687e945d5f1b785dd40cf6e21db040dc9749"
+  },
+  {
+    "file": "yinxiang.plugin",
+    "uid": "ce746d50b9e1533b733e560045243db55fecb9e4",
+    "http": 200,
+    "size": 1922,
+    "sha1": "ce746d50b9e1533b733e560045243db55fecb9e4",
+    "sha256": "99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9"
+  },
+  {
+    "file": "yinxiang_promo.js",
+    "uid": "53bedb5e3e60a73d6452e58ba0790dc743ec3adf",
+    "http": 200,
+    "size": 1857,
+    "sha1": "53bedb5e3e60a73d6452e58ba0790dc743ec3adf",
+    "sha256": "3ea34fe59cd89b1cdc28b281cffd0724628a2492978cdd56c26afbaf11cef721"
+  },
+  {
+    "file": "zhibo8.plugin",
+    "uid": "8c236fa1d99d4c87c16c8b060af47f5a3f8d7dfa",
+    "http": 200,
+    "size": 51946,
+    "sha1": "8c236fa1d99d4c87c16c8b060af47f5a3f8d7dfa",
+    "sha256": "f7eff93d9e43fde60f061d8c2b04d7c9ddaef236fb65e525b314e6138b8cfa50"
+  },
+  {
+    "file": "zhibo8_compact.js",
+    "uid": "37f575dfd3f85471ac26799971b48fd08a0ee843",
+    "http": 200,
+    "size": 575,
+    "sha1": "37f575dfd3f85471ac26799971b48fd08a0ee843",
+    "sha256": "cd63f824eb995dff66740aa9a864ef85c4106734d6c1bdae8b4d8b56d03ffefb"
+  }
+]

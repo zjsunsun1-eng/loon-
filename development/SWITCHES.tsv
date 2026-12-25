@@ -215,3 +215,4 @@ e75902c5a4b4a8169ddc93afa91aadfa2b1331c6	weibo-profile-compat.plugin	2026-12-22 
 45bf0bcd64bedd1b77807a149bc26192da981273	hupu.plugin	2026-12-23 06:59	3.5.4(1028)	recommend_lab_r3	true	隐藏首页推荐流广告位（昨日独立测试转正）
 
 c93cd8b40920d74c9b1ecafcecc6733344ee6c33	hupu.plugin	2026-12-24 15:57	3.5.4(1028)	splash_envelope_test	true	热启动原生即时空响应实验（可一键回滚）
+99bda54051cf0a2058c0a1fd0cca62f2ccdfcdc1	hupu.plugin	2026-12-25 19:48	3.5.4(1028)	home_christmas_tab	true	隐藏首页轮换活动栏目（原开关延续，不新增）
