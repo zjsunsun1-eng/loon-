@@ -1,0 +1,25 @@
+{
+  "version": "V2.3",
+  "local_time": "2026-12-25 12:31 Beijing",
+  "device_observation": "12:29 screenshot capture off, V2.2 and JCE V2.1 listed as matched, logs N/A; no body evidence; not a verified removal failure cause.",
+  "change": "Local native notifications once per distinct category per 15min, reporting only typed outcome, command, lengths, counts and boolean switches. No network reporting. Explicit diagnostic=false disables notifications; storage failure leaves output unchanged.",
+  "offline": {
+    "requests": 532,
+    "modified": 24,
+    "notifications": 4,
+    "categories": [
+      "PB",
+      "other",
+      "play",
+      "config"
+    ],
+    "disabled_no_notification": true,
+    "storage_error_original_output": true,
+    "missing_argument_diagnostic": true,
+    "privacy": true,
+    "byte_equal": true
+  },
+  "source": "HAR 1445, 1448, 1451; 532 matched endpoints; raw bodies excluded from archive.",
+  "rollback": "v22-before-notifications.plugin, previous v2.1 js retained",
+  "limitations": "iOS delivery/notification permissions and actual execution results pending. No claim of ad elimination."
+}
