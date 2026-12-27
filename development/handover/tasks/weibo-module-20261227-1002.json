@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "weibo-module-20261227-1002",
+  "plugin": "weibo",
+  "owner": "Dot",
+  "status": "in_progress",
+  "baseline": "fd673e5903a5bfe88dc7d51b19a0e2ed7c850d38",
+  "resources": [
+    "development/snapshots/2026-12-27/weibo-module-1002",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin",
+    "Vercel:loon-sunsun/weibo-profile-compat-v202612271002.js"
+  ],
+  "goal": "IPA模板与1480原始HAR证实的整卡变体优化，严格保留未证模板、正常入口和旧开关",
+  "completed": [
+    "读取正式源码及真实HAR",
+    "内部224断言"
+  ],
+  "risks": [
+    "真机待验证"
+  ],
+  "next": "发布前核对线上基线、归档和回滚",
+  "updated_at": "2026-12-27T02:02:00Z"
+}
