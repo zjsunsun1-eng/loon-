@@ -1,0 +1,31 @@
+{
+  "capture": {
+    "uploaded_beijing": "2026-12-27 09:33:06",
+    "name": "1480_1798335135036.har",
+    "sha256": "3de0c0c5449efa8c043ae4217f2ec1285ea6e0afeb1c455a34f086199d2fcaa6",
+    "requests": 169,
+    "entry": 141,
+    "raw_items": 13,
+    "old_campaign_matches": 4,
+    "new_campaign_matches": 5,
+    "raw_remaining": 8,
+    "previous_rewritten_items": 4,
+    "rewritten_remaining": 1
+  },
+  "tests": {
+    "assertions": 224,
+    "old_switch_combinations_each": 32,
+    "raw_readbacks": 2,
+    "unknown_templates": "pass through",
+    "device": false
+  },
+  "deployment": {
+    "old": "dpl_DYcVtLBFYJzNDC3HNz3B5td2mAua",
+    "current": "dpl_7SNCBxqYAJsLEsQyWvhMBvnEoYZw",
+    "ready": "READY",
+    "http_verified": 60,
+    "unchanged_old_files": 58,
+    "plugin_sha256": "37d729eef7c8af3c2ed6e4846b3e96a92e9a3464eb921b000f69341c83374355",
+    "adapter_sha256": "1a7a4b54d7578106b47ffc5b84f1615146b1a35eba5d57825b35ba03df1fb4e6"
+  }
+}

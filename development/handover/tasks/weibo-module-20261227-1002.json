@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "weibo-module-20261227-1002",
   "plugin": "weibo",
-  "owner": "Dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "fd673e5903a5bfe88dc7d51b19a0e2ed7c850d38",
   "resources": [
     "development/snapshots/2026-12-27/weibo-module-1002",
@@ -12,12 +12,20 @@
   ],
   "goal": "IPA模板与1480原始HAR证实的整卡变体优化，严格保留未证模板、正常入口和旧开关",
   "completed": [
-    "读取正式源码及真实HAR",
-    "内部224断言"
+    "真实HAR原始与改写回放",
+    "224断言通过",
+    "60线上资源回读",
+    "独立回滚和工程档案"
   ],
   "risks": [
-    "真机待验证"
+    "真机待确认",
+    "未见真实样本的其它模板保留"
   ],
-  "next": "发布前核对线上基线、归档和回滚",
-  "updated_at": "2026-12-27T02:02:00Z"
+  "next": "刷新原正式订阅验收",
+  "updated_at": "2026-12-27T02:03:00Z",
+  "tests": [
+    "development/snapshots/2026-12-27/weibo-module-1002/test.cjs",
+    "development/snapshots/2026-12-27/weibo-module-1002/evidence.json"
+  ],
+  "last_checkpoint_head": "de69f86cf90a03c72177ce61569dba2d4430d355"
 }

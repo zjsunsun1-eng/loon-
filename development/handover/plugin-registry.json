@@ -1444,19 +1444,19 @@
     {
       "id": "weibo",
       "name": "微博净化",
-      "date": "2026-12-27 09:37 北京时间",
-      "version": "2026-12-27 09:37",
+      "date": "2026-12-27 10:02 北京时间",
+      "version": "2026-12-27 10:02",
       "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
-      "source": "development/snapshots/2026-12-27/weibo-campaign-0937/formal.plugin",
-      "git_blob": "8e0b4c1c59807a4936d1584cdbebaddc05877504",
-      "sha256": "dbd7081b1d9192a7fb56cec265bb7982765159f35909bc23b29a343f9971ab4e",
+      "source": "development/snapshots/2026-12-27/weibo-module-1002/formal.plugin",
+      "git_blob": "4b151063cb2402bfe42d02a98b7be7def7fe762f",
+      "sha256": "37d729eef7c8af3c2ed6e4846b3e96a92e9a3464eb921b000f69341c83374355",
       "source_last_commit": null,
       "dependencies": [
         "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
-        "development/snapshots/2026-12-27/weibo-campaign-0937/weibo-profile-compat-v202612270937.js"
+        "development/snapshots/2026-12-27/weibo-module-1002/weibo-profile-compat-v202612271002.js"
       ],
       "dependency_reference_urls": [
-        "https://loon-sunsun.vercel.app/weibo-profile-compat-v202612270937.js?v=202612270937",
+        "https://loon-sunsun.vercel.app/weibo-profile-compat-v202612271002.js?v=202612271002",
         "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup-v202612222150.js?v=202612222150"
       ],
       "dossier": "development/plugins/weibo-detail-ad.md",
@@ -1628,14 +1628,14 @@
       "mitm": [
         "api.weibo.cn"
       ],
-      "test_evidence": "development/snapshots/2026-12-27/weibo-campaign-0937/evidence.json",
-      "validation": "1480 上传09:33:06；三张残留真实回放3→0，215断言通过，59线上资源回读，57非目标不变，真机待确认",
-      "known_issues": "未知结构保留，未复现详情广告漏出；真机待观察。勿使用根旧版",
+      "test_evidence": "development/snapshots/2026-12-27/weibo-module-1002/evidence.json",
+      "validation": "1480原始活动判据4→5，已改写响应三卡→0；224断言、60线上回读、58原非目标不变；真机待确认",
+      "known_issues": "IPA其他3种模板无实包证据，保留；评论残留未确证；真机待确认。勿用根旧版",
       "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
       "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm",
-      "rollback_evidence": "development/snapshots/2026-12-27/weibo-campaign-0937/README.md",
+      "rollback": "dpl_DYcVtLBFYJzNDC3HNz3B5td2mAua",
+      "rollback_evidence": "development/snapshots/2026-12-27/weibo-module-1002/README.md",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "dependency_integrity": [
         {
@@ -1644,20 +1644,20 @@
           "blob": "157a14a0ea7f7fed61f42acdbe7c85cd4f60a8aa"
         },
         {
-          "path": "development/snapshots/2026-12-27/weibo-campaign-0937/weibo-profile-compat-v202612270937.js",
-          "sha256": "e5f6f9ec1009d167276c59261951ddeaa1667d881b22ba5e5c972db6d6f73881",
-          "blob": "cbd18e9faa6ebe2f0992332bf3f8b776ed1ed2aa"
+          "path": "development/snapshots/2026-12-27/weibo-module-1002/weibo-profile-compat-v202612271002.js",
+          "sha256": "1a7a4b54d7578106b47ffc5b84f1615146b1a35eba5d57825b35ba03df1fb4e6",
+          "blob": "20b816230998cab3893ae2fbe4e338694dd1e6c5"
         }
       ],
-      "rollback_file": "development/snapshots/2026-12-27/weibo-campaign-0937/formal-before.plugin",
+      "rollback_file": "development/snapshots/2026-12-27/weibo-module-1002/formal-before.plugin",
       "rollback_note": "优先仅替换目标文件，不整站回滚",
       "previous_formal": {
-        "version": "2026-12-24 22:06",
-        "source": "development/snapshots/2026-12-24/weibo-goods-star-2206/formal.plugin",
-        "git_blob": "575c0dcc379b9c34e5726de24c31830f6f654fa8",
-        "sha256": "f1f10696ef35fbf59be07dffc7fd039372c35535793a52ea10be0a91a3f9ee7c",
-        "deployment": "dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm",
-        "source_last_commit": null
+        "version": "2026-12-27 09:37",
+        "source": "development/snapshots/2026-12-27/weibo-campaign-0937/formal.plugin",
+        "git_blob": "8e0b4c1c59807a4936d1584cdbebaddc05877504",
+        "sha256": "dbd7081b1d9192a7fb56cec265bb7982765159f35909bc23b29a343f9971ab4e",
+        "deployment": "dpl_DYcVtLBFYJzNDC3HNz3B5td2mAua",
+        "source_last_commit": "fd673e5903a5bfe88dc7d51b19a0e2ed7c850d38"
       },
       "previous_test": {
         "version": "2026-12-23 13:30",
