@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "weibo-ipa-audit-20261227-1108",
+  "plugin": "weibo",
+  "status": "complete",
+  "baseline": "09c434a63412762ff643655df0de4ec12d545752",
+  "goal": "完整原IPA全模块反查、已证实漏项修复与未知模板待证",
+  "resources": [
+    "development/snapshots/2026-12-27/weibo-ipa-audit-1108",
+    "iOS-App-deb/Records/Weibo/2026-12-27-IPA全模块反向审计/README.md",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin"
+  ],
+  "completed": [
+    "原版SHA一致、全资源分类、33 Wbox、已证实时开屏接口独立规则",
+    "60线上资源回读",
+    "4类明确静态未知模板保留",
+    "图片失败与本地设置门控档案"
+  ],
+  "next": "真机开关开屏对照；出现四类新广告优先确认模块ID和原始结构后整卡过滤",
+  "risks": [
+    "未解密；无码原始竞价响应；未捕获新模板实际网络响应"
+  ],
+  "updated_at": "2026-12-27T03:08:32Z"
+}

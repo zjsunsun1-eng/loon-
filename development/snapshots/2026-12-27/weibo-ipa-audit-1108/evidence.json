@@ -1,0 +1,39 @@
+{
+  "ipa_sha256": "df57245c12b8b86e26085132ae483955622bd010d8a85715ed8278de53acf570",
+  "private_audit_commit": "953575a2327d9831152cf33080698bf75d40836b",
+  "capture_entries": [
+    [
+      1480,
+      164
+    ],
+    [
+      1481,
+      131
+    ],
+    [
+      1482,
+      78
+    ]
+  ],
+  "method": "POST",
+  "path": "https://bootrealtime.uve.weibo.com/v3/ad/realtime",
+  "response": "{}",
+  "status": 200,
+  "preexisting_external_mock": true,
+  "raw_response_not_observed": true,
+  "matching_actual": 3,
+  "nonmatching": 378,
+  "boundary": 4,
+  "device": false,
+  "confirmed_existing_wbox": "9dstukzrq3",
+  "candidate_unseen": [
+    "e2tymx47d6",
+    "a7hyx4xtgc",
+    "vortj0z422",
+    "mqaxh72dt4"
+  ],
+  "deployment": "dpl_Dks9JjMk1WBu5RMevKJcqbvYYxkQ",
+  "online": 60,
+  "unchanged": 59,
+  "sha256": "feaf20c1ec796e0c23eee5bf88518569a7f52dd4e5b2070c8ca1281e5c75cb73"
+}
