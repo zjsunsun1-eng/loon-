@@ -1,0 +1,37 @@
+# 联通净化 V1.0：独立 Loon 转换
+2026-12-27 18:50 北京。来源：应用户提供的 [Tag36/Surge](https://github.com/Tag36/Surge) [unicom.sgmodule](https://github.com/Tag36/Surge/blob/main/unicom.sgmodule) 进行功能梳理。原仓库未提供明确再分发许可，故不搬运源码、嵌入图标或签到凭证逻辑；接口名称、数据类型为行为参考，独立实现本仓库脚本。原模块、净化脚本、签到脚本的参考 blob SHA 分别为 26b9a46fda3946c621915ca0208541b5458fe5fe / 48da571a107efb1294cf6a1b4551fe55247b4dc0 / 6cc6c60bf7eefcd13bb79a8a190769af81f0add5。
+
+## 交付
+- 自有订阅：https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin
+- 自有脚本：https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean.js
+- 14 个开关；一条精确请求拒绝、一个广告专用域名、单一响应脚本、2 个 MitM 域名。
+- 只读响应处理，无网络请求、Cookie/账号收集或持久化。失配/格式错误/非200/明确错误码默认放行。
+- [Loon Script](https://nsloon.app/docs/Script/script_v2/) 及 [Rewrite](https://nsloon.app/docs/Rewrite/rewrite_v2/) V2，参照本仓库已上线插件语法。单入口避免响应 Rewrite 抢占脚本。
+- 现有订阅其他内容不改。首版缺少用户实包与真机，必须真机检验充值、通话/流量、套餐、客服、订单、刷新、首页/服务/我的各模块；不保证视觉全部生效。关闭插件即可恢复基线，关闭对应开关测试，smartad 域名规则需禁用整个插件恢复。
+
+## 对照原模块
+| 原模块内容 | 本版 |
+|---|---|
+| smartad.10010.com | 原生域名拒绝 |
+| img.client.10010.com/homepopup/index.html | 精确原生请求拒绝 |
+| playback.newbuy.chinaunicom.cn | 不全域拒绝，避免阻断正常视频 |
+| accountListData、getclientconfig | 独立重写已存在的开屏广告字段/DTO 广告字段；不改变抽奖、口令、日志设置 |
+| queryIndexCfig | 开屏、黑条、附近标签仅精确删除、购物频道、首页设备卡片显示开关；不改 eSIM、签到、引导及缓存时长 |
+| homefusion/fuInter | 仅清空明确背景与浮窗广告数组；底栏原业务保留 |
+| homePopUpActivityNew | 仅清空成功/合法结构下现存 data；不伪造状态 |
+| getDataFromService/topAdGet、searchScrollWord | 精确接口清空广告/建议数组，仅明确字段名 |
+| query517Active、queryIndexExclusiveOffers、queryOMO、queryIndexWaterfall | 独立处理活动显示、专属优惠、门店营销、推荐流；保留返回状态、业务结构 |
+| getServiceHomeMarketingBits | 清空上下营销位，保留其他字段 |
+| getMyUnicomDate、precisionKeyAndActivity | 推广标签/商品数组 |
+| myPoints | 推广商品和卡片显示开关，保留真实积分余额 |
+| aggregateFloorConfig | 营销轮播/更多推广模块，保留订单、购物车、优惠券、浏览历史及业务红点 |
+| myColorfulRingtone、myRecommend、copywritingAdvertisement | 推广卡片显示及数组 |
+| myWallet | 只改变已存在的展示开关，默认关；不改余额/金融业务 |
+| navHome、index/queryCfig、serviceReminder、querySmartServicekhd、newUserInfo、getDeviceInfo | 不改正常客服/签到/WiFi/服务提醒（包括流量）、流量信息、设备详情等业务接口 |
+| activityRecharge2026/pop/queryPopInfo | 不伪造活动次数或限制状态；无实包时保留 |
+| homejingxuan12/myinfo12 HTML、App内设置、Map Local 4图标 | 不转移第三方注入和图标；以 Loon 开关取代设置，首页推荐流走明确 JSON 接口。原本HTML独立隐藏块尚未迁移 |
+| 每日签到、请求抓取凭证、签到账号管理/清除 | 未纳入，保持登录和签到官方流程，避免捕获账号/刷新凭证/自动领取奖励 |
+
+## 验收
+`node --check unicom-clean.js`；`node development/tests/unicom-v1.0/test.cjs ../../..`（从测试目录运行时），或在仓库根目录 `node development/tests/unicom-v1.0/test.cjs .`。
+20 个模拟接口场景、180 条断言，包含正常结构、关闭开关、错误及异常放行、幂等、主机/路径边界、默认保留钱包、旧业务接口排除、无联网/凭证代码。无用户真实 HAR，未执行 Loon 真机。发布不依赖 Actions。

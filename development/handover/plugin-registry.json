@@ -1795,6 +1795,110 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg",
       "case_study": "development/case-studies/cainiao-hot-start-2026-12-24/README.md",
       "device_evidence": "development/case-studies/cainiao-hot-start-2026-12-24/device-1424.json"
+    },
+    {
+      "id": "unicom",
+      "name": "联通净化",
+      "date": "2026-12-27 18:50",
+      "version": "1.0",
+      "formal_url": "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin",
+      "source": "unicom.plugin",
+      "git_blob": "b4806ee0ae26ae55837fbcf5aa81bda80b7d11b6",
+      "sha256": "c1d24779001efcba9b8532d8fb69a643090820a5ed96c8cb115f69cc4e94301a",
+      "source_last_commit": null,
+      "source_commit_note": "原子提交同登记表；独立转换",
+      "dependencies": [
+        "unicom-clean.js"
+      ],
+      "dependency_reference_urls": [
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean.js"
+      ],
+      "dossier": "development/plugins/unicom.md",
+      "switches": [
+        {
+          "key": "splash",
+          "default": true,
+          "declaration": "splash = switch,true,tag=去除开屏广告"
+        },
+        {
+          "key": "popup",
+          "default": true,
+          "declaration": "popup = switch,true,tag=去除弹窗及悬浮广告"
+        },
+        {
+          "key": "search",
+          "default": true,
+          "declaration": "search = switch,true,tag=去除搜索推广词"
+        },
+        {
+          "key": "activity",
+          "default": true,
+          "declaration": "activity = switch,true,tag=去除活动广告及专属优惠"
+        },
+        {
+          "key": "nearby",
+          "default": true,
+          "declaration": "nearby = switch,true,tag=隐藏附近闪送入口"
+        },
+        {
+          "key": "home_shop",
+          "default": true,
+          "declaration": "home_shop = switch,true,tag=隐藏首页购物频道"
+        },
+        {
+          "key": "home_feed",
+          "default": true,
+          "declaration": "home_feed = switch,true,tag=隐藏首页推荐流"
+        },
+        {
+          "key": "nearby_store",
+          "default": true,
+          "declaration": "nearby_store = switch,true,tag=隐藏附近门店营销模块"
+        },
+        {
+          "key": "service_ads",
+          "default": true,
+          "declaration": "service_ads = switch,true,tag=去除服务页营销位"
+        },
+        {
+          "key": "my_ads",
+          "default": true,
+          "declaration": "my_ads = switch,true,tag=去除我的页面推广"
+        },
+        {
+          "key": "my_points",
+          "default": true,
+          "declaration": "my_points = switch,true,tag=隐藏我的积分推广卡片"
+        },
+        {
+          "key": "my_device",
+          "default": true,
+          "declaration": "my_device = switch,true,tag=隐藏首页我的设备卡片"
+        },
+        {
+          "key": "ringtone",
+          "default": true,
+          "declaration": "ringtone = switch,true,tag=隐藏彩铃推广"
+        },
+        {
+          "key": "my_wallet",
+          "default": false,
+          "declaration": "my_wallet = switch,false,tag=隐藏我的钱包推广卡片（默认关闭）"
+        }
+      ],
+      "rewrite_count": 1,
+      "script_count": 1,
+      "rule_count": 1,
+      "mitm": [
+        "m.client.10010.com",
+        "img.client.10010.com"
+      ],
+      "test_evidence": "development/tests/unicom-v1.0/test.cjs",
+      "validation": "20模拟响应场景180条断言；无真实HAR与Loon真机",
+      "known_issues": "不转移签到、凭证、HTML与图标；初版真机待验",
+      "protect": "正常业务、账户/流量、订单、客服、签到及正常视频",
+      "release_status": "formal_github_raw_device_pending",
+      "rollback_note": "禁用插件或对应开关；smartad域名需禁用整个插件"
     }
   ]
 }
