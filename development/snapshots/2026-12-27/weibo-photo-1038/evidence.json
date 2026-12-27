@@ -1,0 +1,36 @@
+{
+  "capture": {
+    "id": 1481,
+    "uploaded_beijing": "2026-12-27 10:34:05",
+    "requests": 133,
+    "bytes": 9502180,
+    "sha256": "a1fcb7caf3010ca1f06983c6b16fc042db1fbf06235a341ebae3124124b0be02",
+    "target_entry_zero_based": 50,
+    "baseline_capture": 1480,
+    "baseline_uploaded_beijing": "2026-12-27 09:33:06"
+  },
+  "test": {
+    "real_details": 12,
+    "changed_singles": 8,
+    "unchanged": 4,
+    "idempotence": 12,
+    "malformed_controls": 4,
+    "target_before": [
+      960,
+      1023
+    ],
+    "target_after": [
+      640,
+      682
+    ],
+    "device": false
+  },
+  "deployment": {
+    "current": "dpl_9BsrkEQRCVckCYC8koyef9FbkzFF",
+    "previous": "dpl_7SNCBxqYAJsLEsQyWvhMBvnEoYZw",
+    "status": "READY",
+    "online_verified": 60,
+    "unchanged": 59,
+    "sha256": "048895e6a0f46c0cfa92e8f74a567efa37f8e8953f8c519bc9fa48883d373862"
+  }
+}

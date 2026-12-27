@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "weibo-photo-20261227-1038",
+  "plugin": "weibo",
+  "owner": null,
+  "status": "complete",
+  "baseline": "e327632e24444f10f3a6c42d553543aca02b6b24",
+  "resources": [
+    "development/snapshots/2026-12-27/weibo-photo-1038",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin"
+  ],
+  "goal": "只尝试正文普通单图大图显示尺寸元数据缩至2/3；不修改原图地址",
+  "completed": [
+    "真实目标HAR确认",
+    "12个详情实包回放、幂等与保护",
+    "线上60项字节校验",
+    "旧版备份"
+  ],
+  "risks": [
+    "真实UI是否缩放未验；原图加载可能沿用缓存；未证多图保留"
+  ],
+  "next": "让用户刷新正式插件并重新打开同帖，确认图片显示与原图；若无效关闭独立开关，不盲扩字段",
+  "updated_at": "2026-12-27T02:38:00Z",
+  "tests": [
+    "development/snapshots/2026-12-27/weibo-photo-1038/test.py",
+    "development/snapshots/2026-12-27/weibo-photo-1038/evidence.json"
+  ]
+}
