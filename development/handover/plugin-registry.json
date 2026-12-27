@@ -1799,19 +1799,19 @@
     {
       "id": "unicom",
       "name": "联通净化",
-      "date": "2026-12-27 19:11",
-      "version": "1.2",
+      "date": "2026-12-27 19:20",
+      "version": "1.3",
       "formal_url": "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin",
       "source": "unicom.plugin",
-      "git_blob": "3124031f810563eb28be4cc7ceb541935b553ac4",
-      "sha256": "82d0a479f72b74469f8ff16136878cf50a239fb1db8af951494460328448935f",
+      "git_blob": "eeeb3eadc4514fe8ee40df7370688e4c24a657e7",
+      "sha256": "ca0d13e5156a8222673abc10680523c321b71b74563c601bb85baaa8e09c1934",
       "source_last_commit": null,
-      "source_commit_note": "原子提交同登记表；保留V1.1图标，新增官方H5路径及本地设置",
+      "source_commit_note": "V1.3 只修设置入口，V1.2净化及设置存储不变",
       "dependencies": [
-        "unicom-clean-v1.2.js"
+        "unicom-clean-v1.3.js"
       ],
       "dependency_reference_urls": [
-        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.2.js"
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.3.js"
       ],
       "dossier": "development/plugins/unicom.md",
       "switches": [
@@ -1903,12 +1903,12 @@
         "m.client.10010.com",
         "img.client.10010.com"
       ],
-      "test_evidence": "development/tests/unicom-v1.2/README.md",
-      "validation": "178旧接口断言、41本地设置/HTML断言、30DOM事件断言，合计249离线；真实公开HTML双路径只读核查；无真实HAR与Loon真机",
-      "known_issues": "面板保存优先于Loon初始开关；恢复默认回到Loon值；不迁移账号/签到、底栏图标映射；smartad域名需停用整个插件；真机待验证",
+      "test_evidence": "development/tests/unicom-v1.3/README.md",
+      "validation": "178旧接口断言+42设置/HTML+36Duo五卡DOM/兜底=256离线；V1.2用户报告净化生效但设置不可见；V1.3设置真机待验",
+      "known_issues": "若V1.3固定红色设置都不见，不能证明当前设备访问该H5；需打开我的页面的短HAR核实路由。面板保存优先Loon参数，恢复默认回Loon值。",
       "protect": "正常业务、账户/流量、订单、客服、签到及正常视频",
       "release_status": "formal_github_raw_device_pending",
-      "rollback_note": "V1.1使用development/snapshots/2026-12-27/unicom-v1.1/unicom.plugin 或禁用本插件。",
+      "rollback_note": "V1.2使用development/snapshots/2026-12-27/unicom-v1.2/unicom.plugin 或禁用插件。",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     }
   ]
