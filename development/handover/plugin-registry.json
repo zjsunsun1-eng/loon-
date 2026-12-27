@@ -1799,22 +1799,32 @@
     {
       "id": "unicom",
       "name": "联通净化",
-      "date": "2026-12-27 18:50",
-      "version": "1.0",
+      "date": "2026-12-27 19:11",
+      "version": "1.2",
       "formal_url": "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin",
       "source": "unicom.plugin",
-      "git_blob": "b4806ee0ae26ae55837fbcf5aa81bda80b7d11b6",
-      "sha256": "c1d24779001efcba9b8532d8fb69a643090820a5ed96c8cb115f69cc4e94301a",
+      "git_blob": "3124031f810563eb28be4cc7ceb541935b553ac4",
+      "sha256": "82d0a479f72b74469f8ff16136878cf50a239fb1db8af951494460328448935f",
       "source_last_commit": null,
-      "source_commit_note": "原子提交同登记表；独立转换",
+      "source_commit_note": "原子提交同登记表；保留V1.1图标，新增官方H5路径及本地设置",
       "dependencies": [
-        "unicom-clean.js"
+        "unicom-clean-v1.2.js"
       ],
       "dependency_reference_urls": [
-        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean.js"
+        "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.2.js"
       ],
       "dossier": "development/plugins/unicom.md",
       "switches": [
+        {
+          "key": "enabled",
+          "default": true,
+          "declaration": "enabled = switch,true,tag=净化总开关（独立广告域名除外）"
+        },
+        {
+          "key": "hide_reminder",
+          "default": false,
+          "declaration": "hide_reminder = switch,false,tag=隐藏全部服务提醒（含流量，默认关闭）"
+        },
         {
           "key": "splash",
           "default": true,
@@ -1886,19 +1896,20 @@
           "declaration": "my_wallet = switch,false,tag=隐藏我的钱包推广卡片（默认关闭）"
         }
       ],
-      "rewrite_count": 1,
-      "script_count": 1,
+      "rewrite_count": 0,
+      "script_count": 3,
       "rule_count": 1,
       "mitm": [
         "m.client.10010.com",
         "img.client.10010.com"
       ],
-      "test_evidence": "development/tests/unicom-v1.0/test.cjs",
-      "validation": "20模拟响应场景180条断言；无真实HAR与Loon真机",
-      "known_issues": "不转移签到、凭证、HTML与图标；初版真机待验",
+      "test_evidence": "development/tests/unicom-v1.2/README.md",
+      "validation": "178旧接口断言、41本地设置/HTML断言、30DOM事件断言，合计249离线；真实公开HTML双路径只读核查；无真实HAR与Loon真机",
+      "known_issues": "面板保存优先于Loon初始开关；恢复默认回到Loon值；不迁移账号/签到、底栏图标映射；smartad域名需停用整个插件；真机待验证",
       "protect": "正常业务、账户/流量、订单、客服、签到及正常视频",
       "release_status": "formal_github_raw_device_pending",
-      "rollback_note": "禁用插件或对应开关；smartad域名需禁用整个插件"
+      "rollback_note": "V1.1使用development/snapshots/2026-12-27/unicom-v1.1/unicom.plugin 或禁用本插件。",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     }
   ]
 }

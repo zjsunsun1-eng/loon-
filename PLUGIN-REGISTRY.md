@@ -3,7 +3,7 @@
 
 |插件/版本|正式订阅|源码/档案|开关/Rewrite/Script/MitM|最近验收与已知问题|
 |---|---|---|---|---|
-|联通净化 V1.0（2026-12-27 18:50）|[正式/自有GitHub订阅](https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin)|[源码](unicom.plugin) · [档案](development/plugins/unicom.md)|14/1/1/2|20模拟响应场景180断言；不移植签到凭证或HTML注入，真机待验；Vercel旧订阅保持原状|
+|联通净化 V1.2（2026-12-27 19:11）|[正式/自有GitHub订阅](https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin)|[源码](unicom.plugin) · [档案](development/plugins/unicom.md)|16/0/3/2|249离线断言；真实官方两个H5源核对；内置9项设置、仅本地布尔偏好；无用户HAR或真机验收|
 |虎扑净化 0.2.2|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|43/51/2/3|12/24 15:57用户批准测试转正；圣诞大战恢复；偶尔轻微闪白保留已知限制；独立测试勿叠加|
 |直播吧净化 2026-12-16 09:05|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|92/102/1/11|历史缩图、球迷群真机确认；其他项分别看报告；新闻、微信外链、直播、列表样式需按场景保护|
 |游民星空净化 2026-12-27 12:49|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|14/11/2/3|头条轮播及游戏频道快捷入口3条真实响应回放；其他旧规则与详情脚本保留；真机待反馈|

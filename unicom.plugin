@@ -1,12 +1,14 @@
 #!name=联通净化
-#!date=2026-12-27 18:58
-#!desc=V1.1 独立净化转换版；14项开关，保留正常业务与流量提醒；不含签到、账号捕获或凭证保存；引用原作者 Tag36 的接口研究
+#!date=2026-12-27 19:11
+#!desc=V1.2 内置净化设置，16项Loon开关；设置只在本机保存，不含账号或签到；保留正常业务，恢复默认使用Loon开关；关闭整个插件解除独立域名拦截
 #!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg
 #!loon_version=3.5.4(1028)
 # ! 原模块：https://github.com/Tag36/Surge/blob/main/unicom.sgmodule
 #!author=The Last of Us
 
 [Argument]
+enabled = switch,true,tag=净化总开关（独立广告域名除外）
+hide_reminder = switch,false,tag=隐藏全部服务提醒（含流量，默认关闭）
 splash = switch,true,tag=去除开屏广告
 popup = switch,true,tag=去除弹窗及悬浮广告
 search = switch,true,tag=去除搜索推广词
@@ -25,11 +27,10 @@ my_wallet = switch,false,tag=隐藏我的钱包推广卡片（默认关闭）
 [Rule]
 DOMAIN,smartad.10010.com,REJECT
 
-[Rewrite]
-request if ${popup} == true && ${url} ~= /^https:\/\/img\.client\.10010\.com\/homepopup\/index\.html(?:\?|$)/ then reject(200)
-
 [Script]
-response if ${url} ~= /^https:\/\/m\.client\.10010\.com\/(?:(?:mobileService\/customer\/(?:accountListData|getclientconfig)\.htm|mobileService\/activity\/homePopUpActivityNew\.htm|clientIndex\/homefusion\/fuInter|clientIndex\/v1\/api\/query517Active|mobileserviceNine\/api\/v1\/homeService\/getServiceHomeMarketingBits|search_service\/search\/searchScrollWord|clientMyPage\/v1\/api\/(?:getMyUnicomDate|precisionKeyAndActivity|myPoints|aggregateFloorConfig|myColorfulRingtone|myRecommend|copywritingAdvertisement|myWallet))(?:\?|$)|clientIndex\/api\/v1\/index\/(?:queryIndexCfig|queryIndexExclusiveOffers|queryOMO|queryIndexWaterfall)(?:\/[^?#]*|)(?:\?|$)|getDataFromService\?(?:[^#]*&)?methodType=topAdGet(?:&|$))/ && ${response.status} == 200 && (${splash} == true || ${popup} == true || ${search} == true || ${activity} == true || ${nearby} == true || ${home_shop} == true || ${home_feed} == true || ${nearby_store} == true || ${service_ads} == true || ${my_ads} == true || ${my_points} == true || ${my_device} == true || ${ringtone} == true || ${my_wallet} == true) then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean.js", {${splash}, ${popup}, ${search}, ${activity}, ${nearby}, ${home_shop}, ${home_feed}, ${nearby_store}, ${service_ads}, ${my_ads}, ${my_points}, ${my_device}, ${ringtone}, ${my_wallet}}) with requires_body=true, timeout=5, tag="联通净化"
+request if ${url} ~= /^https:\/\/img\.client\.10010\.com\/(?:\.well-known\/loon-unicom-clean-v12|(?:myinfo12|homejingxuan12|homepopup)\/index\.html)(?:\?|$)/ then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.2.js", {${enabled}, ${hide_reminder}, ${splash}, ${popup}, ${search}, ${activity}, ${nearby}, ${home_shop}, ${home_feed}, ${nearby_store}, ${service_ads}, ${my_ads}, ${my_points}, ${my_device}, ${ringtone}, ${my_wallet}}) with requires_body=true, timeout=5, tag="联通 本地设置与网页缓存"
+response if ${url} ~= /^https:\/\/img\.client\.10010\.com\/(?:myinfo12|homejingxuan12)\/index\.html(?:\?|$)/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.2.js", {${enabled}, ${hide_reminder}, ${splash}, ${popup}, ${search}, ${activity}, ${nearby}, ${home_shop}, ${home_feed}, ${nearby_store}, ${service_ads}, ${my_ads}, ${my_points}, ${my_device}, ${ringtone}, ${my_wallet}}) with requires_body=true, timeout=5, tag="联通 页面净化"
+response if ${url} ~= /^https:\/\/m\.client\.10010\.com\/(?:(?:mobileService\/customer\/(?:accountListData|getclientconfig)\.htm|mobileService\/activity\/homePopUpActivityNew\.htm|clientIndex\/homefusion\/fuInter|clientIndex\/v1\/api\/(?:query517Active|serviceReminder)|mobileserviceNine\/api\/v1\/homeService\/getServiceHomeMarketingBits|search_service\/search\/searchScrollWord|clientMyPage\/v1\/api\/(?:getMyUnicomDate|precisionKeyAndActivity|myPoints|aggregateFloorConfig|myColorfulRingtone|myRecommend|copywritingAdvertisement|myWallet))(?:\?|$)|clientIndex\/api\/v1\/index\/(?:queryIndexCfig|queryIndexExclusiveOffers|queryOMO|queryIndexWaterfall)(?:\/[^?#]*|)(?:\?|$)|getDataFromService\?(?:[^#]*&)?methodType=topAdGet(?:&|$))/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.2.js", {${enabled}, ${hide_reminder}, ${splash}, ${popup}, ${search}, ${activity}, ${nearby}, ${home_shop}, ${home_feed}, ${nearby_store}, ${service_ads}, ${my_ads}, ${my_points}, ${my_device}, ${ringtone}, ${my_wallet}}) with requires_body=true, timeout=5, tag="联通 JSON 净化"
 
 [MITM]
 hostname = m.client.10010.com, img.client.10010.com
