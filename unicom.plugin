@@ -1,6 +1,7 @@
 #!name=联通净化
-#!date=2026-12-27 18:50
-#!desc=V1.0 独立净化转换版；14项开关，保留正常业务与流量提醒；不含签到、账号捕获或凭证保存；引用原作者 Tag36 的接口研究
+#!date=2026-12-27 18:58
+#!desc=V1.1 独立净化转换版；14项开关，保留正常业务与流量提醒；不含签到、账号捕获或凭证保存；引用原作者 Tag36 的接口研究
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg
 #!loon_version=3.5.4(1028)
 # ! 原模块：https://github.com/Tag36/Surge/blob/main/unicom.sgmodule
 #!author=The Last of Us

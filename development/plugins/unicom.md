@@ -35,3 +35,8 @@
 ## 验收
 `node --check unicom-clean.js`；`node development/tests/unicom-v1.0/test.cjs ../../..`（从测试目录运行时），或在仓库根目录 `node development/tests/unicom-v1.0/test.cjs .`。
 20 个模拟接口场景、180 条断言，包含正常结构、关闭开关、错误及异常放行、幂等、主机/路径边界、默认保留钱包、旧业务接口排除、无联网/凭证代码。无用户真实 HAR，未执行 Loon 真机。发布不依赖 Actions。
+
+
+## V1.1 图标补齐（2026-12-27 18:58 北京）
+- 根据用户反馈仅补充 `#!icon`、更新时间、版本号；已目视核查 Apple App Store CDN 512×512 原图为白底红色联通盘长结＋China unicom 字样，无活动或广告。原始来源：[App Store 图标](https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg)，不生成、不修改图像。
+- [Argument] 及之后的配置逐字节与 V1.0 一致，14开关、响应脚本与所有净化规则无变化，原订阅链接不变。
