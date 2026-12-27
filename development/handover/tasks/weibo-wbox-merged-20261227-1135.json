@@ -1,0 +1,37 @@
+{
+  "status": "published_test_device_pending",
+  "deployment": "dpl_6y5V13dnijG1HhWyhi71r5GXiQDQ",
+  "rollback": "dpl_7WyeHtvVkDycpewJa7VQFH82qMwf",
+  "sha256": "21a830f6e1af674b1410ade8bde452ac8cdfe3e5c7a2d540626e44801980d3e1",
+  "source": "IPA static four module IDs",
+  "sameGuards": 27,
+  "sameScripts": 2,
+  "modifiedInPlaceNative": 5,
+  "addedGuards": 0,
+  "realHARs": [
+    1480,
+    1481,
+    1482,
+    1483,
+    1484
+  ],
+  "test": {
+    "nativeCopies": 56,
+    "scriptCopies": 49,
+    "scriptRuntimeCases": 196,
+    "scriptChangesBaseline54": 54,
+    "nativePositive": 25,
+    "nativeNegative": 36,
+    "nativeIntegratedPositive": 20,
+    "scriptPositive": 20,
+    "scriptNegative": 60,
+    "actualTargetPositive": 0,
+    "online62": 62,
+    "otherUnchanged59": 59
+  },
+  "officialDocs": [
+    "https://nsloon.app/docs/Script/script_v2/",
+    "https://nsloon.app/docs/Rewrite/rewrite_v2/"
+  ],
+  "archive": "development/snapshots/2026-12-27/weibo-wbox-merged-1135"
+}

@@ -71,3 +71,10 @@ Gemini、Dot、Codex 接手陌生 APP 净化任务时，在既有开发门槛与
 
 ## 插件发布时间显示（2026-12-25 12:20 北京）
 用户再次确认：每次实际更新在 `#!date` 直接写 `YYYY-MM-DD HH:mm 北京时间`，与 `#!desc` 中版本/时间一致，采用实际发布分钟，不只写日期；保留独立版本和原订阅。
+
+
+### Loon 执行链验收（2026-12-27 微博真机失败复盘）
+- 修改前先列出每条目标URL在开启/关闭抓包条件下的原生Rewrite与JS脚本命中、_loon.script/rewrite/log实际证据；不能只比较响应JSON或离线模拟结果。
+- 官方[Script 文档](https://nsloon.app/docs/Script/script_v2/)规定响应Body Rewrite命中时Response Script不执行；即使jq未命中广告字段也可能改变执行链。已有JS路由内合并到那个JS，禁止另加宽泛原生Body Rewrite；已有原生路由尽量原编排内合并且保持URL/开关匹配；第三方脚本不盲替换。新路由无明确正样本不得泛化。
+- 所有增量先做旧规则URL/开关/Script数量、MitM、脚本tag参数的结构差分，再用真实原始与改写抓包做总开关对照，并通过完整既有脚本入口运行；保护真实数值ID。必须记录可见的真机执行链结果，不把离线通过当真机通过。
+- 失败后先回滚原订阅和源码，保留真实抓包指纹、失败模块、影响范围及回滚SHA，真机恢复后再用最小合并版实验；原有功能优先、留单开关回退。案例见 [11:25根因档案](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-1483-1484-recovery-1125) 与 [11:35合并实验](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-wbox-merged-1135)。
