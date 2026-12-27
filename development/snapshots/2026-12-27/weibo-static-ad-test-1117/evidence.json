@@ -1,0 +1,54 @@
+{
+  "status": "published_test_switches_device_validation_pending",
+  "deployment": "dpl_AYJUtRgdZr3HU3vNu257QG9nWeXp",
+  "rollback": "dpl_Dks9JjMk1WBu5RMevKJcqbvYYxkQ",
+  "sha256": "0890bad1bd3b5ed3116e901ffb2500de58e872a2a0de387bd30a7259a588b9e1",
+  "defs": [
+    {
+      "key": "test_weibo_discover_ad_dialog",
+      "label": "测试｜隐藏发现页广告弹窗",
+      "id": "e2tymx47d6",
+      "pages": [
+        "pages/discoverdialog/discoverdialog"
+      ]
+    },
+    {
+      "key": "test_weibo_discover_ad_window",
+      "label": "测试｜隐藏发现页广告窗口",
+      "id": "vortj0z422",
+      "pages": [
+        "pages/cny/cny",
+        "pages/discoverwindow/discoverwindow"
+      ]
+    },
+    {
+      "key": "test_weibo_float_ad_banner",
+      "label": "测试｜隐藏全局悬浮广告横幅",
+      "id": "mqaxh72dt4",
+      "pages": [
+        "pages/banner/banner"
+      ]
+    },
+    {
+      "key": "test_weibo_interactive_splash",
+      "label": "测试｜隐藏互动开屏广告",
+      "id": "a7hyx4xtgc",
+      "pages": [
+        "pages/index/index"
+      ]
+    }
+  ],
+  "tests": {
+    "realResponsesUnchanged": 93,
+    "unrelatedRequests": 326,
+    "syntheticPositive": 29,
+    "syntheticNegative": 44,
+    "switchCombinations": 16,
+    "idempotence": 16,
+    "onlineTotal": 60,
+    "onlineUnchanged": 59,
+    "actualPositiveTargetHAR": 0
+  },
+  "source": "Weibo 16.12.3 static IPA audit; 1480/1481/1482 HAR",
+  "publishedAt": "2026-12-27T11:17:42+08:00"
+}

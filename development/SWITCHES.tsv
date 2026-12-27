@@ -223,3 +223,8 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 10:45	3.5.4(1028)	weibo_detail_photo_quarter	false	微博正文单图缩至原来的四分之一（实验）
 
 09c434a63412762ff643655df0de4ec12d545752	weibo-profile-compat.plugin	2026-12-27 11:07	3.5.4(1028)	weibo_boot_realtime_ad	true	屏蔽开屏实时广告（独立空响应）
+
+1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_discover_ad_dialog	true	测试｜隐藏发现页广告弹窗
+1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_discover_ad_window	true	测试｜隐藏发现页广告窗口
+1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_float_ad_banner	true	测试｜隐藏全局悬浮广告横幅
+1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_interactive_splash	true	测试｜隐藏互动开屏广告
