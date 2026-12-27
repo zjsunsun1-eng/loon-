@@ -1,5 +1,5 @@
 {
-  "status": "published_test_switches_device_validation_pending",
+  "status": "failed_rolled_back",
   "deployment": "dpl_AYJUtRgdZr3HU3vNu257QG9nWeXp",
   "rollback": "dpl_Dks9JjMk1WBu5RMevKJcqbvYYxkQ",
   "sha256": "0890bad1bd3b5ed3116e901ffb2500de58e872a2a0de387bd30a7259a588b9e1",
@@ -52,5 +52,6 @@
   "source": "Weibo 16.12.3 static IPA audit; 1480/1481/1482 HAR",
   "publishedAt": "2026-12-27T11:17:42+08:00",
   "archive": "development/snapshots/2026-12-27/weibo-static-ad-test-1117",
-  "next": "Only promote each test switch after actual HAR trigger and true-device confirmation; otherwise close independently."
+  "next": "Only promote each test switch after actual HAR trigger and true-device confirmation; otherwise close independently.",
+  "supersededBy": "development/snapshots/2026-12-27/weibo-1483-1484-recovery-1125"
 }

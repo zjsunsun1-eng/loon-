@@ -228,3 +228,8 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_discover_ad_window	true	测试｜隐藏发现页广告窗口
 1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_float_ad_banner	true	测试｜隐藏全局悬浮广告横幅
 1ad8e071b6a0aa3f4ab560b3c4dd4647123a01a2	weibo-profile-compat.plugin	2026-12-27 11:17	3.5.4(1028)	test_weibo_interactive_splash	true	测试｜隐藏互动开屏广告
+
+8689714046422349035ca7522c81a7dd80ef67a1	weibo-profile-compat.plugin	2026-12-27 11:25	3.5.4(1028)	test_weibo_discover_ad_dialog	false	已撤回：原生rewrite与现有脚本冲突（非正式开关）
+8689714046422349035ca7522c81a7dd80ef67a1	weibo-profile-compat.plugin	2026-12-27 11:25	3.5.4(1028)	test_weibo_discover_ad_window	false	已撤回：原生rewrite与现有脚本冲突（非正式开关）
+8689714046422349035ca7522c81a7dd80ef67a1	weibo-profile-compat.plugin	2026-12-27 11:25	3.5.4(1028)	test_weibo_float_ad_banner	false	已撤回：原生rewrite与现有脚本冲突（非正式开关）
+8689714046422349035ca7522c81a7dd80ef67a1	weibo-profile-compat.plugin	2026-12-27 11:25	3.5.4(1028)	test_weibo_interactive_splash	false	已撤回：原生rewrite与现有脚本冲突（非正式开关）

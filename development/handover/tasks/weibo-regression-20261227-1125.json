@@ -1,0 +1,44 @@
+{
+  "status": "published_recovery_device_230_pending",
+  "failure": "new native response rewrite bypassed existing script on profile and comment endpoints",
+  "failedDeployment": "dpl_AYJUtRgdZr3HU3vNu257QG9nWeXp",
+  "rollback": "dpl_Dks9JjMk1WBu5RMevKJcqbvYYxkQ",
+  "deployment": "dpl_7WyeHtvVkDycpewJa7VQFH82qMwf",
+  "sha256": "100e5e87d8917c22c99ed120c2406182da246cd7b3aa89cfcb5ff998a0699823",
+  "har1483": {
+    "requests": 75,
+    "sha256": "10b66499293461921305f1d54163c97839efee3dedd15af21b379ef98940c815",
+    "scriptAbsent": [
+      25,
+      40,
+      54
+    ],
+    "videoAd": [
+      24,
+      53
+    ]
+  },
+  "har1484": {
+    "requests": 178,
+    "sha256": "baeb1f6eddd6d79d7a5e658ab65305397cd97eaf2923f108a30ca065d63186f8",
+    "adRemoved": [
+      19,
+      59,
+      109,
+      132
+    ],
+    "samePostAdRetained": [
+      156
+    ]
+  },
+  "test": {
+    "realResponses": 44,
+    "removed": 6,
+    "unchanged": 38,
+    "idempotent": 44,
+    "negative": 8,
+    "online": 60,
+    "otherUnchanged": 59
+  },
+  "archive": "development/snapshots/2026-12-27/weibo-1483-1484-recovery-1125"
+}
