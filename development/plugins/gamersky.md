@@ -43,3 +43,7 @@ postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInH
 
 ## 2026-12-25 16:03 北京｜官方通知/专属红点
 用户15:59实包1456（117请求）定位: notification/getUserUnreadNotificationsInfo 的 unreadGSNotificationsCount=1，其他四类与unreadsCount=0，isRedPointVisible=true；notificationPage/index 中 tongZhi_Mulu 的官方通知（gsAppPageName=tongZhi_GuanFang）为单独目录项。新增默认开启 official_notice 独立开关及2条精确native jq，12开关/11 Rewrite/2 Script/3 MitM；仅清官方未读数，只有其余计数明确为0才清公共红点/数字标志；保留其他业务。真实4响应及105项断言通过，余113请求不匹配；WebSocket badgeNotification握手101无帧证据，不阻断。线上旧订阅不变，Vercel dpl_rkPW7BzaB3Rj5HsC26QT4Qe4Gtmw READY，58文件中57 UID不变；插件HTTP全文回读取SHA256一致，旧JS HTTP回读SHA1一致。原版备份及测试 [记录](development/snapshots/2026-12-25/gamersky-official-notice-1603/evidence.json)，关闭开关或回滚旧部署。真机待核，无额外Actions。
+
+
+## 2026-12-27 12:49 版本｜头条轮播 / 游戏频道快捷入口
+12:44上传1485（99请求）#73、12:46上传1486（130请求）#107：2_头条列表 pageIndex=0 首元素 huanDeng，6个子项；其余24条保留。1486 #20：19_游戏列表 pageIndex=0 首元素 wangYe，contentUrl 路径 /zt/channel_navigation/banner_Channel_19_20_20260913165257.html?channelId=19；#15/#24 HTML实有游戏榜单/发售日历/优惠促销/金币预测，#83为304。直接移除父列表元素，无须拦HTML、不会留100点占位。只增 headline_carousel、game_shortcuts 两个默认开关，并入既有列表响应脚本，不增原生响应Rewrite、不抢占旧脚本；旧12开关、Rule/Rewrite/MitM及详情脚本不变。25真实响应、728旧开关逐组对比一致、2912新旧开关组合（48目标删除、2864不变）、18边界测试全过；正式Vercel 12:50:03 READY，63/63线上SHA256回读一致，原62资源仅目标plugin变化，新增版本化列表JS。真机尚待用户反馈。回滚：分别关闭新增开关或恢复上一快照 dpl_6y5V13dnijG1HhWyhi71r5GXiQDQ。 [证据与版本档案](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/gamersky-home-modules-1249)。

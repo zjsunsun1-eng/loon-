@@ -235,3 +235,17 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 8689714046422349035ca7522c81a7dd80ef67a1	weibo-profile-compat.plugin	2026-12-27 11:25	3.5.4(1028)	test_weibo_interactive_splash	false	已撤回：原生rewrite与现有脚本冲突（非正式开关）
 
 896d512479a609a7b24d9f7a135c2b4fe8bbdfc1	weibo-profile-compat.plugin	2026-12-27 11:35	3.5.4(1028)	test_weibo_wbox_combined	true	测试｜隐藏四类广告模块（合并）
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	feed_compat	true	列表压缩兼容（刷新修复）
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	splash	true	去除开屏广告
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	ads	true	去除广告接口
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	related	true	去除文章相关推荐
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	hot	true	去除正在热销
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	gamecard	true	去除文章游戏卡片
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	banner	true	去除推广横幅
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	buy	true	去除购买卡片
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	collection	true	去除全收集工具推广
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	qq	true	去除QQ群推广
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	post_ad	true	去除文章底部及关联广告
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	official_notice	true	去除官方通知及红点
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	headline_carousel	true	隐藏头条顶部轮播
+3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	game_shortcuts	true	隐藏游戏频道快捷入口

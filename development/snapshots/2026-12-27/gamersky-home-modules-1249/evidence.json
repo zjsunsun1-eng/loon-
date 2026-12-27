@@ -1,0 +1,86 @@
+{
+  "realResponses": 25,
+  "articleResponses": 22,
+  "oldSwitchOffComparisons": 728,
+  "bothSwitchesCombinations": 2912,
+  "positiveCombinations": 48,
+  "unchangedCombinations": 2864,
+  "syntheticTests": 18,
+  "actual": [
+    {
+      "file": "1485",
+      "requests": 99,
+      "sha256": "4cb1ccc657ae6fafea8f7ed851f2c27734008f8469cecb39c1d38ca12564a09e",
+      "targets": [
+        {
+          "index": 73,
+          "list": "2_头条列表",
+          "old": 25,
+          "removedType": "huanDeng",
+          "remaining": 24,
+          "script": [
+            "游民列表净化"
+          ],
+          "rewrite": 1
+        }
+      ]
+    },
+    {
+      "file": "1486",
+      "requests": 130,
+      "sha256": "a8ec7c8e1970860972819297b11947f0543c4b4d2ed9866e953e4ee223333ac9",
+      "targets": [
+        {
+          "index": 20,
+          "list": "19_游戏列表",
+          "old": 23,
+          "removedType": "wangYe",
+          "remaining": 22,
+          "script": [
+            "游民列表净化"
+          ],
+          "rewrite": 1
+        },
+        {
+          "index": 107,
+          "list": "2_头条列表",
+          "old": 25,
+          "removedType": "huanDeng",
+          "remaining": 24,
+          "script": [
+            "游民列表净化"
+          ],
+          "rewrite": 1
+        }
+      ]
+    }
+  ],
+  "deploymentId": "dpl_5dmVGvbfNvNwnfWdd4q3pPUgndhn",
+  "previousDeploymentId": "dpl_6y5V13dnijG1HhWyhi71r5GXiQDQ",
+  "verifiedOnlineFiles": 63,
+  "unchangedPriorFiles": 61,
+  "actualReadyAt": "2026-12-27T12:50:03.140+08:00",
+  "trueDevice": "pending",
+  "capture_times": {
+    "1485": "12:44",
+    "1486": "12:46"
+  },
+  "html_evidence": {
+    "capture": "1486",
+    "requests": [
+      15,
+      24
+    ],
+    "status": 200,
+    "captions": [
+      "游戏榜单",
+      "发售日历",
+      "优惠促销",
+      "金币预测"
+    ],
+    "cached304": [
+      83
+    ]
+  }
+}
+
