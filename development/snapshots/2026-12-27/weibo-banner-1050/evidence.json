@@ -1,0 +1,29 @@
+{
+  "capture": 1482,
+  "uploaded_beijing": "2026-12-27 10:46:42",
+  "requests": 79,
+  "bytes": 6907953,
+  "sha256": "bdcd49979025d28ccfcd6e64ca6066cf81d1f103ec09ceccc6669be7ed67f7a4",
+  "entry_zero_based": 20,
+  "raw_group_index": 4,
+  "modified_group_index": 2,
+  "card_types": [
+    143,
+    22
+  ],
+  "tests": {
+    "real": 30,
+    "target_removed": 2,
+    "unchanged": 28,
+    "idempotent": 30,
+    "protective": 18,
+    "rotation": 2,
+    "malformed": 3,
+    "device_banner": false,
+    "device_photo": "user reported no effect, rolled back"
+  },
+  "deployment": "dpl_E5n3ZrbDWMJMRoiXquFozEWYZ8L1",
+  "online": 60,
+  "unchanged": 59,
+  "plugin_sha256": "da3342e136b8d9a83a4caa79e5242eb8279582b52edb56bb799b71638b9337c7"
+}

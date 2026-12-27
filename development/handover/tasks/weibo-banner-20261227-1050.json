@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "weibo-banner-20261227-1050",
+  "plugin": "weibo",
+  "status": "complete",
+  "baseline": "16ff037a1e95392bfb84b87b1b06cb8fb80bc76a",
+  "goal": "真实HAR定位卡片22广告整组并撤销失败缩图",
+  "resources": [
+    "development/snapshots/2026-12-27/weibo-banner-1050",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin"
+  ],
+  "completed": [
+    "30实包回放",
+    "线上60文件回读",
+    "原32开关不变"
+  ],
+  "risks": [
+    "广告真机待验",
+    "IPA全量反查等待原件重新获取"
+  ],
+  "next": "IPA全量模块对照，补证未知模板，不盲删",
+  "updated_at": "2026-12-27T02:50:40Z"
+}
