@@ -1,0 +1,24 @@
+{
+  "capture": 1481,
+  "uploaded_beijing": "2026-12-27 10:34:05",
+  "compare": 1480,
+  "real_response_cases": 12,
+  "combinations": 48,
+  "changed_singles_per_scale": 8,
+  "unchanged_other_per_scale": 4,
+  "half_target": [
+    480,
+    512
+  ],
+  "quarter_target": [
+    240,
+    256
+  ],
+  "quarter_precedence": true,
+  "original_urls_unchanged": true,
+  "device": false,
+  "ready_deployment": "dpl_5pVdxKDk7SnwGyTAbzyEqjLLzZrm",
+  "online_count": 60,
+  "unchanged": 59,
+  "sha256": "43e929c2a002bb173b5590d1012309e4f6ca629bb61d45b10206c6cb570f66e5"
+}

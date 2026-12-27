@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "weibo-photo-20261227-1042",
+  "plugin": "weibo",
+  "status": "complete",
+  "baseline": "f2a05dde586ce2fb4590d03518d630b03b98c188",
+  "resources": [
+    "development/snapshots/2026-12-27/weibo-photo-1042",
+    "Vercel:loon-sunsun/weibo-profile-compat.plugin"
+  ],
+  "goal": "2/3不明显，改1/2和1/4独立档，后者优先",
+  "completed": [
+    "48真实回放组合",
+    "60线上文件校验"
+  ],
+  "risks": [
+    "实际UI真机未验证"
+  ],
+  "next": "同帖开启1/4对照；不显著则不要扩大全局改写",
+  "updated_at": "2026-12-27T02:42:42Z"
+}
