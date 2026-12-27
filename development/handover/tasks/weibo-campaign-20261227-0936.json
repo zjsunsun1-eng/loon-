@@ -2,21 +2,31 @@
   "schema": 1,
   "id": "weibo-campaign-20261227-0936",
   "plugin": "weibo",
-  "owner": "Dot",
-  "status": "in_progress",
+  "owner": null,
+  "status": "complete",
   "baseline": "74dbf39f98b5c70c2d14f7e8aab1c5a903c91474",
   "resources": [
+    "development/snapshots/2026-12-27/weibo-campaign-0937",
     "Vercel:loon-sunsun/weibo-profile-compat.plugin",
-    "Vercel:loon-sunsun/weibo-profile-compat-v202612270936.js",
-    "development/snapshots/2026-12-27/weibo-campaign-20261227-0936"
+    "Vercel:loon-sunsun/weibo-profile-compat-v202612270937.js"
   ],
   "goal": "微博我页轮换活动整模块过滤，保留正常入口",
   "completed": [
-    "09:33:06 HAR 1480 原始/改写结构定位"
+    "原实包与当前结构定位",
+    "215断言",
+    "正式发布",
+    "59 HTTP回读",
+    "单独回滚"
   ],
   "risks": [
-    "真机待验"
+    "真机待确认",
+    "未知其他格式保留"
   ],
-  "next": "实包回放、发布、回读",
-  "updated_at": "2026-12-27T01:36:00Z"
+  "next": "刷新原订阅，反馈真机情况",
+  "updated_at": "2026-12-27T01:38:00Z",
+  "tests": [
+    "development/snapshots/2026-12-27/weibo-campaign-0937/test.cjs",
+    "development/snapshots/2026-12-27/weibo-campaign-0937/evidence.json"
+  ],
+  "last_checkpoint_head": "ca2448bdd4ad8b2057bd74f639cdbfe34368fca6"
 }

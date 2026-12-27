@@ -13,7 +13,7 @@
 |哔哩哔哩漫画净化 2026-12-11 18:17|[正式/现行](https://b-manga-clean.vercel.app/manga.plugin)|[源码](manga.plugin) · [档案](development/plugins/manga.md)|24/24/0/1|phase12 14合成；未证Duo横幅/布局；Duo布局、横幅、付费购买保护|
 |印象笔记净化 2026-12-22 20:39|[正式/现行](https://loon-sunsun.vercel.app/yinxiang.plugin)|[源码](development/snapshots/2026-12-22/yinxiang-mitm-2039/candidate.plugin) · [档案](development/plugins/yinxiang.md)|2/1/1/2|12/22 20:39 63离线、175字段保护、30线上资源回读；智能推荐原生/远端未证；关抓包待真机，根plugin过期|
 |奇游加速器净化 2026-12-23 06:16|[线上候选](https://loon-sunsun.vercel.app/qiyou.plugin)|[源码](qiyou.plugin) · [档案](development/plugins/qiyou.md)|5/7/0/1|12/23 06:16 602真实HAR/672合成；真机待验；热门榜共享接口、客服本地控件可能保留|
-|微博净化 2026-12-24 20:12|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-24/weibo-feed-ad-2012/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|29/22/2/1|首页显式广告5条补漏，57正常项保留，35线上回读；真机待反馈|
+|微博净化 2026-12-27 09:37|[正式/现行](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin)|[源码](development/snapshots/2026-12-27/weibo-campaign-0937/formal.plugin) · [档案](development/plugins/weibo-detail-ad.md)|32/23/2/1|轮换整卡真实回放，215断言、59资源回读；真机待反馈|
 
 |菜鸟净化 2026-12-23 22:03|[正式/现行](https://loon-sunsun.vercel.app/cainiao.plugin)|[源码](cainiao.plugin) · [档案](development/plugins/cainiao.md)|14/20/0/3|Dot极简真机对比通过，22:03正式转正，规则不改|
 
@@ -155,3 +155,8 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 
 
 - 2026-12-25 12:20 北京：用户要求合并自研 V2.1 与 QUIC 对照 V2，在插件 `#!date` 字段直接显示北京时间到分钟（不只在描述中）。原订阅升级 V2.2，所有脚本字节和开关保留，单域 QUIC Rule 与 HTTP 响应头 Rewrite 合并，后者单独参数控制；Loon文档未规定Rule使用Argument，故QUIC Rule固定在合并插件中，不虚称开关可禁用该Rule。旧辅助订阅可关闭，仍保留旧文件回滚。线上48资源仅一个plugin改变，HTTP200读回及SHA吻合；待关闭抓包真机诊断。无Actions。
+
+
+## 2026-12-27 09:37 北京｜微博「我」页轮换活动整卡
+09:33:06 上传 HAR 1480（11,209,668 bytes，169请求），09:32:20.364 原始 profile/me HTTP200，13项，六张 mine/card5；现行实际脚本改写后4项（个人资料＋WBTI、年度报告、跨年三卡）。IPA 16.12.3未砸壳的资源中 emodel-mytab.json 辅助识别模板，实包证实，不屏蔽整个账户接口。新增默认开启 weibo_profile_campaign：仅已证实 mine/card5、grid、组件三段、活动图片资源路径、同一活动链接在标题/主体/脚钮中一致；不依赖中文标题，不触及独立 AI/星宝开关。原包4张新判据命中（电竞旧规则已删），其余两张仍由旧推广规则处理；实机已处理响应三卡→0、账号资料保留。原始与当前各32个旧开关组合、关闭开关逐字节等价、幂等、边界、VM 共215断言。7份评论正常发生旧逻辑改写，未有确认的广告漏出证据，不改详情/评论。32开关、23 Rewrite、2 Script、1 MitM，正式订阅原地址不变。生产 dpl_DYcVtLBFYJzNDC3HNz3B5td2mAua READY，59/59 HTTP200实际字节匹配，57原非目标文件UID和字节完全不变；新脚本带版本参数；真机待反馈。旧版单文件回滚 development/snapshots/2026-12-27/weibo-campaign-0937/formal-before.plugin，旧部署 dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm（其他插件更新后不得整站回滚）。原始HAR、IPA和私人资料不提交。
+[源码、完整回放与回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-campaign-0937)。

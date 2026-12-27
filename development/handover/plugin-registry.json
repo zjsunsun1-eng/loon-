@@ -1444,19 +1444,19 @@
     {
       "id": "weibo",
       "name": "微博净化",
-      "date": "2026-12-24 20:12",
-      "version": "2026-12-24 20:12",
+      "date": "2026-12-27 09:37 北京时间",
+      "version": "2026-12-27 09:37",
       "formal_url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
-      "source": "development/snapshots/2026-12-24/weibo-feed-ad-2012/formal.plugin",
-      "git_blob": "480bef05b26e360ddb3fadfd62d6b50e1aaa10dc",
-      "sha256": "12b40969c23e896bb507074d8dd9e7ae120c253775b2b5803d7bc5e703c7ead0",
-      "source_last_commit": "1d49970199882b9f80295f4551e5ea21f134db96",
+      "source": "development/snapshots/2026-12-27/weibo-campaign-0937/formal.plugin",
+      "git_blob": "8e0b4c1c59807a4936d1584cdbebaddc05877504",
+      "sha256": "dbd7081b1d9192a7fb56cec265bb7982765159f35909bc23b29a343f9971ab4e",
+      "source_last_commit": null,
       "dependencies": [
         "development/snapshots/2026-12-22/weibo-detail-2150/candidate.js",
-        "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js"
+        "development/snapshots/2026-12-27/weibo-campaign-0937/weibo-profile-compat-v202612270937.js"
       ],
       "dependency_reference_urls": [
-        "https://loon-sunsun.vercel.app/weibo-profile-compat.js?v=202612221810",
+        "https://loon-sunsun.vercel.app/weibo-profile-compat-v202612270937.js?v=202612270937",
         "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup-v202612222150.js?v=202612222150"
       ],
       "dossier": "development/plugins/weibo-detail-ad.md",
@@ -1552,6 +1552,11 @@
           "declaration": "weibo_post_store = switch,true,tag=隐藏帖子下方作者橱窗（实验）"
         },
         {
+          "key": "weibo_detail_goods_ad",
+          "default": true,
+          "declaration": "weibo_detail_goods_ad = switch,true,tag=隐藏正文下方橱窗热卖商品推荐整卡"
+        },
+        {
           "key": "weibo_robot_summary",
           "default": true,
           "declaration": "weibo_robot_summary = switch,true,tag=隐藏评论列表中的罗伯特总结卡片（实验）"
@@ -1575,6 +1580,16 @@
           "key": "weibo_profile_ai_companion",
           "default": true,
           "declaration": "weibo_profile_ai_companion = switch,true,tag=隐藏「我」页AI角色伴聊推广卡"
+        },
+        {
+          "key": "weibo_profile_star_baby",
+          "default": true,
+          "declaration": "weibo_profile_star_baby = switch,true,tag=隐藏「我」页微博星宝整卡"
+        },
+        {
+          "key": "weibo_profile_campaign",
+          "default": true,
+          "declaration": "weibo_profile_campaign = switch,true,tag=隐藏「我」页轮换活动整卡"
         },
         {
           "key": "weibo_profile_promo",
@@ -1607,20 +1622,20 @@
           "declaration": "detail_ad = switch,true,tag=去掉正文与评论间广告（实验）"
         }
       ],
-      "rewrite_count": 22,
+      "rewrite_count": 23,
       "script_count": 2,
       "rule_count": 0,
       "mitm": [
         "api.weibo.cn"
       ],
-      "test_evidence": "development/snapshots/2026-12-24/weibo-feed-ad-2012/evidence.json",
-      "validation": "20:07原始HAR 316请求、5推荐响应，新增删5、57幸存项保持、38次jq调用通过；35线上文件全匹配，34非目标不变；真机待反馈",
-      "known_issues": "未知其他类型保留；热评实样尚未出现；不要使用根旧版",
+      "test_evidence": "development/snapshots/2026-12-27/weibo-campaign-0937/evidence.json",
+      "validation": "1480 上传09:33:06；三张残留真实回放3→0，215断言通过，59线上资源回读，57非目标不变，真机待确认",
+      "known_issues": "未知结构保留，未复现详情广告漏出；真机待观察。勿使用根旧版",
       "protect": "顶部搜索导航、正常正文视频、评论、交互与身份",
       "historical_test_url": "https://loon-weibo-detail-test.vercel.app/weibo-detail-ad-v4.plugin",
       "release_status": "production_direct_maintenance_pending_device_feedback",
-      "rollback": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
-      "rollback_evidence": "development/snapshots/2026-12-24/weibo-feed-ad-2012/README.md",
+      "rollback": "dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm",
+      "rollback_evidence": "development/snapshots/2026-12-27/weibo-campaign-0937/README.md",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "dependency_integrity": [
         {
@@ -1629,19 +1644,19 @@
           "blob": "157a14a0ea7f7fed61f42acdbe7c85cd4f60a8aa"
         },
         {
-          "path": "development/snapshots/2026-12-22/weibo-profile-1810/candidate.js",
-          "sha256": "01528fb82e753676c6c83f3b8bed2f82d5cbeec6bf66ca815777a38ad14468af",
-          "blob": "f472a2ab366fa529f40c8a72c2274131176d9841"
+          "path": "development/snapshots/2026-12-27/weibo-campaign-0937/weibo-profile-compat-v202612270937.js",
+          "sha256": "e5f6f9ec1009d167276c59261951ddeaa1667d881b22ba5e5c972db6d6f73881",
+          "blob": "cbd18e9faa6ebe2f0992332bf3f8b776ed1ed2aa"
         }
       ],
-      "rollback_file": "development/snapshots/2026-12-24/weibo-feed-ad-2012/formal-before.plugin",
+      "rollback_file": "development/snapshots/2026-12-27/weibo-campaign-0937/formal-before.plugin",
       "rollback_note": "优先仅替换目标文件，不整站回滚",
       "previous_formal": {
-        "version": "2026-12-23 13:52",
-        "source": "development/snapshots/2026-12-23/weibo-comment-guide-1352/formal.plugin",
-        "git_blob": "72dd802dc6cf1ad9d534ae0adbab910b4c8742fe",
-        "sha256": "4ef47eaa2259dbe2442a8fc2d3c058272db2c42cd50d718f137fb2cb6752ccdb",
-        "deployment": "dpl_8wPt8pbMosj6VaSZLpD93C7Dohic",
+        "version": "2026-12-24 22:06",
+        "source": "development/snapshots/2026-12-24/weibo-goods-star-2206/formal.plugin",
+        "git_blob": "575c0dcc379b9c34e5726de24c31830f6f654fa8",
+        "sha256": "f1f10696ef35fbf59be07dffc7fd039372c35535793a52ea10be0a91a3f9ee7c",
+        "deployment": "dpl_J6mj5ZnoDJkaHZgNkqK5nvZwSMQm",
         "source_last_commit": null
       },
       "previous_test": {
