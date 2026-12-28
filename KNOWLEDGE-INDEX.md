@@ -58,3 +58,5 @@ V1抓包时广告消失，非抓包仍有、个别视频慢；1448实包实证24
 - 2026-12-25 11:25 腾讯视频：原svv MitM无改善，1451实包所有51条i.video接口有QUIC宣告，替换原辅助诊断为仅该域QUIC回退；不改V2正文/媒体。关闭抓包待真机，禁用诊断可回滚。[档案](development/case-studies/txvideo-independent-2026-12-25/README.md)。
 
 - **2026-12-28 汉堡王与 Hey Surge 模块研究**：[汉堡王动态/静态响应](development/third-party-research/2026-12-28-burgerking-hey/BURGERKING.md)｜[Hey 13入口研究](development/third-party-research/2026-12-28-burgerking-hey/HEY.md)｜[来源及SHA](development/third-party-research/2026-12-28-burgerking-hey/PROVENANCE.json)｜[独立合成测试](development/third-party-research/2026-12-28-burgerking-hey/contract.test.cjs)。未改订阅，真机待证。
+
+- **2026-12-28 霸王茶姬 CHAGEE**：[三端配置、装修 DSL、多层 JSON、共享网关与布局保护](development/third-party-research/2026-12-28-chagee/README.md)｜[来源](development/third-party-research/2026-12-28-chagee/PROVENANCE.json)｜[独立14/14合成测试](development/third-party-research/2026-12-28-chagee/contract.test.cjs)。仅研究，不改订阅、不部署。

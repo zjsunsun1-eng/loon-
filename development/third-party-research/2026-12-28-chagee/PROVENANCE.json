@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-28",
+  "source": {
+    "repo": "xingjiu29/CHAGEE",
+    "commit": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+    "license": null,
+    "files": [
+      {
+        "path": "CHAGEE.js",
+        "git_blob": "5b5402f421fb0256e3092aae2225b8c81daa0765",
+        "bytes": 12452
+      },
+      {
+        "path": "CHAGEE.plugin",
+        "git_blob": "2ad10109d3cf7c3378c603cb13dc866e38678211",
+        "bytes": 2163
+      },
+      {
+        "path": "CHAGEE.sgmodule",
+        "git_blob": "a4fa1cc6bfdfc60e08886c2aaa405fca3cf5dec4",
+        "bytes": 2155
+      },
+      {
+        "path": "CHAGEE.snippet",
+        "git_blob": "28562f998bbb02058e45cb8ffdd490488e460005",
+        "bytes": 1613
+      },
+      {
+        "path": "README.md",
+        "git_blob": "8fbc6a9bb66dbb1ab79da93b3c941f6dde6914e4",
+        "bytes": 8
+      }
+    ]
+  },
+  "scope": "Static study; no copying or executing upstream code, no production subscription changes; independent synthetic tests 14/14."
+}
