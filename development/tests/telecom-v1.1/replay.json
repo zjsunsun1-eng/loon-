@@ -1,0 +1,57 @@
+{
+  "original_ipa": {
+    "file": "CtClient_14.0.0.ipa",
+    "size": 564681458,
+    "md5": "a68f33d51ec66e6a2be2d9d9e19b8e6c",
+    "sha256": "3ccd98cab4e2ff9b9b88f465efc151d44b33b2cb85021ec57d32be5b1e3a729c",
+    "entries": 6211,
+    "bundle": "CtClient",
+    "cryptid": 1,
+    "frameworks_cryptid_1": [
+      "ESPopupScheduler",
+      "ESPopupsManager",
+      "ESSafeProtector",
+      "GMEncryption",
+      "CryptoSwift",
+      "MiniProgram"
+    ],
+    "shelling": false,
+    "ipa_edited": false
+  },
+  "har": {
+    "name": "1495_1798441781610.har",
+    "uploaded_beijing": "2026-12-28 15:10:54",
+    "entries": 68,
+    "ad_matches": [
+      12,
+      13,
+      48,
+      49
+    ],
+    "nonmatching": 64
+  },
+  "captured_wgt": {
+    "sha256": "bb73efb91117e47f857944725e49e80adc7921c66e6f9dacd4f0313d32305671",
+    "size": 1096633,
+    "zip_entries": 93,
+    "normal_resource_refs": 24,
+    "normal_refs_matched": 0,
+    "normal_ui_examples": [
+      "首页",
+      "查询办理",
+      "星播客"
+    ],
+    "conclusion": "w.189.cn shared with normal icons; broad domain rule rejected"
+  },
+  "rule": {
+    "method": "GET",
+    "regex": "^https:\\/\\/w\\.189\\.cn\\/bigdata\\/2026\\/(?:9\\/7\\/(?:111788747678290374\\.png|111788747673073249\\.jpg)|7\\/3\\/(?:111783047495993931\\.png|111783047491788484\\.jpg))(?:\\?.*)?$",
+    "mitm": [
+      "w.189.cn"
+    ],
+    "rule_count": 0,
+    "rewrites": 1,
+    "scripts": 0
+  },
+  "device": "pending"
+}

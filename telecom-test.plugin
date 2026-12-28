@@ -1,11 +1,14 @@
-#!name = 测试 电信净化V1.0
-#!desc = 无MITM单域验证版。仅拦截本次抓包中承载芒果TV、喜马拉雅推广图片的w.189.cn。可能影响此域其他图片，若有异常关闭本插件。未验证弹窗壳体消失；不改登录、套餐、查账、充值、支付或应用配置。
+#!name = 测试 电信净化V1.1
+#!desc = 原版IPA及15:10抓包确认后，撤销整域拦截，仅对已确认的两组推广弹窗4张图片返回1×1图；保护同域正常图标。仅图片域MITM，不改任何业务接口。弹窗壳体与其他新素材待真机验证。
 #!author = 孙孙
 #!homepage = https://github.com/zjsunsun1-eng/loon-
 #!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/ChinaTetlcom.png
 #!tag = 测试,去广告
-#!date = 2026-12-28 15:31
+#!date = 2026-12-28 15:38
 #!loon_version = 3.5.5(1037)
 
-[Rule]
-DOMAIN,w.189.cn,REJECT
+[Rewrite]
+request if ${url} ~= /^https:\/\/w\.189\.cn\/bigdata\/2026\/(?:9\/7\/(?:111788747678290374\.png|111788747673073249\.jpg)|7\/3\/(?:111783047495993931\.png|111783047491788484\.jpg))(?:\?.*)?$/ && ${request.method} == "GET" then reject_img(200) with tag="精确移除两组推广图"
+
+[MitM]
+hostname = w.189.cn
