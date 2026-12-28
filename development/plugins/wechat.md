@@ -35,3 +35,7 @@ HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众�
 
 ## 2026-12-28 21:53 北京｜V1.1 图标专项
 用户反馈图标未正确显示。原 512 URL 确认与 Apple 官方 App Store Lookup com.tencent.xin ID414478124 相同，实际为绿底白双气泡；不猜手机原因。改为同一 Apple 官方资源1024×1024 PNG，直接托管现有 Vercel，版本化新URL消除外链/cache风险。仅插件头部版本/时间/图标修改，原 [Argument]/[Script]/[Mitm] 字节一致，JS SHA256 89e698d151de8b36f931600b84badce4a5149324bcc2663da426c4c86bfc2503 不变。原图标来源 https://apps.apple.com/cn/app/id414478124；新图标 SHA256 b225bb5e9d626e0000d3e37784042e8556e90239dcd1f2bc378637e23296dd41；未生成图标，真机图标显示待验证。
+
+
+## 2026-12-28 21:57 北京｜V1.1真机抓包命中
+1501_1798466092542.har 于21:57:39上传，76,980,552 bytes，SHA256 e555147cd29cf69ce8e2aa70474797e53f0541a68a0388ca70e3b968e2e87aca，1125条请求。原生公众号/s 211和587均HTTP200并进入「微信公众号界面净化」Response Script，modifiedResponse true、各含1份data-loon-wechat-ui-v1及10组CSS；无竞争Rewrite。正常 #js_content、点赞/评论/分享及原底栏节点仍在，CSP头存在，127次监控及12次相关搜索仍由旧规则拦截，未改支付接口。真机**执行链**已成功，不能据此断言所有目标视觉消失。V1.1 Vercel 生产 dpl_FKLUZvDTXdJdGF8NCmCDqCethJeW，67项部署源文件 SHA核对通过；新插件与1024图标线上实际字节验证，旧65资源UID不变，Actions0。原始HAR仅用户私有Drive，不写公开仓库。

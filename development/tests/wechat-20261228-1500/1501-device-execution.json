@@ -1,0 +1,24 @@
+{
+  "upload_beijing": "2026-12-28 21:57:39",
+  "size_bytes": 76980552,
+  "sha256": "e555147cd29cf69ce8e2aa70474797e53f0541a68a0388ca70e3b968e2e87aca",
+  "requests": 1125,
+  "article_indices": [
+    211,
+    587
+  ],
+  "script": "微信公众号界面净化",
+  "modified_responses": 2,
+  "style_marker_per_response": 1,
+  "css_switches_each": 10,
+  "normal_article_and_interaction_nodes_preserved": true,
+  "old_script_conflict": false,
+  "real_device_execution_verified": true,
+  "visual_result": "awaiting user confirmation",
+  "icon_deployment": "dpl_FKLUZvDTXdJdGF8NCmCDqCethJeW",
+  "icon_asset_dimensions": "1024×1024",
+  "icon_sha256": "b225bb5e9d626e0000d3e37784042e8556e90239dcd1f2bc378637e23296dd41",
+  "deployment_source_files_verified": 67,
+  "previous_unchanged_uids": 65,
+  "actions": 0
+}
