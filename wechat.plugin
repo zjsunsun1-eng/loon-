@@ -1,7 +1,7 @@
-#!name=微信净化V1.1
-#!date=2026-12-28 21:53 北京时间
+#!name=微信净化V1.2
+#!date=2026-12-28 22:04 北京时间
 #!author=The Last of Us
-#!desc=V1.1 2026-12-28 21:53 北京时间｜10项独立开关，公众号完整HTML显示层净化；不改聊天、支付、正文及普通互动。小程序卡片默认关闭。真机待验。
+#!desc=V1.2 2026-12-28 22:04 北京时间｜12项独立开关；新增如风公众号广告宣传和头条回顾的精确正文区域清理；公众号完整HTML范围，保留正常文章和互动。真机待验。
 #!icon=https://loon-sunsun.vercel.app/wechat-icon-v1.1.png
 #!loon_version=3.5.4(1028)
 
@@ -26,8 +26,12 @@ wx_reply_guide = switch,true,tag=隐藏评论回复引导
 
 wx_input_guide = switch,true,tag=隐藏评论输入提示气泡
 
+wx_author_promo = switch,true,tag=隐藏如风公众号顶部及直播二维码宣传
+
+wx_author_recap = switch,true,tag=隐藏如风公众号近期头条回顾
+
 [Script]
-response if (${wx_album} == true || ${wx_ai} == true || ${wx_related} == true || ${wx_more} == true || ${wx_reward} == true || ${wx_mini} == true || ${wx_ads} == true || ${wx_identity} == true || ${wx_reply_guide} == true || ${wx_input_guide} == true) && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/s(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/wechat-ui-v1.0.js", {${wx_album}, ${wx_ai}, ${wx_related}, ${wx_more}, ${wx_reward}, ${wx_mini}, ${wx_ads}, ${wx_identity}, ${wx_reply_guide}, ${wx_input_guide}}) with tag="微信公众号界面净化", timeout=20, requires_body=true
+response if (${wx_album} == true || ${wx_ai} == true || ${wx_related} == true || ${wx_more} == true || ${wx_reward} == true || ${wx_mini} == true || ${wx_ads} == true || ${wx_identity} == true || ${wx_reply_guide} == true || ${wx_input_guide} == true || ${wx_author_promo} == true || ${wx_author_recap} == true) && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/s(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/wechat-ui-v1.2.js", {${wx_album}, ${wx_ai}, ${wx_related}, ${wx_more}, ${wx_reward}, ${wx_mini}, ${wx_ads}, ${wx_identity}, ${wx_reply_guide}, ${wx_input_guide}, ${wx_author_promo}, ${wx_author_recap}}) with tag="微信公众号界面净化", timeout=20, requires_body=true
 
 [Mitm]
 hostname = mp.weixin.qq.com

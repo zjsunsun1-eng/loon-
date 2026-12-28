@@ -1,0 +1,17 @@
+{
+  "capture": "1501",
+  "same_article_device_feedback": "22:04 all platform modules still present; CSS execution not UI effect",
+  "real_requests": 1125,
+  "modified": 2,
+  "unmodified": 1123,
+  "author_ranges_each": 11,
+  "normal_images_preserved": 6,
+  "promotion_links_removed": 6,
+  "assertions": 58494,
+  "combos": 4096,
+  "ai_gate_matches_each": 1,
+  "ordinary_album_display_link_fields_cleared": 2,
+  "previous_deployment": "dpl_FKLUZvDTXdJdGF8NCmCDqCethJeW",
+  "device": "not yet verified",
+  "expanded_mitm": false
+}
