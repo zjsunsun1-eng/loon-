@@ -1,0 +1,16 @@
+#!name=Safari 谷歌搜索修复
+#!desc=V1.0｜2026-12-29 07:06 北京时间｜修复 Safari 搜索：精确匹配 www.google.cn/search 的 HTTPS GET 请求原生302跳转至 www.google.com/search，完整保留查询参数；继承现有谷歌分流，不改DNS、其他插件或网页内容。
+#!author=The Last of Us
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/4a/12/9b4a12c2-7ea9-9e38-4d4f-f1342b310519/safariCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+#!system=ios,ipados
+#!loon_version=3.5.4(1028)
+#!date=2026-12-29 07:06 北京时间
+
+[Argument]
+fix_safari_google_search = switch,true,type=boolean,tag=修复Safari谷歌搜索,desc=关闭即恢复原搜索路径；不更改系统DNS或谷歌分流规则
+
+[Rewrite]
+request if ${fix_safari_google_search} == true && ${request.method} == "GET" && ${url} ~= /^https:\/\/www\.google\.cn(\/search(?:\?[^#]*)?)$/ as route then redirect(302, "https://www.google.com${route.1}")
+
+[MitM]
+hostname = www.google.cn

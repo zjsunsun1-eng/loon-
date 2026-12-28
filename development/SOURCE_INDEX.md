@@ -263,3 +263,7 @@ V6新增默认开关“开屏即时空响应（实验V6）”；原生Rewrite re
 [源码与回归](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-module-1002).
 
 - 2026-12-28 17:21 游民星空找游戏推荐页：独立开关及精确列表脚本，`gamersky-feed-v202612281721.js`，实际17:18抓包定位。具体证据见 [归档](snapshots/2026-12-28/gamersky-game-library-1721/evidence.json)。
+
+## 2026-12-29 07:06 北京｜Safari 谷歌搜索修复 V1.0 已正式发布：只对 HTTPS GET www.google.cn/search 及其参数原样作302跳转至 www.google.com；1独立默认开关、1 Rewrite、0 Script、1精确MitM，不改DNS/策略。06:40:11私有HAR29条直接读取，旧目标304/GEOIP直连且无rewrite，79离线断言（1/29目标、28未变），69/69线上HTTP200及SHA1/SHA256均一致、68旧资产原字节不变；真机尚未验证，关闭或删除本独立插件回滚。部署 dpl_BeqTVta1aYtLPhbGjktXHGQ7JPd2 READY，正式URL https://loon-sunsun.vercel.app/safari-google-search.plugin 。
+
+[完整档案](plugins/safari-google-search.md)

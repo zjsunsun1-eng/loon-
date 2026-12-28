@@ -3,9 +3,9 @@
   "id": "safari-google-search-20261229",
   "plugin": "safari-google-search",
   "owner": "dot",
-  "status": "active",
+  "status": "complete",
   "baseline": "8e78176d87a4167e3258ea64dc57ba8830165d0b",
-  "last_checkpoint_head": "8e78176d87a4167e3258ea64dc57ba8830165d0b",
+  "last_checkpoint_head": "83402e8aae988788f13a66258ed69e935f6929f4",
   "resources": [
     "PLUGIN-REGISTRY.md",
     "development/API.md",
@@ -23,17 +23,31 @@
     "safari-google-search.plugin"
   ],
   "goal": "Safari Google 搜索精确302修复，独立插件V1.0及验证正式订阅",
-  "completed": [],
-  "tests": [],
-  "risks": [],
-  "next": "完成离线测试及Vercel原68资源不变发布",
-  "updated_at": "2026-12-28T23:04:52.310Z",
+  "completed": [
+    "2026-12-29 07:06 北京｜Safari 谷歌搜索修复 V1.0 已正式发布：只对 HTTPS GET www.google.cn/search 及其参数原样作302跳转至 www.google.com；1独立默认开关、1 Rewrite、0 Script、1精确MitM，不改DNS/策略。06:40:11私有HAR29条直接读取，旧目标304/GEOIP直连且无rewrite，79离线断言（1/29目标、28未变），69/69线上HTTP200及SHA1/SHA256均一致、68旧资产原字节不变；真机尚未验证，关闭或删除本独立插件回滚。部署 dpl_BeqTVta1aYtLPhbGjktXHGQ7JPd2 READY，正式URL https://loon-sunsun.vercel.app/safari-google-search.plugin 。"
+  ],
+  "tests": [
+    "79 assertions PASS",
+    "69 resources HTTP200 and SHA1/SHA256 exact",
+    "1/29 target and 28 unchanged"
+  ],
+  "risks": [
+    "Native Loon/iOS validation pending; browser cache before network remains possible"
+  ],
+  "next": "无开发阻塞；等待用户真机验证",
+  "updated_at": "2026-12-28T23:08:15.895Z",
   "events": [
     {
       "action": "claim",
       "actor": "dot",
       "head": "8e78176d87a4167e3258ea64dc57ba8830165d0b",
       "at": "2026-12-28T23:04:52.310Z"
+    },
+    {
+      "action": "complete",
+      "actor": "dot",
+      "head": "83402e8aae988788f13a66258ed69e935f6929f4",
+      "at": "2026-12-28T23:08:15.895Z"
     }
   ]
 }

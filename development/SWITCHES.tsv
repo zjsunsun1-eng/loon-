@@ -249,3 +249,4 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	official_notice	true	去除官方通知及红点
 3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	headline_carousel	true	隐藏头条顶部轮播
 3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	game_shortcuts	true	隐藏游戏频道快捷入口
+8e78176d87a4167e3258ea64dc57ba8830165d0b	safari-google-search.plugin	2026-12-29 07:06 北京时间	3.5.4(1028)	fix_safari_google_search	true	修复Safari谷歌搜索
