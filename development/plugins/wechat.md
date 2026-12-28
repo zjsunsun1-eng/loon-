@@ -31,3 +31,7 @@
 HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众号完整HTML及对应渲染JS；10独立开关，1 Response Script、1 MitM，采用现有 style-src 允许的CSS，不绕过CSP，不改聊天、支付、普通互动。811实包仅2正文变更、809不变；14,147 JS断言、1024静态选择器组合通过，真机未验。旧实验保留，停用旧测试插件避免同一/s脚本抢占。小程序卡片默认关闭。源码与脱敏证据：[开发与回滚](../tests/wechat-20261228-1500/README.md)。正式订阅 https://loon-sunsun.vercel.app/wechat.plugin 待实际部署核验。
 
 正式上线验收：Vercel 生产 dpl_5ykyGokhMpDmu4qdjJuS2ZmXbDED，66/66线上资源字节与预期一致，其中64项原资源不变，2项新增；GitHub Actions 0，Hobby 免费，真机待确认。[部署凭证](../tests/wechat-20261228-1500/online-verified.json)。
+
+
+## 2026-12-28 21:53 北京｜V1.1 图标专项
+用户反馈图标未正确显示。原 512 URL 确认与 Apple 官方 App Store Lookup com.tencent.xin ID414478124 相同，实际为绿底白双气泡；不猜手机原因。改为同一 Apple 官方资源1024×1024 PNG，直接托管现有 Vercel，版本化新URL消除外链/cache风险。仅插件头部版本/时间/图标修改，原 [Argument]/[Script]/[Mitm] 字节一致，JS SHA256 89e698d151de8b36f931600b84badce4a5149324bcc2663da426c4c86bfc2503 不变。原图标来源 https://apps.apple.com/cn/app/id414478124；新图标 SHA256 b225bb5e9d626e0000d3e37784042e8556e90239dcd1f2bc378637e23296dd41；未生成图标，真机图标显示待验证。

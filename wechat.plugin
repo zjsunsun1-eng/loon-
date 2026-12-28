@@ -1,8 +1,8 @@
-#!name=微信净化V1.0
-#!date=2026-12-28 21:45 北京时间
+#!name=微信净化V1.1
+#!date=2026-12-28 21:53 北京时间
 #!author=The Last of Us
-#!desc=V1.0 2026-12-28 21:45 北京时间｜10项独立开关，公众号完整HTML显示层净化；不改聊天、支付、正文及普通互动。小程序卡片默认关闭。真机待验。
-#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+#!desc=V1.1 2026-12-28 21:53 北京时间｜10项独立开关，公众号完整HTML显示层净化；不改聊天、支付、正文及普通互动。小程序卡片默认关闭。真机待验。
+#!icon=https://loon-sunsun.vercel.app/wechat-icon-v1.1.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
