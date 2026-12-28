@@ -1,0 +1,220 @@
+{
+  "checked_at": "2026-12-28",
+  "sources": [
+    {
+      "repo": "xingjiu29/BurgerKing",
+      "commit": "de0984c0dc9d88f0cb722208411e361564b06d3f",
+      "license": null,
+      "files": [
+        {
+          "path": "BurgerKing.js",
+          "git_blob": "76bd0a057257546ea6a46e567a9a8bac76b22e71",
+          "bytes": 10116
+        },
+        {
+          "path": "BurgerKing.plugin",
+          "git_blob": "cad5466e8ee0e025234081457a614ce91df6b3b9",
+          "bytes": 2381
+        }
+      ]
+    },
+    {
+      "repo": "Hey-sayiwanna/Surge-Modules",
+      "commit": "5961a6527609f55d75858fa5eab62b2459f58261",
+      "license": null,
+      "files": [
+        {
+          "path": "Amap/AmapPure.plugin",
+          "git_blob": "9c35d0cd2465d1d16ec44eab110e05f0cee4b7b4",
+          "bytes": 2425
+        },
+        {
+          "path": "Amap/AmapPure.sgmodule",
+          "git_blob": "2553e2902df62f66f74ca4ce3ef95a1764ace220",
+          "bytes": 3335
+        },
+        {
+          "path": "AppleDirect.sgmodule",
+          "git_blob": "ca09b79b7b85739e66883e673a6c55ee8d596d74",
+          "bytes": 2168
+        },
+        {
+          "path": "AppleNews/AppleNewsBilingual.plugin",
+          "git_blob": "7b4ddeb2ccb33af7d7ee6ccad1d07c8bf7f8174f",
+          "bytes": 2201
+        },
+        {
+          "path": "AppleNews/AppleNewsBilingual.sgmodule",
+          "git_blob": "187dc7fa84114c4d58e256afc1fd7d563bfe8299",
+          "bytes": 2599
+        },
+        {
+          "path": "Gongkaoleida/GongkaoleidaPure.plugin",
+          "git_blob": "b0296cc7ce595195fd7c6bd0f42839df34f97b4e",
+          "bytes": 876
+        },
+        {
+          "path": "Gongkaoleida/GongkaoleidaPure.sgmodule",
+          "git_blob": "042aca9cf5ccaa50c9837c688d2ca18784098e35",
+          "bytes": 899
+        },
+        {
+          "path": "JDPure.plugin",
+          "git_blob": "80a02c1084b381edff6c4b91e48f753909581444",
+          "bytes": 7945
+        },
+        {
+          "path": "JDPure.sgmodule",
+          "git_blob": "85b3a833c211b329a42632a2fc234e9eccb3dc44",
+          "bytes": 12414
+        },
+        {
+          "path": "PDDPure.plugin",
+          "git_blob": "85ab9ae5bde500c3991c0e4eddbd8e96e5b9bbf3",
+          "bytes": 8639
+        },
+        {
+          "path": "PDDPure.sgmodule",
+          "git_blob": "e8da2c7b7d29e750c4dbe8d7679e9466e8e39510",
+          "bytes": 16381
+        },
+        {
+          "path": "TaobaoFlash/TaobaoFlashPure.plugin",
+          "git_blob": "bff124e968122320ef2c765f99a73c5dd5cbc35f",
+          "bytes": 10125
+        },
+        {
+          "path": "TaobaoFlash/TaobaoFlashPure.sgmodule",
+          "git_blob": "cca24daf37fd073bd950619d0c355a6357c9f7c4",
+          "bytes": 10292
+        },
+        {
+          "path": "TaobaoGlobal/TaobaoGlobal.plugin",
+          "git_blob": "fcce9a13f593d6257656f8e8ea3f7bcc53f6d1ce",
+          "bytes": 3849
+        },
+        {
+          "path": "TaobaoGlobal/TaobaoGlobal.sgmodule",
+          "git_blob": "f7dd9565c3b6a157a4c54fac06120f2f8ffd21de",
+          "bytes": 6785
+        },
+        {
+          "path": "TencentVideoAdBlock.plugin",
+          "git_blob": "3887e30e1c3c314faf62b5041113edfcfceb4daa",
+          "bytes": 4363
+        },
+        {
+          "path": "TencentVideoAdBlock.sgmodule",
+          "git_blob": "94a117f9472a6ade255e8e1e25a1ae8a117cdc8c",
+          "bytes": 5438
+        },
+        {
+          "path": "TencentVideoHD-iPad.plugin",
+          "git_blob": "badb4626cbb58eaf8dd0dbc19dd8a54514903990",
+          "bytes": 4798
+        },
+        {
+          "path": "TencentVideoHD-iPad.sgmodule",
+          "git_blob": "8ffd5a55b917540a309c0ab4832615ab02fe9f51",
+          "bytes": 5444
+        },
+        {
+          "path": "WeiboPure.plugin",
+          "git_blob": "c956faacf0d020115c642c5e7518adfb29baf7c2",
+          "bytes": 12101
+        },
+        {
+          "path": "WeiboPure.sgmodule",
+          "git_blob": "3962294e69a2de26f41f605944ab70a9cb03b666",
+          "bytes": 16949
+        },
+        {
+          "path": "Xianyu/XianyuPure.plugin",
+          "git_blob": "6e7df5904cb316af863194ab40e455edf036902a",
+          "bytes": 3615
+        },
+        {
+          "path": "Xianyu/XianyuPure.sgmodule",
+          "git_blob": "12ac6d1db94d32b0753493ad857c6e497be6e0b3",
+          "bytes": 5163
+        },
+        {
+          "path": "Xiaocan/XiaocanPure.plugin",
+          "git_blob": "1a084c5689ae6b4a13dfd867ad99dd4f7ee3bf81",
+          "bytes": 7220
+        },
+        {
+          "path": "Xiaocan/XiaocanPure.sgmodule",
+          "git_blob": "24026813201624ed5af2e96190726ffa56452418",
+          "bytes": 10519
+        },
+        {
+          "path": "Amap/AmapPure.v8.js",
+          "git_blob": "5f3053545695f8b66207460114a49944000102a8",
+          "bytes": 13503
+        },
+        {
+          "path": "AppleNews/AppleNewsBilingual.v4.js",
+          "git_blob": "714328d778bf6e0638c9b796b70f0a3f7797e584",
+          "bytes": 81495
+        },
+        {
+          "path": "Gongkaoleida/GongkaoleidaPure.v6.js",
+          "git_blob": "64408b09a30ce3a1c5168bd25d5e701f1636b0ec",
+          "bytes": 3466
+        },
+        {
+          "path": "JD/JDPure.v23.js",
+          "git_blob": "8e67a22aaee744a4f41327c66ffc8f3c8831932d",
+          "bytes": 59284
+        },
+        {
+          "path": "PDD/PDDPure.v15.js",
+          "git_blob": "0ab579ccd94c7e823e77f724382b1f95c473a8ae",
+          "bytes": 31684
+        },
+        {
+          "path": "TaobaoFlash/TaobaoFlashPure.v24.js",
+          "git_blob": "fea80e9a8e22e52dd026eda4e4c1089dcd949be2",
+          "bytes": 62672
+        },
+        {
+          "path": "TaobaoGlobal/TaobaoGlobal.v9.js",
+          "git_blob": "bf553d7e5dd1d2100a81ddfc3843a359ca026f5d",
+          "bytes": 40000
+        },
+        {
+          "path": "TencentVideo/Txvideoad.surge.v1.35.js",
+          "git_blob": "ae3f0067caf84c57ac96d55890594a5b13301c59",
+          "bytes": 70022
+        },
+        {
+          "path": "TencentVideo/Txvideoad.ipad.v1.25.js",
+          "git_blob": "6087ef018ce85cec8da2130c9e6aaa09981111a3",
+          "bytes": 56299
+        },
+        {
+          "path": "Weibo/WeiboPure.v28.js",
+          "git_blob": "16deb6c0123465d5fbc781e9543f2e533d0de7db",
+          "bytes": 92095
+        },
+        {
+          "path": "Xianyu/XianyuPure.v10.js",
+          "git_blob": "cb71bda96878d39cfc1fe7ee59a5d2bfbb78b3b0",
+          "bytes": 33352
+        },
+        {
+          "path": "Xiaocan/XiaocanPure.Gate.v13.js",
+          "git_blob": "14715235ca9e51ea76cd8ad524dcafed4a946d69",
+          "bytes": 2618
+        },
+        {
+          "path": "Xiaocan/XiaocanPure.v17.js",
+          "git_blob": "fa47105c367ecbe2e01ac70c0bfafba2b6f82614",
+          "bytes": 20565
+        }
+      ]
+    }
+  ],
+  "scope": "Static source analysis only, no upstream redistribution/execution. All production subscriptions untouched."
+}

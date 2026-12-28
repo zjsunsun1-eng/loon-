@@ -56,3 +56,5 @@ V1抓包时广告消失，非抓包仍有、个别视频慢；1448实包实证24
 - 2026-12-25 腾讯视频独立 V2：首版V1真机抓包差异，新增3个原生广告配置开关，双实包1554回放，独立svv域名对照插件不改播放；旧版保持，待真机。[技术报告](development/case-studies/txvideo-independent-2026-12-25/README.md).
 
 - 2026-12-25 11:25 腾讯视频：原svv MitM无改善，1451实包所有51条i.video接口有QUIC宣告，替换原辅助诊断为仅该域QUIC回退；不改V2正文/媒体。关闭抓包待真机，禁用诊断可回滚。[档案](development/case-studies/txvideo-independent-2026-12-25/README.md)。
+
+- **2026-12-28 汉堡王与 Hey Surge 模块研究**：[汉堡王动态/静态响应](development/third-party-research/2026-12-28-burgerking-hey/BURGERKING.md)｜[Hey 13入口研究](development/third-party-research/2026-12-28-burgerking-hey/HEY.md)｜[来源及SHA](development/third-party-research/2026-12-28-burgerking-hey/PROVENANCE.json)｜[独立合成测试](development/third-party-research/2026-12-28-burgerking-hey/contract.test.cjs)。未改订阅，真机待证。
