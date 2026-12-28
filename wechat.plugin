@@ -1,0 +1,33 @@
+#!name=微信净化V1.0
+#!date=2026-12-28 21:45 北京时间
+#!author=The Last of Us
+#!desc=V1.0 2026-12-28 21:45 北京时间｜10项独立开关，公众号完整HTML显示层净化；不改聊天、支付、正文及普通互动。小程序卡片默认关闭。真机待验。
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+#!loon_version=3.5.4(1028)
+
+[Argument]
+wx_album = switch,true,tag=隐藏文末合集及上一篇／下一篇
+
+wx_ai = switch,true,tag=隐藏AI摘要入口
+
+wx_related = switch,true,tag=隐藏文末相关推荐
+
+wx_more = switch,true,tag=隐藏更多推荐
+
+wx_reward = switch,true,tag=隐藏喜欢作者／赞赏入口
+
+wx_mini = switch,false,tag=隐藏正文小程序卡片（可能包含正常入口）
+
+wx_ads = switch,true,tag=隐藏公众号广告容器
+
+wx_identity = switch,true,tag=隐藏互动身份切换引导
+
+wx_reply_guide = switch,true,tag=隐藏评论回复引导
+
+wx_input_guide = switch,true,tag=隐藏评论输入提示气泡
+
+[Script]
+response if (${wx_album} == true || ${wx_ai} == true || ${wx_related} == true || ${wx_more} == true || ${wx_reward} == true || ${wx_mini} == true || ${wx_ads} == true || ${wx_identity} == true || ${wx_reply_guide} == true || ${wx_input_guide} == true) && ${url} ~= /^https:\/\/mp\.weixin\.qq\.com\/s(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/wechat-ui-v1.0.js", {${wx_album}, ${wx_ai}, ${wx_related}, ${wx_more}, ${wx_reward}, ${wx_mini}, ${wx_ads}, ${wx_identity}, ${wx_reply_guide}, ${wx_input_guide}}) with tag="微信公众号界面净化", timeout=20, requires_body=true
+
+[Mitm]
+hostname = mp.weixin.qq.com

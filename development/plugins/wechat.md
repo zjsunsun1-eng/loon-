@@ -25,3 +25,7 @@
 
 ## 2026-12-24 22:38 北京｜微信净化 V2 独立实验开关
 1436原始抓包323请求；V1 getainfo两次真实命中、ainfos清空，真机仍显示，确认只是元数据。关闭V1默认开关，新增五项HTML界面实验（头条回顾、作者宣传、喜欢作者、合集目录、AI摘要）及一项独立赞赏金额元数据实验；仅/s明文HTML与/mp/author精确响应，保留支付、聊天原生服务。70合成HTML+6真实及反例断言；原始HTML未捕获、公开访问403、快速阅读模板BSDIFF差分；订阅精选仍为加密原生流，无有效规则。未宣称真机通过。原测试URL不变，7开关/2 Rewrite/1 Script/1 MitM，正式插件不受影响；新部署 dpl_DkoGa9Nwbbfr5DByAsPwZovimxoe，38文件树中36旧非目标UID相同，插件及新增JS实际HTTP200全文一致。[测试、证据和回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/tests/wechat-recap-20261224-2238)，Actions 0。
+
+
+## 2026-12-28 21:48 北京｜微信净化 V1.0
+HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众号完整HTML及对应渲染JS；10独立开关，1 Response Script、1 MitM，采用现有 style-src 允许的CSS，不绕过CSP，不改聊天、支付、普通互动。811实包仅2正文变更、809不变；14,147 JS断言、1024静态选择器组合通过，真机未验。旧实验保留，停用旧测试插件避免同一/s脚本抢占。小程序卡片默认关闭。源码与脱敏证据：[开发与回滚](../tests/wechat-20261228-1500/README.md)。正式订阅 https://loon-sunsun.vercel.app/wechat.plugin 待实际部署核验。

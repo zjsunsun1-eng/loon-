@@ -1,0 +1,49 @@
+{
+  "capture": {
+    "name": "1500_1798464598688.har",
+    "upload_beijing": "2026-12-28 21:31:47",
+    "size": 45238969,
+    "sha256": "48bb323bcdeea7b6cb10720c2904eca530aa05933f347451e824e7baec4bb847",
+    "requests": 811,
+    "html_responses": [
+      {
+        "index": 89,
+        "size": 4375425
+      },
+      {
+        "index": 514,
+        "size": 4470530
+      }
+    ],
+    "privacy": "No source HAR or article HTML, query values, account or device identifiers archived."
+  },
+  "evidence": {
+    "full_response": "GET mp.weixin.qq.com/s HTTP200, MicroMessenger UA, js_content present; style-src permits inline style, script-src requires nonce. No CSP changes.",
+    "album": "keep_read asset declares album_read_card and navigation classes",
+    "ai": "actual HTML dynamic js_ai_summary_entry and appmsg renderer AI summary bubble",
+    "related": "appmsg renderer mounts js_related_news_flow_area/related_news_flow_root",
+    "more": "appmsg renderer mounts js_more_wait_nominate_area/more_wait_nominate_wrapper",
+    "reward": "handle_change_inter_identity renderer reward_area reward_area_primary; actual dialog title 喜欢作者",
+    "mini": "one actual inline card, precise type/card tags; optional default off to protect normal links",
+    "ads": "top_ad_area observed in HTML, bottom ad renderer and tail video ad class; no broad ad host blocking",
+    "identity": "article_bottom_bar renderer praise_guide_popover__outer: long press like to switch interaction identity, not payment",
+    "reply_guide": "CommentList renderer discuss_reply_guide",
+    "input_guide": "keyboard renderer js_bottom_input_ph_popover comment__push__ph_popover"
+  },
+  "verification": {
+    "js_assertions": 14147,
+    "static_selector_combinations": 1024,
+    "real_html_modified": 2,
+    "unrelated_requests_byte_unchanged": 809,
+    "device": "not tested",
+    "browser_rendering": "unavailable local Chromium binary; static DOM selector contract only. Do not claim real runtime appearance."
+  },
+  "rollback": "Disable new plugin or any switch; previous wechat-recap-test plugin and existing unchanged assets retained. Do not enable old experimental plugin together with new /s response script.",
+  "deployment_previous": "dpl_FK7r4QMVMQJ76YJ8unGceNKo3Aay",
+  "files": {
+    "wechat.plugin": "671daf14dcde13aa893922ebb12d1da216c71174cd90b6abc75605f0537f7248",
+    "wechat-ui-v1.0.js": "89e698d151de8b36f931600b84badce4a5149324bcc2663da426c4c86bfc2503",
+    "test.cjs": "27fd72e791607eeb2c904207310d4bddf59aa1094321e8332b8bb38f92d03d4c",
+    "selector-test.py": "46489651e355f8502091327d2f0c77bc057f1458e09f3470c4164afa8c08be42"
+  }
+}
