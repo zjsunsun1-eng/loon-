@@ -29,3 +29,5 @@
 
 ## 2026-12-28 21:48 北京｜微信净化 V1.0
 HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众号完整HTML及对应渲染JS；10独立开关，1 Response Script、1 MitM，采用现有 style-src 允许的CSS，不绕过CSP，不改聊天、支付、普通互动。811实包仅2正文变更、809不变；14,147 JS断言、1024静态选择器组合通过，真机未验。旧实验保留，停用旧测试插件避免同一/s脚本抢占。小程序卡片默认关闭。源码与脱敏证据：[开发与回滚](../tests/wechat-20261228-1500/README.md)。正式订阅 https://loon-sunsun.vercel.app/wechat.plugin 待实际部署核验。
+
+正式上线验收：Vercel 生产 dpl_5ykyGokhMpDmu4qdjJuS2ZmXbDED，66/66线上资源字节与预期一致，其中64项原资源不变，2项新增；GitHub Actions 0，Hobby 免费，真机待确认。[部署凭证](../tests/wechat-20261228-1500/online-verified.json)。
