@@ -13,3 +13,7 @@
 - 离线试验：`node development/tests/safari-google-search-v1.0/test.cjs safari-google-search.plugin [私有HAR路径]`；79断言（带真实HAR，1/29目标、28未变），覆盖无查询、空/多/重复参数、UTF8转义、%26、中文、关闭开关、其他方法、其他域/路径/端口、重定向目标不再命中、304真实条件。仅模拟官方语义，未运行iOS Loon引擎或真机。
 - 正式线上： https://loon-sunsun.vercel.app/safari-google-search.plugin ，一键 https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Floon-sunsun.vercel.app%2Fsafari-google-search.plugin 。Vercel dpl_BeqTVta1aYtLPhbGjktXHGQ7JPd2 READY（07:06:10 北京），生产别名已指向它，资源数69，原68全部UID一致；新文件HTTP200正文SHA256 0850e8536c023b7ecb46e4b841edf8af15da7e8bbbf3b8d033f7c20b931e400c。旧发布 dpl_J7m7BkjXSQp5RrV4xoohiLYbbt3Z；独立插件仅需停用，不做整站回滚。未触发GitHub Actions或改变其他项目。
 - 实际线上逐项验收：69/69 HTTP200，全部文件 SHA1、SHA256及字节数符合基线或新增目标；68非目标字节完全不变。见 [线上验收回执](../tests/safari-google-search-v1.0/online-receipt.json)。
+
+## 2026-12-29 07:18 北京｜真机确认第二次跳转根因
+- 07:10:27 录屏：地址栏搜索后短暂呈现 Google 页面，随后导航至 ChatGPT；独立 V1.0 302 目标仅 www.google.com/search，未包含 GPT 路由。
+- 07:18:50 用户明确反馈“关了就好”，截图显示 Safari 的「ChatGPT 搜索」扩展已关闭。用户真机确认第二次跳转由该扩展触发；保留 Safari 谷歌搜索修复 V1.0，不修改任何规则、脚本、DNS或其他插件，不再部署。仅记录脱敏结论，不公开原始录屏或截图。
