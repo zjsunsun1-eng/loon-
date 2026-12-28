@@ -1,0 +1,69 @@
+{
+  "capture": {
+    "file": "1498_1798449471268.har",
+    "uploaded_beijing": "2026-12-28 17:18",
+    "requests": 101,
+    "app_version": "6.34.91",
+    "target_entry": 22,
+    "target_index_zero_based": 21,
+    "method": "POST",
+    "route": "http://router5.gamersky.com/@/gameHome/list/sections/6.34.91/<user-id>/App_iOS",
+    "response_status": 200,
+    "body_bytes": 158547,
+    "listName": "游戏库/推荐列表",
+    "pageIndex": 0,
+    "request_keys": [
+      "deviceId",
+      "listName"
+    ],
+    "source_has_more": false
+  },
+  "targets": [
+    {
+      "index": 0,
+      "type": "huanDeng_Ai",
+      "title": "导航按钮",
+      "children": 6
+    },
+    {
+      "index": 2,
+      "type": "anNiuZu_HengXiang_ZuoShangWenZiYouXiaTuBiao",
+      "title": "二级导航按钮",
+      "labels": [
+        "喜加一",
+        "XGP名单",
+        "游戏单",
+        "在线游戏"
+      ]
+    }
+  ],
+  "preserved": {
+    "index": 1,
+    "type": "anNiuZu_HengXiang_ShangTuXiaWen",
+    "labels": [
+      "优惠促销",
+      "发售日历",
+      "排行榜",
+      "游戏工具",
+      "游民商城"
+    ],
+    "original_rows": 25,
+    "remaining_rows": 23
+  },
+  "tests": {
+    "new_tests": 27,
+    "legacy_responses": 6,
+    "legacy_switch_combinations": 192,
+    "unsafe_integer_count": 0
+  },
+  "before": {
+    "commit": "cff6c9b07eaea8562e1d54d655e5d2a63272e9d4",
+    "plugin_sha": "be3624999df15d6c97607a0f03d2e8d13de6f86c",
+    "js_sha": "3205bf721ae5b63a2bee83b1626aac8ae14458e8"
+  },
+  "after": {
+    "plugin_sha": "d7b9e49e253cd983c50d1c9b5ac774926fd232f8",
+    "js_sha": "0115d1a048cfdde10bd2001f8036a76b2de13df7"
+  },
+  "notes": "只保存脱敏字段和摘要；原始HAR不上传。真实设备待验。"
+}
