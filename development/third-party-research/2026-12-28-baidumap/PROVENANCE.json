@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-28",
+  "source": {
+    "repo": "xingjiu29/BaiduMap",
+    "commit": "45b3980691c3b7f77135f0854796947b2b3811cf",
+    "license": null,
+    "files": [
+      {
+        "path": "BaiduMap.js",
+        "git_blob": "de7389683364b513328ff667e2e49314f878fed9",
+        "bytes": 38698
+      },
+      {
+        "path": "BaiduMap.plugin",
+        "git_blob": "cc1af342c0231941c7b9292507a52509c8b895b3",
+        "bytes": 8535
+      },
+      {
+        "path": "BaiduMap.sgmodule",
+        "git_blob": "aed53241c828acea72e71bfaefc9fc81b9e78e90",
+        "bytes": 8412
+      },
+      {
+        "path": "BaiduMap.snippet",
+        "git_blob": "624f8d238aeb73b65aeeb3c742fdeb29c8f62ab0",
+        "bytes": 3629
+      }
+    ]
+  },
+  "scope": "Static study only; no upstream redistribution or execution. Independent synthetic frame contracts 18/18. Neither real HAR nor device test; no production modification/deployment."
+}
