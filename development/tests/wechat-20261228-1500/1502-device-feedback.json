@@ -1,0 +1,16 @@
+{
+  "capture": "1502_1798467011125.har",
+  "upload_beijing": "2026-12-28 22:11:01",
+  "size_bytes": 2661911,
+  "entries": 149,
+  "full_article_s_responses": 0,
+  "mmtls": 79,
+  "user_report": "still unchanged on new, previously unread article",
+  "v12_script_execution": "not triggered",
+  "visual": "no effect reported",
+  "cache_cause": "not established; user says new article",
+  "resolution": "pause repeated same-path trials; preserve v1.2 and prior rollback",
+  "live_deployment": "dpl_J7m7BkjXSQp5RrV4xoohiLYbbt3Z",
+  "verified_deployment_source_files": 68,
+  "actions": 0
+}
