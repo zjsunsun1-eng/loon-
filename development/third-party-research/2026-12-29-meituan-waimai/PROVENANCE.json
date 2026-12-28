@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-29T05:08:00+08:00",
+  "source": {
+    "repo": "xingjiu29/Meituan-Waimai",
+    "commit": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
+    "license": null,
+    "files": [
+      {
+        "path": "Meituan Waimai.js",
+        "git_blob": "5ae23826b2c870979e9154913050ab9c53bd06a5",
+        "bytes": 27407,
+        "sha256": "f7c06dd7f359fa80ea339f7a2680da633271657af96e67461e23e8b016fd68b9"
+      },
+      {
+        "path": "Meituan Waimai.plugin",
+        "git_blob": "cb26ead79d21e89bee8e3e8ce4dd2983dc018a13",
+        "bytes": 6726,
+        "sha256": "8898141c9a4b46a1d18a509749b33fbdfb1b7826052429474ce884ab4329aed7"
+      }
+    ]
+  },
+  "tests": {
+    "syntax": "pass",
+    "synthetic": 17,
+    "real_har": 0,
+    "real_device": 0
+  },
+  "scope": "read-only source study; no production deployment"
+}
