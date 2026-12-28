@@ -1,0 +1,11 @@
+#!name = 测试 电信净化V1.0
+#!desc = 无MITM单域验证版。仅拦截本次抓包中承载芒果TV、喜马拉雅推广图片的w.189.cn。可能影响此域其他图片，若有异常关闭本插件。未验证弹窗壳体消失；不改登录、套餐、查账、充值、支付或应用配置。
+#!author = 孙孙
+#!homepage = https://github.com/zjsunsun1-eng/loon-
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/ChinaTetlcom.png
+#!tag = 测试,去广告
+#!date = 2026-12-28 15:31
+#!loon_version = 3.5.5(1037)
+
+[Rule]
+DOMAIN,w.189.cn,REJECT

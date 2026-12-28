@@ -1,0 +1,50 @@
+{
+  "source": "1495_1798441781610.har",
+  "uploaded_beijing": "2026-12-28 15:10:54",
+  "entries": 68,
+  "matched": [
+    {
+      "index": 12,
+      "method": "GET",
+      "path": "bigdata/2026/9/7/111788747678290374.png",
+      "status": 200,
+      "bytes": 2264,
+      "mime": "image/webp"
+    },
+    {
+      "index": 13,
+      "method": "GET",
+      "path": "bigdata/2026/9/7/111788747673073249.jpg",
+      "status": 200,
+      "bytes": 35822,
+      "mime": "image/webp"
+    },
+    {
+      "index": 48,
+      "method": "GET",
+      "path": "bigdata/2026/7/3/111783047495993931.png",
+      "status": 200,
+      "bytes": 2374,
+      "mime": "image/webp"
+    },
+    {
+      "index": 49,
+      "method": "GET",
+      "path": "bigdata/2026/7/3/111783047491788484.jpg",
+      "status": 200,
+      "bytes": 28192,
+      "mime": "image/webp"
+    }
+  ],
+  "matched_ads": 4,
+  "unmatched_requests": 64,
+  "visual_verification": [
+    "立即抢购",
+    "芒果TV七天周卡",
+    "立即查看",
+    "喜马拉雅月卡VIP"
+  ],
+  "test_scope": "exact host rule only; no MitM, no Rewrite or scripts; all other hosts unchanged",
+  "limitations": "w.189.cn may also host normal content outside the capture; blocking images can leave a visible empty shell. User must confirm on-device. No attempt to decrypt or modify opaque config.",
+  "status": "offline replay only"
+}
