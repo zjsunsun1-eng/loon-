@@ -1,0 +1,485 @@
+{
+  "result": {
+    "topNav": {
+      "navVersion": 1712,
+      "navs": [
+        {
+          "navId": 72,
+          "name": "视频",
+          "en": "videofeed",
+          "type": "HOME",
+          "usePic": false,
+          "isFollow": true,
+          "property": {
+            "canCustomize": false,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 1,
+          "name": "热榜",
+          "en": "hotRank",
+          "type": "HOME",
+          "usePic": false,
+          "isFollow": true,
+          "property": {
+            "canCustomize": false,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 2,
+          "name": "推荐",
+          "en": "buffer",
+          "type": "HOME",
+          "usePic": false,
+          "isFollow": true,
+          "property": {
+            "canCustomize": false,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 3,
+          "name": "NBA",
+          "en": "nba",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": true,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 4,
+          "name": "国际足球",
+          "en": "fifa",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": true,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 78,
+          "name": "年度报告",
+          "en": "2026",
+          "type": "H5",
+          "usePic": true,
+          "isFollow": true,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "resource": {
+            "daySelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png",
+            "nightSelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png"
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Fm.hupu.com%2Factivity%2Fepic%2Fannual2026.html"
+        },
+        {
+          "navId": 64,
+          "name": "AI工坊",
+          "en": "aiai",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Faiworks.hupu.com%2F"
+        },
+        {
+          "navId": 5,
+          "name": "英雄联盟",
+          "en": "lol",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 50,
+          "name": "播客",
+          "en": "latestpodcast",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 60,
+          "name": "评分",
+          "en": "score",
+          "type": "HOME",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 6,
+          "name": "综合体育",
+          "en": "commonhotsports",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 7,
+          "name": "中国篮球",
+          "en": "cba",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 10,
+          "name": "无畏契约",
+          "en": "val",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 56,
+          "name": "辩论大赛",
+          "en": "hupuchallenge",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Factivity-static.hupu.com%2Fcolorbox-activities%2Factivity-261016-6e7wtixr%2Findex.html"
+        },
+        {
+          "navId": 12,
+          "name": "影视娱乐",
+          "en": "movie",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 15,
+          "name": "恋爱",
+          "en": "love",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 8,
+          "name": "中国足球",
+          "en": "csl",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 9,
+          "name": "王者荣耀",
+          "en": "kog",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 13,
+          "name": "汽车",
+          "en": "cars",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 35,
+          "name": "乒乓球",
+          "en": "pingpong",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 11,
+          "name": "CS2",
+          "en": "ewcsports",
+          "type": "CONTENT",
+          "usePic": true,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          },
+          "resource": {
+            "daySelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png",
+            "nightSelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png"
+          }
+        },
+        {
+          "navId": 17,
+          "name": "装备",
+          "en": "equipment",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 16,
+          "name": "动漫",
+          "en": "anime",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 34,
+          "name": "绝地求生",
+          "en": "pubg",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 14,
+          "name": "游戏",
+          "en": "game",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 39,
+          "name": "和平精英",
+          "en": "pubgm",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 24,
+          "name": "预测",
+          "en": "caijing",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Ffairy.mobileapi.hupu.com%2Fmang"
+        },
+        {
+          "navId": 28,
+          "name": "游戏中心",
+          "en": "yxzx",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Ffairy.mobileapi.hupu.com%2Fcenter%2Fhome"
+        },
+        {
+          "navId": 69,
+          "name": "选秀日",
+          "en": "hoorahgo",
+          "type": "H5",
+          "usePic": true,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "resource": {
+            "daySelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png",
+            "nightSelectImg": "https://i1.hoopchina.com.cn/newsPost/fixture.png"
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Fh5box.hupu.com%2F"
+        },
+        {
+          "navId": 25,
+          "name": "主队资讯",
+          "en": "follow",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": true
+          }
+        },
+        {
+          "navId": 18,
+          "name": "英超",
+          "en": "epl",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 19,
+          "name": "西甲",
+          "en": "liga",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 20,
+          "name": "意甲",
+          "en": "seri",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 21,
+          "name": "法甲",
+          "en": "fran",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 22,
+          "name": "德甲",
+          "en": "bund",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 23,
+          "name": "欧冠",
+          "en": "chlg",
+          "type": "CONTENT",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          }
+        },
+        {
+          "navId": 65,
+          "name": "留洋球员",
+          "en": "Formula1",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Factivity-static.hupu.com%2Fcolorbox-activities%2Factivity-project-ai-1794222224908%2Findex.html"
+        },
+        {
+          "navId": 76,
+          "name": "三角洲行动",
+          "en": "DeltaForce",
+          "type": "H5",
+          "usePic": false,
+          "isFollow": false,
+          "property": {
+            "canCustomize": true,
+            "needRemember": false
+          },
+          "jumpLink": "huputiyu://webview/create?url=https%3A%2F%2Factivity-static.hupu.com%2Fshaper%2Fpublished%2Fapp_d9fe93555a%2Findex.html"
+        }
+      ]
+    }
+  }
+}

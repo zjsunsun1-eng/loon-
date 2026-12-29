@@ -1,0 +1,1 @@
+38 assertions PASS; old and new captured fixtures; switch combinations; type and ordering variants
