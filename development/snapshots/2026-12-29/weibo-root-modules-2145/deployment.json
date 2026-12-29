@@ -1,0 +1,12 @@
+{
+  "source_commit": "ca2bce848bc07fedd00f384a0c15d7de09a7c38a",
+  "production_deployment": "dpl_FfLctLHBoYsrrQi8QWL9yodGo4k4",
+  "previous_deployment": "dpl_Bh8h5gudc41UCu5KwqjidTZmNQYe",
+  "ready_state": "READY",
+  "subscription": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+  "public_resources_verified": 71,
+  "unchanged_prior_assets": 69,
+  "plan": "hobby",
+  "device_acceptance": "pending",
+  "verified_at": "2026-12-29T13:48:51.072Z"
+}
