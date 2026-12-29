@@ -1,0 +1,198 @@
+[
+  {
+    "file": "cainiao.plugin",
+    "sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d",
+    "switches": 18,
+    "jq": 17,
+    "body_replace": 6,
+    "script": 0,
+    "mitm": [
+      "e2e-mtop.cainiao.com, netflow-mtop.cainiao.com, g.alicdn.com"
+    ],
+    "icon": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/b5/52/a1b552e6-47a3-1442-b9a0-b3288def3797/source/512x512bb.jpg"
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed",
+    "switches": 0,
+    "jq": 5,
+    "body_replace": 0,
+    "script": 0,
+    "mitm": [
+      "app-cdn.2q10.com, idays-cdn.2q10.com, idaily-cdn.appcloudcdn.com"
+    ],
+    "icon": [
+      "https://pic.yupoo.com/fotomag/FtyZ0Nlq/VPc2T.png"
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "sha256": "1b5bf44a32a960c9b78432cfac79527e8d2a0a8cd9ed0503293617ff919fd309",
+    "switches": 16,
+    "jq": 6,
+    "body_replace": 0,
+    "script": 3,
+    "mitm": [
+      "app.gamersky.com, router.gamersky.com, router*.gamersky.com"
+    ],
+    "icon": [
+      "https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/07e2de268684c4520a8771cf0f3e26e619316eec5"
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "sha256": "d3f0473f49168fc4443156e934647cc312d2617d714f420183682a5c4df437ce",
+    "switches": 23,
+    "jq": 19,
+    "body_replace": 0,
+    "script": 1,
+    "mitm": [
+      "api.xiaoheihe.cn"
+    ],
+    "icon": [
+      "https://imgheybox.max-c.com/dev/bbs/2025/01/09/1825b9b1a6313b3e6aac6661dae748fb.png"
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "sha256": "aebdec3e44d5f18b28dd1a49f159425ef8a573b6e70036e1c9f905cfd909da51",
+    "switches": 43,
+    "jq": 46,
+    "body_replace": 0,
+    "script": 2,
+    "mitm": [
+      "goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com"
+    ],
+    "icon": [
+      "https://loon-sunsun.vercel.app/hupu-icon-clean.png"
+    ]
+  },
+  {
+    "file": "ithome.plugin",
+    "sha256": "95a355340cd0d32bfe49a9edecdecbecaf31487d800d9c79d5b5e4916079b8c5",
+    "switches": 5,
+    "jq": 5,
+    "body_replace": 0,
+    "script": 0,
+    "mitm": [
+      "napi.ithome.com, dat.ruanmei.com"
+    ],
+    "icon": [
+      "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/IThome.png"
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e",
+    "switches": 5,
+    "jq": 7,
+    "body_replace": 0,
+    "script": 0,
+    "mitm": [
+      "api.qiyou.cn"
+    ],
+    "icon": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/57/b8/2957b83d-0743-cb7d-4cc5-f598b979edfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    ]
+  },
+  {
+    "file": "sunlogin.plugin",
+    "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7",
+    "switches": 0,
+    "jq": 1,
+    "body_replace": 0,
+    "script": 0,
+    "mitm": [
+      "slapi.oray.net"
+    ],
+    "icon": [
+      "https://images-eds-ssl.xboxlive.com/image?format=source&url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxinnoSST5Nl1suiNh_Kvxn8y0aNx5Z7wie5qvors_G5R3Q2p8zLCmPgHifEfgPahP1soQG6MAn2xkERaYOGvRGM-"
+    ]
+  },
+  {
+    "file": "wechat.plugin",
+    "sha256": "bf1382e3bc195e7337d699d6bbadf449ac14e849d73b13b342a4f8bc692f5307",
+    "switches": 12,
+    "jq": 0,
+    "body_replace": 0,
+    "script": 1,
+    "mitm": [
+      "mp.weixin.qq.com"
+    ],
+    "icon": [
+      "https://loon-sunsun.vercel.app/wechat-icon-v1.1.png"
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "sha256": "db5660a127c02754b254389e61868191b09680a7bd81bb3a48844b4006ba4499",
+    "switches": 43,
+    "jq": 27,
+    "body_replace": 0,
+    "script": 2,
+    "mitm": [
+      "api.weibo.cn, bootrealtime.uve.weibo.com"
+    ],
+    "icon": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/f5/9a/17f59acb-2fd8-7d06-aac6-a6cd62b4683b/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    ]
+  },
+  {
+    "file": "yinxiang.plugin",
+    "sha256": "99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9",
+    "switches": 2,
+    "jq": 1,
+    "body_replace": 0,
+    "script": 1,
+    "mitm": [
+      "app.yinxiang.com, config.app.yinxiang.com"
+    ],
+    "icon": [
+      "https://loon-sunsun.vercel.app/yinxiang-icon.png"
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "sha256": "4e20462d4af6efed7f30176574eae4d0d628dc0b9b7ed2fb00eb3090eacf3bd1",
+    "switches": 93,
+    "jq": 96,
+    "body_replace": 2,
+    "script": 1,
+    "mitm": [
+      "s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com"
+    ],
+    "icon": [
+      "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png"
+    ]
+  },
+  {
+    "file": "unicom.plugin",
+    "sha256": "ca0d13e5156a8222673abc10680523c321b71b74563c601bb85baaa8e09c1934",
+    "switches": 16,
+    "jq": 0,
+    "body_replace": 0,
+    "script": 3,
+    "mitm": [
+      "m.client.10010.com, img.client.10010.com"
+    ],
+    "icon": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/35/9c/e4359c01-dc63-4772-4134-443103cbdb21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "sha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0",
+    "switches": 24,
+    "jq": 14,
+    "body_replace": 0,
+    "script": 0,
+    "mitm": [
+      "manga.bilibili.com"
+    ],
+    "icon": [
+      "https://b-manga-clean.vercel.app/manga-icon.png"
+    ]
+  }
+]

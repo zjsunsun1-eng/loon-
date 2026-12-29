@@ -1,5 +1,5 @@
 #!name=游民星空净化
-#!date=2026-12-28 17:21
+#!date=2026-12-29 22:30
 #!desc = 开屏广告、正在热销、文章游戏卡片、相关推荐、购买卡片、推广横幅、全收集工具及QQ群推广净化；远程 JS 自动加载；异常数据直接放行；保留列表压缩兼容；按明确广告标识过滤头条；弹窗保留正常响应结构；异常数据放行；去除官方通知及专属红点，保留正常互动消息；可独立隐藏头条轮播和游戏频道快捷入口；可独立隐藏找游戏推荐页顶部轮播和二级快捷卡片
 #!loon_version=3.5.4(1028)
 #!author=The Last of Us
@@ -31,6 +31,7 @@ DOMAIN,ads.gamersky.com,REJECT
 DOMAIN,tracking.gamersky.com,REJECT
 
 [Rewrite]
+response if ${post_ad} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/tempAdConfig\/get(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`def noad: if type == "object" and (.iOSEnable|type)=="boolean" and (.isEnable|type)=="boolean" then .iOSEnable=false | .isEnable=false else . end; if type=="object" and (.config|type)=="object" then .config |= (if has("postBottomAd") then .postBottomAd |= noad else . end | if has("postRecommendAd") then .postRecommendAd |= noad else . end) else . end`)
 request if ${feed_compat} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/lists\/getListElements\//i then request.header.set("Accept-Encoding", "identity")
 response if ${splash} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAdAtLaunchView(?:[\/?]|$)/i then response.json.jq(`(if (.data.position | type) == "object" then .data.position.enable = 0 | .data.position.isValidRequest = 0 | .data.position.showSeconds = 0 else . end | if (.data | type) == "object" then .data.ad = null else . end)`)
 response if ${splash} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/app\/config\//i then response.json.jq(`(if (.config | type) == "object" then .config |= with_entries(if (.key | test("^ioslaunchAd(Id|ProviderName)"; "i")) then .value = "" elif (.key | test("^ioslaunchAd(Percentage|ThirdpartyAd(LoadTimeoutSeconds|WaitTimeoutSeconds|ShowSeconds))"; "i")) then .value = 0 elif (.key | test("^ioslaunchAdFullDisplay$"; "i")) then .value = false else . end) else . end)`)
@@ -41,7 +42,7 @@ response if ${ads} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com
 request if ${ads} == true && ${url} ~= /^https?:\/\/(?:router[0-9]*|app)\.gamersky\.com\/v1\/statisticAd(?:[\/?]|$)/i then reject_dict(200)
 response if ${post_ad} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAdInPostPage(?:[\/?]|$)/i then response.json.jq(`if type == "object" then (if has("bottomAdInfo") then .bottomAdInfo = null else . end) | (if has("relatedAdInfo") then .relatedAdInfo = null else . end) else . end`)
 response if ${official_notice} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/notification\/getUserUnreadNotificationsInfo(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" then if .code == 0 and (.unreadGSNotificationsCount | type) == "number" and .unreadGSNotificationsCount > 0 then (if .unreadGameDiscountCount == 0 and .unreadPraisesCount == 0 and .unreadRepliesCount == 0 and .unreadUserMessagesCount == 0 and .unreadsCount == 0 then (if (.isRedPointVisible | type) == "boolean" then .isRedPointVisible = false else . end) | (if (.isNumberVisible | type) == "boolean" then .isNumberVisible = false else . end) else . end) | .unreadGSNotificationsCount = 0 else . end else . end`)
-response if ${official_notice} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/notificationPage\/index(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" then if .code == 0 and (.listElements | type) == "array" then .listElements |= map(select(if type == "object" then if .type == "tongZhi_Mulu" and .title == "官方通知" and (.contentUrl | type) == "string" then (.contentUrl | test("[?&]gsAppPageName=tongZhi_GuanFang(&|$)")) | not else true end else true end)) else . end else . end`)
+response if ${official_notice} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/notificationPage\/index(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" then if .code == 0 and (.listElements | type) == "array" then .listElements |= map(select(if type == "object" then if .type == "tongZhi_Mulu" and (.contentUrl | type) == "string" then (.contentUrl | test("[?&]gsAppPageName=tongZhi_GuanFang(&|$)")) | not else true end else true end)) else . end else . end`)
 
 [Script]
 response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/lists\/getListElements\//i && ${response.status} == 200 && (${related} == true || ${hot} == true || ${ads} == true || ${headline_carousel} == true || ${game_shortcuts} == true) then script("https://loon-sunsun.vercel.app/gamersky-feed-v202612281721.js", {${related}, ${hot}, ${ads}, ${headline_carousel}, ${game_shortcuts}}) with requires_body=true, timeout=5, tag="游民列表净化"

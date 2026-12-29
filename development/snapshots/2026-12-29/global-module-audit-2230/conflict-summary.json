@@ -1,0 +1,34 @@
+{
+  "conflict-before.json": {
+    "pluginPairs": 6,
+    "actionPairs": 10440,
+    "disjoint": 449,
+    "overlap": 8,
+    "unknown": 9983,
+    "inactive": 0,
+    "conditional": 9991,
+    "exactDuplicates": 0,
+    "routePolicy": 0,
+    "dnsUnknown": 0,
+    "mitmOverlap": 0,
+    "mitmRouteOverlap": 0,
+    "unknownLines": 9,
+    "reportOmitted": 9691
+  },
+  "conflict-after.json": {
+    "pluginPairs": 6,
+    "actionPairs": 10011,
+    "disjoint": 294,
+    "overlap": 2,
+    "unknown": 9715,
+    "inactive": 0,
+    "conditional": 9717,
+    "exactDuplicates": 0,
+    "routePolicy": 0,
+    "dnsUnknown": 0,
+    "mitmOverlap": 0,
+    "mitmRouteOverlap": 0,
+    "unknownLines": 11,
+    "reportOmitted": 9417
+  }
+}
