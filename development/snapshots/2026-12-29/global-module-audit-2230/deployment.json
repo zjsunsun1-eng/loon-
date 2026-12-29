@@ -1,0 +1,36 @@
+{
+  "previous": "dpl_J2367xwFCdyUCmdrnutFAFrraDzd",
+  "current": "dpl_4aVGC24Vx85mcY9RoEmQDxjrMucx",
+  "status": "READY",
+  "files": 71,
+  "unchanged": 67,
+  "changed": 4,
+  "readbacks": [
+    {
+      "file": "gamersky.plugin",
+      "http": 200,
+      "bytes": 6905,
+      "sha256": "b58931924154a780e0489fc9ec123aab405085fc8daff6e9f5ff981d7f1a10c7"
+    },
+    {
+      "file": "heybox.plugin",
+      "http": 200,
+      "bytes": 9622,
+      "sha256": "c7f7b925fc2b406c483a0335ae5b2d354f8434ec2690b1d63fbf2c8921f94009"
+    },
+    {
+      "file": "ithome.plugin",
+      "http": 200,
+      "bytes": 2411,
+      "sha256": "4cb60b839f242df83f36eaa1bd1d56d292caed9a66d3b0afd4cef090cf9ccefa"
+    },
+    {
+      "file": "zhibo8.plugin",
+      "http": 200,
+      "bytes": 52569,
+      "sha256": "eba0171f9793254723f986f7ee1075e911d609de55a6c9c854013a0d816e0064"
+    }
+  ],
+  "true_device": "pending",
+  "assertions": 171
+}

@@ -205,3 +205,7 @@ HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众�
 ## 2026-12-29 07:06 北京｜Safari 谷歌搜索修复 V1.0 已正式发布：只对 HTTPS GET www.google.cn/search 及其参数原样作302跳转至 www.google.com；1独立默认开关、1 Rewrite、0 Script、1精确MitM，不改DNS/策略。06:40:11私有HAR29条直接读取，旧目标304/GEOIP直连且无rewrite，79离线断言（1/29目标、28未变），69/69线上HTTP200及SHA1/SHA256均一致、68旧资产原字节不变；真机尚未验证，关闭或删除本独立插件回滚。部署 dpl_BeqTVta1aYtLPhbGjktXHGQ7JPd2 READY，正式URL https://loon-sunsun.vercel.app/safari-google-search.plugin 。
 
 [完整档案](development/plugins/safari-google-search.md)
+
+
+## 2026-12-29 22:30 北京｜全部现行净化模块优先审计
+用户明确要求现行插件全部检查，今后优先从模块根源去广告。已实盘14个线上/自研维护插件（含奇游候选），另核对电信测试、Safari工具、退役/历史订阅不恢复。游民星空、小黑盒、直播吧、IT之家4个具备证据和回归条件的正式更新；微博、虎扑今晚已按模块更新，其余稳定或缺实际专属身份的保留，不盲删、不重复改微信MMTLS、不扩大MitM。沿用原开关/默认值/订阅/图标和依赖。171项本轮回归，Vercel dpl_4aVGC24Vx85mcY9RoEmQDxjrMucx READY、71 source UID一致（67非目标不变）、实际4订阅HTTP200全文一致；真机待验。详细每个APP的证据及限制、旧版本和回滚见 [全部插件审计](development/snapshots/2026-12-29/global-module-audit-2230/AUDIT.md)。
