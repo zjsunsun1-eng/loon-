@@ -1,0 +1,31 @@
+{
+  "capture": "1520_1798514107994.har",
+  "upload_beijing": "2026-12-29 11:16:10",
+  "entry_count": 69,
+  "matched_zero_based": 45,
+  "root_cause": "previous live_pid -13 is period dependent; fourth quarter live_pid 4",
+  "module": {
+    "url": "https://m.zhibo8.com/appurl/?type=quiz_live",
+    "rule": "exact query token type=quiz_live, no live_pid restriction",
+    "image": "/wenzitu/quiz/quiz_landscape3x.png"
+  },
+  "test": {
+    "assertions": 206,
+    "pages": 24,
+    "raw_rows": 195,
+    "normal_preserved": 190,
+    "quiz_removed": 3,
+    "fangroup_removed": 2,
+    "new_only_quiz_removed": 1,
+    "quiz_pids": {
+      "4": 1,
+      "-13": 2
+    }
+  },
+  "old_deploy": "dpl_3crTCY5F2bk4wKMqFbMK9CXF3Zsr",
+  "old_blob": "747587045131b9ff75eef51327f2112b7f6db713",
+  "new_blob": "0b1c43d6744460b7d2c7cdb1523fff8eab705427",
+  "new_sha256": "08e8a471aabdad16c018698e3122b475136781051d136c4dbdeb801808666382",
+  "true_device": "11:12 previous variant failed; 11:17 not yet validated",
+  "raw_har_in_repo": false
+}
