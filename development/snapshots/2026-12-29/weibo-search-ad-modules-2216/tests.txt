@@ -1,0 +1,1 @@
+302 assertions PASS; 7 actual search bodies, all legacy switch combinations, new switches and exact group protections
