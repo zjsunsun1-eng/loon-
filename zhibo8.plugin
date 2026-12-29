@@ -1,5 +1,5 @@
 #!name=直播吧净化
-#!date=2026-12-29 11:17
+#!date=2026-12-29 11:22
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
@@ -105,7 +105,7 @@ DOMAIN,ggck.qiumibao.com,REJECT
 DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
-response if ${fangroup} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then (((.live_pid|tostring) == \"-9\" or (.live_pid|tostring) == \"-13\") and .user_chn == \"直播\" and ((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and contains(\"type=mini_program_type&\") and contains(\"%2Fpages%2Fcontact%2Fcontact\") and contains(\"type%3Dsiyu\")) else false end)) | not else true end)) else . end")
+response if ${fangroup} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then (.user_chn == \"直播\" and ((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and contains(\"type=mini_program_type&\") and contains(\"%2Fpages%2Fcontact%2Fcontact\") and contains(\"type%3Dsiyu\")) else false end)) | not else true end)) else . end")
 response if ${livequiz} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then (((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and (split(\"?\")[1] | split(\"&\") | index(\"type=quiz_live\") != null)) else false end)) | not else true end)) else . end")
 response if ${compact_news_image} == true && ${url} ~= /^https:\/\/newsapi\.qiumibao\.com\/application\/app\/(?:\?|$)/i then response.json.jq("if type==\"array\" then map(if type==\"object\" then if .model==\"news\" and (.show_type==1 or .show_type==\"1\") and (.bigimg|type)==\"string\" and (.thumbnail|type)==\"string\" and .thumbnail!=\"\" then del(.show_type,.bigimg,.img_ratio) else . end else . end) else . end")
 

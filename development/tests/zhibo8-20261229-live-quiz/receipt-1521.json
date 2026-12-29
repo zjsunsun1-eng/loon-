@@ -1,0 +1,34 @@
+{
+  "capture": "1521_1798514441352.har",
+  "upload_beijing": "2026-12-29 11:21:24",
+  "entry_count": 60,
+  "matched_zero_based": 35,
+  "root_cause": "previous fangroup -9/-13 condition excluded period-dependent live_pid=4; exact group module unchanged",
+  "module": {
+    "host": "m.zhibo8.com/appurl/",
+    "type": "mini_program_type",
+    "contact_path": "%2Fpages%2Fcontact%2Fcontact",
+    "marker": "type%3Dsiyu",
+    "user_chn": "直播",
+    "rule": "remove entire matching item, independent of period"
+  },
+  "test": {
+    "assertions": 230,
+    "pages": 27,
+    "raw_rows": 219,
+    "normal_preserved": 213,
+    "quiz_removed": 3,
+    "fangroup_removed": 3,
+    "new_only_fan_removed": 1,
+    "fangroup_pids": {
+      "4": 1,
+      "-13": 2
+    }
+  },
+  "old_deploy": "dpl_E4Xp1QqJ87U4NwzCwDeTuK3sDjnA",
+  "old_blob": "0b1c43d6744460b7d2c7cdb1523fff8eab705427",
+  "new_blob": "2f691a15a9b3c689795d675ecd8806537729322a",
+  "new_sha256": "4e20462d4af6efed7f30176574eae4d0d628dc0b9b7ed2fb00eb3090eacf3bd1",
+  "true_device": "previous 11:17 fan group still displayed; quiz did not appear in this capture but device-wide result unconfirmed",
+  "raw_har_in_repo": false
+}
