@@ -1,0 +1,57 @@
+{
+  "capture": {
+    "file": "1519_1798513645918.har",
+    "upload_beijing": "2026-12-29 11:08:38",
+    "entries": 77,
+    "matching_responses": [
+      45,
+      75
+    ],
+    "zero_based": true,
+    "raw_har_in_repo": false
+  },
+  "target": {
+    "path": "/livetext/data/cache/livetext/{match}/{channel}/page_10/{page}.json",
+    "quiz": {
+      "live_pid": "-13",
+      "type": "quiz_live",
+      "image": "/wenzitu/quiz/quiz_landscape3x.png"
+    },
+    "fan": {
+      "live_pid": "-13",
+      "user_chn": "直播",
+      "type": "mini_program_type",
+      "contact_path": true,
+      "siyu": true
+    },
+    "existing_fan_pid": "-9"
+  },
+  "tests": {
+    "assertions": 88,
+    "responses": 10,
+    "raw_rows": 96,
+    "removed_quiz": 2,
+    "removed_fangroup": 2,
+    "normal_objects_unchanged": 92,
+    "combinations": 40,
+    "true_device": false
+  },
+  "source": {
+    "old_git_blob": "3210cf9ccad73b2259338110b17e22603d41d875",
+    "new_git_blob": "747587045131b9ff75eef51327f2112b7f6db713",
+    "old_source_commit": "95f376bb58ba087b3ed03f76496b40f7591c14b2",
+    "new_sha256": "5d0b6a374d7612e161bcd50be8ecaa9638d44d39a3afce0539625e77b8e73e93"
+  },
+  "rollback": {
+    "previous_deployment": "dpl_BeqTVta1aYtLPhbGjktXHGQ7JPd2",
+    "old_single_file_uid": "8c236fa1d99d4c87c16c8b060af47f5a3f8d7dfa",
+    "disable": [
+      "livequiz",
+      "fangroup"
+    ],
+    "do_not_restore_entire_site_after_others_update": true
+  },
+  "mitm_changed": false,
+  "script_changed": false,
+  "icon": "existing 120px icon HTTP200 preserved; not new icon"
+}
