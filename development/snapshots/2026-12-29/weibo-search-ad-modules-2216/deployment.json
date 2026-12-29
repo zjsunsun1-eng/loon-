@@ -1,0 +1,10 @@
+{
+  "previous": "dpl_8YXB9WcKfrZc8zgTSXjH1giqDHSJ",
+  "current": "dpl_5xgHpR4pk4dbxt3Ptvi1T2eEQ1Qv",
+  "state": "READY",
+  "url": "https://loon-sunsun.vercel.app/weibo-profile-compat.plugin",
+  "source_manifest_71_sha1_match": true,
+  "live_plugin_http": 200,
+  "live_plugin_sha256": "db5660a127c02754b254389e61868191b09680a7bd81bb3a48844b4006ba4499",
+  "true_device": "pending"
+}
