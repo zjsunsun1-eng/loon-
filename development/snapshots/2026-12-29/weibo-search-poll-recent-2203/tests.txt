@@ -1,0 +1,1 @@
+347 assertions PASS, 5 real search bodies + realtime polling body, all 32 switch combinations, adjacent non-targets retained
