@@ -1,0 +1,51 @@
+{
+  "capture": "1533_1798550944569.har",
+  "upload_beijing": "2026-12-29 21:31:30",
+  "bytes": 29542995,
+  "requests": 411,
+  "sha256": "eafb0bc6ecc51b76f46dbdb3b6360a6c27d8bf8e10a4b872a0048fe26ebc1bab",
+  "related_video_requests": [
+    24,
+    199,
+    222,
+    253,
+    289,
+    354
+  ],
+  "remark_requests": [
+    60
+  ],
+  "super_topic_requests": [
+    253
+  ],
+  "search_ai_requests": [
+    332
+  ],
+  "search_floor_requests": [
+    332
+  ],
+  "hot_rank_locations": {
+    "114": 2,
+    "375": 1
+  },
+  "comment_requests": [
+    18,
+    25,
+    61,
+    177,
+    200,
+    223,
+    254,
+    290,
+    355
+  ],
+  "actual_ai_comment_matches": 0,
+  "official_ai_uid": "7892270010",
+  "wbox_id": "c3enfrfqc3",
+  "wbox_page": "pages/globalCardV1/index",
+  "root_cause": "topic 231522type=1 excluded by prior 100103-only search scope",
+  "jq_assertions": 164,
+  "comment_assertions": 1154,
+  "raw_capture_not_uploaded": true,
+  "device_acceptance": "pending"
+}

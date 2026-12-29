@@ -1,0 +1,11 @@
+# 微博净化｜HAR1533 模块级修复（2026-12-29 21:45 北京）
+- 实际读取 21:31:30 上传 `1533_1798550944569.har`（29,542,995 bytes，411 requests；SHA256 eafb0bc6ecc51b76f46dbdb3b6360a6c27d8bf8e10a4b872a0048fe26ebc1bab）。原 HAR 私有，仅最小结构证据归档；不公开请求、内容、个人身份。
+- 详情页相关视频：6个响应的 vertical group，卡4的 actionlog.act_code=6073、卡86的8个卡87子项，整组删除；独立开关。
+- 附注信息：卡4+卡238 且 is_remark=1，1个实包。仅移除UI模块，保留正文与原始服务字段，独立可关。
+- 超话：status.common_struct origin_object_type=topic/type=1、100808 page_id、tabbar scheme和buttons，1个实包；不删正文话题/普通链接。
+- 智搜搜索回答：主题搜索容器 231522type=1 被原先仅100103的规则漏掉；Wbox id=c3enfrfqc3/page=pages/globalCardV1/index、卡236、官方账号UID7892270010，连同卡197/同cate647卡6整组删除。
+- 底部讨论浮层：主题搜索 footer.type=searchResult、handler_type=2、sendweibo & search_redirect 的组合，以及 serviceMap.discuss_floor/卡291 的结构和 bot_guide。同原搜索独立开关，不删正常分享评论入口。
+- 热文指数：tag_type=2+origin_object_type/bd_object_type=hot_rank_darwin 双标识，移除旧规则显示文字依赖，补搜索及嵌套组；3个实包位置。
+- 评论区智搜：实包9个评论列表未出现目标账号；在搜索卡中确认公开官方账号UID，沿现有唯一评论JS入口加入 detail/comment/type+UID 精确过滤，九实包不误删，合成正反例通过；此项明确需真机确认。
+- 164条 jq 断言（7详情+3搜索、全开关组合、幂等、反例）；1154条评论断言（9实包全部64组旧开关、新开关关闭时与原逻辑逐字节一致；UID正反例）。无原始HAR、新闻正文或个人评论被上传。
+- 回滚：关闭具体开关；旧订阅与旧脚本在上一部署保留；不动MitM、其他插件或其他脚本。
