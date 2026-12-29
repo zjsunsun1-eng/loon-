@@ -1,0 +1,10 @@
+{
+  "previous": "dpl_5xgHpR4pk4dbxt3Ptvi1T2eEQ1Qv",
+  "current": "dpl_J2367xwFCdyUCmdrnutFAFrraDzd",
+  "state": "READY",
+  "url": "https://loon-sunsun.vercel.app/hupu.plugin",
+  "source_manifest_71_sha1_match": true,
+  "live_plugin_http": 200,
+  "sha256": "aebdec3e44d5f18b28dd1a49f159425ef8a573b6e70036e1c9f905cfd909da51",
+  "true_device": "pending"
+}
