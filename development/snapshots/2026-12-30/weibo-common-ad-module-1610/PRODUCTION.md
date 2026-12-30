@@ -1,0 +1,3 @@
+# 微博首页广告共同模块修复（2026-12-30 16:10 北京）
+真实抓包1541，16:06:56上传，82,237,595字节，746请求。8次推荐流121条原始卡，21确定广告（原版删20漏1），旧响应100正常+1广告。entry 621 中汇川广告有独立推广、广告对象、is_ad=1、adMblog、itemExt.adCountInfo.isAd=true，不含旧规则所需ad_state。精确扩充原品牌广告开关的结构判定，排除独立荐读开关已控制标签；不按来源账号、文字、媒体链接判断。实际完整九规则链旧回放与实包一致；新链21/21广告去除，100/100正常卡字段完整，52断言。仅1规则行变化，开关及其他规则、MITM原样。真机更新后待确认。
+正式部署 dpl_DG5TahWSyiM1dV2zKJAekZgw4rp3 READY；原71源全字节SHA1校验、部署后71源树70非目标UID不变、稳定URL实际文件与候选一致（d44aee2e584797b73d07730e32ae4dde6c06b259）。原订阅 https://loon-sunsun.vercel.app/weibo-profile-compat.plugin 不变；单文件回滚 formal-before.plugin 或 dpl_2yAei7KnespPzSihJj2j6tnFDyKL。原HAR不进公开仓；仅结构统计与自有源码。

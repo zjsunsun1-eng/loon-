@@ -1,0 +1,90 @@
+{
+  "har": "1541_1798617863456.har",
+  "uploaded_beijing": "2026-12-30 16:06:56",
+  "bytes": 82237595,
+  "requests": 746,
+  "endpoint": "/2/statuses/container_timeline_hot",
+  "rows": [
+    {
+      "entry": 46,
+      "raw_items": 18,
+      "old_items": 15,
+      "new_items": 15,
+      "raw_ads": 3,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 176,
+      "raw_items": 17,
+      "old_items": 14,
+      "new_items": 14,
+      "raw_ads": 3,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 268,
+      "raw_items": 17,
+      "old_items": 14,
+      "new_items": 14,
+      "raw_ads": 3,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 346,
+      "raw_items": 18,
+      "old_items": 15,
+      "new_items": 15,
+      "raw_ads": 3,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 461,
+      "raw_items": 18,
+      "old_items": 15,
+      "new_items": 15,
+      "raw_ads": 3,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 473,
+      "raw_items": 19,
+      "old_items": 15,
+      "new_items": 15,
+      "raw_ads": 4,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 550,
+      "raw_items": 7,
+      "old_items": 6,
+      "new_items": 6,
+      "raw_ads": 1,
+      "old_remaining": 0,
+      "new_remaining": 0
+    },
+    {
+      "entry": 621,
+      "raw_items": 7,
+      "old_items": 7,
+      "new_items": 6,
+      "raw_ads": 1,
+      "old_remaining": 1,
+      "new_remaining": 0
+    }
+  ],
+  "total_ad": 21,
+  "prior_removed": 20,
+  "new_removed": 21,
+  "normal_preserved": 100,
+  "assertions": 52,
+  "source_sha1": "8645d11876783d6f42afdecd122f53408bcf033a",
+  "candidate_sha1": "d44aee2e584797b73d07730e32ae4dde6c06b259",
+  "only_one_rule_changed": true,
+  "real_device_after_update": "pending"
+}
