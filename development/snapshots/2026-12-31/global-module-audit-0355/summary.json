@@ -1,0 +1,350 @@
+[
+  {
+    "file": "cainiao.plugin",
+    "sha256": "bee0d0b90834ccc01e17db1c7d2516b68f06798d0d7ae6d6e7fcf9df7846fe2d",
+    "date": "#!date=2026-12-24 12:56",
+    "switches": 18,
+    "conditional_routes": 24,
+    "jq": 17,
+    "jq_syntax_pass": 17,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [
+      55
+    ],
+    "scripts": [],
+    "mitm": [
+      "hostname = e2e-mtop.cainiao.com, netflow-mtop.cainiao.com, g.alicdn.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "daysmatter.plugin",
+    "sha256": "9782cfa68cb7414a419cdff5b8a86789895070176ce76c5984cdb7bc735f91ed",
+    "date": "#!date=2026-12-11 18:18",
+    "switches": 0,
+    "conditional_routes": 5,
+    "jq": 5,
+    "jq_syntax_pass": 5,
+    "neutral_shape_errors": 3,
+    "text_condition_lines": [],
+    "scripts": [],
+    "mitm": [
+      "hostname = app-cdn.2q10.com, idays-cdn.2q10.com, idaily-cdn.appcloudcdn.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "gamersky.plugin",
+    "sha256": "b58931924154a780e0489fc9ec123aab405085fc8daff6e9f5ff981d7f1a10c7",
+    "date": "#!date=2026-12-29 22:30",
+    "switches": 16,
+    "conditional_routes": 15,
+    "jq": 7,
+    "jq_syntax_pass": 7,
+    "neutral_shape_errors": 2,
+    "text_condition_lines": [],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/gamersky-feed-v202612281721.js",
+      "https://loon-sunsun.vercel.app/gamersky.js"
+    ],
+    "mitm": [
+      "hostname = app.gamersky.com, router.gamersky.com, router*.gamersky.com"
+    ],
+    "domain_reject_rules": 3
+  },
+  {
+    "file": "heybox.plugin",
+    "sha256": "c7f7b925fc2b406c483a0335ae5b2d354f8434ec2690b1d63fbf2c8921f94009",
+    "date": "#!date=2026-12-29 22:30",
+    "switches": 23,
+    "conditional_routes": 20,
+    "jq": 19,
+    "jq_syntax_pass": 19,
+    "neutral_shape_errors": 19,
+    "text_condition_lines": [
+      38,
+      39,
+      40,
+      42,
+      43,
+      45
+    ],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/heybox_store.js"
+    ],
+    "mitm": [
+      "hostname = api.xiaoheihe.cn"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "hupu.plugin",
+    "sha256": "b478ae5c6eee96bcac10753d92422291127e85c99cbf0d5df9e70868176a19cf",
+    "date": "#!date=2026-12-30 17:44",
+    "switches": 43,
+    "conditional_routes": 50,
+    "jq": 46,
+    "jq_syntax_pass": 46,
+    "neutral_shape_errors": 44,
+    "text_condition_lines": [
+      88,
+      89,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/hupu_nav_request.js?v=202612120844",
+      "https://loon-sunsun.vercel.app/hupu-recommend-lab-r3.js?v=202612221537"
+    ],
+    "mitm": [
+      "hostname = goblin.hupu.com, bbs.mobileapi.hupu.com, games.mobileapi.hupu.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "ithome.plugin",
+    "sha256": "4cb60b839f242df83f36eaa1bd1d56d292caed9a66d3b0afd4cef090cf9ccefa",
+    "date": "#!date=2026-12-29 22:30",
+    "switches": 5,
+    "conditional_routes": 2,
+    "jq": 2,
+    "jq_syntax_pass": 2,
+    "neutral_shape_errors": 1,
+    "text_condition_lines": [
+      17
+    ],
+    "scripts": [],
+    "mitm": [
+      "hostname = napi.ithome.com, dat.ruanmei.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "manga.plugin",
+    "sha256": "6cb518997cba8ceed4a633786d562b400ac158fbc194363afeb6b14ad51e05b0",
+    "date": "#!date=2026-12-11 18:17",
+    "switches": 24,
+    "conditional_routes": 24,
+    "jq": 14,
+    "jq_syntax_pass": 14,
+    "neutral_shape_errors": 14,
+    "text_condition_lines": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      57,
+      58,
+      59
+    ],
+    "scripts": [],
+    "mitm": [
+      "hostname = manga.bilibili.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "qiyou.plugin",
+    "sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e",
+    "date": "#!date=2026-12-23 06:16",
+    "switches": 5,
+    "conditional_routes": 7,
+    "jq": 7,
+    "jq_syntax_pass": 7,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [
+      22
+    ],
+    "scripts": [],
+    "mitm": [
+      "hostname = api.qiyou.cn"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "sunlogin.plugin",
+    "sha256": "7d396b9a37ccfdde65f579476593f5c1d25b9479b24065eacf5c838ff67314d7",
+    "date": "#!date=2026-12-11 18:18",
+    "switches": 0,
+    "conditional_routes": 1,
+    "jq": 1,
+    "jq_syntax_pass": 1,
+    "neutral_shape_errors": 1,
+    "text_condition_lines": [],
+    "scripts": [],
+    "mitm": [
+      "hostname = slapi.oray.net"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "unicom.plugin",
+    "sha256": "ca0d13e5156a8222673abc10680523c321b71b74563c601bb85baaa8e09c1934",
+    "date": "#!date=2026-12-27 19:20",
+    "switches": 16,
+    "conditional_routes": 3,
+    "jq": 0,
+    "jq_syntax_pass": 0,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [],
+    "scripts": [
+      "https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom-clean-v1.3.js"
+    ],
+    "mitm": [
+      "hostname = m.client.10010.com, img.client.10010.com"
+    ],
+    "domain_reject_rules": 1
+  },
+  {
+    "file": "wechat.plugin",
+    "sha256": "bf1382e3bc195e7337d699d6bbadf449ac14e849d73b13b342a4f8bc692f5307",
+    "date": "#!date=2026-12-28 22:04 北京时间",
+    "switches": 12,
+    "conditional_routes": 1,
+    "jq": 0,
+    "jq_syntax_pass": 0,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/wechat-ui-v1.2.js"
+    ],
+    "mitm": [
+      "hostname = mp.weixin.qq.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "sha256": "543326cf4e9ced67b34da8031b5bb960ceda9d6b496eb574b79b8f961a5a5945",
+    "date": "#!date=2026-12-31 03:45 北京时间",
+    "switches": 46,
+    "conditional_routes": 33,
+    "jq": 30,
+    "jq_syntax_pass": 30,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [
+      108,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      128,
+      129,
+      130,
+      132
+    ],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/weibo-profile-compat-v202612291243.js?v=202612291243",
+      "https://loon-sunsun.vercel.app/weibo-comments-purchase-followup-v202612292145.js?v=202612292145"
+    ],
+    "mitm": [
+      "hostname = api.weibo.cn, bootrealtime.uve.weibo.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "yinxiang.plugin",
+    "sha256": "99cddfd8f4532fa4cf8ce6e46b024f79d6bdf54dc795189e1ea7b24ee2e91db9",
+    "date": "#!date=2026-12-22 20:39",
+    "switches": 2,
+    "conditional_routes": 2,
+    "jq": 1,
+    "jq_syntax_pass": 1,
+    "neutral_shape_errors": 0,
+    "text_condition_lines": [],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/yinxiang_promo.js"
+    ],
+    "mitm": [
+      "hostname = app.yinxiang.com, config.app.yinxiang.com"
+    ],
+    "domain_reject_rules": 0
+  },
+  {
+    "file": "zhibo8.plugin",
+    "sha256": "eba0171f9793254723f986f7ee1075e911d609de55a6c9c854013a0d816e0064",
+    "date": "#!date=2026-12-29 22:30",
+    "switches": 93,
+    "conditional_routes": 104,
+    "jq": 97,
+    "jq_syntax_pass": 97,
+    "neutral_shape_errors": 89,
+    "text_condition_lines": [
+      108,
+      119,
+      137,
+      138,
+      143,
+      158,
+      159,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208
+    ],
+    "scripts": [
+      "https://loon-sunsun.vercel.app/zhibo8_compact.js"
+    ],
+    "mitm": [
+      "hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com"
+    ],
+    "domain_reject_rules": 2
+  }
+]

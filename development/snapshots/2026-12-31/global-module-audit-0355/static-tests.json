@@ -1,0 +1,5660 @@
+[
+  {
+    "file": "cainiao.plugin",
+    "line": 48,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 49,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 50,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 52,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 53,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 54,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 55,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 56,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 57,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 58,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 59,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 60,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 61,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 62,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 63,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 64,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "cainiao.plugin",
+    "line": 65,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "line": 9,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "changed"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "line": 10,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "changed"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "line": 11,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      },
+      {
+        "shape": "list",
+        "outcome": "changed"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "changed"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "line": 12,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "error"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "daysmatter.plugin",
+    "line": 13,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "changed"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 34,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 36,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 37,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 41,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 43,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 44,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "gamersky.plugin",
+    "line": 45,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 38,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 39,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 40,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 41,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 42,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 43,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 44,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 45,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 46,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 47,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 48,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 49,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 50,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 52,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 54,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 55,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 57,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 58,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "heybox.plugin",
+    "line": 60,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 67,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 68,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 69,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 70,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 71,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 72,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 73,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 74,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 75,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 76,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 81,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 82,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 84,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 86,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 87,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 88,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 89,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 90,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 91,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 93,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 94,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 96,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 97,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 98,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 99,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 100,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 102,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 103,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 104,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 106,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 107,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 108,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 109,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 110,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 111,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 112,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 113,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 114,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 115,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 117,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 118,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 119,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 120,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 121,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 123,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "hupu.plugin",
+    "line": 126,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "ithome.plugin",
+    "line": 17,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "ithome.plugin",
+    "line": 19,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "changed"
+      },
+      {
+        "shape": "dict",
+        "outcome": "changed"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 33,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 34,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 35,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 36,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 37,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 38,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 39,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 40,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 41,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 42,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 44,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 57,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 58,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "manga.plugin",
+    "line": 59,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 17,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 18,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 19,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 20,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 21,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 22,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "qiyou.plugin",
+    "line": 23,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "sunlogin.plugin",
+    "line": 10,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 104,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 105,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 106,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 107,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 108,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 109,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 110,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 111,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 112,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 113,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 114,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 115,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 116,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 117,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 118,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 119,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 120,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 121,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 122,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 123,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 124,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 125,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 126,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 127,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 128,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 129,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 130,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 131,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 132,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "weibo-profile-compat.plugin",
+    "line": 134,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "yinxiang.plugin",
+    "line": 15,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 108,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 109,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 110,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 116,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 117,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 118,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 119,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 121,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 122,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 123,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 124,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 125,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 126,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 127,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 128,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 129,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 130,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 131,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 132,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 133,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 134,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 135,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 136,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 137,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 138,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 139,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 140,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 141,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 142,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 143,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 144,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "changed"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "error"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 145,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "changed"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "error"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 147,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 148,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 149,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 150,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 151,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 152,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 153,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 154,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 155,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 156,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 157,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 158,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 159,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 160,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 161,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 162,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 163,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 164,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 165,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 166,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 167,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 168,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 169,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 170,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 171,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 172,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 173,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 174,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 175,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 176,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 177,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 178,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 179,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 180,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 181,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 182,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 183,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 184,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 185,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 186,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 187,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 188,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 189,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 190,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 191,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 192,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 193,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 194,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 195,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 196,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 197,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 198,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 199,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 200,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 201,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 202,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 203,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 204,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 205,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 206,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 207,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 208,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 210,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 211,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  },
+  {
+    "file": "zhibo8.plugin",
+    "line": 213,
+    "compiled": true,
+    "neutral": [
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "list",
+        "outcome": "error"
+      },
+      {
+        "shape": "NoneType",
+        "outcome": "unchanged"
+      },
+      {
+        "shape": "dict",
+        "outcome": "unchanged"
+      }
+    ]
+  }
+]
