@@ -1,0 +1,1 @@
+2026-12-30 16:13 北京：用户指出显示15:07未更新。只调整#!date，其他字节不变；最终生产 dpl_HuCpTZhafNdyGnT18AdDcXMe77VF READY，71源UID检查仅目标变化，稳定URL实际首行日期16:13、SHA1 9baa18cc6d0c782f38a88fcef48cb484e6b05d46。16:10逻辑归档保留。本次纠正增加一次部署，不应重复发生。回滚仍见 PRODUCTION.md。
