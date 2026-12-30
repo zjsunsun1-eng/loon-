@@ -1,0 +1,36 @@
+{
+  "har": "1545_1798659590837.har",
+  "uploaded_beijing": "2026-12-31 03:41:10",
+  "bytes": 14625165,
+  "requests": 145,
+  "rows": [
+    {
+      "entry": 32,
+      "raw_items": 18,
+      "filtered_items": 15,
+      "advertising_raw": 3,
+      "advertising_after": 0,
+      "campaign_removed": 0
+    },
+    {
+      "entry": 43,
+      "raw_items": 7,
+      "filtered_items": 6,
+      "advertising_raw": 1,
+      "advertising_after": 0,
+      "campaign_removed": 1
+    },
+    {
+      "entry": 62,
+      "raw_items": 7,
+      "filtered_items": 6,
+      "advertising_raw": 1,
+      "advertising_after": 0,
+      "campaign_removed": 1
+    }
+  ],
+  "assertions": 25,
+  "template": "loadedInfo.headers[] type=1024 data.readtimetype=header_card; timed campaign content with background and close action",
+  "brand_home_card": "not captured; detail and brand_ai_comments present, no additional home ad rule justified",
+  "device_verified": false
+}
