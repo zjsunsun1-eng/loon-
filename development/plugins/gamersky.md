@@ -51,3 +51,6 @@ postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInH
 
 ## 2026-12-28 17:21 北京｜找游戏推荐页
 17:18上传抓包（101请求）第22条 `gameHome/list/sections`，listName=游戏库/推荐列表、pageIndex=0，25个父列表元素。两个独立默认开关精确移除顶部 huanDeng_Ai（6轮播）及 anNiuZu_HengXiang_ZuoShangWenZiYouXiaTuBiao（二级导航四个卡片），不删一级五个功能按钮，不触碰其他频道/游戏列表/文章/评论；新响应路径用同一列表净化脚本，无重复匹配。实包4开关组合和边界27项，旧逻辑6响应192组合一致；原仓库和线上脚本SHA一致。原版保留，关闭对应开关可恢复；真机待用户验收。[脱敏证据](../snapshots/2026-12-28/gamersky-game-library-1721/evidence.json)。
+
+## 2026-12-31 03:55 北京｜全部自研净化插件第二轮复查（03:57正式部署）
+逐一实际读取14个现行维护入口，共303独立开关、291条件路由、246 jq全部编译、11 JS语法通过。实包与结构回放、未证和错误探针分开记录；不把空载荷错误当成真机故障。微博03:45已修复顶部活动header_card：03:41:10 HAR1545。游民星空原1498实包两种游戏库模块存在确定位置/标题依赖，移除依赖、改按模板身份和子组件结构；原25→23、一级5项保留，277断言含1537旧实际路由256组合等价。新增版本化JS仅实际游戏库入口引用；旧JS和其他全部开关、MITM和路由保留。另实际复验微博3次3广告移除18正常、直播吧27列表9推广移除213正常、虎扑历史fixture90项、奇游672合成、联通256合成、IT之家64合成、小黑盒27合成、游民实际广告配置2项。电信仍是四图片实验，腾讯视频多个诊断/回滚、微信/漫画/微博独立测试不混为正式；未改已稳定或缺实证的预期功能。正式 Vercel dpl_Ad7iYm3DFa18NTHYEz9F4bAHvCzj READY（北京时间2026-12-31 03:57:49），72/72稳定URL实际HTTP读回逐字节一致，旧71文件中70项未变，仅gamersky.plugin更新另新增脚本；原订阅不变 https://loon-sunsun.vercel.app/gamersky.plugin 。真机待验；仅单文件恢复 development/snapshots/2026-12-31/global-module-audit-0355/before/gamersky.plugin（旧JS仍线上）或关闭两个游戏库开关。详见 development/snapshots/2026-12-31/global-module-audit-0355/AUDIT.md 。无原始HAR、用户数据入仓，0额外Actions。
