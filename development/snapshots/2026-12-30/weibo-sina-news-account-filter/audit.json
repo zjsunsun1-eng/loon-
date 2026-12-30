@@ -1,0 +1,11 @@
+{
+  "actual_timeline_responses": 6,
+  "actual_sina_account_cards": 0,
+  "checks": 30,
+  "brand_ai_response_strings": 50,
+  "account_uid": "2028810631",
+  "source": "https://www.sina.cn/media/2028810631",
+  "capture_upload_beijing": "2026-12-30 14:52:01",
+  "scope": "home feed only; ordinary account posts hidden too; dedicated brand AI comment response separate; target card not observed; tested with simulated target inserted into real responses",
+  "live_device": "pending"
+}
