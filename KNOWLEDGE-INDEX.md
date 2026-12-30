@@ -68,3 +68,5 @@ V1抓包时广告消失，非抓包仍有、个别视频慢；1448实包实证24
 HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众号完整HTML及对应渲染JS；10独立开关，1 Response Script、1 MitM，采用现有 style-src 允许的CSS，不绕过CSP，不改聊天、支付、普通互动。811实包仅2正文变更、809不变；14,147 JS断言、1024静态选择器组合通过，真机未验。旧实验保留，停用旧测试插件避免同一/s脚本抢占。小程序卡片默认关闭。源码与脱敏证据：[开发与回滚](development/tests/wechat-20261228-1500/README.md)。正式订阅 https://loon-sunsun.vercel.app/wechat.plugin 待实际部署核验。
 
 - **2026-12-29 美团外卖**：[模块分派、嵌套JSON、导航索引和业务保护](development/third-party-research/2026-12-29-meituan-waimai/README.md)｜[来源](development/third-party-research/2026-12-29-meituan-waimai/PROVENANCE.json)｜[独立17/17合成测试](development/third-party-research/2026-12-29-meituan-waimai/contract.test.cjs)。仅学习，不移植协议降级或大范围拦截，不改订阅、不部署。
+
+- **2026-12-30 bilibiliEx**：[结构化模块、gRPC与漫画开屏差异]( development/third-party-research/2026-12-30-bilibiliEx/README.md)｜[来源](development/third-party-research/2026-12-30-bilibiliEx/PROVENANCE.json)｜[12/12独立合成测试](development/third-party-research/2026-12-30-bilibiliEx/contract.test.cjs)。仅学习，不移植非广告功能，不部署。

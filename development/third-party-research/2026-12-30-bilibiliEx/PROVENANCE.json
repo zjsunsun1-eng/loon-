@@ -1,0 +1,32 @@
+{
+  "reviewed_at_beijing": "2026-12-30 16:06",
+  "source_commit": "15a3d3e14d751d5efa198ffc051f7f26c0efb2c2",
+  "license": "AGPL-3.0",
+  "files": [
+    {
+      "path": "bilibiliEx.lpx",
+      "blob": "bf75a569395086ff285936d5f772949c1d443802"
+    },
+    {
+      "path": "README.md",
+      "blob": "8d8d5356436ba98fee514adf297e9cb770129429"
+    },
+    {
+      "path": "scripts/loon/request.js",
+      "blob": "93e90f28886b9b47c1bd94b9257c5efc47fffd12"
+    },
+    {
+      "path": "scripts/loon/response.js",
+      "blob": "e4228e92156515705cf9541ef9a57b7c4abdca5b"
+    },
+    {
+      "path": "scripts/loon/settings.js",
+      "blob": "6669c89ad1c7107a5bc4bc56161913edc3b74594"
+    }
+  ],
+  "own_base": "e0b1418f929e9a466c7954ab44882aec286ed63f",
+  "comparison": "manga.plugin, PLUGIN-REGISTRY.md",
+  "synthetic_assertions": 12,
+  "har": false,
+  "deployed": false
+}
