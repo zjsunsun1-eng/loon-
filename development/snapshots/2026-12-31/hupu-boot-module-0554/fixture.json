@@ -1,0 +1,47 @@
+{
+  "code": 1,
+  "message": "ok",
+  "data": {
+    "page_pid": [
+      {
+        "page_id": "nba.news",
+        "feed": [
+          {
+            "pid": 1001
+          }
+        ]
+      },
+      {
+        "page_id": "boot",
+        "boot": {
+          "pid": 999,
+          "position": 0,
+          "tt_slotId_list": [
+            "test-slot-1"
+          ],
+          "ylh_slotId_list": [
+            "test-slot-2"
+          ]
+        }
+      },
+      {
+        "page_id": "bbs.topic.177",
+        "feed": [
+          {
+            "pid": 16673
+          }
+        ]
+      }
+    ],
+    "cache_limit_list": [
+      {
+        "placement_type": 1,
+        "limit": 3
+      }
+    ],
+    "tt_timeout_boot": 1800,
+    "unknown": {
+      "keep": true
+    }
+  }
+}

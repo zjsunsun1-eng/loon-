@@ -1,0 +1,21 @@
+{
+  "har": "1463_1798199016918.har",
+  "uploaded_at": "2026-12-25 19:44:18 Beijing",
+  "requests": 324,
+  "config_index": 319,
+  "boot_modules_before": 175,
+  "after": 174,
+  "other_modules_unchanged": 174,
+  "config_keys_preserved": 42,
+  "actual_config_request_ms": 278.0,
+  "actual_999_times_ms": [
+    8.0,
+    11.0
+  ],
+  "route_hits": [
+    319
+  ],
+  "assertions": 362,
+  "true_device": "pending",
+  "limitations": "offline jq; cache or app local view may still flash, not proof of causality"
+}
