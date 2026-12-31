@@ -1,0 +1,35 @@
+{
+  "upload_beijing": "2026-12-31 15:07:35",
+  "har": "1547",
+  "bytes": 5602335,
+  "requests": 137,
+  "target_index_zero_based": 107,
+  "app_version": "6.34.91",
+  "route": "GET http://router5.gamersky.com/@/homePage/index/6.34.91/530153/App_iOS",
+  "status": 200,
+  "existing_rewrite": 0,
+  "existing_script": 0,
+  "channels_before": [
+    1,
+    2,
+    19
+  ],
+  "channels_after": [
+    19,
+    2
+  ],
+  "default_channel_before": 2,
+  "default_channel_after": 2,
+  "tests": 27,
+  "other_requests_unmatched": 136,
+  "rule_count": 16,
+  "switches": 18,
+  "online_files": 72,
+  "non_target_unchanged": 71,
+  "deployment": "dpl_5DfsZFzbDYJVnbXbWBYCYZiKtxeF",
+  "prior_deployment": "dpl_5Xg7vPErXhhLihf6dD4Buo46txQh",
+  "sha1": "2ebbf15f47c1864374ffdd216b629c91c2101dda",
+  "sha256": "4356866407266c5821360a7c0df7cf5f7e1ff69ece90595680dcdb3be5dd7cda",
+  "source_blob": "6d8ff9b4b6d1a999126b3bc35c366b649c77832",
+  "true_device": "pending"
+}

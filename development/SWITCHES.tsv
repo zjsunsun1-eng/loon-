@@ -251,3 +251,21 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 3e117082403e0fc9596f7c151068ee0be31ae928	gamersky.plugin	2026-12-27 12:49	3.5.4(1028)	game_shortcuts	true	隐藏游戏频道快捷入口
 8e78176d87a4167e3258ea64dc57ba8830165d0b	safari-google-search.plugin	2026-12-29 07:06 北京时间	3.5.4(1028)	fix_safari_google_search	true	修复Safari谷歌搜索
 44ccfb60ca4c3d08f6f1e5ec9f56328fde3b37da	hupu.plugin	2026-12-31 05:54	3.5.4(1028)	splash_boot_module	true	开屏配置整模块移除（闪白实验，可回滚）
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	gs_nav_hide_follow	true	隐藏首页关注频道（实验）
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	gs_nav_game_first	true	首页游戏与头条互换（实验）
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	feed_compat	true	列表压缩兼容（刷新修复）
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	splash	true	去除开屏广告
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	ads	true	去除广告接口
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	related	true	去除文章相关推荐
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	hot	true	去除正在热销
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	gamecard	true	去除文章游戏卡片
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	banner	true	去除推广横幅
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	buy	true	去除购买卡片
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	collection	true	去除全收集工具推广
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	qq	true	去除QQ群推广
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	post_ad	true	去除文章底部及关联广告
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	official_notice	true	去除官方通知及红点
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	headline_carousel	true	隐藏头条顶部轮播
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	game_shortcuts	true	隐藏游戏频道快捷入口
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	game_library_carousel	true	隐藏找游戏顶部轮播
+6d8ff9b4b6d1a999126b3bc35c366b649c77832	gamersky.plugin	2026-12-31 15:10	3.5.4(1028)	game_library_secondary_shortcuts	true	隐藏找游戏二级快捷卡片
