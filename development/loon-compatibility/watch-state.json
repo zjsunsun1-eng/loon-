@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T00:32:32.425Z",
+  "checked_at": "2026-12-31T00:23:42.495Z",
   "check": "official_versions_and_five_normalized_fingerprints_unchanged",
   "baseline": {
     "version": "3.5.4",
@@ -57,14 +57,14 @@
   },
   "new_technical_changes": [],
   "device_validation": "not_run_this_check; no new official feature or doc change; prior evidence retained.",
-  "scheduled_for": "2026-12-30T00:30:00Z",
+  "scheduled_for": "2026-12-31T00:30:00Z",
   "comparison": {
     "formal_version_unchanged": true,
     "testflight_unchanged": true,
     "docs_fingerprint_equal": true,
     "docs_readable": 5,
     "docs_direct_fingerprint_success": 5,
-    "source_boundary": "Apple App Store 最新3.5.5实读；官方 Loon News 今日索引末尾仍1037正式/RC，未见更高版本；五个官方正文指纹一致。"
+    "source_boundary": "Apple App Store 3.5.5，Loon News 1037正式/RC实读，五个官方正文指纹一致。"
   },
   "previous_testflight": {
     "version": "3.5.5",
@@ -128,6 +128,6 @@
     "version": "3.5.5",
     "status": "already_known_to_user_no_duplicate_notice",
     "evidence": "用户2026-12-24 18:09北京明确已知正式发布并发起MCP调查，之后决定保留Dot上传方式。",
-    "checked_at": "2026-12-30T00:32:32.425Z"
+    "checked_at": "2026-12-31T00:23:42.495Z"
   }
 }
