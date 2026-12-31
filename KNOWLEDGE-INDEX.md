@@ -70,3 +70,6 @@ HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众�
 - **2026-12-29 美团外卖**：[模块分派、嵌套JSON、导航索引和业务保护](development/third-party-research/2026-12-29-meituan-waimai/README.md)｜[来源](development/third-party-research/2026-12-29-meituan-waimai/PROVENANCE.json)｜[独立17/17合成测试](development/third-party-research/2026-12-29-meituan-waimai/contract.test.cjs)。仅学习，不移植协议降级或大范围拦截，不改订阅、不部署。
 
 - **2026-12-30 bilibiliEx**：[结构化模块、gRPC与漫画开屏差异]( development/third-party-research/2026-12-30-bilibiliEx/README.md)｜[来源](development/third-party-research/2026-12-30-bilibiliEx/PROVENANCE.json)｜[12/12独立合成测试](development/third-party-research/2026-12-30-bilibiliEx/contract.test.cjs)。仅学习，不移植非广告功能，不部署。
+
+- **2026-12-31 神州租车**：[请求阶段模块拦截、响应层展示净化与安全边界](development/third-party-research/2026-12-31-car-inc/README.md)。仅静态学习，不复制或执行第三方程序。
+- **2026-12-31 微博原生广告标记**：[实包证据、整卡过滤及回滚](development/snapshots/2026-12-31/weibo-native-ad-label-2047/README.md)。以明确广告标识为优先，不逐品牌补名单。
