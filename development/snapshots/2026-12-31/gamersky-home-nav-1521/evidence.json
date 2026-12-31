@@ -1,0 +1,29 @@
+{
+  "prior_true_device": "15:20 screenshot verified follow removed, game first, headline selected",
+  "user_new_requirement": "15:21:28 直接进游戏",
+  "source_har": [
+    1547,
+    1548
+  ],
+  "match_indices": [
+    107,
+    153
+  ],
+  "assertions": 40,
+  "default_result": [
+    {
+      "id": 19,
+      "default": true
+    },
+    {
+      "id": 2,
+      "default": false
+    }
+  ],
+  "deployment": "dpl_BNLApDmjRRqottG3kxnjpmoaMHtb",
+  "online_files": 72,
+  "unchanged": 71,
+  "source_blob": "6926cc6005a03cd91e081f94e8e92342d9f36a17",
+  "sha256": "8d0ff26bdec060b1c87a5639c650d2ff554a488e43619f6289452f39693b2dc2",
+  "new_default_true_device": "pending"
+}

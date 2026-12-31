@@ -62,3 +62,7 @@ postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInH
 
 ## 2026-12-31 15:15 北京｜首页导航协议实机纠错
 15:13:04上传1548原包（7,031,985字节/177请求），零基153 HTTP GET homePage/index返回1、2、19，_loon.rewrite=0、script=0。15:14用户截图确认15:10版及两开关已启用，15:10真机失败并非缓存或未更新。实际发布规则错误限定 `https:`，前轮离线匹配用独立正则 `https?`，未从发布插件提取验证，遗漏HTTP。仅将导航规则正则 `https:`→`https?:`，不改jq、开关、其他规则、脚本或MitM；直接从发布文件解析实际匹配正则：1547#107、1548#153旧均0，新均1，312非目标不匹配；两实包4开关组合与幂等16断言，默认3→2且头条仍默认。Vercel `dpl_GMQBEAwBVs5AebEUvLR93WoDKmkr` READY，72/72线上SHA1一致，仅gamersky.plugin改变（SHA1 `0acb6cb2ac86722f528ee61912b0d9130ce1aaa6`，Git blob `8fac3afb219283c83d07c647dd91bf0b2e03250c`）。原订阅不变，图标及旧功能不变。第二轮真机待验；回滚关对应开关或恢复原03:55备份，勿整站回滚。后续测试必须从最终发布文件提取正则逐条匹配真实URL，不得独立手写测试正则代替。原HAR留私有云盘，[证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-31/gamersky-home-nav-1515)。
+
+
+## 2026-12-31 15:21 北京｜游戏默认频道
+15:20用户真机截图证实15:15修正版成功：关注消失、导航游戏→头条，头条仍默认。15:21用户明确要求“直接进游戏”。在同一已验证HTTP原生规则内新增独立置顶默认开启 `gs_nav_default_game`，只有唯一频道2、19及唯一旧默认为头条、游戏标记为false时，将头条默认标志false、游戏true；已是游戏默认/歧义/其他默认原样，其他字段及所有旧规则、开关保留。两真实HAR1547#107和1548#153，实际最终规则解析匹配，8组合及幂等、保护共40断言通过，默认输出频道19 true、2 false。Vercel `dpl_BNLApDmjRRqottG3kxnjpmoaMHtb` READY，72/72线上资产字节SHA1一致，71非目标未变，原订阅不变。15:15布局真机已经通过；新增默认进入游戏功能尚待真机。关闭新开关恢复原默认，或单文件恢复15:15备份。原始HAR不上传；[证据与回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-31/gamersky-home-nav-1521)。

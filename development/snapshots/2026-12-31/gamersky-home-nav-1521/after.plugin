@@ -1,0 +1,59 @@
+#!name=游民星空净化
+#!date=2026-12-31 15:21 北京时间
+#!desc = 开屏广告、正在热销、文章游戏卡片、相关推荐、购买卡片、推广横幅、全收集工具及QQ群推广净化；远程 JS 自动加载；异常数据直接放行；保留列表压缩兼容；按明确广告标识过滤头条；弹窗保留正常响应结构；异常数据放行；去除官方通知及专属红点，保留正常互动消息；可独立隐藏头条轮播和游戏频道快捷入口；可独立隐藏找游戏推荐页顶部轮播和二级快捷卡片；支持首页关注频道隐藏、游戏前置及默认进入游戏
+#!loon_version=3.5.4(1028)
+#!author=The Last of Us
+#!icon = https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/07e2de268684c4520a8771cf0f3e26e619316eec5
+
+[Argument]
+gs_nav_default_game = switch,true,tag=默认进入游戏频道（实验）
+gs_nav_hide_follow = switch,true,tag=隐藏首页关注频道（实验）
+gs_nav_game_first = switch,true,tag=首页游戏与头条互换（实验）
+feed_compat = switch,true,tag=列表压缩兼容（刷新修复）
+splash = switch,true,tag=去除开屏广告
+ads = switch,true,tag=去除广告接口
+related = switch,true,tag=去除文章相关推荐
+hot = switch,true,tag=去除正在热销
+gamecard = switch,true,tag=去除文章游戏卡片
+banner = switch,true,tag=去除推广横幅
+buy = switch,true,tag=去除购买卡片
+collection = switch,true,tag=去除全收集工具推广
+qq = switch,true,tag=去除QQ群推广
+
+post_ad = switch,true,tag=去除文章底部及关联广告
+
+official_notice = switch,true,tag=去除官方通知及红点
+headline_carousel = switch,true,tag=隐藏头条顶部轮播
+game_shortcuts = switch,true,tag=隐藏游戏频道快捷入口
+game_library_carousel = switch,true,tag=隐藏找游戏顶部轮播
+game_library_secondary_shortcuts = switch,true,tag=隐藏找游戏二级快捷卡片
+
+[Rule]
+DOMAIN,ad.gamersky.com,REJECT
+DOMAIN,ads.gamersky.com,REJECT
+DOMAIN,tracking.gamersky.com,REJECT
+
+[Rewrite]
+response if (${gs_nav_hide_follow} == true || ${gs_nav_game_first} == true || ${gs_nav_default_game} == true) && ${request.method} == "GET" && ${response.status} == 200 && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/homePage\/index\/[\d.]+\/\d+\/App_iOS(?:\?[^#\s]*|$)$/i then response.json.jq("def ident($id;$list): if type==\"object\" then .channelId==$id and .listName==$list else false end; def positions($id;$list): [range(0;length) as $i | select(.[$i]|ident($id;$list)) | $i]; def swap: (positions(2;\"2_头条列表\")) as $h | (positions(19;\"19_游戏列表\")) as $g | if ($h|length)==1 and ($g|length)==1 and $h[0]<$g[0] then .[$h[0]] as $a | .[$g[0]] as $b | .[$h[0]]=$b | .[$g[0]]=$a else . end; def hidefollow: (positions(1;\"用户关注信息流列表\")) as $f | if ($f|length)==1 and length>1 and .[$f[0]].beDefaultChannel==false and any(.[]; if type==\"object\" then .beDefaultChannel==true else false end) then del(.[$f[0]]) else . end; def defaultgame: (positions(2;\"2_头条列表\")) as $h | (positions(19;\"19_游戏列表\")) as $g | if ($h|length)==1 and ($g|length)==1 and ([.[] | select(if type==\"object\" then .beDefaultChannel==true else false end)]|length)==1 and .[$h[0]].beDefaultChannel==true and .[$g[0]].beDefaultChannel==false then .[$h[0]].beDefaultChannel=false | .[$g[0]].beDefaultChannel=true else . end; if type!=\"object\" then . elif .code!=0 or (.channels|type)!=\"array\" then . else .channels |= ((if \"${gs_nav_game_first}\"==\"true\" then swap else . end) | (if \"${gs_nav_hide_follow}\"==\"true\" then hidefollow else . end) | (if \"${gs_nav_default_game}\"==\"true\" then defaultgame else . end)) end")
+response if ${post_ad} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/tempAdConfig\/get(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`def noad: if type == "object" and (.iOSEnable|type)=="boolean" and (.isEnable|type)=="boolean" then .iOSEnable=false | .isEnable=false else . end; if type=="object" and (.config|type)=="object" then .config |= (if has("postBottomAd") then .postBottomAd |= noad else . end | if has("postRecommendAd") then .postRecommendAd |= noad else . end) else . end`)
+request if ${feed_compat} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/lists\/getListElements\//i then request.header.set("Accept-Encoding", "identity")
+response if ${splash} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAdAtLaunchView(?:[\/?]|$)/i then response.json.jq(`(if (.data.position | type) == "object" then .data.position.enable = 0 | .data.position.isValidRequest = 0 | .data.position.showSeconds = 0 else . end | if (.data | type) == "object" then .data.ad = null else . end)`)
+response if ${splash} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/app\/config\//i then response.json.jq(`(if (.config | type) == "object" then .config |= with_entries(if (.key | test("^ioslaunchAd(Id|ProviderName)"; "i")) then .value = "" elif (.key | test("^ioslaunchAd(Percentage|ThirdpartyAd(LoadTimeoutSeconds|WaitTimeoutSeconds|ShowSeconds))"; "i")) then .value = 0 elif (.key | test("^ioslaunchAdFullDisplay$"; "i")) then .value = false else . end) else . end)`)
+request if ${splash} == true && ${url} ~= /^https?:\/\/app\.gamersky\.com\/startad\/\w+\.html/i then reject(200)
+request if ${ads} == true && ${url} ~= /^https?:\/\/app\.gamersky\.com\/app\/ad\//i then reject(200)
+request if ${ads} == true && ${url} ~= /^https?:\/\/app\.gamersky\.com\/v2\/advert\//i then reject(200)
+response if ${ads} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAppPopupAd(?:[\/?]|$)/i then response.json.jq(`if type == "object" and has("info") then .info = null else . end`)
+request if ${ads} == true && ${url} ~= /^https?:\/\/(?:router[0-9]*|app)\.gamersky\.com\/v1\/statisticAd(?:[\/?]|$)/i then reject_dict(200)
+response if ${post_ad} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/adSystem\/ad\/getAdInPostPage(?:[\/?]|$)/i then response.json.jq(`if type == "object" then (if has("bottomAdInfo") then .bottomAdInfo = null else . end) | (if has("relatedAdInfo") then .relatedAdInfo = null else . end) else . end`)
+response if ${official_notice} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/notification\/getUserUnreadNotificationsInfo(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" then if .code == 0 and (.unreadGSNotificationsCount | type) == "number" and .unreadGSNotificationsCount > 0 then (if .unreadGameDiscountCount == 0 and .unreadPraisesCount == 0 and .unreadRepliesCount == 0 and .unreadUserMessagesCount == 0 and .unreadsCount == 0 then (if (.isRedPointVisible | type) == "boolean" then .isRedPointVisible = false else . end) | (if (.isNumberVisible | type) == "boolean" then .isNumberVisible = false else . end) else . end) | .unreadGSNotificationsCount = 0 else . end else . end`)
+response if ${official_notice} == true && ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/notificationPage\/index(?:[\/?]|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" then if .code == 0 and (.listElements | type) == "array" then .listElements |= map(select(if type == "object" then if .type == "tongZhi_Mulu" and (.contentUrl | type) == "string" then (.contentUrl | test("[?&]gsAppPageName=tongZhi_GuanFang(&|$)")) | not else true end else true end)) else . end else . end`)
+
+[Script]
+response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/lists\/getListElements\//i && ${response.status} == 200 && (${related} == true || ${hot} == true || ${ads} == true || ${headline_carousel} == true || ${game_shortcuts} == true) then script("https://loon-sunsun.vercel.app/gamersky-feed-v202612281721.js", {${related}, ${hot}, ${ads}, ${headline_carousel}, ${game_shortcuts}}) with requires_body=true, timeout=5, tag="游民列表净化"
+response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/postPage\/index\//i && ${response.status} == 200 && (${gamecard} == true || ${banner} == true || ${buy} == true || ${collection} == true || ${qq} == true) then script("https://loon-sunsun.vercel.app/gamersky.js", {${gamecard}, ${banner}, ${buy}, ${collection}, ${qq}}) with requires_body=true, timeout=5, tag="游民文章净化"
+
+response if ${url} ~= /^https?:\/\/router[0-9]*\.gamersky\.com\/@\/gameHome\/list\/sections\//i && ${response.status} == 200 && (${game_library_carousel} == true || ${game_library_secondary_shortcuts} == true) then script("https://loon-sunsun.vercel.app/gamersky-feed-v202612310355.js", {${game_library_carousel}, ${game_library_secondary_shortcuts}}) with requires_body=true, timeout=5, tag="找游戏推荐模块净化"
+
+[MITM]
+hostname = app.gamersky.com, router.gamersky.com, router*.gamersky.com
+
