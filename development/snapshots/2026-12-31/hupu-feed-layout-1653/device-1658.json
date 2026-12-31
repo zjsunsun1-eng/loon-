@@ -1,0 +1,26 @@
+{
+  "har": "1550",
+  "uploaded_beijing": "2026-12-31 16:57:51",
+  "bytes": 7139655,
+  "requests": 168,
+  "ab": {
+    "index": 159,
+    "started": "16:57:19.114",
+    "elapsed_ms": 186,
+    "actual_rewrite": true,
+    "actual_value": "1"
+  },
+  "feed": {
+    "index": 125,
+    "started": "16:57:19.670",
+    "elapsed_ms": 968,
+    "items": 9,
+    "screenshot_matching_dimensions": [
+      720,
+      1333
+    ]
+  },
+  "result": "rule_hit_visual_size_not_reduced_first_launch",
+  "next": "one cold launch only; if unchanged rollback",
+  "deployment_unchanged": true
+}

@@ -200,3 +200,6 @@ Vercel dpl_4oZ8XJXy335cHzdFfYim5EBpRncL READY，https://loon-sunsun.vercel.app/h
 
 ## 2026-12-31 16:53 北京｜虎扑0.2.7 首页图片布局独立实验
 16:46:17上传HAR1549（8,016,768字节/264请求），零基216首页hotList 8条帖子，图片对象只有width/height/url/type/is_gif，无单独大小图模板；同版12月25日19:44:18 HAR1463（324请求）一致。实际检查两份themis GET /ab?app_version=8.2.81 HTTP200，1549#246 CLIENT 551项、1463#316 CLIENT 548项，唯一 bufferstyle2025 字符串0；poststyle=2、feed_params=1、bigcardclick=0、IOSImageQualityPolicy=1均不改。仅基于名称推测布局候选，未获真机因果证据，不承诺小图。用户明确继续。新默认开启独立 compact_feed_layout，严格GET/200/8.2.81/CLIENT.entryNum一致/唯一k及精确字段形状，只改该v 0→1，其他字段原样；仅新增精确themis.hupu.com MITM域名，保持其余域名、广告、开屏、帖子、原图和开关。真实回放2份、畸形/重复/幂等/精确URL共606断言通过；未实测Loon引擎和设备布局。正式0.2.7 blob 8a289ac1e2d173192f8b9fe35f42401d8fe5007e，Vercel dpl_7JAS6MeEHUhLhBJUAmfDFGV19KwE READY，72/72线上字节及UID通过，71非目标不变，原订阅不变。关闭新增开关回滚（客户端如缓存需重新启动）；旧版单文件备份保留。无原始HAR、个人配置或帖子正文上传。[证据与回滚](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-31/hupu-feed-layout-1653)。
+
+## 2026-12-31 16:58 北京｜0.2.7 真机首次验证
+实际读取16:57:51上传HAR1550，7,139,655字节/168请求。themis /ab 零基159 请求16:57:19.114，耗时186ms、HTTP200、实际 `_loon.rewrite` 命中compact_feed_layout，返回bufferstyle2025字符串1；其余四个候选值不变。hotList零基125请求16:57:19.670，耗时968ms、HTTP200，9条mt，用户16:58截图对应真实单图720×1333，仍大占位。新规则命中成立、首次冷启动视觉未改善；不将配置名称当尺寸证明。若客户端启动前读取旧缓存仍有一次冷启动验证价值；用户只需再彻底退出打开一次，不需反复试验。若仍失败回滚该独立开关/规则并停止此假设。尚不更改正式插件或Vercel。原始HAR及私人内容不入仓。
