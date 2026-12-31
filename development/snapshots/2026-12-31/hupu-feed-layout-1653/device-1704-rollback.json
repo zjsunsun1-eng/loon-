@@ -1,0 +1,16 @@
+{
+  "feedback_beijing": "2026-12-31 17:04",
+  "visual_dimensions_approx": [
+    679,
+    902
+  ],
+  "comparison": "unchanged",
+  "prior_actual_rewrite": "HAR1550 config 1",
+  "result": "failed_visual_test",
+  "restored_version": "0.2.6",
+  "restored_blob": "4f04ffecf1cc8ca287035ac3fd698ed8418346a0",
+  "deployment": "dpl_BNLApDmjRRqottG3kxnjpmoaMHtb",
+  "other_files_unchanged": 71,
+  "verified_http": 72,
+  "additional_builds": 0
+}
