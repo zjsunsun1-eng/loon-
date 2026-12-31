@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-31 16:53",
+  "assertions": 606,
+  "real_replays": [
+    {
+      "har": "1463.har",
+      "bytes": 12209905,
+      "request_count": 324,
+      "index": 316,
+      "ab_count": 548,
+      "target_before": "0",
+      "target_after": "1",
+      "all_other_fields_unchanged": true,
+      "matched_indices": [
+        316
+      ]
+    },
+    {
+      "har": "1549.har",
+      "bytes": 8016768,
+      "request_count": 264,
+      "index": 246,
+      "ab_count": 551,
+      "target_before": "0",
+      "target_after": "1",
+      "all_other_fields_unchanged": true,
+      "matched_indices": [
+        246
+      ]
+    }
+  ],
+  "scope": "candidate layout experiment; no device-rendering proof; old config and image quality untouched",
+  "switch_off": "rule disabled",
+  "rollback": "disable compact_feed_layout or restore 0.2.6"
+}

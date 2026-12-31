@@ -1,0 +1,12 @@
+{
+  "version": "0.2.7",
+  "date": "2026-12-31 16:53",
+  "previous": "dpl_BNLApDmjRRqottG3kxnjpmoaMHtb",
+  "deployment": "dpl_7JAS6MeEHUhLhBJUAmfDFGV19KwE",
+  "state": "READY",
+  "asset_count": 72,
+  "unchanged": 71,
+  "source_blob": "8a289ac1e2d173192f8b9fe35f42401d8fe5007e",
+  "sha1": "51cce06a6b083ede2fa024e21db066f961fdeab4",
+  "device_status": "pending"
+}
