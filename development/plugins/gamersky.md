@@ -58,3 +58,7 @@ postPage/index：post.gameInfo 删除、widgetsName 去游戏卡片；contentInH
 
 ## 2026-12-31 15:10 北京｜首页关注隐藏及游戏前置
 15:07:35 上传 HAR1547（5,602,335 字节、137请求，游民6.34.91），零基107 GET `router5.gamersky.com/@/homePage/index/6.34.91/530153/App_iOS` HTTP200，实包匹配为 HTTP；旧原生Rewrite/Script均0。`channels` 依次为关注1、头条2、游戏19，头条 `beDefaultChannel=true`。新增两个置顶独立默认开启实验开关 `gs_nav_hide_follow`、`gs_nav_game_first`；唯一稳定 channelId+listName 匹配，完整对象交换并删除唯一非默认关注项，不改默认频道或其他字段。两项默认得到游戏19→头条2；已前置幂等，重复、缺失、失败结构防护。27项 jq/结构断言通过，136非目标请求不匹配；现有18总开关、16 Rewrite、3 Script、3 MitM。正式订阅原址，Vercel `dpl_5DfsZFzbDYJVnbXbWBYCYZiKtxeF` READY，72/72线上HTTP字节SHA1与部署UID一致，71非目标不变，图标200。真机尚待验；关闭对应开关恢复，或只恢复 `gamersky.plugin` 旧版。原始HAR不上传；[脱敏实证与恢复](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-31/gamersky-home-nav-1510)。
+
+
+## 2026-12-31 15:15 北京｜首页导航协议实机纠错
+15:13:04上传1548原包（7,031,985字节/177请求），零基153 HTTP GET homePage/index返回1、2、19，_loon.rewrite=0、script=0。15:14用户截图确认15:10版及两开关已启用，15:10真机失败并非缓存或未更新。实际发布规则错误限定 `https:`，前轮离线匹配用独立正则 `https?`，未从发布插件提取验证，遗漏HTTP。仅将导航规则正则 `https:`→`https?:`，不改jq、开关、其他规则、脚本或MitM；直接从发布文件解析实际匹配正则：1547#107、1548#153旧均0，新均1，312非目标不匹配；两实包4开关组合与幂等16断言，默认3→2且头条仍默认。Vercel `dpl_GMQBEAwBVs5AebEUvLR93WoDKmkr` READY，72/72线上SHA1一致，仅gamersky.plugin改变（SHA1 `0acb6cb2ac86722f528ee61912b0d9130ce1aaa6`，Git blob `8fac3afb219283c83d07c647dd91bf0b2e03250c`）。原订阅不变，图标及旧功能不变。第二轮真机待验；回滚关对应开关或恢复原03:55备份，勿整站回滚。后续测试必须从最终发布文件提取正则逐条匹配真实URL，不得独立手写测试正则代替。原HAR留私有云盘，[证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-31/gamersky-home-nav-1515)。

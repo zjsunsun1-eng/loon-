@@ -1,0 +1,45 @@
+{
+  "upload_beijing": "2026-12-31 15:13:04",
+  "har": "1548",
+  "bytes": 7031985,
+  "requests": 177,
+  "request_index": 153,
+  "route": "http GET router5.gamersky.com/@/homePage/index/6.34.91/530153/App_iOS",
+  "old_rewrite": 0,
+  "old_script": 0,
+  "user_confirmed_switches_on": true,
+  "first_version_true_device": "failed_no_match",
+  "root_cause": "actual plugin restricted https; earlier replay regex handwritten separately and allowed HTTP",
+  "change": "actual plugin regex only https -> https?",
+  "replay": [
+    {
+      "har": 1547,
+      "requests": 137,
+      "old_matches": 0,
+      "new_matches": [
+        107
+      ]
+    },
+    {
+      "har": 1548,
+      "requests": 177,
+      "old_matches": 0,
+      "new_matches": [
+        153
+      ]
+    }
+  ],
+  "assertions": 16,
+  "non_targets": 312,
+  "output": [
+    19,
+    2
+  ],
+  "default": 2,
+  "deployment": "dpl_GMQBEAwBVs5AebEUvLR93WoDKmkr",
+  "online_assets": 72,
+  "unchanged": 71,
+  "source_blob": "8fac3afb219283c83d07c647dd91bf0b2e03250c",
+  "sha256": "4f8f627453947909767f57e2e6a85f0e0981661041ed323ab2176af474328c2e",
+  "true_device": "pending"
+}
