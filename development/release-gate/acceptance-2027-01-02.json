@@ -1,0 +1,31 @@
+{
+  "policy": "2027-01-02-module-first-v1",
+  "scope": "all existing and future self-developed purification plugins, progressive adoption",
+  "production": "no deployment; 72 live assets unchanged by design; actual readback after archive",
+  "synthetic_gate_tests": {
+    "passed": 18,
+    "failed": 0,
+    "connector_denials": 2,
+    "external_calls_on_denial": 0
+  },
+  "retrospective_actual_har": {
+    "capture_ids": [
+      1560,
+      1561,
+      1562
+    ],
+    "entries": [
+      225,
+      1232,
+      232
+    ],
+    "original_responses_replayed": 34,
+    "changed_jq_rules": 6,
+    "non_target_difference": 0,
+    "device_status": "pending",
+    "old_deployment": "dpl_37HRYEaXJAz51r5kpUAfF5GJgRsr",
+    "current_deployment": "dpl_DktW6Z4K3FeXtqKATxtM1YzrDXeP",
+    "historical_only": true
+  },
+  "limit": "V1 jq adapter; unsupported rule types fail closed; platform admin permissions unchanged."
+}

@@ -1,0 +1,23 @@
+test_claimed_device (__main__.TestGate.test_claimed_device) ... ok
+test_field_requires_reason (__main__.TestGate.test_field_requires_reason) ... ok
+test_guessed_module (__main__.TestGate.test_guessed_module) ... ok
+test_known_device_fail (__main__.TestGate.test_known_device_fail) ... ok
+test_live_mismatch (__main__.TestGate.test_live_mismatch) ... ok
+test_new_rule_uncovered (__main__.TestGate.test_new_rule_uncovered) ... ok
+test_no_har (__main__.TestGate.test_no_har) ... ok
+test_no_negative (__main__.TestGate.test_no_negative) ... ok
+test_no_positive (__main__.TestGate.test_no_positive) ... ok
+test_no_proof (__main__.TestGate.test_no_proof) ... ok
+test_no_real_original (__main__.TestGate.test_no_real_original) ... ok
+test_normal_protect (__main__.TestGate.test_normal_protect) ... ok
+test_pass (__main__.TestGate.test_pass) ... ok
+test_policy_changed (__main__.TestGate.test_policy_changed) ... ok
+test_scope (__main__.TestGate.test_scope) ... ok
+test_stale_pass_removed (__main__.TestGate.test_stale_pass_removed) ... ok
+test_wrong_candidate (__main__.TestGate.test_wrong_candidate) ... ok
+test_wrong_har_sha (__main__.TestGate.test_wrong_har_sha) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.143s
+
+OK

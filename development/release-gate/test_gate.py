@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Synthetic gate unit cases; never evidence for an actual plugin release."""
+import copy,json,tempfile,unittest,subprocess,sys
+from pathlib import Path as P
+from gate import *
+from preflight import inspect,MANDATORY
+class TestGate(unittest.TestCase):
+ def setUp(self):
+  self.tmp=tempfile.TemporaryDirectory();self.root=P(self.tmp.name)
+  r=self.root
+  self.doc='development/plugins/example.md'
+  for p in (*MANDATORY,self.doc):f=r/p;f.parent.mkdir(parents=True,exist_ok=True);f.write_text('test policy only')
+  before=b'#!name=Example\n[Argument]\nclean = switch,true,tag=clean\n[Rewrite]\n'
+  line=r'response if ${clean} == true && ${url} ~= /^https:\/\/example\.invalid\/feed(?:\?|$)/ && ${response.status} == 200 then response.json.jq(" .items |= map(select(.kind != 9)) ")'
+  after=before+line.encode()+b'\n'
+  (r/'old.plugin').write_bytes(before);(r/'new.plugin').write_bytes(after)
+  o={'items':[{'kind':9,'module':'test-ad'},{'kind':1,'module':'normal'}],'cursor':1};n={'items':[{'kind':1,'module':'normal'}],'cursor':2}
+  def entry(x):return {'request':{'method':'GET','url':'https://example.invalid/feed'},'response':{'status':200,'content':{'text':json.dumps(x)}},'_loon':{'modifiedResponse':False}}
+  self.h={'log':{'entries':[entry(o),entry(n)]}};(r/'a.har').write_bytes(dump(self.h))
+  self.m={'policy':POLICY,'mode':'production','device_status':'pending','source_commit':'a'*40,'previous_deployment':'test-baseline','docs_root':'.','target_docs':[self.doc],'preflight':'preflight.json','inventory':{'example.plugin':sha1(before),'keep.js':'b'*40},'assets':[{'name':'example.plugin','before':'old.plugin','after':'new.plugin','before_sha256':sha(before),'after_sha256':sha(after)}],'captures':[{'id':'a','file':'a.har','sha256':sha((r/'a.har').read_bytes()),'upload_time':'2027-01-02T01:00:00+08:00'}],'changes':[{'asset':'example.plugin','rule_sha256':key(('[Rewrite]',line)),'strategy':'module','structure_evidence':'test synthetic kind 9','cases':[{'capture':'a','entry':0,'route':'example.invalid/feed','method':'GET','targets':[{'pointer':'/items/0','operation':'remove','value_sha256':sha(dump(o['items'][0])),'observed_type':'module','evidence':'test type','proof':[{'pointer':'/items/0/kind','value_sha256':sha(dump(9))}]}],'protected':[{'pointer':'/items/1','after_pointer':'/items/0','value_sha256':sha(dump(o['items'][1]))}]},{'capture':'a','entry':1,'route':'example.invalid/feed','method':'GET','targets':[]}]}]}
+  self.pf()
+ def tearDown(self):self.tmp.cleanup()
+ def pf(self):
+  (self.root/'preflight.json').write_bytes(dump(inspect(self.root,self.root,self.m['captures'],self.m['source_commit'],self.m['target_docs'])))
+ def test_pass(self):
+  result=verify(self.m,self.root);self.assertEqual(result['decision'],'PASS');self.assertEqual(result['device_status'],'pending');self.assertIn({'file':'keep.js','sha':'b'*40},result['files'])
+ def reject(self,mutate,reason):
+  mutate(self.m)
+  with self.assertRaisesRegex(Exception,reason):verify(self.m,self.root)
+ def test_no_har(self):self.reject(lambda m:m.update(captures=[]),'ORIGINAL_HAR_REQUIRED')
+ def test_wrong_har_sha(self):self.reject(lambda m:m['captures'][0].update(sha256='a'*64),'HAR_SHA_MISMATCH')
+ def test_no_real_original(self):
+  del self.h['log']['entries'][0]['_loon'];(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+  with self.assertRaisesRegex(Exception,'ORIGINAL_RESPONSE_UNPROVEN'):verify(self.m,self.root)
+ def test_wrong_candidate(self):self.reject(lambda m:m['assets'][0].update(after_sha256='a'*64),'ASSET_HASH_MISMATCH')
+ def test_no_proof(self):self.reject(lambda m:m['changes'][0].update(structure_evidence=''),'STRUCTURE_EVIDENCE_REQUIRED')
+ def test_guessed_module(self):self.reject(lambda m:m['changes'][0]['cases'][0]['targets'][0].update(value_sha256='a'*64),'MODULE_IDENTITY_MISMATCH')
+ def test_field_requires_reason(self):self.reject(lambda m:m['changes'][0].update(strategy='field'),'FIELD_EXCEPTION_REASON_REQUIRED')
+ def test_scope(self):self.reject(lambda m:m['changes'][0]['cases'][0].update(route='example.invalid/other'),'CAPTURE_ROUTE_MISMATCH')
+ def test_no_positive(self):self.reject(lambda m:m['changes'][0].update(cases=m['changes'][0]['cases'][1:]),'NO_REAL_POSITIVE')
+ def test_no_negative(self):
+  def f(m):m['changes'][0]['cases']=m['changes'][0]['cases'][:1];m['changes'][0]['cases'][0]['protected']=[]
+  self.reject(f,'NO_REAL_BUSINESS_NEGATIVE')
+ def test_normal_protect(self):self.reject(lambda m:m['changes'][0]['cases'][0]['protected'][0].update(after_pointer='/items/1'),'list index out of range')
+ def test_new_rule_uncovered(self):self.reject(lambda m:m.update(changes=[]),'UNCOVERED_RULE_DIFF')
+ def test_known_device_fail(self):self.reject(lambda m:m.update(device_status='failed'),'KNOWN_DEVICE_FAILURE')
+ def test_claimed_device(self):self.reject(lambda m:m.update(device_status='verified'),'DEVICE_EVIDENCE_REQUIRED')
+ def test_live_mismatch(self):self.reject(lambda m:m['inventory'].update({'example.plugin':'a'*40}),'LIVE_BASELINE_MISMATCH')
+ def test_policy_changed(self):
+  (self.root/'AGENTS.md').write_text('changed')
+  with self.assertRaisesRegex(Exception,'POLICY_DOCUMENT_CHANGED'):verify(self.m,self.root)
+ def test_stale_pass_removed(self):
+  r=self.root;out=r/'plan';out.write_text('old PASS');m=copy.deepcopy(self.m);m['captures']=[];(r/'m.json').write_bytes(dump(m))
+  p=subprocess.run([sys.executable,str(P(__file__).with_name('gate.py')),str(r/'m.json'),'--root',str(r),'--out',str(out)],capture_output=True)
+  self.assertNotEqual(p.returncode,0);self.assertFalse(out.exists())
+if __name__=='__main__':unittest.main(verbosity=2)

@@ -1,0 +1,30 @@
+{
+  "policy": "2027-01-02-module-first-v1",
+  "mode": "example-not-production",
+  "source_commit": "<latest main SHA>",
+  "previous_deployment": "<actual current production deployment ID>",
+  "docs_root": "<relative path to latest checked-out main docs>",
+  "target_docs": ["development/plugins/<app>.md"],
+  "preflight": "preflight.json",
+  "device_status": "pending",
+  "captures": [
+    {"id":"capture-id","file":"actual-original.har","sha256":"<full file SHA256>","upload_time":"<actual Beijing upload timestamp>"}
+  ],
+  "assets": [
+    {"name":"example.plugin","before":"old.plugin","after":"new.plugin","before_sha256":"<actual old bytes SHA256>","after_sha256":"<actual candidate bytes SHA256>"}
+  ],
+  "inventory": {"example.plugin":"<actual live asset SHA1>"},
+  "changes": [
+    {
+      "asset":"example.plugin","rule_sha256":"<SHA256 of canonical JSON [section, actual rule line]>",
+      "replaces":["<old changed rule hash, if applicable>"],
+      "strategy":"module","structure_evidence":"<observed module structure, not guessed labels>",
+      "cases":[
+        {"capture":"capture-id","entry":0,"route":"example.invalid/feed","method":"GET",
+          "targets":[{"pointer":"/items/0","operation":"remove","value_sha256":"<hash of real module JSON>","observed_type":"<actual structural type>","evidence":"<why entire module>","proof":[{"pointer":"/items/0/category","value_sha256":"<actual observed type value hash>"}]}],
+          "protected":[{"pointer":"/items/1","after_pointer":"/items/0","value_sha256":"<actual retained normal object hash>"}]},
+        {"capture":"capture-id","entry":1,"route":"example.invalid/feed","method":"GET","targets":[]}
+      ]
+    }
+  ]
+}

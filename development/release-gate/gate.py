@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Mandatory Loon purification evidence gate. Standard library + jq. Local private evidence only."""
+import argparse,base64,collections,datetime,hashlib,json,pathlib,re,subprocess,sys,urllib.parse
+P=pathlib.Path
+POLICY='2027-01-02-module-first-v1'
+def require(ok,code):
+    if not ok: raise ValueError(code)
+def sha(b): return hashlib.sha256(b).hexdigest()
+def sha1(b): return hashlib.sha1(b).hexdigest()
+def readj(p): return json.loads(P(p).read_bytes())
+def dump(x): return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+def load_har(path,digest):
+    b=P(path).read_bytes(); require(sha(b)==digest,'HAR_SHA_MISMATCH')
+    h=json.loads(b); e=h.get('log',{}).get('entries')
+    require(isinstance(e,list) and e and all(isinstance(i,dict) and 'request' in i and 'response' in i for i in e),'HAR_INCOMPLETE_OR_INDEX_ONLY')
+    return e
+def original(e):
+    r=e['response']; o=r.get('_loonOriginal')
+    if o is None:
+        # Loon's explicit unmodified marker is necessary; ordinary standard HAR needs a captured no-rewrite assertion.
+        require(e.get('_loon',{}).get('modifiedResponse') is False,'ORIGINAL_RESPONSE_UNPROVEN')
+        o=r
+    c=o.get('content',{}); t=c.get('text')
+    require(isinstance(t,str) and t!='','ORIGINAL_BODY_MISSING')
+    if c.get('encoding')=='base64': b=base64.b64decode(t,validate=True)
+    else:
+        require(c.get('encoding') in (None,'','utf-8'),'UNSUPPORTED_ENCODING'); b=t.encode()
+    # JSON parse verifies complete original object, never cope with truncated or omitted body.
+    return o,b
+def parts(pointer):
+    require(isinstance(pointer,str) and pointer.startswith('/'),'POINTER_REQUIRED')
+    return [v.replace('~1','/').replace('~0','~') for v in pointer[1:].split('/')]
+def get(o, path):
+    for k in path:o=o[int(k)] if isinstance(o,list) else o[k]
+    return o
+def remove(o,p):
+    q=get(o,p[:-1]); k=p[-1]
+    if isinstance(q,list):del q[int(k)]
+    else:del q[k]
+def change(o,p,v):
+    q=get(o,p[:-1]);k=p[-1]
+    if isinstance(q,list):q[int(k)]=v
+    else:q[k]=v
+def rules(b):
+    sect=''; out=[]
+    for l in b.decode('utf-8-sig').splitlines():
+        l=l.strip()
+        if l.startswith('[') and l.endswith(']'): sect=l;continue
+        if sect in ('[Rewrite]','[Script]','[Rule]','[MITM]','[MitM]') and l and not l.startswith(('#',';','//')):
+            out.append((sect,l))
+    return out
+def key(x): return sha(dump(x))
+def verify_route(line,e,r):
+    # Deliberately limited condition parser. Unsupported conditions fail closed, rather than emulate incorrectly.
+    m=re.fullmatch(r'response if \$\{([A-Za-z0-9_]+)\} == true(?: && \$\{request.method\} == "([A-Z]+)")? && \$\{url\} ~= /(.+)/ && \$\{response.status\} == (\d+) then response\.json\.jq\((.+)\)',line)
+    require(m,'UNSUPPORTED_RULE_ADAPTER')
+    require((not m[2] or e['request']['method']==m[2]) and int(m[4])==r['status'] and re.search(m[3],e['request']['url']),'RULE_ROUTE_MISMATCH')
+    return m[1],json.loads(m[5])
+def jq(expr,raw):
+    p=subprocess.run(['jq','-c',expr],input=raw,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20)
+    require(p.returncode==0,'REPLAY_EXECUTION_FAILED')
+    return json.loads(p.stdout)
+def verify_switches(before,after):
+    def switches(b):
+        return {m[1]:m[2] for l in b.decode('utf-8-sig').splitlines() if (m:=re.match(r'^([A-Za-z0-9_]+)\s*=\s*switch,(true|false)(?:,|$)',l))}
+    a,b=switches(before),switches(after)
+    require(all(b.get(k)==v for k,v in a.items()),'EXISTING_SWITCH_CHANGED')
+    return b
+def verify(manifest,root):
+    require(manifest.get('policy')==POLICY,'WRONG_POLICY')
+    require(manifest.get('mode')=='production','NOT_PRODUCTION_MANIFEST')
+    require(manifest.get('device_status') in ('pending','verified','failed'),'DEVICE_STATUS_REQUIRED')
+    require(manifest['device_status']!='failed','KNOWN_DEVICE_FAILURE')
+    require(manifest['device_status']!='verified' or manifest.get('device_evidence'),'DEVICE_EVIDENCE_REQUIRED')
+    require(re.fullmatch('[0-9a-f]{40}',manifest.get('source_commit','')),'SOURCE_COMMIT_REQUIRED')
+    require(manifest.get('previous_deployment'),'ROLLBACK_BASELINE_REQUIRED')
+    # Only target assets; require explicit exact before and after hashes, do not trust a passed flag.
+    assets=manifest['assets']; require(isinstance(assets,list) and assets,'ASSETS_MISSING')
+    names=set(); expected_rules={}; old_rules={}; asset_out=[]; switch_maps={}
+    for a in assets:
+        name=a['name'];require(P(name).name==name and name not in names and name.endswith(('.plugin','.js')),'INVALID_ASSET');names.add(name)
+        before=(root/a['before']).read_bytes() if a.get('before') else b''
+        after=(root/a['after']).read_bytes()
+        require(sha(before)==a['before_sha256'] and sha(after)==a['after_sha256'],'ASSET_HASH_MISMATCH')
+        require(before!=after,'UNCHANGED_ASSET')
+        require(name.endswith('.plugin'),'UNSUPPORTED_SCRIPT_ADAPTER')
+        switch_maps[name]=verify_switches(before,after);old=rules(before);new=rules(after);oc=collections.Counter(old);nc=collections.Counter(new)
+        require(all(v==1 for v in nc.values()),'DUPLICATE_RULE')
+        common=set(oc)&set(nc);require([x for x in old if x in common]==[x for x in new if x in common],'UNCHANGED_RULE_ORDER_CHANGED')
+        for item,n in (nc-oc).items():expected_rules[(name,key(item))]=item
+        for item,n in (oc-nc).items():old_rules[(name,key(item))]=item
+        asset_out.append(dict(file=name,sha=sha1(after),size=len(after),sha256=sha(after),previous_sha=sha1(before) if before else None))
+    require(expected_rules,'NO_TESTABLE_RULE_CHANGE')
+    caps={}
+    for c in manifest['captures']:
+        require(c['id'] not in caps and c.get('upload_time'),'CAPTURE_ID_OR_TIME')
+        caps[c['id']]=load_har(root/c['file'],c['sha256'])
+    require(caps,'ORIGINAL_HAR_REQUIRED')
+    # Reload the opening receipt and actual norm documents; self-reported checkboxes are not accepted.
+    from preflight import MANDATORY
+    pf=readj(root/manifest['preflight'])
+    require(pf.get('policy')==POLICY and pf.get('source_commit')==manifest['source_commit'],'STALE_PREFLIGHT')
+    require(manifest.get('target_docs') and all(x in pf['docs'] for x in (*MANDATORY,*manifest['target_docs'])),'MISSING_POLICY_READ')
+    docroot=root/manifest['docs_root']
+    require(all(sha((docroot/k).read_bytes())==v for k,v in pf['docs'].items()),'POLICY_DOCUMENT_CHANGED')
+    actual={c['id']:(c['sha256'],len(caps[c['id']]),c['upload_time']) for c in manifest['captures']}
+    require(actual=={c['id']:(c['sha256'],c['entries'],c['upload_time']) for c in pf['captures']},'CAPTURE_PREFLIGHT_MISMATCH')
+    seen=set(); covered=set(); replaced=set(); report=[]
+    for change_spec in manifest['changes']:
+        ident=(change_spec['asset'],change_spec['rule_sha256'])
+        require(ident in expected_rules and ident not in seen,'RULE_SCOPE_OR_DUPLICATE');seen.add(ident)
+        section,line=expected_rules[ident];require(section=='[Rewrite]','UNSUPPORTED_RULE_ADAPTER')
+        route_prefix=line.split(' then ')[0]
+        for old_id in change_spec.get('replaces',[]):
+            k=(ident[0],old_id); require(k in old_rules and old_rules[k][1].split(' then ')[0]==route_prefix,'OLD_RULE_CHANGE_UNPROVEN');replaced.add(k)
+        strategy=change_spec['strategy'];require(strategy in ('module','dedicated_endpoint','field'),'STRATEGY_REQUIRED')
+        require(change_spec.get('structure_evidence'),'STRUCTURE_EVIDENCE_REQUIRED')
+        if strategy=='field': require(change_spec.get('module_unavailable_reason'),'FIELD_EXCEPTION_REASON_REQUIRED')
+        positives=0; negatives=0; protected=0; seen_cases=set()
+        for case in change_spec['cases']:
+            ci=case['capture'];n=case['entry'];require(ci in caps and type(n) is int and 0<=n<len(caps[ci]),'HAR_ENTRY_MISSING')
+            require((ci,n) not in seen_cases,'DUPLICATE_CASE');seen_cases.add((ci,n))
+            e=caps[ci][n];r,raw=original(e);sw,expr=verify_route(line,e,r);require(sw in switch_maps[ident[0]],'SWITCH_UNDECLARED')
+            require(case.get('route')==urllib.parse.urlsplit(e['request']['url']).netloc+urllib.parse.urlsplit(e['request']['url']).path and case['method']==e['request']['method'],'CAPTURE_ROUTE_MISMATCH')
+            source=json.loads(raw);want=json.loads(raw);targets=case.get('targets',[])
+            if targets:
+                positives+=1
+                paths=[]
+                for t in targets:
+                    path=parts(t['pointer']) if t['pointer'] else [];require(path or strategy=='dedicated_endpoint','ROOT_ONLY_DEDICATED_ENDPOINT');v=get(source,path)
+                    require(sha(dump(v))==t['value_sha256'],'MODULE_IDENTITY_MISMATCH')
+                    require(t.get('evidence') and t.get('observed_type') and t.get('proof'),'MODULE_STRUCTURE_UNPROVEN')
+                    for proof in t['proof']:
+                        pp=parts(proof['pointer'])
+                        require(pp[:len(path)]==path,'STRUCTURE_PROOF_OUTSIDE_MODULE')
+                        require(sha(dump(get(source,pp)))==proof['value_sha256'],'STRUCTURE_PROOF_MISMATCH')
+                    require(path not in paths and not any(path[:len(q)]==q or q[:len(path)]==path for q in paths),'OVERLAPPING_TARGETS');paths.append(path)
+                    if strategy=='module':require(isinstance(v,(dict,list)) and t.get('operation')=='remove','NOT_WHOLE_MODULE')
+                    else:require(t.get('operation') in ('remove','replace'),'OPERATION_UNKNOWN')
+                # Independent expected transformation, not an expected-output fixture generated by candidate.
+                for t in sorted(targets,key=lambda t: ([str(x).zfill(12) if str(x).isdigit() else str(x) for x in (parts(t['pointer']) if t['pointer'] else [])]),reverse=True):
+                    path=parts(t['pointer']) if t['pointer'] else []
+                    if not path:
+                        require(t['operation']=='replace','ROOT_REPLACEMENT_REQUIRED');want=t['replacement'];continue
+                    if t['operation']=='remove':remove(want,path)
+                    else:change(want,path,t['replacement'])
+                require(want!=source,'NO_TARGET_REMOVED')
+            else:negatives+=1
+            # Protect independent normal business examples, verified as part of the complete object comparison.
+            for p in case.get('protected',[]):
+                pp=parts(p['pointer']);require(sha(dump(get(source,pp)))==p['value_sha256'],'PROTECTION_SOURCE_MISMATCH')
+                qp=parts(p.get('after_pointer',p['pointer']));require(sha(dump(get(want,qp)))==p['value_sha256'],'NORMAL_BUSINESS_LOST')
+                if targets: protected+=1
+            out=jq(expr,raw);require(out==want,'FULL_RESPONSE_DIFF_MISMATCH')
+            require(jq(expr,dump(out))==out,'IDEMPOTENCE_FAILED')
+            # condition parser proved switch=true; switch=false means this exact route is not executed.
+            report.append(dict(asset=ident[0],rule=ident[1],capture=ci,entry=n,route=case['route'],removed=len(targets),kind='original',switch=sw))
+        require(positives>0,'NO_REAL_POSITIVE')
+        require(negatives>0 or protected>0,'NO_REAL_BUSINESS_NEGATIVE')
+        covered.add(ident)
+    require(covered==set(expected_rules) and replaced==set(old_rules),'UNCOVERED_RULE_DIFF')
+    inv=manifest.get('inventory');require(isinstance(inv,dict) and inv,'BASELINE_INVENTORY_REQUIRED')
+    require(all(P(n).name==n and re.fullmatch('[a-f0-9]{40}',h) for n,h in inv.items()),'BAD_INVENTORY')
+    for a in asset_out: require(inv.get(a['file'])==a['previous_sha'],'LIVE_BASELINE_MISMATCH')
+    files={n:{'file':n,'sha':v} for n,v in inv.items()}
+    for a in asset_out:files[a['file']]={k:a[k] for k in ('file','sha','size')}
+    return dict(policy=POLICY,docs_git_sha={k:sha1(b'blob '+str(len((docroot/k).read_bytes())).encode()+b'\0'+(docroot/k).read_bytes()) for k in pf['docs']},decision='PASS',device_status=manifest['device_status'],source_commit=manifest['source_commit'],previous_deployment=manifest['previous_deployment'],manifest_sha256=sha(dump(manifest)),assets=asset_out,cases=report,files=list(files.values()))
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('manifest');ap.add_argument('--root',default='.');ap.add_argument('--out');args=ap.parse_args()
+    # stale successful output never survives a failed new run.
+    if args.out:P(args.out).unlink(missing_ok=True)
+    try:
+        output=verify(readj(args.manifest),P(args.root))
+        if args.out:P(args.out).write_bytes(dump(output)+b'\n')
+        print(json.dumps({'decision':'PASS','rules':len({x['rule'] for x in output['cases']}),'replays':len(output['cases']),'device_status':output['device_status']},ensure_ascii=False))
+    except Exception as e:
+        # No request URLs with query, bodies, private data or traceback.
+        code=str(e) if re.fullmatch('[A-Z0-9_]+',str(e)) else type(e).__name__
+        print(json.dumps({'decision':'BLOCK','reason':code},ensure_ascii=False),file=sys.stderr);sys.exit(1)
+if __name__=='__main__':main()

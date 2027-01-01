@@ -32,3 +32,6 @@
 - 官方[Script 文档](https://nsloon.app/docs/Script/script_v2/)规定响应Body Rewrite命中时Response Script不执行；即使jq未命中广告字段也可能改变执行链。已有JS路由内合并到那个JS，禁止另加宽泛原生Body Rewrite；已有原生路由尽量原编排内合并且保持URL/开关匹配；第三方脚本不盲替换。新路由无明确正样本不得泛化。
 - 所有增量先做旧规则URL/开关/Script数量、MitM、脚本tag参数的结构差分，再用真实原始与改写抓包做总开关对照，并通过完整既有脚本入口运行；保护真实数值ID。必须记录可见的真机执行链结果，不把离线通过当真机通过。
 - 失败后先回滚原订阅和源码，保留真实抓包指纹、失败模块、影响范围及回滚SHA，真机恢复后再用最小合并版实验；原有功能优先、留单开关回退。案例见 [11:25根因档案](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-1483-1484-recovery-1125) 与 [11:35合并实验](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2026-12-27/weibo-wbox-merged-1135)。
+
+## 2027-01-02 北京｜全自研净化插件强制原始HAR模块证据与发布门禁
+继承并执行 [最新强制规范](development/MODULE-PURIFICATION-RELEASE-GATE.md)。所有开发者每次修复前先读最新 main、原始完整HAR及目标档案；整广告接口/模块优先，禁止猜字段标签和编号，字段级仅实包证实且说明无法模块化。必须实际执行 `development/release-gate/preflight.py`、`gate.py` 及正式发布唯一入口 `connector-publish.js` / `connector-source.js`。缺证、无真实回放、正常业务保护失败、未知适配器或候选/基线变化自动阻止正式发布。回放与真机分开；合格即原址直接更新。既有插件不做无意义全量重复审计；不得绕过门禁。本次仅工程规范与程序，不改任何正式订阅或规则。
