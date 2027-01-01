@@ -51,3 +51,11 @@
 
 ## 2026-12-31 05:54 北京｜虎扑净化0.2.6 开屏上游配置整模块实验
 实际重读12月25日19:44:18上传的HAR1463（12,209,905字节、324请求，虎扑8.2.81）；index319 GET /3/8.2.81/config/app HTTP200/278ms，code=1、data.page_pid[175] 包含唯一 {page_id:"boot",boot:{pid:999,position:0,tt_slotId_list,ylh_slotId_list}}，旧规则没有配置入口；index8/318 999 POST 已原生空响应8/11ms。新增默认开启独立 splash_boot_module，与原 splash_fast 共同控制，只在精确GET/HTTP200/成功JSON及唯一已证形状匹配时移除整块boot；不匹配或歧义原样放行，不改缓存容量、频控、SDK超时、其他174页面、其他42个data键、所有旧规则/开关、JS、MitM和湿乎乎保护。真实回放175→174、362断言通过；线上72/72资源实际HTTP200/UID及字节一致，71非目标不变。Vercel dpl_5Xg7vPErXhhLihf6dD4Buo46txQh READY 2026-12-31 05:54:21，同正式订阅 https://loon-sunsun.vercel.app/hupu.plugin 。用户明确要求试试；未做真机渲染测试，旧缓存或原生启动容器仍可能闪白，不承诺消失。关闭新增开关恢复旧功能；旧完整0.2.5保留 [备份](development/snapshots/2026-12-31/hupu-boot-module-0554/before.plugin)，其他插件不回滚。原HAR不入仓、仅脱敏结构及测试，详 [专项档案](development/snapshots/2026-12-31/hupu-boot-module-0554/README.md)。
+
+
+## 2027-01-02 05:32 北京｜联机宝净化模块补齐（已上线，真机待验）
+- 05:24:08 上传 HAR1563，6,758,407 字节、87 请求，原始响应真实读取。原插件只匹配 client_type=20，新增联机宝 iOS client_type=30 的独立广告接口整组删除（实证5组：10/9/3/2/7、同组 adv_type 一致）；同一活动的横幅、竖版与大学生特惠素材已实际提取/读取。
+- 游戏内促销弹窗 game_notices：3次原始响应中的整条非必读 PIC 推广模块（客户端30/35），以实际专用活动落地模板联合结构匹配，不按活动ID、标题、品牌猜测。工具 customize/list 的2个商业跳转卡整项删除，5个实用工具原样保留。未删除游戏公告非推广类型、会员权益、设备/游戏列表、加速参数、绑定、教程与未知加密配置。未证的本地内容保留。
+- 3个默认ON独立开关；原5开关、7规则、MitM及图标保持不变；候选8开关、10 Rewrite、无JS。完整87请求遍历，5原始响应改变（5广告组+3促销模块+2工具=10模块），82不命中；门禁11回放（5正例+6同主机跨接口实际保护），另9合成负例；纯广告门禁新增适配器25单元通过，旧微博34真实回放通过。真机未验。
+- 原订阅 https://loon-sunsun.vercel.app/qiyou.plugin 不变。源码 `1bff875a511b02742a0bc3aa6ab4476efb706802`、Vercel `dpl_EPGXx8n4gdUdFVAYT9FPtXi61nmW` READY，72/72稳定URL HTTP/字节SHA匹配，71非目标资源不变；本次 SHA256 `5fe6e8ec057075a3684dd6858e5cd609b0353ea5034a414ff44de251245afbcb`。原版本保留，关闭新增对应开关可恢复。
+- [本轮证据与回滚](snapshots/2027-01-02/qiyou-module-0532/README.md)，公开档不含HAR、用户数据、图片或私人链接。

@@ -1,0 +1,150 @@
+{
+  "upload_beijing": "2027-01-02 05:24:08",
+  "original_har_bytes": 6758407,
+  "original_har_sha256": "f1950082be565f0f1f806fb51585793fd2b7cc7d7699880b158beff94fc4a230",
+  "capture_entries": 87,
+  "source_commit": "1bff875a511b02742a0bc3aa6ab4476efb706802",
+  "gate_commit": "889b4dfbb1e009ea3c89f00ddc0841ef145a5349",
+  "deployment": "dpl_EPGXx8n4gdUdFVAYT9FPtXi61nmW",
+  "previous_deployment": "dpl_DktW6Z4K3FeXtqKATxtM1YzrDXeP",
+  "ready_beijing": "2027-01-02 05:32:43",
+  "asset": {
+    "file": "qiyou.plugin",
+    "previous_sha": "0814dafc62c03bd138337fe11e53e57ebfd8403a",
+    "sha": "2af24851b0688e26b3644594af01cb51822dd6a3",
+    "sha256": "5fe6e8ec057075a3684dd6858e5cd609b0353ea5034a414ff44de251245afbcb",
+    "size": 6685
+  },
+  "gate_cases": [
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 56,
+      "kind": "original",
+      "removed": 5,
+      "route": "api.qiyou.cn/api/common_bll/v1/client_advertisements",
+      "rule": "462e4de590a6a8c4021add8314602fad41a65b8b62d0f6207f1090feeabd9244",
+      "switch": "ljb_ads"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 28,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/common_bll/v1/members/benefits",
+      "rule": "462e4de590a6a8c4021add8314602fad41a65b8b62d0f6207f1090feeabd9244",
+      "switch": "ljb_ads"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 53,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/cbs_assist_ljb/v2/get_ljb_game_list",
+      "rule": "462e4de590a6a8c4021add8314602fad41a65b8b62d0f6207f1090feeabd9244",
+      "switch": "ljb_ads"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 59,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/common_bll/v1/ljb/game_devices",
+      "rule": "462e4de590a6a8c4021add8314602fad41a65b8b62d0f6207f1090feeabd9244",
+      "switch": "ljb_ads"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 39,
+      "kind": "original",
+      "removed": 1,
+      "route": "api.qiyou.cn/api/common_bll/v1/game_notices",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 60,
+      "kind": "original",
+      "removed": 1,
+      "route": "api.qiyou.cn/api/common_bll/v1/game_notices",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 69,
+      "kind": "original",
+      "removed": 1,
+      "route": "api.qiyou.cn/api/common_bll/v1/game_notices",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 28,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/common_bll/v1/members/benefits",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 53,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/cbs_assist_ljb/v2/get_ljb_game_list",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 59,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "api.qiyou.cn/api/common_bll/v1/ljb/game_devices",
+      "rule": "ba8f5091770ad50b2eb3c77ddbf7b7be28926286967ae96a113d34a7d18a51b2",
+      "switch": "ljb_notice_promo"
+    },
+    {
+      "asset": "qiyou.plugin",
+      "capture": "1563",
+      "entry": 80,
+      "kind": "original",
+      "removed": 2,
+      "route": "api.qiyou.cn/api/common_bll/v1/tool/customize/list",
+      "rule": "e5f1bbd269b00eda0aec5e2050ecc81f843fcfd3715c380adbdacf1daad8d48c",
+      "switch": "ljb_tool_promo"
+    }
+  ],
+  "device_status": "pending",
+  "chain": {
+    "full_capture_entries": 87,
+    "changed_original_entries": [
+      39,
+      56,
+      60,
+      69,
+      80
+    ],
+    "unmatched_entries": 82,
+    "old_rules_unchanged": 8,
+    "real_source_scripts_or_rewrites_on_targets": 0,
+    "synthetic_negative_checks": 9,
+    "mitm_unchanged": true
+  },
+  "stable_urls_matched": 72,
+  "non_target_unchanged": 71,
+  "gate_unit": 25,
+  "previous_weibo_real": 34
+}

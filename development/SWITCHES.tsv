@@ -353,3 +353,11 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 8a289ac1e2d173192f8b9fe35f42401d8fe5007e	hupu.plugin	2026-12-31 16:53	3.5.4(1028)	nba_native_promo	true	隐藏NBA资讯娱乐推荐及AI工坊推广
 17c02ea626cc5a80ee34e85b578e6d3db36098b6	weibo-profile-compat.plugin	2027-01-01 09:54	3.5.4(1028)	weibo_message_aggregate_badge	true	隐藏消息汇总角标（实验，保留会话未读）
 c8f047cc3b164bcb02330c64742d96865e321137	weibo-profile-compat.plugin	2027-01-01 10:13	3.5.4(1028)	weibo_message_aggregate_badge	true	隐藏全部消息未读角标（含会话数字）
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	home_banner	true	去除首页横幅广告
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	home_shortcuts	true	去除首页快捷入口
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	home_hot	true	去除首页热游推荐（实验）
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	profile_banner	true	去除个人中心推广横幅
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	profile_tools	true	去除个人中心常用工具（实验）
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_ads	true	去除联机宝全部结构化广告组
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_notice_promo	true	去除游戏内促销弹窗
+1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_tool_promo	true	去除联机宝推广工具卡
