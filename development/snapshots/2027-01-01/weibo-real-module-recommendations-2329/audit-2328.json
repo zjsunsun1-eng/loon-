@@ -1,0 +1,646 @@
+{
+  "files": [
+    {
+      "name": "1560_1798816131307.har",
+      "bytes": 20139113,
+      "sha256": "7b8e88042b0ea0ba893c7b194255b964e2593ec5862d6a32c968519548343a8b"
+    },
+    {
+      "name": "1561_1798816285685.har",
+      "bytes": 143541602,
+      "sha256": "bea5696557b89501d3d5e20330347edb5599c6f1bcee12fb2099514ef0c119ed"
+    },
+    {
+      "name": "1562_1798816713178.har",
+      "bytes": 16427507,
+      "sha256": "301cf060a62353914bce6d2116597d6f32136b4ce324a9b78e3917ae6a622377"
+    }
+  ],
+  "responses": {
+    "container_timeline_hot": 26,
+    "searchall": 14,
+    "container_positive": 2,
+    "asyn": 4,
+    "container_timeline_topicpage": 2,
+    "container_detail": 4
+  },
+  "matches": {
+    "hot": 6,
+    "ai_answer_group": 6,
+    "search_recommend": 8,
+    "ai_tag": 4,
+    "interest_positive_group": 2,
+    "ai_statement": 2,
+    "interest_async_group": 1,
+    "interest_topic_placeholder": 2,
+    "everyone_search": 4,
+    "related_user": 2,
+    "super_topic": 2
+  },
+  "cases": [
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 52,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 52,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 105,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 4,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 105,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 3,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 164,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 164,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 204,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 5,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1560_1798816131307.har",
+      "entry": 204,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 3,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 42,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 42,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 140,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 2,
+          "module": "ai_answer_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 140,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 2,
+          "module": "ai_answer_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 171,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 1,
+          "module": "search_recommend"
+        },
+        {
+          "index": 10,
+          "module": "ai_tag"
+        },
+        {
+          "index": 14,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 171,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 1,
+          "module": "search_recommend"
+        },
+        {
+          "index": 8,
+          "module": "ai_tag"
+        },
+        {
+          "index": 12,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 267,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 2,
+          "module": "ai_answer_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 267,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 2,
+          "module": "ai_answer_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 377,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 377,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 454,
+      "view": "rewritten",
+      "endpoint": "container_positive",
+      "removed": [
+        {
+          "index": 0,
+          "module": "interest_positive_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 592,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 592,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 741,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 12,
+          "module": "ai_statement"
+        },
+        {
+          "index": 16,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 741,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 10,
+          "module": "ai_statement"
+        },
+        {
+          "index": 13,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 901,
+      "view": "rewritten",
+      "endpoint": "container_positive",
+      "removed": [
+        {
+          "index": 0,
+          "module": "interest_positive_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 939,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 939,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1080,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 4,
+          "module": "ai_answer_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1080,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1128,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 17,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1128,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 14,
+          "module": "search_recommend"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1157,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 0,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1157,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 0,
+          "module": "hot"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1172,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 3,
+          "module": "ai_tag"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1172,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [
+        {
+          "index": 2,
+          "module": "ai_tag"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1194,
+      "view": "original",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1561_1798816285685.har",
+      "entry": 1194,
+      "view": "rewritten",
+      "endpoint": "container_timeline_hot",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 44,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 44,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 102,
+      "view": "rewritten",
+      "endpoint": "asyn",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 103,
+      "view": "rewritten",
+      "endpoint": "asyn",
+      "removed": [
+        {
+          "index": 0,
+          "module": "interest_async_group"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 104,
+      "view": "rewritten",
+      "endpoint": "asyn",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 105,
+      "view": "rewritten",
+      "endpoint": "asyn",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 120,
+      "view": "original",
+      "endpoint": "container_timeline_topicpage",
+      "removed": [
+        {
+          "index": 10,
+          "module": "interest_topic_placeholder"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 120,
+      "view": "rewritten",
+      "endpoint": "container_timeline_topicpage",
+      "removed": [
+        {
+          "index": 9,
+          "module": "interest_topic_placeholder"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 141,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 141,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 167,
+      "view": "original",
+      "endpoint": "container_detail",
+      "removed": [
+        {
+          "index": 1,
+          "module": "everyone_search"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 167,
+      "view": "rewritten",
+      "endpoint": "container_detail",
+      "removed": [
+        {
+          "index": 1,
+          "module": "everyone_search"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 179,
+      "view": "original",
+      "endpoint": "container_detail",
+      "removed": [
+        {
+          "index": 1,
+          "module": "everyone_search"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 179,
+      "view": "rewritten",
+      "endpoint": "container_detail",
+      "removed": [
+        {
+          "index": 1,
+          "module": "everyone_search"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 192,
+      "view": "original",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 1,
+          "module": "ai_answer_group"
+        },
+        {
+          "index": 13,
+          "module": "related_user"
+        },
+        {
+          "index": 14,
+          "module": "super_topic"
+        }
+      ],
+      "normal_preserved": true
+    },
+    {
+      "file": "1562_1798816713178.har",
+      "entry": 192,
+      "view": "rewritten",
+      "endpoint": "searchall",
+      "removed": [
+        {
+          "index": 10,
+          "module": "related_user"
+        },
+        {
+          "index": 11,
+          "module": "super_topic"
+        }
+      ],
+      "normal_preserved": true
+    }
+  ],
+  "errors": [],
+  "device_verified": false
+}
