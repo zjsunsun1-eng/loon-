@@ -352,3 +352,4 @@ f2a05dde586ce2fb4590d03518d630b03b98c188	weibo-profile-compat.plugin	2026-12-27 
 8a289ac1e2d173192f8b9fe35f42401d8fe5007e	hupu.plugin	2026-12-31 16:53	3.5.4(1028)	nba_news_ad	true	去除NBA资讯分页广告
 8a289ac1e2d173192f8b9fe35f42401d8fe5007e	hupu.plugin	2026-12-31 16:53	3.5.4(1028)	nba_native_promo	true	隐藏NBA资讯娱乐推荐及AI工坊推广
 17c02ea626cc5a80ee34e85b578e6d3db36098b6	weibo-profile-compat.plugin	2027-01-01 09:54	3.5.4(1028)	weibo_message_aggregate_badge	true	隐藏消息汇总角标（实验，保留会话未读）
+c8f047cc3b164bcb02330c64742d96865e321137	weibo-profile-compat.plugin	2027-01-01 10:13	3.5.4(1028)	weibo_message_aggregate_badge	true	隐藏全部消息未读角标（含会话数字）
