@@ -1,0 +1,21 @@
+{
+  "status": "in_progress",
+  "target": "qiyou.plugin",
+  "developer": "Dot",
+  "request": "2027-01-02 05:24 北京最新完整HAR净化",
+  "base": "a369089e084b81f95a7bce3c6eabe6ea1af2e344",
+  "scope": [
+    "qiyou.plugin",
+    "development/release-gate gate scope-controls adapter",
+    "Qiyou docs and archive"
+  ],
+  "baseline_deployment": "dpl_DktW6Z4K3FeXtqKATxtM1YzrDXeP",
+  "baseline_sha256": "4479b637d6d8689bc8d10c73b17814c3c216296be7abe727e6ee25c28eec866e",
+  "capture_entries": 87,
+  "started": "2027-01-01T21:30:24.893055+00:00",
+  "tests": {
+    "gate_unit": 25,
+    "prior_weibo_real_replay": 34
+  },
+  "production": "unchanged"
+}

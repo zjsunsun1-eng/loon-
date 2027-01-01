@@ -10,3 +10,5 @@
 Dot 连接工具使用方法：从已核对最新 main 实际读取 connector-publish.js / connector-source.js，写入私有工作目录，执行其中定义的 guardedPublish / guardedSource，参数 gate、manifest、root、plan 为私有工作区实际路径；Vercel 传经实际核对的 project、team、name（原正式项目）。execute 默认 false；只有所有门禁通过且实际准备发布时设 true。V8 执行可将已验证的函数源码以 eval('('+source+')') 转为函数，然后调用 `await fn(tools, args)`。不得把私有 HAR、期望响应或用户账号资料上传 GitHub/Vercel。
 
 规则适配边界：V1 对现有常见单开关 response.json.jq 执行真实候选表达式；不认识的 JS/复杂规则/二进制一律 BLOCK，必须先补可执行适配器，完整验证其真实入口再启用。此门禁覆盖所有插件的发布资格，**不是所有语法都已支持**。回放与真机独立记录。没有更改 GitHub/Vercel 管理员权限，所以禁止手工绕过是流程强制，非服务器访问控制保证。
+
+纯广告单数组响应（无同响应业务数据）：支持严格 scope_controls 适配器，要求全部匹配真实响应回放、每个模块都删除、同主机两个不同正常路径确证不匹配；混合/部分数组与漏测自动拒绝。详见永久规范第5节。

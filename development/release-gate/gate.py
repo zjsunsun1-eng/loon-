@@ -50,11 +50,16 @@ def rules(b):
             out.append((sect,l))
     return out
 def key(x): return sha(dump(x))
-def verify_route(line,e,r):
+def parse_route(line):
     # Deliberately limited condition parser. Unsupported conditions fail closed, rather than emulate incorrectly.
     m=re.fullmatch(r'response if \$\{([A-Za-z0-9_]+)\} == true(?: && \$\{request.method\} == "([A-Z]+)")? && \$\{url\} ~= /(.+)/ && \$\{response.status\} == (\d+) then response\.json\.jq\((.+)\)',line)
     require(m,'UNSUPPORTED_RULE_ADAPTER')
-    require((not m[2] or e['request']['method']==m[2]) and int(m[4])==r['status'] and re.search(m[3],e['request']['url']),'RULE_ROUTE_MISMATCH')
+    return m
+def route_matches(m,e,r):
+    return (not m[2] or e['request']['method']==m[2]) and int(m[4])==r['status'] and re.search(m[3],e['request']['url']) is not None
+def verify_route(line,e,r):
+    m=parse_route(line)
+    require(route_matches(m,e,r),'RULE_ROUTE_MISMATCH')
     return m[1],json.loads(m[5])
 def jq(expr,raw):
     p=subprocess.run(['jq','-c',expr],input=raw,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20)
@@ -116,7 +121,7 @@ def verify(manifest,root):
         strategy=change_spec['strategy'];require(strategy in ('module','dedicated_endpoint','field'),'STRATEGY_REQUIRED')
         require(change_spec.get('structure_evidence'),'STRUCTURE_EVIDENCE_REQUIRED')
         if strategy=='field': require(change_spec.get('module_unavailable_reason'),'FIELD_EXCEPTION_REASON_REQUIRED')
-        positives=0; negatives=0; protected=0; seen_cases=set()
+        positives=0; negatives=0; protected=0; seen_cases=set(); positive_hosts=set(); positive_paths=set()
         for case in change_spec['cases']:
             ci=case['capture'];n=case['entry'];require(ci in caps and type(n) is int and 0<=n<len(caps[ci]),'HAR_ENTRY_MISSING')
             require((ci,n) not in seen_cases,'DUPLICATE_CASE');seen_cases.add((ci,n))
@@ -125,6 +130,7 @@ def verify(manifest,root):
             source=json.loads(raw);want=json.loads(raw);targets=case.get('targets',[])
             if targets:
                 positives+=1
+                u=urllib.parse.urlsplit(e['request']['url']);positive_hosts.add(u.netloc);positive_paths.add(u.path)
                 paths=[]
                 for t in targets:
                     path=parts(t['pointer']) if t['pointer'] else [];require(path or strategy=='dedicated_endpoint','ROOT_ONLY_DEDICATED_ENDPOINT');v=get(source,path)
@@ -145,6 +151,15 @@ def verify(manifest,root):
                     if t['operation']=='remove':remove(want,path)
                     else:change(want,path,t['replacement'])
                 require(want!=source,'NO_TARGET_REMOVED')
+                if change_spec.get('scope_controls'):
+                    # Scope-only controls are legal only when the ENTIRE actual response is
+                    # a single homogeneous module array, with each captured element removed.
+                    require(isinstance(source,dict) and len(source)==1,'SCOPE_CONTROL_MIXED_RESPONSE')
+                    k,arr=next(iter(source.items()))
+                    require(isinstance(arr,list) and arr and strategy=='module' and
+                        {tuple(parts(t['pointer'])) for t in targets}=={(k,str(i)) for i in range(len(arr))}
+                        and want=={k:[]},'SCOPE_CONTROL_PARTIAL_ARRAY')
+
             else:negatives+=1
             # Protect independent normal business examples, verified as part of the complete object comparison.
             for p in case.get('protected',[]):
@@ -156,7 +171,34 @@ def verify(manifest,root):
             # condition parser proved switch=true; switch=false means this exact route is not executed.
             report.append(dict(asset=ident[0],rule=ident[1],capture=ci,entry=n,route=case['route'],removed=len(targets),kind='original',switch=sw))
         require(positives>0,'NO_REAL_POSITIVE')
-        require(negatives>0 or protected>0,'NO_REAL_BUSINESS_NEGATIVE')
+        # A dedicated all-ad interface may have no business sibling. For a capture containing
+        # only whole promotional modules on a narrowly scoped route, verify every real matching
+        # original response plus TWO different same-host real normal business endpoints actually
+        # excluded by the candidate route. This does not replace same-route evidence when it exists.
+        controls=change_spec.get('scope_controls',[])
+        if controls:
+            require(strategy in ('module','dedicated_endpoint') and change_spec.get('scope_control_reason'),'SCOPE_CONTROL_REASON_REQUIRED')
+            require(not (negatives or protected),'SCOPE_CONTROLS_NOT_NEEDED')
+            matcher=parse_route(line);matched=set()
+            for ci,entries in caps.items():
+                for n,e in enumerate(entries):
+                    r=e['response'].get('_loonOriginal') or e['response']
+                    if route_matches(matcher,e,r):matched.add((ci,n))
+            require(matched==seen_cases,'INCOMPLETE_MATCHING_HAR_COVERAGE')
+            control_paths=set();control_seen=set()
+            for c in controls:
+                ci,n=c['capture'],c['entry'];require(ci in caps and type(n) is int and 0<=n<len(caps[ci]),'HAR_ENTRY_MISSING')
+                require((ci,n) not in control_seen and (ci,n) not in seen_cases,'DUPLICATE_SCOPE_CONTROL');control_seen.add((ci,n))
+                e=caps[ci][n];r,b=original(e);u=urllib.parse.urlsplit(e['request']['url'])
+                require(u.netloc in positive_hosts and u.path not in positive_paths and not route_matches(matcher,e,r) and e['request']['method']=='GET' and r['status']==200,'SCOPE_CONTROL_NOT_EXCLUDED_BUSINESS')
+                require(c.get('route')==u.netloc+u.path and c.get('method')==e['request']['method'] and c.get('business_evidence'),'SCOPE_CONTROL_ROUTE_MISMATCH')
+                obj=json.loads(b);require(c.get('protected'),'SCOPE_CONTROL_PROTECTION_REQUIRED')
+                for q in c['protected']:
+                    pp=parts(q['pointer']);require(sha(dump(get(obj,pp)))==q['value_sha256'],'SCOPE_CONTROL_HASH_MISMATCH')
+                # The matcher is false so no response transform executes, full response is unchanged.
+                control_paths.add(u.path);report.append(dict(asset=ident[0],rule=ident[1],capture=ci,entry=n,route=c['route'],removed=0,kind='original_scope_excluded',switch=matcher[1]))
+            require(len(control_paths)>=2,'INSUFFICIENT_REAL_SCOPE_CONTROLS')
+        require(negatives>0 or protected>0 or bool(controls),'NO_REAL_BUSINESS_NEGATIVE')
         covered.add(ident)
     require(covered==set(expected_rules) and replaced==set(old_rules),'UNCOVERED_RULE_DIFF')
     inv=manifest.get('inventory');require(isinstance(inv,dict) and inv,'BASELINE_INVENTORY_REQUIRED')

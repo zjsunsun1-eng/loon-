@@ -49,6 +49,33 @@ class TestGate(unittest.TestCase):
  def test_policy_changed(self):
   (self.root/'AGENTS.md').write_text('changed')
   with self.assertRaisesRegex(Exception,'POLICY_DOCUMENT_CHANGED'):verify(self.m,self.root)
+ def scope_fixture(self):
+  ch=self.m['changes'][0];ch['cases']=ch['cases'][:1];ch['cases'][0]['protected']=[]
+  self.h['log']['entries']=self.h['log']['entries'][:1]
+  body=json.loads(self.h['log']['entries'][0]['response']['content']['text']);self.h['log']['entries'][0]['response']['content']['text']=json.dumps({'items':body['items'][:1]})
+  ctrls=[]
+  for i,name in enumerate(['normal-list','normal-settings'],1):
+   self.h['log']['entries'].append({'request':{'method':'GET','url':'https://example.invalid/'+name},'response':{'status':200,'content':{'text':json.dumps({'normal':i})}},'_loon':{'modifiedResponse':False}})
+   ctrls.append({'capture':'a','entry':i,'route':'example.invalid/'+name,'method':'GET','business_evidence':'synthetic control','protected':[{'pointer':'/normal','value_sha256':sha(dump(i))}]})
+  ch['scope_controls']=ctrls;ch['scope_control_reason']='all positive endpoint has no sibling'
+  (self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+ def test_scope_controls_pass(self):
+  self.scope_fixture();r=verify(self.m,self.root);self.assertEqual(sum(x['kind']=='original_scope_excluded' for x in r['cases']),2)
+ def test_scope_single_control_blocks(self):
+  self.scope_fixture();self.reject(lambda m:m['changes'][0].update(scope_controls=m['changes'][0]['scope_controls'][:1]),'INSUFFICIENT_REAL_SCOPE_CONTROLS')
+ def test_scope_control_hash_blocks(self):
+  self.scope_fixture();self.reject(lambda m:m['changes'][0]['scope_controls'][0]['protected'][0].update(value_sha256='0'*64),'SCOPE_CONTROL_HASH_MISMATCH')
+ def test_scope_matching_extra_blocks(self):
+  self.scope_fixture();self.h['log']['entries'].append(copy.deepcopy(self.h['log']['entries'][0]));(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+  with self.assertRaisesRegex(Exception,'INCOMPLETE_MATCHING_HAR_COVERAGE'):verify(self.m,self.root)
+ def test_scope_mixed_response_blocks(self):
+  self.scope_fixture();e=self.h['log']['entries'][0]['response']['content'];body=json.loads(e['text']);body['cursor']=2;e['text']=json.dumps(body);(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+  with self.assertRaisesRegex(Exception,'SCOPE_CONTROL_MIXED_RESPONSE'):verify(self.m,self.root)
+ def test_scope_other_host_blocks(self):
+  self.scope_fixture();self.h['log']['entries'][1]['request']['url']='https://other.invalid/normal-list';(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+  with self.assertRaisesRegex(Exception,'SCOPE_CONTROL_NOT_EXCLUDED_BUSINESS'):verify(self.m,self.root)
+ def test_scope_requires_reason(self):
+  self.scope_fixture();self.reject(lambda m:m['changes'][0].update(scope_control_reason=''),'SCOPE_CONTROL_REASON_REQUIRED')
  def test_stale_pass_removed(self):
   r=self.root;out=r/'plan';out.write_text('old PASS');m=copy.deepcopy(self.m);m['captures']=[];(r/'m.json').write_bytes(dump(m))
   p=subprocess.run([sys.executable,str(P(__file__).with_name('gate.py')),str(r/'m.json'),'--root',str(r),'--out',str(out)],capture_output=True)
