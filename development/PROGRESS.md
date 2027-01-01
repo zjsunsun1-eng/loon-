@@ -564,3 +564,7 @@ Vercel dpl_4oZ8XJXy335cHzdFfYim5EBpRncL READY，https://loon-sunsun.vercel.app/h
 
 ## 2026-12-31 17:04 北京｜虎扑图片布局实验真机未通过，单插件回滚
 用户17:04两张后续冷启动截图，单图均约679×902像素，与16:58同一显示容器宽高基本一致。结合1550真实配置1已命中，bufferstyle2025=1未能实现缩小，排除本路径；不能据此证明所有客户端原生布局永远不可改。没有再次要求抓包；不尝试其他AB猜测。只恢复原0.2.6完整文件及原3个MitM域名；保留实验0.2.7源码、记录、原始回滚与全部其他功能。Vercel生产重新指向原已READY部署dpl_BNLApDmjRRqottG3kxnjpmoaMHtb（非目标71资源UID逐一完全一致，72/72 HTTP正文SHA1验证）；原订阅不变，不新增构建、不改游民等任何非目标资源。不上传截图或原HAR。用户更新插件即可，终止该假设。
+
+## 2027-01-01 09:54 北京｜微博消息汇总角标隐藏（实验）
+实读09:17:24上传HAR1556（3,677,901字节、70请求）。全局未读和消息列表汇总实际均为 dm=2、dm_single=2；没有底部独立字段。仅新增默认开启的 weibo_message_aggregate_badge，精确GET/200 api.weibo.cn 的 /2/remind/unread_count 根和 /2/direct_messages/user_list 的 .unread_count 两个数值字段置零，不改变会话未读、消息内容、系统通知、其他未读分类及推送请求；不调用已读API。上部汇总数字也可能消失；仅真机能验证显示。两路原先均命中外部核心脚本且已有不同过滤；用户确认另有两个第三方微博插件，先停用二者再使用自研。禁止覆盖、加载或分发第三方源码。jq 1.7 原始/改写共4真实响应和边界共53项断言通过，70请求仅2命中；原开关、Script、Rewrite及MitM保留，新增1开关/2精确jq。正式订阅原址不变，生产 dpl_9eu27J3B7LtRzU8qFsVb9RJkfCbr READY，72/72线上HTTP200；68文本资源SHA1一致，4图片HTTP200且对应旧源UID不变，71非目标源UID一致。仅目标SHA1由 41d427772d28e7adc4fead56b1e81708825f6595 变为 258940450e5a6a4afeb55eb0b0b2acbaf0cd6d14。关闭该开关精确回退，旧生产 dpl_DbC6ufr6Q8zHfLs8zabqvWu9ripL 与 before.plugin 保留。未真机验收。无原始HAR、个人信息入仓。
+[专项档案](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2027-01-01/weibo-message-badge-0954)。
