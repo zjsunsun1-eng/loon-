@@ -1,15 +1,12 @@
 {
-  "status": "production_device_pending",
+  "status": "rollback_verified",
   "target": "zhibo8.plugin",
-  "deployment": "dpl_7yYb5v8JqY7ivfTBVccSUgUwwDTb",
-  "rollback": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
-  "device_status": "pending",
-  "prior_device_evidence": "09:20 user explicitly reported no crash after removing overview; 09:21 user corrected: keep report, remove live only",
-  "archive": "development/snapshots/2027-01-02/zhibo8-finished-live-isolate-0921",
-  "gate": "PASS",
-  "real_replays": 6,
-  "inventory": 72,
+  "deployment": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
+  "failed_deployment": "dpl_7yYb5v8JqY7ivfTBVccSUgUwwDTb",
+  "device_status": "prior_0919_passed_0920; 0921_failed_0922; restored",
+  "user_report": "09:22:50 user says crash after single live-tab removal; previously 09:20 no crash with default comment and overview removed",
+  "conclusion": "Removing live tab alone caused crash in this sequence; native dependency unknown. Restore and stop attempts. Keep report/live, default comment and highlights second; overview and prior selected cards removed.",
+  "sha256": "fde7913328712db923ecf5174e106ffec63c5b68d61c9f4cefc1bea69c894c4b",
   "non_target_unchanged": 71,
-  "sha256": "77e6aaef7063f5b5290f21e9d5fe5070f3149284c9b879b7edf4f5e8a899656a",
-  "scope": "Only finished list live removed; report retained, in-progress live unaffected. No further changes."
+  "public_http_body_verified": true
 }
