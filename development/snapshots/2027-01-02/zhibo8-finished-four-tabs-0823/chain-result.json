@@ -1,0 +1,58 @@
+{
+  "entries": 318,
+  "checked": [
+    {
+      "entry": 189,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": false,
+      "finish_channels": null
+    },
+    {
+      "entry": 195,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": true,
+      "finish_channels": [
+        "comment",
+        "jijin",
+        "rating",
+        "data"
+      ]
+    },
+    {
+      "entry": 196,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": true,
+      "finish_channels": null
+    },
+    {
+      "entry": 251,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": false,
+      "finish_channels": null
+    },
+    {
+      "entry": 259,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": true,
+      "finish_channels": [
+        "comment",
+        "jijin",
+        "rating",
+        "data"
+      ]
+    },
+    {
+      "entry": 260,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "comment_link_restored": true,
+      "finish_channels": null
+    }
+  ],
+  "excluded": 312
+}
