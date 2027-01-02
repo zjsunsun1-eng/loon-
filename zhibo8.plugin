@@ -1,15 +1,14 @@
 #!name=直播吧净化
-#!date=2027-01-02 08:15 北京时间
+#!date=2027-01-02 08:30 北京时间
 #!author=The Last of Us
-#!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化；完赛赛况简化与集锦前置。
+#!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化；完赛评论优先，保留集锦、评分、数据。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
 clean_match_overview = switch,true,tag=隐藏赛况战报及集锦卡片
 clean_match_stats = switch,true,tag=隐藏分节比分及双方最佳
-clean_match_comment = switch,true,tag=隐藏赛况评论入口
-clean_match_tabs = switch,true,tag=完赛集锦紧跟赛况并隐藏评论
+clean_match_tabs = switch,true,tag=完赛仅评论、集锦、评分、数据（同步默认）
 fangroup = switch,true,tag=去除直播间球迷群推广（测试）
 livequiz = switch,true,tag=去除直播间趣味竞猜（测试）
 compact_news_image = switch,true,tag=资讯大图改为普通小图（测试）
@@ -112,8 +111,7 @@ DOMAIN,impress.qiumibao.com,REJECT
 response if ${clean_match_overview} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" then (if (.battle_report|type)==\"object\" then del(.battle_report) else . end) | (if (.jijin_channel|type)==\"object\" then del(.jijin_channel) else . end) | (if (.video_channel|type)==\"array\" then del(.video_channel) else . end) else . end")
 response if ${clean_match_stats} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/dc\.qiumibao\.com\/dc\/matchs\/data\/outs\/outs_\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.data|type)==\"object\" then (if (.data.bifen|type)==\"object\" then del(.data.bifen) else . end) | (if (.data.score_rank|type)==\"object\" then del(.data.score_rank) else . end) | (if (.data.best_player|type)==\"object\" then del(.data.best_player) else . end) else . end")
 response if ${clean_match_overview} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.video_channel_title|type)==\"string\" then del(.video_channel_title) else . end")
-response if ${clean_match_comment} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.pinglun|type)==\"string\" then del(.pinglun) else . end")
-response if ${clean_match_tabs} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/match\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if ((.tab_ctl_v2.finish.list|type)==\"array\" and (.tab_ctl_v2.finish.list|index(\"saikuang\"))!=null and (.tab_ctl_v2.finish.list|index(\"jijin\"))!=null) then .tab_ctl_v2.finish.list |= (map(select(.!=\"jijin\" and .!=\"comment\")) | (index(\"saikuang\")+1) as $i | .[:$i]+[\"jijin\"]+.[$i:]) | (if (.pinglun|type)==\"string\" then del(.pinglun) else . end) else . end")
+response if ${clean_match_tabs} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/match\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if ((.tab_ctl.default_tab==\"saikuang\") and (.tab_ctl_v2.rec.default_tab==\"saikuang\") and (.zhanbao_url|type)==\"string\" and (.zhanbao_url|length)>0 and (.jijin_url|type)==\"string\" and (.jijin_url|length)>0 and (.tab_ctl_v2.finish.list|type)==\"array\" and (.tab_ctl_v2.finish.list|index(\"comment\"))!=null and (.tab_ctl_v2.finish.list|index(\"jijin\"))!=null and (.tab_ctl.detail.rec|type)==\"array\" and (.tab_ctl_v2.rec.list|type)==\"array\") then (.tab_ctl_v2.finish.list as $available | .tab_ctl_v2.finish.list=([\"comment\",\"jijin\",\"rating\",\"data\"] | map(. as $item | select($available | index($item)!=null)))) | .tab_ctl.default_tab=\"comment\" | .tab_ctl.detail.rec |= ([\"comment\"]+map(select(.!=\"comment\"))) | .tab_ctl_v2.rec.default_tab=\"comment\" | .tab_ctl_v2.rec.list |= ([\"comment\"]+map(select(.!=\"comment\"))) else . end")
 response if ${fangroup} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then (.user_chn == \"直播\" and ((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and contains(\"type=mini_program_type&\") and contains(\"%2Fpages%2Fcontact%2Fcontact\") and contains(\"type%3Dsiyu\")) else false end)) | not else true end)) else . end")
 response if ${livequiz} == true && ${url} ~= /^https:\/\/dingshi2\.qiumibao\.com\/livetext\/data\/cache\/livetext\/\d+\/\d+\/(?:lit_)?page_\d+\/\d+\.json(?:\?|$)/ then response.json.jq("if type == \"array\" then map(select(if type == \"object\" then (((.text_url // \"\") | if type == \"string\" then (startswith(\"https://m.zhibo8.com/appurl/?\") and (split(\"?\")[1] | split(\"&\") | index(\"type=quiz_live\") != null)) else false end)) | not else true end)) else . end")
 response if ${compact_news_image} == true && ${url} ~= /^https:\/\/newsapi\.qiumibao\.com\/application\/app\/(?:\?|$)/i then response.json.jq("if type==\"array\" then map(if type==\"object\" then if .model==\"news\" and (.show_type==1 or .show_type==\"1\") and (.bigimg|type)==\"string\" and (.thumbnail|type)==\"string\" and .thumbnail!=\"\" then del(.show_type,.bigimg,.img_ratio) else . end else . end) else . end")
