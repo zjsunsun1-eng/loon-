@@ -1,0 +1,39 @@
+{
+  "version": "0.2.8",
+  "date": "2027-01-02 10:24 北京时间",
+  "source": "ea97a55f5db1b177e2cef04c6a17b74c1fd4805d",
+  "previous_source": "701aab5a8d8379930f987e8a36f42ccd0f06bbea",
+  "deployment": "dpl_3vM88ZpbM14AfmnY1n4TsVG9arvF",
+  "previous_deployment": "dpl_6oxB5sYd9KiYk4zkb684P33W4ME3",
+  "subscription": "https://loon-sunsun.vercel.app/hupu.plugin",
+  "switch": "hide_verified_comment_emoji",
+  "official_catalog_identity_count": 40,
+  "captures": [
+    {
+      "id": "1330",
+      "upload": "2026-12-15 16:49:25",
+      "entries": 61,
+      "sha256": "447338b7b68d0e61826566f17a07766e9493edab4630d85b75dbfd81394df5d7"
+    },
+    {
+      "id": "1331",
+      "upload": "2026-12-15 16:57:20",
+      "entries": 478,
+      "sha256": "ea5a546585946a5aa9a2096adeac37baecc0afa298cd49348f1e1637e864b214"
+    },
+    {
+      "id": "1567",
+      "upload": "2027-01-02 10:19:50",
+      "entries": 224,
+      "sha256": "a22f44d10e467d180dd2c01720ea5a9c7c0f333cdcfd4a3987c872bf67923a68"
+    }
+  ],
+  "replays": 7,
+  "removed_confirmed_image_occurrences": 39,
+  "retained_non_target_picture_fields": 48,
+  "unmatched_requests": 756,
+  "public_readback": "72/72 HTTP SHA1 matched; non-target 71 unchanged",
+  "candidate_sha256": "0515eb298334e0cde6391469f049ae90a98e7767f5776b9ae6e2b5a4b771cf75",
+  "device_status": "pending",
+  "limitations": "Only catalog-confirmed official emoji URLs, no ordinary or user-uploaded image guessing. Current capture is a different thread from screenshots. Raw HAR and personal content excluded."
+}
