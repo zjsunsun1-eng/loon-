@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 |联通净化 V1.3（2026-12-27 19:20）|[正式/自有GitHub订阅](https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin)|[源码](unicom.plugin) · [档案](development/plugins/unicom.md)|16/0/3/2|V1.2用户真机反馈净化有效，内置设置未出现；新增五卡Duo布局及固定H5入口；256离线断言，仍待用户真机测入口|
 |虎扑净化 0.2.2|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|43/51/2/3|12/24 15:57用户批准测试转正；圣诞大战恢复；偶尔轻微闪白保留已知限制；独立测试勿叠加|
-|直播吧净化 2027-01-02 18:52|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|99/111/1/13|版本提醒已真实回放，真机待验；旧功能原样保留，关闭新开关回滚|
+|直播吧净化 2027-01-02 18:52|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|99/111/1/13|版本提醒用户反馈满意；筛选记忆另有19:46独立候选，未合入正式|
 |游民星空净化 2026-12-27 12:49|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|14/11/2/3|头条轮播及游戏频道快捷入口3条真实响应回放；其他旧规则与详情脚本保留；真机待反馈|
 |小黑盒净化 2026-12-15 14:22|[正式/现行](https://loon-sunsun.vercel.app/heybox.plugin)|[源码](heybox.plugin) · [档案](development/plugins/heybox.md)|23/19/1/1|phase6 HAR1327三处活动卡回放；真机待验；商城三实验默认关；不要混用相关搜索证据|
 |IT之家净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/ithome.plugin)|[源码](ithome.plugin) · [档案](development/plugins/ithome.md)|5/6/0/2|phase8 32mask离线；旧部分真机证据缺失；未知商业结构留存|
@@ -213,3 +213,7 @@ HAR1500（21:31:47上传，45.2MB，811请求）首次取得两份原生公众�
 
 ## 2026-12-29 22:30 北京｜全部现行净化模块优先审计
 用户明确要求现行插件全部检查，今后优先从模块根源去广告。已实盘14个线上/自研维护插件（含奇游候选），另核对电信测试、Safari工具、退役/历史订阅不恢复。游民星空、小黑盒、直播吧、IT之家4个具备证据和回归条件的正式更新；微博、虎扑今晚已按模块更新，其余稳定或缺实际专属身份的保留，不盲删、不重复改微信MMTLS、不扩大MitM。沿用原开关/默认值/订阅/图标和依赖。171项本轮回归，Vercel dpl_4aVGC24Vx85mcY9RoEmQDxjrMucx READY、71 source UID一致（67非目标不变）、实际4订阅HTTP200全文一致；真机待验。详细每个APP的证据及限制、旧版本和回滚见 [全部插件审计](development/snapshots/2026-12-29/global-module-audit-2230/AUDIT.md)。
+
+
+## 2027-01-02 19:46 北京｜直播吧筛选记忆独立候选
+19:36:13 上传 HAR1570（2,030,309字节、52请求）完整实读；与1564、1566、1569对照共609请求，原始 GET /ios/config/ 中 matchs.reset_filter_time=21600 实证5例，另5空配置无变化。选择未观察到服务器提交，重启清空可能是本地行为；单位、重启语义与新值未实证。测试独立开关仅将原值21600延长为31536000，真实原始及现有改写后10响应完整差异和幂等通过，非目标不动。正式门禁不满足，禁止合入正式；原订阅18:52 SHA1回读未变。候选文件单独交付，预览READY，有效期24小时的独立分享订阅实际HTTP200正文一致；未发布到正式别名。用户需重启真机测试，关闭/卸载此独立插件恢复。 [独立候选与脱敏回放](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2027-01-02/zhibo8-filter-memory-test-1946)。

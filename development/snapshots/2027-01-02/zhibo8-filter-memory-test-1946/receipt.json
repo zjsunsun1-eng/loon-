@@ -1,0 +1,124 @@
+{
+  "status": "experimental_candidate_only",
+  "capture_entries": 609,
+  "positive": 5,
+  "negative": 5,
+  "result": "all exact full JSON outputs matched, idempotent; not a device test",
+  "unverified": "Meaning of reset_filter_time unit and expiry, and persistence over app restart, require real device. 31536000 experimental extended value, not server-confirmed.",
+  "test_rows": [
+    {
+      "har": "1569.har",
+      "entry": 30,
+      "original": true,
+      "changed": true,
+      "old": 21600,
+      "new": 31536000,
+      "original_sha256": "7083aa3eb89ef21ef083fee8f42682d440e74e40dea0543e6898d9123d76826d",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1569.har",
+      "entry": 45,
+      "original": true,
+      "changed": false,
+      "old": null,
+      "new": null,
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1569.har",
+      "entry": 85,
+      "original": true,
+      "changed": true,
+      "old": 21600,
+      "new": 31536000,
+      "original_sha256": "658d91d521d31fbd3850e68cb0b76340fbb58cc648ba9e6924181b4ac53f61cc",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1569.har",
+      "entry": 97,
+      "original": true,
+      "changed": false,
+      "old": null,
+      "new": null,
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1564.har",
+      "entry": 292,
+      "original": true,
+      "changed": true,
+      "old": 21600,
+      "new": 31536000,
+      "original_sha256": "8d4e727e5c64a119a7da2a3b7a4ae1c3edfd18589ffbb201bab6062766ddc707",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1564.har",
+      "entry": 308,
+      "original": true,
+      "changed": false,
+      "old": null,
+      "new": null,
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1566.har",
+      "entry": 101,
+      "original": true,
+      "changed": true,
+      "old": 21600,
+      "new": 31536000,
+      "original_sha256": "0f16d6dbeed4f3b974184de8d48ab89f4192d188e3d4fcf575413a5b3c09c2eb",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1566.har",
+      "entry": 114,
+      "original": true,
+      "changed": false,
+      "old": null,
+      "new": null,
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1566.har",
+      "entry": 129,
+      "original": true,
+      "changed": false,
+      "old": null,
+      "new": null,
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    },
+    {
+      "har": "1570.har",
+      "entry": 47,
+      "original": true,
+      "changed": true,
+      "old": 21600,
+      "new": 31536000,
+      "original_sha256": "3474fb8ee76fd560a11c8faee506dc2d898e6afee455949c5df1eae55438e74c",
+      "exact_full_response_replay": true,
+      "after_existing_rewrites_replay": true
+    }
+  ],
+  "production_unchanged_sha1": "9114eb4a188dd099524d44d33889d62197f08716",
+  "preview_deployment": "dpl_FfKpXfJszBkVRgnSZQ8AaeNgn8pb",
+  "preview_status": "READY; temporary Vercel shareable URL with redirect cookie downloaded HTTP200 byte-identical; user sent link private 19:49; expires in 24h. No production alias changed; secret not in repository.",
+  "candidate_sha256": "6ede35a812ca171de9ef096be810c4f400559c2373c5e119a4fe107bcbde9957"
+}

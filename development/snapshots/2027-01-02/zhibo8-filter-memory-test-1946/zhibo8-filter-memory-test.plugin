@@ -1,0 +1,15 @@
+#!name=直播吧筛选记忆（独立测试）
+#!date=2027-01-02 19:46 北京时间
+#!author=The Last of Us
+#!desc=仅实验延长赛事筛选重置间隔；不改变筛选内容、频道或正式净化插件。关闭或卸载即可回退。
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
+#!loon_version=3.5.4(1028)
+
+[Argument]
+filter_memory_test = switch,true,tag=延长赛事筛选重置间隔（实验）
+
+[Rewrite]
+response if ${filter_memory_test} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/config\/(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.matchs|type)==\"object\" and .matchs.reset_filter_time==21600 then .matchs.reset_filter_time=31536000 else . end")
+
+[MITM]
+hostname = a.qiumibao.com
