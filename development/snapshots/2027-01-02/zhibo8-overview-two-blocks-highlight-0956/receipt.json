@@ -1,0 +1,142 @@
+{
+  "version": "2027-01-02 09:56 北京",
+  "captures": [
+    "1564@08:09:10",
+    "1565@08:41:40",
+    "1566@09:38:59"
+  ],
+  "rules": 3,
+  "real_replay": 12,
+  "full_chain": 10,
+  "scope": "仅删除赛况顶层战报卡片和独立热议话题对象、完赛集锦移至赛况后；保持评论、战报标签、直播、评分、数据、比分、其他模块及默认值",
+  "source": "07c4a2cfb66dbfe3a1f547f862a312e4c286e6e6",
+  "blob": "3a509dae15535cb828fa7fa1fd98b7c8b1232bc3",
+  "deployment": "dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS",
+  "rollback": "dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x",
+  "backup0924": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "sha256": "7fded1acf402a57670253a18437a44752fc2fde30071a40318d987ce3cc6595c",
+  "non_target_unchanged": 71,
+  "device": "pending",
+  "scope_proof": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 196,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144188.htm",
+      "rule": "8587dc1bee873466bb3839855625ca028161b2f0d425438bfc36117a16ba889a",
+      "switch": "clean_finished_report_card"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 260,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/zuqiu/2026/2119500.htm",
+      "rule": "8587dc1bee873466bb3839855625ca028161b2f0d425438bfc36117a16ba889a",
+      "switch": "clean_finished_report_card"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 93,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "8587dc1bee873466bb3839855625ca028161b2f0d425438bfc36117a16ba889a",
+      "switch": "clean_finished_report_card"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 70,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "8587dc1bee873466bb3839855625ca028161b2f0d425438bfc36117a16ba889a",
+      "switch": "clean_finished_report_card"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 86,
+      "kind": "original",
+      "removed": 2,
+      "route": "cache.qiumibao.com/json/match_topic/2144191.htm",
+      "rule": "f2b5493899042712e11a6f55513a362290bb61cff3cc62b7275fe2a1cc00c4af",
+      "switch": "clean_finished_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 60,
+      "kind": "original",
+      "removed": 2,
+      "route": "cache.qiumibao.com/json/match_topic/2144191.htm",
+      "rule": "f2b5493899042712e11a6f55513a362290bb61cff3cc62b7275fe2a1cc00c4af",
+      "switch": "clean_finished_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 75,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "cache.qiumibao.com/json/2027_01_02/news/nba/match2144191date2027vnative_0.json",
+      "rule": "f2b5493899042712e11a6f55513a362290bb61cff3cc62b7275fe2a1cc00c4af",
+      "switch": "clean_finished_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 81,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "cache.qiumibao.com/json/2027_01_02/news/nba/match2144191date2027vnative_count.json",
+      "rule": "f2b5493899042712e11a6f55513a362290bb61cff3cc62b7275fe2a1cc00c4af",
+      "switch": "clean_finished_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 195,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2144188.htm",
+      "rule": "2483cd11c91accd9b96762cb2bbc4a8b650a4f78fdc5b7bdaec8741390d49068",
+      "switch": "finished_move_highlights"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 259,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2119500.htm",
+      "rule": "2483cd11c91accd9b96762cb2bbc4a8b650a4f78fdc5b7bdaec8741390d49068",
+      "switch": "finished_move_highlights"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 92,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2144191.htm",
+      "rule": "2483cd11c91accd9b96762cb2bbc4a8b650a4f78fdc5b7bdaec8741390d49068",
+      "switch": "finished_move_highlights"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 69,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2144191.htm",
+      "rule": "2483cd11c91accd9b96762cb2bbc4a8b650a4f78fdc5b7bdaec8741390d49068",
+      "switch": "finished_move_highlights"
+    }
+  ]
+}

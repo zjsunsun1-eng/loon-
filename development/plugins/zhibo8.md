@@ -160,3 +160,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 09:49 北京｜按用户要求恢复今日修改前正式版
 恢复精确12月29日22:30原版（原始 Git blob 2c6dd11092f7ae9f7b8ce4247f8ccc6c1323b864）；09:24已真机验证的今日净化版作为备用（完整源码 0d21f4550e7596153d675b9b9b6b0169cde2d640 与原部署均保留）。原历史部署72项与当前相比只有直播吧插件不同；旧部署 instant rollback 超出免费历史回滚范围，执行标准原历史部署重新部署，重新核验72项源UID和正式alias后提升，原正式订阅HTTP正文完全一致，不开付费计划、不修改新规则、其他71资源不变。日期保留原历史版本以明确恢复。新部署 dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x，备用 dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z。[恢复凭证](../snapshots/2027-01-02/zhibo8-user-restore-pre-today-0949/receipt.json)。
+
+
+## 2027-01-02 09:56 北京｜从原旧版重新净化两块及集锦排序
+用户09:53圈出赛况战报卡片与热议话题、09:54要求集锦在赛况后；仅新增三个独立默认开启开关。HAR1564/1565/1566完整原始证据实读，12门禁/10完整链回放通过，原评论、战报栏目、直播、数据评分、比分、默认赛况、双方最佳均保留。精准增加cache.qiumibao.com MitM（实包明确解密主机）；未修改旧matchlive开关。72源UID一致、71非目标不变，原订阅线上正文核对一致，真机待验。备用09:24保留、回滚至旧版 dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x。正式部署 dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS，源码 07c4a2cfb66dbfe3a1f547f862a312e4c286e6e6。[脱敏凭证](../snapshots/2027-01-02/zhibo8-overview-two-blocks-highlight-0956/receipt.json)。
