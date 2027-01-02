@@ -1,0 +1,16 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6HrHpExBY3VUnDnXQx1qEWVNnkeD",
+  "rollback": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "user_capture": "1565 08:41:40 Beijing; 145 entries and 1564 318 entries",
+  "device_status": "pending",
+  "archive": "development/snapshots/2027-01-02/zhibo8-topic-player-isolate-0855",
+  "gate": "PASS",
+  "real_replays": 3,
+  "chain_current": 1,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "9bc5285fe40e127d922899ff8b5553f64b9407ec3baf812e4568c8cafd49b6bd",
+  "scope": "Only data.rating named 话题球员; preserve all 08:15 rules and navigation; new independent switch enabled; user asked one variable at a time."
+}

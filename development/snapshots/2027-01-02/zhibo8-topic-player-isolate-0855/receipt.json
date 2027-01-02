@@ -1,0 +1,51 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6HrHpExBY3VUnDnXQx1qEWVNnkeD",
+  "rollback": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "user_capture": "1565 08:41:40 Beijing; 145 entries and 1564 318 entries",
+  "device_status": "pending",
+  "archive": "development/snapshots/2027-01-02/zhibo8-topic-player-isolate-0855",
+  "gate": "PASS",
+  "real_replays": 3,
+  "chain_current": 1,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "9bc5285fe40e127d922899ff8b5553f64b9407ec3baf812e4568c8cafd49b6bd",
+  "scope": "Only data.rating named 话题球员; preserve all 08:15 rules and navigation; new independent switch enabled; user asked one variable at a time.",
+  "manifest_sha256": "929277189a19f02e4347887c90fa0d2531fb4adb62a2c60d79f47aeb4d8ae939",
+  "cases": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 189,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144188.htm",
+      "rule": "c846db2526a19d202636adf6846cfdee6cb886dd84e5c08866a1ac87b54ca1b4",
+      "switch": "clean_topic_player_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 251,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2119500.htm",
+      "rule": "c846db2526a19d202636adf6846cfdee6cb886dd84e5c08866a1ac87b54ca1b4",
+      "switch": "clean_topic_player_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 84,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144191.htm",
+      "rule": "c846db2526a19d202636adf6846cfdee6cb886dd84e5c08866a1ac87b54ca1b4",
+      "switch": "clean_topic_player_isolate"
+    }
+  ],
+  "public_http_body_verified": true,
+  "raw_har_private": true
+}
