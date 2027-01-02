@@ -15,7 +15,14 @@ async function guardedPublish(tools,{gate,manifest,root,plan,project,team,name,e
     must(Object.entries(p.docs_git_sha).every(([k,v])=>g.get(k)===v),"BLOCK: local policy not current main");
     must(g.get("development/release-gate/gate.py")===(await run("git hash-object "+q(gate))).trim(),"BLOCK: stale gate");
     const r=JSON.parse((await tools.mcp__codex_apps__vercel_get_project({idOrName:project,teamId:team})).content[0].text).result;
-    must(r.id===project&&r.name===name&&r.latestDeployment?.id===p.previous_deployment&&r.latestDeployment?.readyState==="READY"&&r.latestDeployment?.target==="production","BLOCK: live deployment changed");
+    // After rollback latestDeployment is the newest build, not necessarily
+    // the public production alias. Always verify actual original stable alias.
+    must(r.id===project&&r.name===name&&r.latestDeployment?.readyState==="READY","BLOCK: project/latest deployment not ready");
+    const alias=JSON.parse((await tools.mcp__codex_apps__vercel_get_alias({idOrAlias:name+".vercel.app",projectId:project,teamId:team})).content[0].text).result;
+    must(alias?.alias===name+".vercel.app"&&alias.projectId===project&&alias.deploymentId===p.previous_deployment&&alias.deployment?.id===p.previous_deployment&&!alias.deletedAt&&!alias.redirect,"BLOCK: production alias changed");
+    const db=JSON.parse((await tools.mcp__codex_apps__vercel_get_deployment({idOrUrl:p.previous_deployment,teamId:team})).content[0].text).result;
+    const liveDeployment=db.deployment??db;
+    must(liveDeployment.id===p.previous_deployment&&liveDeployment.readyState==="READY"&&liveDeployment.target==="production"&&liveDeployment.name===name,"BLOCK: rollback/production target not ready");
     const v=JSON.parse((await tools.mcp__codex_apps__vercel_list_deployment_files({id:p.previous_deployment,teamId:team})).content[0].text).result;
     must(v?.files?.length>0&&!v.context?.omittedFiles&&!v.context?.incompleteDirectories?.length,"BLOCK: incomplete live inventory");
     let live=Object.fromEntries(v.files.map(x=>[x.path.replace(/^src\//,""),x.uid]));

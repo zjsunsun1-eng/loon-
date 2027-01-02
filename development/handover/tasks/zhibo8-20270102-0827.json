@@ -1,0 +1,8 @@
+{
+  "status": "in_progress",
+  "target": "zhibo8.plugin",
+  "scope": "完赛初始化闪退；同步真实默认配置并保留备用赛况，不动直播",
+  "capture": "1564+1519/1520/1521",
+  "rollback": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
+  "failed_candidate": "1a46e04bdb44ed6bc92268b9179867839111b455"
+}
