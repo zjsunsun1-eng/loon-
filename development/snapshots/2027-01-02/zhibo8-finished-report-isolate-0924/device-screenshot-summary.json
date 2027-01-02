@@ -1,0 +1,11 @@
+{
+  "device_confirmed_at": "2027-01-02T09:25:32+08:00",
+  "screenshots_at": "2027-01-02T09:26:04+08:00",
+  "observations": [
+    "NBA completed: default comment, highlights, rating, data, live; no overview or report",
+    "Premier League completed: same five tabs, normal comments",
+    "User reported no crash at 09:25:32"
+  ],
+  "public_http_verified": 72,
+  "scope": "No new deployment; exact previous true-device pass."
+}
