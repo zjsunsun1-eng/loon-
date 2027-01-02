@@ -65,11 +65,12 @@ def jq(expr,raw):
     p=subprocess.run(['jq','-c',expr],input=raw,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=20)
     require(p.returncode==0,'REPLAY_EXECUTION_FAILED')
     return json.loads(p.stdout)
-def verify_switches(before,after):
+def verify_switches(before,after,allowed_removed=()):
     def switches(b):
         return {m[1]:m[2] for l in b.decode('utf-8-sig').splitlines() if (m:=re.match(r'^([A-Za-z0-9_]+)\s*=\s*switch,(true|false)(?:,|$)',l))}
     a,b=switches(before),switches(after)
-    require(all(b.get(k)==v for k,v in a.items()),'EXISTING_SWITCH_CHANGED')
+    require(set(a)-set(b)==set(allowed_removed) and all(b.get(k)==v for k,v in a.items() if k not in allowed_removed),'EXISTING_SWITCH_CHANGED')
+    require(all(k not in b and ('${'+k+'}').encode() not in after for k in allowed_removed),'RESTORED_SWITCH_STILL_REFERENCED')
     return b
 def mitm_extension(old,new):
     # ONLY a literal appended hostname in the existing single host list.
@@ -103,7 +104,7 @@ def verify(manifest,root):
         require(sha(before)==a['before_sha256'] and sha(after)==a['after_sha256'],'ASSET_HASH_MISMATCH')
         require(before!=after,'UNCHANGED_ASSET')
         require(name.endswith('.plugin'),'UNSUPPORTED_SCRIPT_ADAPTER')
-        switch_maps[name]=verify_switches(before,after);old=rules(before);new=rules(after);oc=collections.Counter(old);nc=collections.Counter(new)
+        restored_switches={z["switch"] for z in manifest.get("restorations",[]) if z["asset"]==name};switch_maps[name]=verify_switches(before,after,restored_switches);old=rules(before);new=rules(after);oc=collections.Counter(old);nc=collections.Counter(new)
         require(all(v==1 for v in nc.values()),'DUPLICATE_RULE')
         added_hosts=mitm_extension(old,new)
         if added_hosts:mitm_required.update((name,h) for h in added_hosts);oc=collections.Counter(x for x in old if x[0] not in ('[MITM]','[MitM]'));nc=collections.Counter(x for x in new if x[0] not in ('[MITM]','[MitM]'))
@@ -221,6 +222,37 @@ def verify(manifest,root):
             require(len(control_paths)>=2,'INSUFFICIENT_REAL_SCOPE_CONTROLS')
         require(negatives>0 or protected>0 or bool(controls),'NO_REAL_BUSINESS_NEGATIVE')
         covered.add(ident)
+    # Explicit cancellation restores real captured business data; no synthetic
+    # or unaudited removal of a rule or its switch is allowed.
+    restore_seen=set()
+    for spec in manifest.get('restorations',[]):
+        ident=(spec['asset'],spec['rule_sha256']);require(ident in old_rules and ident not in replaced,'RESTORATION_RULE_NOT_REMOVED')
+        section,line=old_rules[ident];require(section=='[Rewrite]' and spec.get('reason'),'RESTORATION_REASON_REQUIRED')
+        matcher=parse_route(line);sw=matcher[1];require(sw==spec['switch'] and sw not in switch_maps[ident[0]],'RESTORATION_SWITCH_MISMATCH')
+        # The whole capture must be covered for this old route, including any
+        # non-target case; no bypass for unproved old rule removals.
+        matched={(ci,n) for ci,entries in caps.items() for n,e in enumerate(entries) if route_matches(matcher,e,e['response'].get('_loonOriginal') or e['response'])}
+        seen_restore=set();pos=0
+        for case in spec['cases']:
+            ci,n=case['capture'],case['entry'];require((ci,n) in matched and (ci,n) not in seen_restore,'RESTORATION_CAPTURE_MISMATCH');seen_restore.add((ci,n))
+            e=caps[ci][n];r,raw=original(e);source=json.loads(raw);want=json.loads(raw);targets=case['targets']
+            u=urllib.parse.urlsplit(e['request']['url']);require(case['route']==u.netloc+u.path and case['method']==e['request']['method'],'RESTORATION_ROUTE_MISMATCH')
+            paths=[]
+            for t in targets:
+                pp=parts(t['pointer']);require(pp not in paths and not any(pp[:len(p)]==p or p[:len(pp)]==pp for p in paths),'RESTORATION_OVERLAP');paths.append(pp)
+                require(t.get('operation')=='remove' and t.get('evidence') and t.get('observed_type') and t.get('proof') and sha(dump(get(source,pp)))==t['value_sha256'],'RESTORATION_TARGET_UNPROVEN')
+                for q in t['proof']:
+                    qp=parts(q['pointer']);require(qp[:len(pp)]==pp and sha(dump(get(source,qp)))==q['value_sha256'],'RESTORATION_STRUCTURE_UNPROVEN')
+            for pp in sorted(paths,key=lambda p:[str(x).zfill(12) if str(x).isdigit() else x for x in p],reverse=True):remove(want,pp)
+            require(jq(json.loads(matcher[5]),raw)==want,'RESTORATION_OLD_EFFECT_UNPROVEN')
+            if targets:
+                pos+=1;require(case.get('protected'),'RESTORATION_BUSINESS_PROTECTION_REQUIRED')
+            for a in case.get('protected',[]):
+                qp=parts(a['pointer']);require(sha(dump(get(source,qp)))==a['value_sha256'] and sha(dump(get(want,parts(a.get('after_pointer',a['pointer'])))))==a['value_sha256'],'RESTORATION_BUSINESS_PROTECTION_FAILED')
+            report.append(dict(asset=ident[0],rule=ident[1],capture=ci,entry=n,route=case['route'],restored=len(targets),kind='original_restore',switch=sw))
+        require(pos>0 and seen_restore==matched,'RESTORATION_INCOMPLETE_CAPTURE')
+        replaced.add(ident);restore_seen.add((ident[0],sw))
+    require(restore_seen=={(x['asset'],x['switch']) for x in manifest.get('restorations',[])},'RESTORATION_UNPROVEN')
     require(covered==set(expected_rules) and replaced==set(old_rules),'UNCOVERED_RULE_DIFF')
     require(mitm_required==mitm_proven,'MITM_ADDITION_WITHOUT_REAL_POSITIVE')
     inv=manifest.get('inventory');require(isinstance(inv,dict) and inv,'BASELINE_INVENTORY_REQUIRED')

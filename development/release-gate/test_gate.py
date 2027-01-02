@@ -44,6 +44,25 @@ class TestGate(unittest.TestCase):
  def test_mitm_wildcard_blocked(self):
   self.mitm_fixture(host='*.invalid')
   with self.assertRaisesRegex(Exception,'MITM_NONLITERAL_HOST'):verify(self.m,self.root)
+ def restore_fixture(self):
+  line=r'response if ${restore} == true && ${url} ~= /^https:\/\/example\.invalid\/feed(?:\?|$)/ && ${response.status} == 200 then response.json.jq("del(.cursor)")'
+  old=(self.root/'old.plugin').read_bytes().replace(b'[Rewrite]',b'restore = switch,true,tag=restore\n[Rewrite]')+line.encode()+b'\n'
+  (self.root/'old.plugin').write_bytes(old);self.m['assets'][0]['before_sha256']=sha(old);self.m['inventory']['example.plugin']=sha1(old)
+  cases=[]
+  for n,e in enumerate(self.h['log']['entries']):
+   o=json.loads(e['response']['content']['text']);cases.append({'capture':'a','entry':n,'method':'GET','route':'example.invalid/feed','targets':[{'pointer':'/cursor','operation':'remove','observed_type':'int','evidence':'test actual removed link','proof':[{'pointer':'/cursor','value_sha256':sha(dump(o['cursor']))}],'value_sha256':sha(dump(o['cursor']))}],'protected':[{'pointer':'/items','value_sha256':sha(dump(o['items']))}]})
+  self.m['restorations']=[{'asset':'example.plugin','switch':'restore','rule_sha256':key(('[Rewrite]',line)),'reason':'explicit user cancellation','cases':cases}]
+ def test_restore_rule_and_switch(self):
+  self.restore_fixture();self.assertEqual(verify(self.m,self.root)['decision'],'PASS')
+ def test_restore_incomplete(self):
+  self.restore_fixture();self.m['restorations'][0]['cases'].pop()
+  with self.assertRaisesRegex(Exception,'RESTORATION_INCOMPLETE_CAPTURE'):verify(self.m,self.root)
+ def test_restore_wrong_original(self):
+  self.restore_fixture();self.m['restorations'][0]['cases'][0]['targets'][0]['value_sha256']='a'*64
+  with self.assertRaisesRegex(Exception,'RESTORATION_TARGET_UNPROVEN'):verify(self.m,self.root)
+ def test_restore_no_authorized_reason(self):
+  self.restore_fixture();self.m['restorations'][0]['reason']=''
+  with self.assertRaisesRegex(Exception,'RESTORATION_REASON_REQUIRED'):verify(self.m,self.root)
  def test_pass(self):
   result=verify(self.m,self.root);self.assertEqual(result['decision'],'PASS');self.assertEqual(result['device_status'],'pending');self.assertIn({'file':'keep.js','sha':'b'*40},result['files'])
  def reject(self,mutate,reason):
