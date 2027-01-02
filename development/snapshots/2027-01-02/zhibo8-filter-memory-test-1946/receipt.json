@@ -1,5 +1,5 @@
 {
-  "status": "experimental_candidate_only",
+  "status": "device_failed_not_merged",
   "capture_entries": 609,
   "positive": 5,
   "negative": 5,
@@ -120,5 +120,9 @@
   "production_unchanged_sha1": "9114eb4a188dd099524d44d33889d62197f08716",
   "preview_deployment": "dpl_FfKpXfJszBkVRgnSZQ8AaeNgn8pb",
   "preview_status": "READY; temporary Vercel shareable URL with redirect cookie downloaded HTTP200 byte-identical; user sent link private 19:49; expires in 24h. No production alias changed; secret not in repository.",
-  "candidate_sha256": "6ede35a812ca171de9ef096be810c4f400559c2373c5e119a4fe107bcbde9957"
+  "candidate_sha256": "6ede35a812ca171de9ef096be810c4f400559c2373c5e119a4fe107bcbde9957",
+  "device_feedback": {
+    "time": "2027-01-02 19:51:33 Beijing",
+    "text": "他这个杀后台就筛选不在了"
+  }
 }

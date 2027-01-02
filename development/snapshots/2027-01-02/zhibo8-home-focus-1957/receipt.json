@@ -1,0 +1,247 @@
+{
+  "status": "formal_online_verified_device_pending",
+  "capture_uploaded": "2027-01-02 19:36:13 Beijing",
+  "captured_requests": 609,
+  "proof": {
+    "counts": [
+      {
+        "capture": "1569",
+        "entry": 25,
+        "route": "/json/zhibo/saishi_important.htm",
+        "groups": 16,
+        "kept_schedule": 148,
+        "kept_l24": 27,
+        "removed_schedule": 312,
+        "removed_collection": 3,
+        "kept_l924": 117,
+        "kept_t565": 4
+      },
+      {
+        "capture": "1569",
+        "entry": 77,
+        "route": "/json/zhibo/saishi_important.htm",
+        "groups": 16,
+        "kept_schedule": 148,
+        "kept_l24": 27,
+        "removed_schedule": 312,
+        "removed_collection": 3,
+        "kept_l924": 117,
+        "kept_t565": 4
+      },
+      {
+        "capture": "1566",
+        "entry": 73,
+        "route": "/finishedV2",
+        "groups": 1,
+        "removed_schedule": 17,
+        "unidentified_preserved": 1,
+        "kept_schedule": 10,
+        "kept_l924": 9
+      },
+      {
+        "capture": "1566",
+        "entry": 77,
+        "route": "/finishedV2",
+        "groups": 1,
+        "kept_schedule": 2,
+        "kept_l924": 1,
+        "kept_l24": 1,
+        "removed_schedule": 1
+      },
+      {
+        "capture": "1566",
+        "entry": 94,
+        "route": "/json/zhibo/saishi_important.htm",
+        "groups": 16,
+        "kept_schedule": 153,
+        "kept_l924": 122,
+        "removed_schedule": 313,
+        "removed_collection": 3,
+        "kept_l24": 27,
+        "kept_t565": 4
+      },
+      {
+        "capture": "1564",
+        "entry": 265,
+        "route": "/finishedV2",
+        "groups": 1,
+        "removed_schedule": 17,
+        "unidentified_preserved": 1,
+        "kept_schedule": 10,
+        "kept_l924": 9
+      },
+      {
+        "capture": "1564",
+        "entry": 269,
+        "route": "/finishedV2",
+        "groups": 1,
+        "kept_schedule": 1,
+        "kept_l24": 1,
+        "removed_schedule": 1
+      },
+      {
+        "capture": "1564",
+        "entry": 288,
+        "route": "/json/zhibo/saishi_important.htm",
+        "groups": 16,
+        "kept_schedule": 154,
+        "kept_l924": 123,
+        "removed_schedule": 313,
+        "removed_collection": 3,
+        "kept_l24": 27,
+        "kept_t565": 4
+      },
+      {
+        "capture": "1570",
+        "entry": 40,
+        "route": "/json/zhibo/saishi_important.htm",
+        "groups": 16,
+        "kept_schedule": 148,
+        "kept_l24": 27,
+        "removed_schedule": 312,
+        "removed_collection": 3,
+        "kept_l924": 117,
+        "kept_t565": 4
+      }
+    ],
+    "team_proof": {
+      "巴塞罗那": {
+        "id": "t565",
+        "key": "1_2_565",
+        "team_id": "565",
+        "name": "巴塞罗那"
+      },
+      "NBA": {
+        "id": "l924",
+        "key": "2_2_924",
+        "team_id": "924",
+        "name": "NBA"
+      },
+      "英超": {
+        "id": "l24",
+        "key": "1_2_24",
+        "team_id": "24",
+        "name": "英超"
+      },
+      "欧冠": {
+        "id": "l371",
+        "key": "1_2_371",
+        "team_id": "371",
+        "name": "欧冠"
+      }
+    },
+    "total_har_entries": 609,
+    "unknown_preserved": true
+  },
+  "release_gate": "PASS",
+  "gate_manifest_sha256": "9755af4bbe60f404d3d110b3029a3384a82f42dcb34b7fa645eb826d3fd07cc2",
+  "gate_replays": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1569",
+      "entry": 25,
+      "kind": "original",
+      "removed": 315,
+      "route": "s.qiumibao.com/json/zhibo/saishi_important.htm",
+      "rule": "124333d8e816e37483b4dff7ff5a89df822782e63cd452eeb2d400c23d7d6f86",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1569",
+      "entry": 77,
+      "kind": "original",
+      "removed": 315,
+      "route": "s.qiumibao.com/json/zhibo/saishi_important.htm",
+      "rule": "124333d8e816e37483b4dff7ff5a89df822782e63cd452eeb2d400c23d7d6f86",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 94,
+      "kind": "original",
+      "removed": 316,
+      "route": "s.qiumibao.com/json/zhibo/saishi_important.htm",
+      "rule": "124333d8e816e37483b4dff7ff5a89df822782e63cd452eeb2d400c23d7d6f86",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 288,
+      "kind": "original",
+      "removed": 316,
+      "route": "s.qiumibao.com/json/zhibo/saishi_important.htm",
+      "rule": "124333d8e816e37483b4dff7ff5a89df822782e63cd452eeb2d400c23d7d6f86",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1570",
+      "entry": 40,
+      "kind": "original",
+      "removed": 315,
+      "route": "s.qiumibao.com/json/zhibo/saishi_important.htm",
+      "rule": "124333d8e816e37483b4dff7ff5a89df822782e63cd452eeb2d400c23d7d6f86",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 73,
+      "kind": "original",
+      "removed": 17,
+      "route": "schedule-api.qiumibao.com/finishedV2",
+      "rule": "5750197688c731419d55a6a16cc686bf8e9bf365f8b3f04e32508e5fd26175b3",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 77,
+      "kind": "original",
+      "removed": 1,
+      "route": "schedule-api.qiumibao.com/finishedV2",
+      "rule": "5750197688c731419d55a6a16cc686bf8e9bf365f8b3f04e32508e5fd26175b3",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 265,
+      "kind": "original",
+      "removed": 17,
+      "route": "schedule-api.qiumibao.com/finishedV2",
+      "rule": "5750197688c731419d55a6a16cc686bf8e9bf365f8b3f04e32508e5fd26175b3",
+      "switch": "home_match_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 269,
+      "kind": "original",
+      "removed": 1,
+      "route": "schedule-api.qiumibao.com/finishedV2",
+      "rule": "5750197688c731419d55a6a16cc686bf8e9bf365f8b3f04e32508e5fd26175b3",
+      "switch": "home_match_focus"
+    }
+  ],
+  "old_preview_result": "19:51:33 user reported kill-background loses selection; earlier reset interval independent test failed, never merged; discard/uninstall",
+  "plugin": {
+    "file": "zhibo8.plugin",
+    "previous_sha": "9114eb4a188dd099524d44d33889d62197f08716",
+    "sha": "e431a6995471b1b2348491f819048604be6814c8",
+    "sha256": "b03065b2b63ad96e298c71e85b618736ab3f1654d80e0676675150af543449f9",
+    "size": 58037
+  },
+  "stable_url": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+  "deployment": "dpl_55CYuBT2r3zUA2H4JEfvge8BAGac",
+  "previous_deployment": "dpl_Hvs7fUkQ9M1u9hWKXzUuYQ5Mq4bo",
+  "source_base": "1569b34da6bd9de26b695a0e2ee8e9cc55f80151",
+  "all72_verified": true,
+  "non_target_count": 71,
+  "device_status": "pending",
+  "scope": "推荐16天初始赛程及完赛分页已抓接口，其他资讯、频道、比分详情不动。未知标签保留；欧冠目录真实ID，实包当前赛程无欧冠，对应比赛未来才真机确认。",
+  "production_switch": "home_match_focus default true"
+}

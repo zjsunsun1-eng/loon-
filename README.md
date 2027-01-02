@@ -9,7 +9,7 @@
 | 项目及用途 | 最新版本 / 更新时间（北京） | 状态 | 最新成品直达 | 源码 | 安装、卸载及恢复 |
 |---|---|---|---|---|---|
 | 虎扑净化：首页、帖子与活动净化 | V0.2.6；2026-12-31 05:54 | 正式；2027-01-02 10:28回滚恢复 | [订阅](https://loon-sunsun.vercel.app/hupu.plugin) | [源码](hupu.plugin) | [说明/回滚](development/plugins/hupu.md) · [通用操作](#安装使用与恢复) |
-| 直播吧净化：赛事、资讯、频道及版本提醒净化 | 时间版；2027-01-02 18:52 | 正式；版本提醒用户反馈满意 | [订阅](https://loon-sunsun.vercel.app/zhibo8.plugin) | [源码](zhibo8.plugin) | [说明/回滚](development/plugins/zhibo8.md) · [通用操作](#安装使用与恢复) · [筛选记忆独立测试19:46](development/snapshots/2027-01-02/zhibo8-filter-memory-test-1946/README.md) |
+|| 直播吧净化：赛事、资讯、频道及版本提醒净化 | 时间版；2027-01-02 19:57 | 正式；推荐及完赛固定四类，真机待验 | [订阅](https://loon-sunsun.vercel.app/zhibo8.plugin) | [源码](zhibo8.plugin) | [说明/回滚](development/plugins/zhibo8.md) · [通用操作](#安装使用与恢复) |n-sunsun.vercel.app/zhibo8.plugin) | [源码](zhibo8.plugin) | [说明/回滚](development/plugins/zhibo8.md) · [通用操作](#安装使用与恢复) · [筛选记忆独立测试19:46](development/snapshots/2027-01-02/zhibo8-filter-memory-test-1946/README.md) |
 | 游民星空净化：广告、频道顺序及游戏入口 | 时间版；2026-12-31 15:21 | 正式；待真机 | [订阅](https://loon-sunsun.vercel.app/gamersky.plugin) | [源码](gamersky.plugin) | [说明/回滚](development/plugins/gamersky.md) · [通用操作](#安装使用与恢复) |
 | 微博净化：首页、搜索、评论及个人模块 | 时间版；2027-01-01 23:29 | 正式；待真机 | [订阅](https://loon-sunsun.vercel.app/weibo-profile-compat.plugin) | [源码](development/snapshots/2027-01-01/weibo-real-module-recommendations-2329/candidate-2328.plugin) | [说明/回滚](development/plugins/weibo-detail-ad.md) · [通用操作](#安装使用与恢复) |
 | 小黑盒净化：推荐、推广及活动卡片 | 时间版；2026-12-29 22:30 | 正式；新规则待真机 | [订阅](https://loon-sunsun.vercel.app/heybox.plugin) | [源码](development/snapshots/2026-12-29/global-module-audit-2230/after/heybox.plugin) | [说明/回滚](development/plugins/heybox.md) · [通用操作](#安装使用与恢复) |

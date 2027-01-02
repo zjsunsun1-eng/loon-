@@ -1,11 +1,12 @@
 #!name=直播吧净化
-#!date=2027-01-02 18:52 北京时间
+#!date=2027-01-02 19:57 北京时间
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
+home_match_focus = switch,true,tag=推荐完赛仅保留NBA英超欧冠巴萨
 hide_update_popup = switch,true,tag=隐藏新版本提醒弹窗
 clean_team_stats_v2_isolate = switch,true,tag=隐藏赛况球队统计
 clean_overview_highlight_cards = switch,true,tag=隐藏赛况集锦卡片
@@ -111,6 +112,8 @@ DOMAIN,ggck.qiumibao.com,REJECT
 DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
+response if ${home_match_focus} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/zhibo\/saishi_important\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("def wanted: (.label_ids|type)==\"string\" and (.label_ids|split(\",\")|any(.==\"l924\" or .==\"l24\" or .==\"l371\" or .==\"t565\")); def known_schedule: type==\"object\" and .data_type==\"schedule\" and (.label_ids|type)==\"string\" and (.label_ids|split(\",\")|any(test(\"^l[0-9]+$\"))); def other_schedule: known_schedule and (wanted|not); def other_collection: type==\"object\" and .data_type==\"schedule_collection\" and (.list|type)==\"array\" and (.list|length)>0 and all(.list[];other_schedule) and (.label_ids|type)==\"string\" and (wanted|not); if type==\"array\" then map(if (.formatDate|type)==\"string\" and (.list|type)==\"array\" then .list |= map(select((other_schedule or other_collection)|not)) else . end) else . end")
+response if ${home_match_focus} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/schedule\-api\.qiumibao\.com\/finishedV2(?:\?|$)/ && ${response.status} == 200 then response.json.jq("def wanted: (.label_ids|type)==\"string\" and (.label_ids|split(\",\")|any(.==\"l924\" or .==\"l24\" or .==\"l371\" or .==\"t565\")); def known_schedule: type==\"object\" and .data_type==\"schedule\" and (.label_ids|type)==\"string\" and (.label_ids|split(\",\")|any(test(\"^l[0-9]+$\"))); def other_schedule: known_schedule and (wanted|not); if type==\"object\" and (.date|type)==\"string\" and (.next_date|type)==\"string\" and (.list|type)==\"array\" then .list |= map(select(other_schedule|not)) else . end")
 response if ${hide_update_popup} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.version|type)==\"string\" and (.info|type)==\"string\" and (.url|type)==\"string\" and .update==\"start\" and .tip==\"true\" and .noPrompt==\"true\" then .update=\"stop\" | .tip=\"false\" else . end")
 response if ${clean_team_stats_v2_isolate} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/dc\.qiumibao\.com\/dc\/matchs\/data\/outs\/outs_\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.data|type)==\"object\" and (.data.v2_stats_team|type)==\"object\" and .data.v2_stats_team.name==\"球队统计\" and (.data.v2_stats_team.data.stats|type)==\"array\" then del(.data.v2_stats_team) else . end")
 response if ${clean_overview_highlight_cards} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" then (if (.jijin_channel|type)==\"object\" then del(.jijin_channel) else . end) | (if (.video_channel|type)==\"array\" then del(.video_channel) else . end) else . end")
@@ -229,4 +232,4 @@ response if ${follow_feed} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/i
 response if ${compact_news_image} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/news\/gather\/\d{4}\/\d{2}\/\d{2}_news_v3\.htm(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/zhibo8_compact.js") with requires_body=true, timeout=10, tag="直播吧最新资讯小图"
 
 [MITM]
-hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com, cache.qiumibao.com, dc.qiumibao.com
+hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com, cache.qiumibao.com, dc.qiumibao.com, schedule-api.qiumibao.com

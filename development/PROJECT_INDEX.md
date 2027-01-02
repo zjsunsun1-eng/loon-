@@ -7,7 +7,7 @@
 | 项目 | 正式源码或入口 | 技术记录 |
 |---|---|---|
 | 虎扑 | hupu.plugin、hupu_nav_request.js | [虎扑](plugins/hupu.md)，会员七轮、导航、图片的历史源码 |
-| 直播吧（2027-01-02 18:52） | [正式订阅](https://loon-sunsun.vercel.app/zhibo8.plugin)、zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md)，版本提醒用户反馈满意；筛选记忆19:46独立候选，待真机 |
+|| 直播吧（2027-01-02 19:57） | [正式订阅](https://loon-sunsun.vercel.app/zhibo8.plugin)、zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md)，推荐完赛固定四类，真机待验 |n-sunsun.vercel.app/zhibo8.plugin)、zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md)，版本提醒用户反馈满意；筛选记忆19:46独立候选，待真机 |
 | 游民星空 | gamersky.plugin、gamersky.js | [游民星空](plugins/gamersky.md) |
 | 小黑盒 | heybox.plugin、heybox_store.js | [小黑盒 Loon](plugins/heybox.md)，[外屏布局](OTHER_PROJECTS.md) |
 | IT之家 | ithome.plugin | [IT之家](plugins/ithome.md) |
@@ -67,3 +67,7 @@
 
 ## 2027-01-02 19:46 北京｜直播吧筛选记忆独立候选
 19:36:13 上传 HAR1570（2,030,309字节、52请求）完整实读；与1564、1566、1569对照共609请求，原始 GET /ios/config/ 中 matchs.reset_filter_time=21600 实证5例，另5空配置无变化。选择未观察到服务器提交，重启清空可能是本地行为；单位、重启语义与新值未实证。测试独立开关仅将原值21600延长为31536000，真实原始及现有改写后10响应完整差异和幂等通过，非目标不动。正式门禁不满足，禁止合入正式；原订阅18:52 SHA1回读未变。候选文件单独交付，预览READY，有效期24小时的独立分享订阅实际HTTP200正文一致；未发布到正式别名。用户需重启真机测试，关闭/卸载此独立插件恢复。 [独立候选与脱敏回放](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2027-01-02/zhibo8-filter-memory-test-1946)。
+
+
+## 2027-01-02 19:57 北京｜推荐、完赛仅保留 NBA/英超/欧冠/巴塞罗那
+19:51:33 用户确认独立筛选记忆试验杀后台后仍丢失，未合入正式；建议卸载该实验。19:55用户明确推荐和完赛都固定四类。1570(19:36:13)真实联赛/球队选择目录实际 l924/l24/l371/t565；4场巴萨含西甲、国王杯，当前HAR无欧冠比赛但目录ID实证。5条原始推荐赛程日期数组及4条真实完赛分页，准确固定ID匹配、整项删除其余独立赛事，保留日期、分页、目标比赛、未知标识（原NBA十佳球无label_ids）及其他业务。规则2条、独立默认ON开关home_match_focus，实证新增精确MitM schedule-api.qiumibao.com；9条真实门禁全部通过，当前72资源HTTP200及UID一致、71非目标不变。正式订阅不变，真实设备待验；关闭新开关即可恢复全部赛事。旧实验失败不可重启。新部署dpl_55CYuBT2r3zUA2H4JEfvge8BAGac，回滚dpl_Hvs7fUkQ9M1u9hWKXzUuYQ5Mq4bo。 [脱敏证据](https://github.com/zjsunsun1-eng/loon-/tree/main/development/snapshots/2027-01-02/zhibo8-home-focus-1957)
