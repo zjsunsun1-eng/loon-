@@ -33,7 +33,12 @@ async function guardedPublish(tools,{gate,manifest,root,plan,project,team,name,e
   // Default is dry-run. The authorized release invocation is explicit; there is no bypass switch.
   if(!execute)return {status:"VERIFIED_NO_DEPLOY",rules:p.cases.length,assets:p.assets.map(x=>x.file)};
   // Read verified asset bytes only. Repeat hashes immediately before file upload; no raw HAR leaves private storage.
-  const m=JSON.parse(await run("cat "+q(manifest)));
+  // Large manifests may exceed the connector's output limit. Project only the
+  // asset references after hashing the complete canonical manifest locally.
+  // The complete manifest has already passed the gate above; refuse any mutation.
+  const projectionCode="import sys,json,hashlib; m=json.load(open(sys.argv[1])); b=json.dumps(m,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode(); print(json.dumps({'assets':m['assets'],'manifest_sha256':hashlib.sha256(b).hexdigest()},ensure_ascii=False))";
+  const m=JSON.parse(await run("python3 -c "+q(projectionCode)+" "+q(manifest)));
+  must(m.manifest_sha256===p.manifest_sha256,"BLOCK: manifest changed after gate");
   for(const a of p.assets){
     let f=m.assets.find(x=>x.name===a.file);must(f,"BLOCK: missing candidate");
     let file=root+"/"+f.after;
