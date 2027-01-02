@@ -3,6 +3,8 @@
 **固定入口**：https://github.com/zjsunsun1-eng/loon-/blob/main/START-HERE.md  
 唯一正式档案：本仓库 main（不是任何 AI 的聊天记忆）。所有开发者同等使用。工程文档不参与插件运行，不触发主动部署。
 
+[GitHub 首页：全部现行项目和最新成品](README.md#项目总入口仅列现行版本)
+
 ## 每次开始或恢复（必须）
 1. 联网获取最新 main、分支及提交，检查本地是否落后、工作区未提交；只读者也要记录所读 SHA。不要使用旧聊天中的源码。
 2. 读 [AGENTS](AGENTS.md)、[当前项目状态](PROJECT-STATE.md)、[交接](HANDOVER.md)、[插件目录](PLUGIN-REGISTRY.md)，按目标插件读对应源码、档案、已知问题及测试。只按需打开 [历史索引](KNOWLEDGE-INDEX.md)，不全量加载。
