@@ -1,0 +1,11 @@
+{
+  "true_device": "failed",
+  "feedback_beijing": "2027-01-02 09:35:17",
+  "failed": "dpl_AyPzYk7crqwY9jdCjJEAqe2uimUC",
+  "restored": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "alias_observed": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "restored_sha256": "b12aaea94a26f12baf8800187fa49078072bc9b96354054a511ce0f9f9697f68",
+  "restored_blob": "0d21f4550e7596153d675b9b9b6b0169cde2d640",
+  "other_assets": 71,
+  "conclusion": "旧版多表同步及单表删除均造成当前完赛闪退；保留09:24真机确认布局；不再重试无新证据的live移除。"
+}
