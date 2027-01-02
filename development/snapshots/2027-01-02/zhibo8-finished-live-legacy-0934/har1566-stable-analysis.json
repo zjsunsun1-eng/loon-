@@ -1,0 +1,31 @@
+{
+  "capture": "1566",
+  "upload_beijing": "2027-01-02T09:38:59.039+08:00",
+  "sha256": "3c707a4a6c080c94b97f29294427f0e8155df4b3d6c01a1d52f8cac6ee9cc82d",
+  "bytes": 2862058,
+  "entries": 134,
+  "response_index": 69,
+  "actual_finish": {
+    "default_tab": "comment",
+    "list": [
+      "comment",
+      "jijin",
+      "rating",
+      "data",
+      "live"
+    ]
+  },
+  "original_live_enabled": true,
+  "independent_live_requests": [
+    17,
+    18,
+    19,
+    28,
+    29,
+    30,
+    31
+  ],
+  "scope": "回滚后正常抓包，非失败版本；无法由此确定原生闪退原因",
+  "status": "stable_0924",
+  "device_failure": "09:35 reported crash on 09:34 legacy multi-table change; rolled back."
+}

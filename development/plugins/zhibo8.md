@@ -152,3 +152,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 09:34 北京｜完赛直播旧版多表逻辑
 用户要求恢复旧隐藏直播实现并保留今天已验通过布局。旧规则原有开关默认关闭；此次独立新开关默认开启，仅完赛同步五张真实频道表移除live。原完整HAR1564/1565及旧直播1519/1520/1521六项门禁和六项完整链通过；进行中原样，默认评论、集锦第二、评分数据保留，真机待验。前一版09:24真机通过；若闪退只关闭 finish_hide_live_legacy 或回滚旧部署。72项原地址回读、71其他资源不变。[证据](../snapshots/2027-01-02/zhibo8-finished-live-legacy-0934/receipt.json)。部署 dpl_AyPzYk7crqwY9jdCjJEAqe2uimUC，回滚 dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z，源码 68fd282c750ab6fbf46fcb2983e2e117eb3e1e8d。
+
+
+## 2027-01-02 09:41 北京｜旧版多表隐藏真机失败及回滚后取证
+09:35 确认闪退，已恢复09:24已验版，原订阅及源码回读一致。09:38:59上传原始HAR1566（134请求、2862058字节）实际完赛第69条：评论默认第一、集锦第二、评分、数据、直播；确有独立文字直播请求。该抓包仅为回滚后稳定版，不能证明失败原因。未取得独立字段禁用的真实响应证据，不猜字段、不再发布重复失败方案。后续若需要继续可用原有默认关闭 matchlive 单独真机诊断，立即关闭回退。[失败及回滚证据](../snapshots/2027-01-02/zhibo8-finished-live-legacy-0934/device-failure-rollback-0935.json)。
