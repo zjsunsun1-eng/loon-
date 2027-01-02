@@ -156,3 +156,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 09:41 北京｜旧版多表隐藏真机失败及回滚后取证
 09:35 确认闪退，已恢复09:24已验版，原订阅及源码回读一致。09:38:59上传原始HAR1566（134请求、2862058字节）实际完赛第69条：评论默认第一、集锦第二、评分、数据、直播；确有独立文字直播请求。该抓包仅为回滚后稳定版，不能证明失败原因。未取得独立字段禁用的真实响应证据，不猜字段、不再发布重复失败方案。后续若需要继续可用原有默认关闭 matchlive 单独真机诊断，立即关闭回退。[失败及回滚证据](../snapshots/2027-01-02/zhibo8-finished-live-legacy-0934/device-failure-rollback-0935.json)。
+
+
+## 2027-01-02 09:49 北京｜按用户要求恢复今日修改前正式版
+恢复精确12月29日22:30原版（原始 Git blob 2c6dd11092f7ae9f7b8ce4247f8ccc6c1323b864）；09:24已真机验证的今日净化版作为备用（完整源码 0d21f4550e7596153d675b9b9b6b0169cde2d640 与原部署均保留）。原历史部署72项与当前相比只有直播吧插件不同；旧部署 instant rollback 超出免费历史回滚范围，执行标准原历史部署重新部署，重新核验72项源UID和正式alias后提升，原正式订阅HTTP正文完全一致，不开付费计划、不修改新规则、其他71资源不变。日期保留原历史版本以明确恢复。新部署 dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x，备用 dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z。[恢复凭证](../snapshots/2027-01-02/zhibo8-user-restore-pre-today-0949/receipt.json)。

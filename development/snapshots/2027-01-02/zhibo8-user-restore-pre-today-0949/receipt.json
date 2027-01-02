@@ -1,0 +1,19 @@
+{
+  "user_request": "恢复今天修改前原版，09:24稳定版备用",
+  "time_beijing": "2027-01-02 09:49",
+  "method": "原历史 READY 部署完整标准 redeploy，非新规则、非付费旧版本 instant rollback；重新核验完整72项与生产alias后提升",
+  "original_deployment": "dpl_EPGXx8n4gdUdFVAYT9FPtXi61nmW",
+  "previous_deployment": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "restored_deployment": "dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x",
+  "historical_source": "92a426d4fe9dc4b262bea0821fa4cd9e0bf7939b",
+  "restored_git_blob": "2c6dd11092f7ae9f7b8ce4247f8ccc6c1323b864",
+  "restored_sha1": "8c5b0fcb1965e14ab86d2390621c58624d9c81b8",
+  "restored_sha256": "eba0171f9793254723f986f7ee1075e911d609de55a6c9c854013a0d816e0064",
+  "backup_git_blob": "0d21f4550e7596153d675b9b9b6b0169cde2d640",
+  "backup_sha256": "b12aaea94a26f12baf8800187fa49078072bc9b96354054a511ce0f9f9697f68",
+  "target_url": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+  "assets": 72,
+  "non_target_unchanged": 71,
+  "online_target_exact": true,
+  "device": "old historical version restored; user has not yet confirmed this round"
+}
