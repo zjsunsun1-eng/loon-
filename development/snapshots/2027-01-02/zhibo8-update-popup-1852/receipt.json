@@ -231,5 +231,11 @@
     "unchanged_non_target": 71
   },
   "source_method": "独立专用版本检查接口字段级例外：真实原始响应扁平标量，没有独立子容器；保留版本、说明及手动更新链接，仅可选弹窗 update=start、tip=true、noPrompt=true 时改为实际服务器无更新值 stop/false。",
-  "rollback": "关闭 hide_update_popup 或以旧提交原字节单文件恢复；不得回滚之后的其他项目。"
+  "rollback": "关闭 hide_update_popup 或以旧提交原字节单文件恢复；不得回滚之后的其他项目。",
+  "device_feedback": {
+    "time_beijing": "2027-01-02 18:56:03",
+    "type": "用户正面反馈",
+    "quote": "漂亮",
+    "note": "用户回复测试提示后给予肯定；无新增真机截图或抓包，不扩大认定其他功能。"
+  }
 }
