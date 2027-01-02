@@ -174,13 +174,22 @@ def verify(manifest,root):
                     else:change(want,path,t['replacement'])
                 require(want!=source,'NO_TARGET_REMOVED')
                 if change_spec.get('scope_controls'):
-                    # Scope-only controls are legal only when the ENTIRE actual response is
-                    # a single homogeneous module array, with each captured element removed.
-                    require(isinstance(source,dict) and len(source)==1,'SCOPE_CONTROL_MIXED_RESPONSE')
-                    k,arr=next(iter(source.items()))
-                    require(isinstance(arr,list) and arr and strategy=='module' and
-                        {tuple(parts(t['pointer'])) for t in targets}=={(k,str(i)) for i in range(len(arr))}
-                        and want=={k:[]},'SCOPE_CONTROL_PARTIAL_ARRAY')
+                    # Scope controls permit the prior homogeneous array form, or
+                    # an explicitly dedicated pure object whose every top-level
+                    # module is independently proved and removed.
+                    if change_spec.get('scope_control_shape')=='whole_object_modules':
+                        require(strategy=='module' and isinstance(source,dict) and source and
+                            all(isinstance(v,(dict,list)) and v for v in source.values()),'SCOPE_CONTROL_OBJECT_NOT_MODULES')
+                        require({tuple(parts(t['pointer'])) for t in targets}=={(k,) for k in source}
+                            and all(t['operation']=='remove' and any(len(parts(q['pointer']))>1 for q in t['proof']) for t in targets)
+                            and want=={},'SCOPE_CONTROL_PARTIAL_OBJECT')
+                    else:
+                        require(not change_spec.get('scope_control_shape'),'SCOPE_CONTROL_SHAPE_UNKNOWN')
+                        require(isinstance(source,dict) and len(source)==1,'SCOPE_CONTROL_MIXED_RESPONSE')
+                        k,arr=next(iter(source.items()))
+                        require(isinstance(arr,list) and arr and strategy=='module' and
+                            {tuple(parts(t['pointer'])) for t in targets}=={(k,str(i)) for i in range(len(arr))}
+                            and want=={k:[]},'SCOPE_CONTROL_PARTIAL_ARRAY')
 
             else:negatives+=1
             # Protect independent normal business examples, verified as part of the complete object comparison.

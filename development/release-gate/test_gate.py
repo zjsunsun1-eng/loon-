@@ -100,6 +100,26 @@ class TestGate(unittest.TestCase):
    ctrls.append({'capture':'a','entry':i,'route':'example.invalid/'+name,'method':'GET','business_evidence':'synthetic control','protected':[{'pointer':'/normal','value_sha256':sha(dump(i))}]})
   ch['scope_controls']=ctrls;ch['scope_control_reason']='all positive endpoint has no sibling'
   (self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+ def whole_object_fixture(self):
+  self.scope_fixture();ch=self.m['changes'][0];ch['scope_control_shape']='whole_object_modules'
+  o={'topic':{'title':'ad'},'topic_list':{'list':[1]}}
+  self.h['log']['entries'][0]['response']['content']['text']=json.dumps(o)
+  ch['cases'][0]['targets']=[{'pointer':'/'+k,'operation':'remove','value_sha256':sha(dump(v)),'observed_type':'dict','evidence':'synthetic module','proof':[{'pointer':'/'+k+'/'+next(iter(v)),'value_sha256':sha(dump(next(iter(v.values()))))}]} for k,v in o.items()]
+  before=(self.root/'old.plugin').read_bytes()
+  l=r'response if ${clean} == true && ${url} ~= /^https:\/\/example\.invalid\/feed(?:\?|$)/ && ${response.status} == 200 then response.json.jq("del(.topic,.topic_list)")'
+  new=before+l.encode()+b'\n';(self.root/'new.plugin').write_bytes(new);self.m['assets'][0]['after_sha256']=sha(new);ch['rule_sha256']=key(('[Rewrite]',l));(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+ def test_scope_whole_object_pass(self):
+  self.whole_object_fixture();self.assertEqual(verify(self.m,self.root)['decision'],'PASS')
+ def test_scope_whole_object_partial_blocks(self):
+  self.whole_object_fixture();self.reject(lambda m:m['changes'][0]['cases'][0]['targets'].pop(),'SCOPE_CONTROL_PARTIAL_OBJECT')
+ def test_scope_whole_object_scalar_blocks(self):
+  self.whole_object_fixture();e=self.h['log']['entries'][0]['response']['content'];o=json.loads(e['text']);o['normal']=1;e['text']=json.dumps(o);(self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+  with self.assertRaisesRegex(Exception,'SCOPE_CONTROL_OBJECT_NOT_MODULES'):verify(self.m,self.root)
+ def test_scope_whole_object_no_nested_proof(self):
+  self.whole_object_fixture()
+  def f(m):
+   t=m['changes'][0]['cases'][0]['targets'][0];t['proof']=[{'pointer':t['pointer'],'value_sha256':t['value_sha256']}]
+  self.reject(f,'SCOPE_CONTROL_PARTIAL_OBJECT')
  def test_scope_controls_pass(self):
   self.scope_fixture();r=verify(self.m,self.root);self.assertEqual(sum(x['kind']=='original_scope_excluded' for x in r['cases']),2)
  def test_scope_single_control_blocks(self):
