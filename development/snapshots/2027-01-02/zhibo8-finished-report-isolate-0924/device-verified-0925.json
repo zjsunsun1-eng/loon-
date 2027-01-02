@@ -1,0 +1,14 @@
+{
+  "status": "production_device_verified",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "rollback": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
+  "device_status": "passed_user_report_0925",
+  "user_report": "2027-01-02 09:25:32 Beijing: 没闪退",
+  "conclusion": "Removing report from same 09:19 base preserves launch while removing live caused crash. Not attributable solely to same single-tab count reduction. Exact native dependence not established. Keep live tab. Previous stable and current archive retained; independent report switch can restore report.",
+  "gate": "PASS",
+  "real_replays": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "b12aaea94a26f12baf8800187fa49078072bc9b96354054a511ce0f9f9697f68"
+}
