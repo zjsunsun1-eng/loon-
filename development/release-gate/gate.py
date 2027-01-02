@@ -71,6 +71,20 @@ def verify_switches(before,after):
     a,b=switches(before),switches(after)
     require(all(b.get(k)==v for k,v in a.items()),'EXISTING_SWITCH_CHANGED')
     return b
+def mitm_extension(old,new):
+    # ONLY a literal appended hostname in the existing single host list.
+    a=[l for sec,l in old if sec in ('[MITM]','[MitM]')]
+    b=[l for sec,l in new if sec in ('[MITM]','[MitM]')]
+    if a==b:return set()
+    require(len(a)==len(b)==1,'MITM_SCOPE_CHANGE')
+    def names(line):
+        require(line.startswith('hostname = '),'MITM_SCOPE_CHANGE')
+        values=[h.strip() for h in line[len('hostname = '):].split(',')]
+        require(len(set(values))==len(values) and all(re.fullmatch(r'[A-Za-z0-9.-]+',h) and '.' in h for h in values),'MITM_NONLITERAL_HOST')
+        return values
+    before,after=names(a[0]),names(b[0])
+    require(after[:len(before)]==before and len(after)>len(before),'MITM_EXISTING_SCOPE_CHANGED')
+    return set(after[len(before):])
 def verify(manifest,root):
     require(manifest.get('policy')==POLICY,'WRONG_POLICY')
     require(manifest.get('mode')=='production','NOT_PRODUCTION_MANIFEST')
@@ -81,7 +95,7 @@ def verify(manifest,root):
     require(manifest.get('previous_deployment'),'ROLLBACK_BASELINE_REQUIRED')
     # Only target assets; require explicit exact before and after hashes, do not trust a passed flag.
     assets=manifest['assets']; require(isinstance(assets,list) and assets,'ASSETS_MISSING')
-    names=set(); expected_rules={}; old_rules={}; asset_out=[]; switch_maps={}
+    names=set(); expected_rules={}; old_rules={}; asset_out=[]; switch_maps={};mitm_required=set();mitm_proven=set()
     for a in assets:
         name=a['name'];require(P(name).name==name and name not in names and name.endswith(('.plugin','.js')),'INVALID_ASSET');names.add(name)
         before=(root/a['before']).read_bytes() if a.get('before') else b''
@@ -91,6 +105,8 @@ def verify(manifest,root):
         require(name.endswith('.plugin'),'UNSUPPORTED_SCRIPT_ADAPTER')
         switch_maps[name]=verify_switches(before,after);old=rules(before);new=rules(after);oc=collections.Counter(old);nc=collections.Counter(new)
         require(all(v==1 for v in nc.values()),'DUPLICATE_RULE')
+        added_hosts=mitm_extension(old,new)
+        if added_hosts:mitm_required.update((name,h) for h in added_hosts);oc=collections.Counter(x for x in old if x[0] not in ('[MITM]','[MitM]'));nc=collections.Counter(x for x in new if x[0] not in ('[MITM]','[MitM]'))
         common=set(oc)&set(nc);require([x for x in old if x in common]==[x for x in new if x in common],'UNCHANGED_RULE_ORDER_CHANGED')
         for item,n in (nc-oc).items():expected_rules[(name,key(item))]=item
         for item,n in (oc-nc).items():old_rules[(name,key(item))]=item
@@ -131,6 +147,11 @@ def verify(manifest,root):
             if targets:
                 positives+=1
                 u=urllib.parse.urlsplit(e['request']['url']);positive_hosts.add(u.netloc);positive_paths.add(u.path)
+                # Match an exact escaped literal hostname at the start of an anchored HTTPS rule.
+                if (ident[0],u.hostname) in mitm_required:
+                    m=parse_route(line);host_prefix=re.escape(u.hostname)
+                    if (u.scheme=='https' and e.get('_loon',{}).get('mitmHost')==u.hostname and m[3].startswith(r'^https?:\/\/'+host_prefix+r'\/')):
+                        mitm_proven.add((ident[0],u.hostname))
                 paths=[]
                 for t in targets:
                     path=parts(t['pointer']) if t['pointer'] else [];require(path or strategy=='dedicated_endpoint','ROOT_ONLY_DEDICATED_ENDPOINT');v=get(source,path)
@@ -201,6 +222,7 @@ def verify(manifest,root):
         require(negatives>0 or protected>0 or bool(controls),'NO_REAL_BUSINESS_NEGATIVE')
         covered.add(ident)
     require(covered==set(expected_rules) and replaced==set(old_rules),'UNCOVERED_RULE_DIFF')
+    require(mitm_required==mitm_proven,'MITM_ADDITION_WITHOUT_REAL_POSITIVE')
     inv=manifest.get('inventory');require(isinstance(inv,dict) and inv,'BASELINE_INVENTORY_REQUIRED')
     require(all(P(n).name==n and re.fullmatch('[a-f0-9]{40}',h) for n,h in inv.items()),'BAD_INVENTORY')
     for a in asset_out: require(inv.get(a['file'])==a['previous_sha'],'LIVE_BASELINE_MISMATCH')

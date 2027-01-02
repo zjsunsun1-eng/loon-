@@ -22,6 +22,28 @@ class TestGate(unittest.TestCase):
  def tearDown(self):self.tmp.cleanup()
  def pf(self):
   (self.root/'preflight.json').write_bytes(dump(inspect(self.root,self.root,self.m['captures'],self.m['source_commit'],self.m['target_docs'])))
+ def mitm_fixture(self,host='example.invalid',observed='example.invalid'):
+  old=(self.root/'old.plugin').read_bytes()+b'[MITM]\nhostname = normal.invalid\n'
+  new=(self.root/'new.plugin').read_bytes()+('[MITM]\nhostname = normal.invalid, '+host+'\n').encode()
+  (self.root/'old.plugin').write_bytes(old);(self.root/'new.plugin').write_bytes(new)
+  self.m['assets'][0].update(before_sha256=sha(old),after_sha256=sha(new));self.m['inventory']['example.plugin']=sha1(old)
+  self.h['log']['entries'][0]['_loon']['mitmHost']=observed
+  self.h['log']['entries'][0]['request']['url']='https://example.invalid/feed'
+  # Exact literal route with optional http matches the captured plaintext HTTPS entry.
+  line=rules(new)[0][1];line2=line.replace('^https:', '^https?:')
+  new=new.replace(line.encode(),line2.encode());(self.root/'new.plugin').write_bytes(new);self.m['assets'][0]['after_sha256']=sha(new);self.m['changes'][0]['rule_sha256']=key(('[Rewrite]',line2))
+  (self.root/'a.har').write_bytes(dump(self.h));self.m['captures'][0]['sha256']=sha((self.root/'a.har').read_bytes());self.pf()
+ def test_mitm_literal_positive(self):
+  self.mitm_fixture();self.assertEqual(verify(self.m,self.root)['decision'],'PASS')
+ def test_mitm_no_observed_target(self):
+  self.mitm_fixture(observed='other.invalid')
+  with self.assertRaisesRegex(Exception,'MITM_ADDITION_WITHOUT_REAL_POSITIVE'):verify(self.m,self.root)
+ def test_mitm_unrelated_host(self):
+  self.mitm_fixture(host='unrelated.invalid')
+  with self.assertRaisesRegex(Exception,'MITM_ADDITION_WITHOUT_REAL_POSITIVE'):verify(self.m,self.root)
+ def test_mitm_wildcard_blocked(self):
+  self.mitm_fixture(host='*.invalid')
+  with self.assertRaisesRegex(Exception,'MITM_NONLITERAL_HOST'):verify(self.m,self.root)
  def test_pass(self):
   result=verify(self.m,self.root);self.assertEqual(result['decision'],'PASS');self.assertEqual(result['device_status'],'pending');self.assertIn({'file':'keep.js','sha':'b'*40},result['files'])
  def reject(self,mutate,reason):
