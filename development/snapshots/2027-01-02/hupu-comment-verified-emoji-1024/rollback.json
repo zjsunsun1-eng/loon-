@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-02 10:28 北京时间",
+  "reason": "用户真机反馈表情包仍在，明确要求回滚",
+  "failed_version": "0.2.8",
+  "restored_version": "0.2.6",
+  "restored_source_blob": "4f04ffecf1cc8ca287035ac3fd698ed8418346a0",
+  "restored_deployment": "dpl_5BArhKGR3GskNJjFjvajrzZ2qdtC",
+  "prior_deployment": "dpl_6oxB5sYd9KiYk4zkb684P33W4ME3",
+  "failed_deployment": "dpl_3vM88ZpbM14AfmnY1n4TsVG9arvF",
+  "verified": "READY, production alias, all 72 source UIDs equal to prior deployment",
+  "scope": "only hupu.plugin, other 71 unchanged",
+  "device_status": "0.2.8 unsuccessful per user; 0.2.6 restored; no further experiment"
+}
