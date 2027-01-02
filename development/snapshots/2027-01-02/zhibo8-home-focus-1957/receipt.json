@@ -241,7 +241,12 @@
   "source_base": "1569b34da6bd9de26b695a0e2ee8e9cc55f80151",
   "all72_verified": true,
   "non_target_count": 71,
-  "device_status": "pending",
+  "device_status": "user_reported_positive",
   "scope": "推荐16天初始赛程及完赛分页已抓接口，其他资讯、频道、比分详情不动。未知标签保留；欧冠目录真实ID，实包当前赛程无欧冠，对应比赛未来才真机确认。",
-  "production_switch": "home_match_focus default true"
+  "production_switch": "home_match_focus default true",
+  "device_feedback": {
+    "time": "2027-01-02 20:02:01 Beijing",
+    "text": "漂亮 这都行",
+    "scope": "19:57 focused schedules; no new HAR/screenshots or independent proof per competition"
+  }
 }

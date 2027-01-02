@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 |联通净化 V1.3（2026-12-27 19:20）|[正式/自有GitHub订阅](https://raw.githubusercontent.com/zjsunsun1-eng/loon-/main/unicom.plugin)|[源码](unicom.plugin) · [档案](development/plugins/unicom.md)|16/0/3/2|V1.2用户真机反馈净化有效，内置设置未出现；新增五卡Duo布局及固定H5入口；256离线断言，仍待用户真机测入口|
 |虎扑净化 0.2.2|[正式/现行](https://loon-sunsun.vercel.app/hupu.plugin)|[源码](hupu.plugin) · [档案](development/plugins/hupu.md)|43/51/2/3|12/24 15:57用户批准测试转正；圣诞大战恢复；偶尔轻微闪白保留已知限制；独立测试勿叠加|
-||直播吧净化 2027-01-02 19:57|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|100/113/1/14|推荐完赛固定NBA英超欧冠巴萨；真机待验，关闭新开关恢复|n-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|99/111/1/13|版本提醒用户反馈满意；筛选记忆另有19:46独立候选，未合入正式|
+||直播吧净化 2027-01-02 19:57|[正式/现行](https://loon-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|100/113/1/14|推荐完赛固定NBA英超欧冠巴萨；用户反馈满意，关闭开关恢复|n-sunsun.vercel.app/zhibo8.plugin)|[源码](zhibo8.plugin) · [档案](development/plugins/zhibo8.md)|99/111/1/13|版本提醒用户反馈满意；筛选记忆另有19:46独立候选，未合入正式|
 |游民星空净化 2026-12-27 12:49|[正式/现行](https://loon-sunsun.vercel.app/gamersky.plugin)|[源码](gamersky.plugin) · [档案](development/plugins/gamersky.md)|14/11/2/3|头条轮播及游戏频道快捷入口3条真实响应回放；其他旧规则与详情脚本保留；真机待反馈|
 |小黑盒净化 2026-12-15 14:22|[正式/现行](https://loon-sunsun.vercel.app/heybox.plugin)|[源码](heybox.plugin) · [档案](development/plugins/heybox.md)|23/19/1/1|phase6 HAR1327三处活动卡回放；真机待验；商城三实验默认关；不要混用相关搜索证据|
 |IT之家净化 2026-12-11 18:18|[正式/现行](https://loon-sunsun.vercel.app/ithome.plugin)|[源码](ithome.plugin) · [档案](development/plugins/ithome.md)|5/6/0/2|phase8 32mask离线；旧部分真机证据缺失；未知商业结构留存|
