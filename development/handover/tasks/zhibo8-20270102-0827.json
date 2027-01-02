@@ -1,12 +1,16 @@
 {
-  "status": "production_device_pending",
+  "status": "restored_previous_version",
   "target": "zhibo8.plugin",
-  "source": "cb50bbd55dcccfe29b04469bb6370cafa15cd00c",
-  "deployment": "dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE",
-  "rollback": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
-  "archive": "development/snapshots/2027-01-02/zhibo8-finished-init-0830",
+  "source": "0fb7cd02b1953d2ec12a184d202b892e4e46dd04",
+  "deployment": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "failed_deployment": "dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE",
+  "device_status": "previous_version_used_0820; current recovery pending",
+  "user_report": "2027-01-02 08:34 Beijing: completed match still crashes; keep 赛况 and remove 评论",
   "gate": "PASS",
-  "real_replays": 7,
-  "online_readback": 72,
-  "device_status": "pending"
+  "real_replays": 4,
+  "full_chain": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "dcab753a3770ad255955de475bb272ffae23ffb3e37e50e705fcaaea37e7f866",
+  "stop_trials": true
 }

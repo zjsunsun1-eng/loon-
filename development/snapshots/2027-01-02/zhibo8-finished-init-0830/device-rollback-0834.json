@@ -1,0 +1,22 @@
+{
+  "status": "restored_previous_version",
+  "target": "zhibo8.plugin",
+  "source": "0fb7cd02b1953d2ec12a184d202b892e4e46dd04",
+  "deployment": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "failed_deployment": "dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE",
+  "device_status": "previous_version_used_0820; current recovery pending",
+  "user_report": "2027-01-02 08:34 Beijing: completed match still crashes; keep 赛况 and remove 评论",
+  "gate": "PASS",
+  "real_replays": 4,
+  "full_chain": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "dcab753a3770ad255955de475bb272ffae23ffb3e37e50e705fcaaea37e7f866",
+  "stop_trials": true,
+  "failed_version": "08:30",
+  "restored_version": "08:15",
+  "previous_recovery_method": "Vercel older rollback denied on free plan (402); exact known previous asset re-published by current gate, no changes to bytes; no plan change",
+  "har": "1564_1798848491264.har, 08:09:10 Beijing, 318 requests, raw private not published",
+  "manifest_sha256": "99c35e275d632e3a93cd9b4595d342b68407c35804471f92ecc1e96664535cd6",
+  "public_http_body_verified": true
+}
