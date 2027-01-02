@@ -1,0 +1,87 @@
+{
+  "release": "2027-01-02 09:34 北京",
+  "source": "68fd282c750ab6fbf46fcb2983e2e117eb3e1e8d",
+  "previous_source": "96bf5ae8f898d65ac1aef8879cb328103f6df87a",
+  "deployment": "dpl_AyPzYk7crqwY9jdCjJEAqe2uimUC",
+  "rollback": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "sha256": "d2144b04f8e91e522f9cfce97228cad676fd1281e5d6cd0df3369ec570977543",
+  "git_blob": "cf746a4c44b1124693cecff1a5a9d05b0e374a8b",
+  "real_har": [
+    "1564 08:09:10",
+    "1565 08:41:40",
+    "1519",
+    "1520",
+    "1521"
+  ],
+  "replays": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 195,
+      "kind": "original",
+      "removed": 5,
+      "route": "s.qiumibao.com/json/match/2144188.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 259,
+      "kind": "original",
+      "removed": 5,
+      "route": "s.qiumibao.com/json/match/2119500.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 92,
+      "kind": "original",
+      "removed": 5,
+      "route": "s.qiumibao.com/json/match/2144191.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1519",
+      "entry": 58,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1520",
+      "entry": 59,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1521",
+      "entry": 48,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "7551df19b5d6e0cca22b0a867df96f835fd5e3920c039df21eafdeb7f6ceb945",
+      "switch": "finish_hide_live_legacy"
+    }
+  ],
+  "full_chain": {
+    "completed": 3,
+    "ongoing": 3,
+    "passed": true
+  },
+  "device": "pending",
+  "readback": "72/72 HTTP正文 SHA1一致；71非目标资源不变",
+  "method": "旧版matchlive同时处理tab_ctl.detail.rec/all、tab_ctl_v2.rec/all/finish；限真实完赛，保留进行中和所有原资源指针。",
+  "rollback_switch": "finish_hide_live_legacy"
+}

@@ -148,3 +148,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 08:30 北京｜完赛初始化闪退修正版
 08:23用户确认点入完赛闪退，08:15已实际回滚。08:30不同候选：真实完整原始HAR1564及3份旧直播HAR1519/1520/1521，完成态两份根默认均saikuang且战报/集锦非空、直播三份live且战报/集锦空。同步真实默认及备用表，保留备用赛况、原空finish默认；仅完赛可见四栏，直播不变，恢复评论指针。7门禁、9完整链、524请求、515不命中、72回读、71非目标不变；真机待验，失败立即回滚08:15且停止试错。源码cb50bbd55dcccfe29b04469bb6370cafa15cd00c；部署dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE；[证据](snapshots/2027-01-02/zhibo8-finished-init-0830/README.md)。
+
+
+## 2027-01-02 09:34 北京｜完赛直播旧版多表逻辑
+用户要求恢复旧隐藏直播实现并保留今天已验通过布局。旧规则原有开关默认关闭；此次独立新开关默认开启，仅完赛同步五张真实频道表移除live。原完整HAR1564/1565及旧直播1519/1520/1521六项门禁和六项完整链通过；进行中原样，默认评论、集锦第二、评分数据保留，真机待验。前一版09:24真机通过；若闪退只关闭 finish_hide_live_legacy 或回滚旧部署。72项原地址回读、71其他资源不变。[证据](../snapshots/2027-01-02/zhibo8-finished-live-legacy-0934/receipt.json)。部署 dpl_AyPzYk7crqwY9jdCjJEAqe2uimUC，回滚 dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z，源码 68fd282c750ab6fbf46fcb2983e2e117eb3e1e8d。
