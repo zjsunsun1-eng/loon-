@@ -1,12 +1,10 @@
 {
-  "status": "production_device_pending",
+  "status": "rolled_back_device_failed",
   "target": "zhibo8.plugin",
-  "source": "1a46e04bdb44ed6bc92268b9179867839111b455",
-  "deployment": "dpl_hLAwvxmKem8DwoHV5pkWvGs5Wh2s",
+  "failed_source": "1a46e04bdb44ed6bc92268b9179867839111b455",
+  "failed_deployment": "dpl_hLAwvxmKem8DwoHV5pkWvGs5Wh2s",
   "rollback": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
-  "archive": "development/snapshots/2027-01-02/zhibo8-finished-four-tabs-0823",
-  "gate": "PASS",
-  "real_replays": 4,
-  "online_readback": 72,
-  "device_status": "pending"
+  "device_status": "failed",
+  "user_report_beijing": "2027-01-02 08:25:21",
+  "reason": "用户反馈APP闪退，已恢复08:15版，实包回放不等同真机。"
 }
