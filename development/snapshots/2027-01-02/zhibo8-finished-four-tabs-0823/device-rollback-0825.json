@@ -1,0 +1,21 @@
+{
+  "device_status": "failed",
+  "user_report_beijing": "2027-01-02 08:25:21",
+  "observed": "APP闪退了",
+  "actual_scope": "待确认启动或点入比赛",
+  "failed_deployment": "dpl_hLAwvxmKem8DwoHV5pkWvGs5Wh2s",
+  "failed_source": "1a46e04bdb44ed6bc92268b9179867839111b455",
+  "failed_sha256": "fd2d065d5f21d7c6ccb883bbcd1adea1a03ea43582b9b407b46d3fbc0f864fbb",
+  "rollback_deployment": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
+  "rollback_source": "62ee8c4a6d8d5d79c426f93a38647a5e5e5b66e6",
+  "rollback_blob": "9b3ef5c29c1357674d0389a1426de2d3731723a0",
+  "rollback_sha256": "dcab753a3770ad255955de475bb272ffae23ffb3e37e50e705fcaaea37e7f866",
+  "other_resources_unchanged": 71,
+  "stable_subscription_http200": true,
+  "analysis": {
+    "actual_original_config": "v1 tab_ctl.default_tab=saikuang, v2 rec.default_tab=saikuang, finish.default_tab empty and finish list contains saikuang on both captured matches",
+    "failed_candidate": "removed saikuang entirely from finish list and assigned comment explicit default, other config still references saikuang",
+    "hypothesis": "native tab initialization references removed default or requires overview; not proven",
+    "policy": "no re-release failed version; await crash context and exact true-device or real new evidence; preserve prior working subscription."
+  }
+}
