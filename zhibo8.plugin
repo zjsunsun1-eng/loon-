@@ -1,11 +1,13 @@
 #!name=直播吧净化
-#!date=2027-01-02 09:56 北京时间
+#!date=2027-01-02 10:02 北京时间
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
+clean_team_stats_v2_isolate = switch,true,tag=隐藏赛况球队统计
+clean_overview_highlight_cards = switch,true,tag=隐藏赛况集锦卡片
 clean_finished_report_card = switch,true,tag=隐藏赛况顶部战报卡片
 clean_finished_hot_topic = switch,true,tag=隐藏赛况热议话题
 finished_move_highlights = switch,true,tag=完赛集锦紧跟赛况
@@ -108,6 +110,9 @@ DOMAIN,ggck.qiumibao.com,REJECT
 DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
+response if ${clean_team_stats_v2_isolate} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/dc\.qiumibao\.com\/dc\/matchs\/data\/outs\/outs_\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.data|type)==\"object\" and (.data.v2_stats_team|type)==\"object\" and .data.v2_stats_team.name==\"球队统计\" and (.data.v2_stats_team.data.stats|type)==\"array\" then del(.data.v2_stats_team) else . end")
+response if ${clean_overview_highlight_cards} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" then (if (.jijin_channel|type)==\"object\" then del(.jijin_channel) else . end) | (if (.video_channel|type)==\"array\" then del(.video_channel) else . end) else . end")
+response if ${clean_overview_highlight_cards} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.video_channel_title==\"集锦\" or .video_channel_title==\"集锦/录像\") then del(.video_channel_title) else . end")
 response if ${clean_finished_report_card} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.battle_report|type)==\"object\" and .battle_report.name==\"战报\" and (.battle_report.data|type)==\"object\" then del(.battle_report) else . end")
 response if ${clean_finished_hot_topic} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/cache\.qiumibao\.com\/json\/match_topic\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (keys|sort)==[\"topic\",\"topic_list\"] and (.topic|type)==\"object\" and (.topic_list|type)==\"object\" and .topic_list.title==\"热议话题\" and (.topic_list.list|type)==\"array\" then del(.topic,.topic_list) else . end")
 response if ${finished_move_highlights} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/match\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.tab_ctl.default_tab==\"saikuang\" and .tab_ctl_v2.rec.default_tab==\"saikuang\" and (.zhanbao_url|type)==\"string\" and (.zhanbao_url|length)>0 and (.jijin_url|type)==\"string\" and (.jijin_url|length)>0 and (.tab_ctl_v2.finish.list|type)==\"array\" and (.tab_ctl_v2.finish.list|index(\"saikuang\"))!=null and (.tab_ctl_v2.finish.list|index(\"jijin\"))!=null) then .tab_ctl_v2.finish.list |= (map(select(.!=\"jijin\")) | (index(\"saikuang\")+1) as $i | .[:$i]+[\"jijin\"]+.[$i:]) else . end")
@@ -222,4 +227,4 @@ response if ${follow_feed} == true && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/i
 response if ${compact_news_image} == true && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/json\/news\/gather\/\d{4}\/\d{2}\/\d{2}_news_v3\.htm(?:\?|$)/i && ${response.status} == 200 then script("https://loon-sunsun.vercel.app/zhibo8_compact.js") with requires_body=true, timeout=10, tag="直播吧最新资讯小图"
 
 [MITM]
-hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com, cache.qiumibao.com
+hostname = s.qiumibao.com, nc.qiumibao.com, api.qiumibao.com, dingshi2.qiumibao.com, rating.qiumibao.com, a.qiumibao.com, search.qiumibao.com, rn.qiumibao.com, info-api.qiumibao.com, headline.qiumibao.com, newsapi.qiumibao.com, cache.qiumibao.com, dc.qiumibao.com
