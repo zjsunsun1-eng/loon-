@@ -1,0 +1,15 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "rollback": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
+  "device_status": "pending",
+  "prior_device_evidence": "09:20 user confirmed overview removal no crash; 09:22 live-only removal crash; 09:23 authorized report-only removal as comparison",
+  "archive": "development/snapshots/2027-01-02/zhibo8-finished-report-isolate-0924",
+  "gate": "PASS",
+  "real_replays": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "b12aaea94a26f12baf8800187fa49078072bc9b96354054a511ce0f9f9697f68",
+  "scope": "From proven 09:19, remove finished visible report only; live and default comment remain. Controlled comparison."
+}

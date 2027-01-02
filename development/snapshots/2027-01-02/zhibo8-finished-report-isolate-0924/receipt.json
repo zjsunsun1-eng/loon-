@@ -1,0 +1,81 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "rollback": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
+  "device_status": "pending",
+  "prior_device_evidence": "09:20 user confirmed overview removal no crash; 09:22 live-only removal crash; 09:23 authorized report-only removal as comparison",
+  "archive": "development/snapshots/2027-01-02/zhibo8-finished-report-isolate-0924",
+  "gate": "PASS",
+  "real_replays": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "b12aaea94a26f12baf8800187fa49078072bc9b96354054a511ce0f9f9697f68",
+  "scope": "From proven 09:19, remove finished visible report only; live and default comment remain. Controlled comparison.",
+  "manifest_sha256": "d0d5ceffb92f03a614046a998dff511cda5e5bfb70d26247a20c3fb3a64dfa74",
+  "cases": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 195,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2144188.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 259,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2119500.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 92,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/json/match/2144191.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1519",
+      "entry": 58,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1520",
+      "entry": 59,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1521",
+      "entry": 48,
+      "kind": "original",
+      "removed": 0,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "9ff73f807a521318cba41a600655d10f9ca1b8187568a29c1726fb384046e71c",
+      "switch": "finish_hide_report_isolate"
+    }
+  ],
+  "public_http_body_verified": true,
+  "raw_har_private": true,
+  "capture": "1565,1564,1519,1520,1521"
+}
