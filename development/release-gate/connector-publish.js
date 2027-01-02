@@ -50,3 +50,24 @@ async function guardedPublish(tools,{gate,manifest,root,plan,project,team,name,e
   // Caller must poll READY and compare all file UIDs + stable URL bytes, archive receipt and rollback if needed.
   return {status:"REQUESTED_NOT_VERIFIED",deployment:d,plan:p};
 }
+
+// A rollback may pin the public alias even after a gated create finishes.
+// Promote only the exact verified READY build; do not rebuild.
+async function guardedPromote(tools,args){
+  const must=(x,m)=>{if(!x)throw Error(m)};
+  const baseline=await guardedPublish(tools,{...args,execute:false});
+  must(baseline.status==="VERIFIED_NO_DEPLOY","BLOCK: baseline not verified");
+  const p=JSON.parse((await tools.exec_command({cmd:"cat '"+args.plan+"'"})).output);
+  const {project,team,name,deploymentId}=args;
+  const projectInfo=JSON.parse((await tools.mcp__codex_apps__vercel_get_project({idOrName:project,teamId:team})).content[0].text).result;
+  must(projectInfo.id===project&&projectInfo.name===name&&projectInfo.latestDeployment?.id===deploymentId&&projectInfo.latestDeployment?.readyState==="READY"&&projectInfo.latestDeployment?.target==="production","BLOCK: candidate not latest exact ready production");
+  const inventory=JSON.parse((await tools.mcp__codex_apps__vercel_list_deployment_files({id:deploymentId,teamId:team})).content[0].text).result;
+  must(inventory?.files?.length>0&&!inventory.context?.omittedFiles&&!inventory.context?.incompleteDirectories?.length,"BLOCK: incomplete candidate inventory");
+  const actual=Object.fromEntries(inventory.files.map(x=>[x.path.replace(/^src\//,""),x.uid]));
+  must(Object.keys(actual).length===p.files.length&&p.files.every(x=>actual[x.file]===x.sha),"BLOCK: candidate inventory mismatch");
+  const alias=JSON.parse((await tools.mcp__codex_apps__vercel_get_alias({idOrAlias:name+".vercel.app",projectId:project,teamId:team})).content[0].text).result;
+  must(alias?.projectId===project&&alias.alias===name+".vercel.app"&&alias.deploymentId===p.previous_deployment&&!alias.deletedAt&&!alias.redirect,"BLOCK: alias changed before promote");
+  if(!args.execute)return {status:"VERIFIED_NO_PROMOTE",deploymentId};
+  const x=await tools.mcp__codex_apps__vercel_request_promote({deploymentId,projectId:project,teamId:team});
+  must(!x.isError,"PROMOTION_REQUEST_FAILED");return {status:"REQUESTED_NOT_VERIFIED",deploymentId};
+}

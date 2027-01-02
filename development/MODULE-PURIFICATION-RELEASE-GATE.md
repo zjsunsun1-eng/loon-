@@ -40,3 +40,5 @@ Vercel 生产只准通过 connector-publish.js 的 guardedPublish；默认 dry-r
 
 ## 8. 回滚后生产基线判定（2027-01-02）
 Vercel 回滚不会改变 latestDeployment 为最近被回滚的已知稳定版；以项目原正式公开 alias 精确指向的 READY production deployment 为准，两次核验 alias/project/部署ID及全量资源，且最新构建仍须 READY，拒绝并发、指针变化或缺少基线。不能把最新构建ID当成线上流量目标，亦不通过重建绕过。此扩展只修正回滚后的现有守卫基线，不改变真实 HAR、回放和正常业务门槛。
+
+回滚后新候选 READY 仍可能被旧正式别名固定。只允许既有守卫的 guardedPromote 处理已由 guardedPublish 实际创建、当前最新精确 READY 候选：重新跑真实门禁和旧alias完整基线，再比对候选每个资源UID，确认生产别名仍指旧基线，才进行一次正式提升（不重建），随后实际原地址回读。未通过立即阻止，不把READY当上线。不得手工提升未经门禁的部署。
