@@ -1,0 +1,15 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_JDdyWXNz1pGUf76VmyE62JLudetk",
+  "rollback": "dpl_Dfm8EPZMydjoDYseskwawVCcrfhU",
+  "device_status": "pending",
+  "prior_device_evidence": "09:18 user explicitly confirmed default comment works",
+  "archive": "development/snapshots/2027-01-02/zhibo8-hide-overview-after-default-0919",
+  "gate": "PASS",
+  "real_replays": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "fde7913328712db923ecf5174e106ffec63c5b68d61c9f4cefc1bea69c894c4b",
+  "scope": "Only visible finish list saikuang removed after verified default comment. Preserve all underlying saikuang URLs, fallback rec/v1 defaults and all other tabs. No combined removal."
+}
