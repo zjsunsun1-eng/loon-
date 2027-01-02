@@ -1,0 +1,12 @@
+{
+  "status": "rollback_verified",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "failed_deployment": "dpl_6nhFiUCfpZpfUJuxysa398EMhNzw",
+  "device_status": "failed_0844; previous stable restored",
+  "user_report": "08:53 still crashes; 08:54 retain report/live and isolate one module per round",
+  "scope": "08:15 exact previous known working bytes",
+  "sha256": "dcab753a3770ad255955de475bb272ffae23ffb3e37e50e705fcaaea37e7f866",
+  "non_target_inventory_unchanged": 71,
+  "conclusion": "Removing overview itself is not necessary for crash; cause unresolved. No combined modifications; user authorized one-variable diagnostic."
+}
