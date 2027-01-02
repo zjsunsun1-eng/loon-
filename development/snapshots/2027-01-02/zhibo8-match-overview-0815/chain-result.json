@@ -1,0 +1,61 @@
+{
+  "total": 318,
+  "matched": 6,
+  "excluded": 312,
+  "cases": [
+    {
+      "entry": 189,
+      "host": "dc.qiumibao.com",
+      "prior_rules": 0,
+      "new_rules": 1,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    },
+    {
+      "entry": 195,
+      "host": "s.qiumibao.com",
+      "prior_rules": 9,
+      "new_rules": 1,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    },
+    {
+      "entry": 196,
+      "host": "s.qiumibao.com",
+      "prior_rules": 6,
+      "new_rules": 3,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    },
+    {
+      "entry": 251,
+      "host": "dc.qiumibao.com",
+      "prior_rules": 0,
+      "new_rules": 1,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    },
+    {
+      "entry": 259,
+      "host": "s.qiumibao.com",
+      "prior_rules": 9,
+      "new_rules": 1,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    },
+    {
+      "entry": 260,
+      "host": "s.qiumibao.com",
+      "prior_rules": 6,
+      "new_rules": 3,
+      "all_off_equals_capture": true,
+      "old_then_new_expected_equals_new_then_old": true,
+      "normal_fields_preserved": true
+    }
+  ]
+}

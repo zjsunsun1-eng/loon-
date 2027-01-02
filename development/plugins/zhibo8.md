@@ -136,3 +136,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 
 - 2026-12-29 11:22 北京｜**球迷群模块修复第三轮**：11:21:24上传 HAR1521 共60请求，零基35 page_10/1480.json，第四节 live_pid=4，「登蜜集结」推广其余身份/深链与第三节一致，11:17旧fangroup仍有节次限制。去掉节次判断，保留原严格 broadcaster=直播、m.zhibo8.com/appurl、mini_program_type、contact路径及siyu标记，整块移除，不按标题或号码通杀；livequiz保持11:17版。三实包27个列表219对象，230断言，3竞猜及3群推广重复响应目标被去除，213正常对象逐项相同；覆盖真实-13/4、合成各节次、非推广链接、异常及幂等。11:22真机待确认。源码 514bedaae149999da5090a4c3f7ebcfe5a1acc4d，blob 2f691a15a9b3c689795d675ecd8806537729322a，生产 dpl_DrB5h1n5LLy7hjSJc8ZfcseVRzT3 READY，69个资源逻辑路径/UID只目标变化，SHA1 23b52488ffda48d158045c4ff05692aa571e7e27，原正式订阅不变，旧部署 dpl_E4Xp1QqJ87U4NwzCwDeTuK3sDjnA。回滚单文件或关fangroup；原始HAR不上传。[脱敏回放](https://github.com/zjsunsun1-eng/loon-/blob/514bedaae149999da5090a4c3f7ebcfe5a1acc4d/development/tests/zhibo8-20261229-live-quiz/receipt-1521.json)。
+
+
+## 2027-01-02 08:15 北京｜直播吧完赛赛况净化
+08:09:10上传HAR1564，318请求、6个目标原始响应；整块去除赛况战报/集锦列表及入口、分节比分、双方最佳；实际 finish.list 重排集锦至赛况后并移除评论，真实评论资源指针去除，底部原生控件待真机。保留球队统计、主比分、评分与正常业务。4开关默认ON；5条原生改写、一个实证必要字面MitM；10项门禁/6个完整链回放、72项线上HTTP/SHA1、71非目标资源不变。原订阅不变。源码0fb7cd02b1953d2ec12a184d202b892e4e46dd04，部署dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV。证据见 development/snapshots/2027-01-02/zhibo8-match-overview-0815，关闭独立开关回退。

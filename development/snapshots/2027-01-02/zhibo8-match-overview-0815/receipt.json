@@ -1,0 +1,93 @@
+{
+  "version": "2027-01-02 08:15 北京时间",
+  "capture": {
+    "name": "1564_1798848491264.har",
+    "upload_beijing": "2027-01-02 08:09:10",
+    "bytes": 4624578,
+    "sha256": "421b402ec81b4e11d2a36a08585e975a593092eaec21e88d420d07309e1705a4",
+    "entries": 318,
+    "original": "4 _loonOriginal + 2 modifiedResponse=false",
+    "raw_har_in_repo": false
+  },
+  "scope": [
+    {
+      "path": "s.qiumibao.com/m/ios/json/saikuang/{nba|zuqiu}/{year}/{id}.htm",
+      "entries": [
+        196,
+        260
+      ],
+      "whole_modules": [
+        "battle_report",
+        "jijin_channel",
+        "video_channel"
+      ],
+      "fields": [
+        "video_channel_title",
+        "pinglun"
+      ]
+    },
+    {
+      "path": "dc.qiumibao.com/dc/matchs/data/outs/outs_{id}.htm",
+      "entries": [
+        189,
+        251
+      ],
+      "whole_modules": [
+        "data.bifen",
+        "data.score_rank",
+        "data.best_player"
+      ],
+      "protected": [
+        "stats_team",
+        "v1_stats_team",
+        "v2_stats_team",
+        "team_statics",
+        "team_statics_v2",
+        "match_event",
+        "rating"
+      ]
+    },
+    {
+      "path": "s.qiumibao.com/json/match/{id}.htm",
+      "entries": [
+        195,
+        259
+      ],
+      "field": "tab_ctl_v2.finish.list",
+      "change": "jijin moved immediately after saikuang; comment omitted; other tabs maintain relative order; pinglun pointer removed",
+      "protected": [
+        "left_team",
+        "right_team",
+        "head_section",
+        "match_video_btn",
+        "tab_ctl",
+        "tab_ctl_v2.rec",
+        "tab_ctl_v2.all"
+      ]
+    }
+  ],
+  "gate": {
+    "version": "2027-01-02-module-first-v1",
+    "decision": "PASS",
+    "rules": 5,
+    "real_replays": 10,
+    "new_switches": 4,
+    "whole_module_removals": 9,
+    "matching_responses": 6,
+    "excluded": 312,
+    "unit_tests": 29,
+    "old_qiyou_replay": 11,
+    "old_weibo_replay": 34,
+    "chain": "captured previous Rewrite chain equals previous response, new+old chain matches independently expected full object"
+  },
+  "source_commit": "0fb7cd02b1953d2ec12a184d202b892e4e46dd04",
+  "source_blob": "9b3ef5c29c1357674d0389a1426de2d3731723a0",
+  "source_sha256": "dcab753a3770ad255955de475bb272ffae23ffb3e37e50e705fcaaea37e7f866",
+  "deployment": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
+  "rollback": "dpl_EPGXx8n4gdUdFVAYT9FPtXi61nmW",
+  "subscription": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+  "online_verified": 72,
+  "non_target_unchanged": 71,
+  "device_status": "pending",
+  "limit": "底部输入框可能为原生 UI，删除真实评论资源指针不等于已隐藏该控件；disable_comment=0有实证但未观察启用值，不猜或改该字段。"
+}

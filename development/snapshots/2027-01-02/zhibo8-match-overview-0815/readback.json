@@ -1,0 +1,366 @@
+{
+  "total": 72,
+  "all_http200_sha1": true,
+  "assets": [
+    {
+      "path": "bilibili_manga_banner.js",
+      "uid": "bec382ce3060f43b395efb7edf3c0af7434d1a85",
+      "bytes": 204
+    },
+    {
+      "path": "bilibili_manga_test.plugin",
+      "uid": "00dd71ed6de4e5fa87c3871611d9aca545f97c9d",
+      "bytes": 399
+    },
+    {
+      "path": "cainiao-warm-start-v20261224-r2.js",
+      "uid": "c85632ce9047c5878c557d6cc79884426be6cd1f",
+      "bytes": 2587
+    },
+    {
+      "path": "cainiao.plugin",
+      "uid": "4effef49c5ee8a11fafb1035fba2040a5919acb8",
+      "bytes": 20628
+    },
+    {
+      "path": "daysmatter.plugin",
+      "uid": "884912409dc9be9fd7a3ef26900e9f461895f584",
+      "bytes": 1203
+    },
+    {
+      "path": "gamersky-feed-v202612271249.js",
+      "uid": "65b227236d5a06c78d75ea38a28a82abc1c9451a",
+      "bytes": 5095
+    },
+    {
+      "path": "gamersky-feed-v202612281721.js",
+      "uid": "297b5ee3bb7c0f21881765d540d90264e225984d",
+      "bytes": 6410
+    },
+    {
+      "path": "gamersky-feed-v202612310355.js",
+      "uid": "9b6b0fb6c21a11c7ff18048a8f5e78707add76d0",
+      "bytes": 6859
+    },
+    {
+      "path": "gamersky.js",
+      "uid": "43f1a6d5c83fcf6cbe45c52a55cb559b2526b93a",
+      "bytes": 4056
+    },
+    {
+      "path": "gamersky.plugin",
+      "uid": "0febe8c08a0c1f837383f5e6687984f608aff3d6",
+      "bytes": 8880
+    },
+    {
+      "path": "heybox.plugin",
+      "uid": "19794ebd441e6dfee79849579f7f35ea14e1386e",
+      "bytes": 9622
+    },
+    {
+      "path": "heybox_store.js",
+      "uid": "d484ce679599cbe6b5a580569a96c8c7d92aa41e",
+      "bytes": 1851
+    },
+    {
+      "path": "hupu-icon-clean.png",
+      "uid": "eb7dc1fc9e0d67b7a9c411b361c8bc6998bbfaaf",
+      "bytes": 1588
+    },
+    {
+      "path": "hupu-icon.jpg",
+      "uid": "86a51dffb48c5644017e555fecbdcfe2b8ba4b17",
+      "bytes": 3729
+    },
+    {
+      "path": "hupu-recommend-lab-r3.js",
+      "uid": "2c0f7af66945eae2c7e7dbb6f1e379a0afaccc25",
+      "bytes": 10295
+    },
+    {
+      "path": "hupu.plugin",
+      "uid": "3b0123511469432b65e51cb816a1d703e07d0135",
+      "bytes": 25094
+    },
+    {
+      "path": "hupu_nav_request.js",
+      "uid": "9746ef2e2d444c0fff43984fc8b0872fcf94c65f",
+      "bytes": 122
+    },
+    {
+      "path": "index.html",
+      "uid": "b060d6bc29cbae972c183961ec4ba81eb49a0984",
+      "bytes": 491
+    },
+    {
+      "path": "ithome.plugin",
+      "uid": "58f1bbe4417ed7166397797d10114d7ca9003f8b",
+      "bytes": 2411
+    },
+    {
+      "path": "qiyou.plugin",
+      "uid": "2af24851b0688e26b3644594af01cb51822dd6a3",
+      "bytes": 6685
+    },
+    {
+      "path": "safari-google-search.plugin",
+      "uid": "35d31c9c295b76770f5a98485bf2f445879ff972",
+      "bytes": 995
+    },
+    {
+      "path": "sunlogin.plugin",
+      "uid": "1fe341f4a765af1b80c003f9a3b80050642fab0d",
+      "bytes": 775
+    },
+    {
+      "path": "txvideo-independent-v1.js",
+      "uid": "0d52d760bb44f76237b44a7aab7419921d0263e9",
+      "bytes": 10227
+    },
+    {
+      "path": "txvideo-independent-v1.plugin",
+      "uid": "cfa93505b075477240e79f6cbda554dab42383fe",
+      "bytes": 1158
+    },
+    {
+      "path": "txvideo-independent-v2.1.js",
+      "uid": "5443257bb505ee33597d528edd8b0ecc82c54403",
+      "bytes": 11590
+    },
+    {
+      "path": "txvideo-independent-v2.3.js",
+      "uid": "8cee5063f4967976b7078471801cc94e93a9600b",
+      "bytes": 12539
+    },
+    {
+      "path": "txvideo-independent-v2.4-rollback.plugin",
+      "uid": "751989538543a842c82b8fd205042f66a2ffa66c",
+      "bytes": 2188
+    },
+    {
+      "path": "txvideo-independent-v2.4.js",
+      "uid": "d6be443a133d9c615b7247747654cd6d04458a51",
+      "bytes": 12395
+    },
+    {
+      "path": "txvideo-independent-v2.6.js",
+      "uid": "489ed4e115ac9596ea97852c6ff0ede848f393fc",
+      "bytes": 12930
+    },
+    {
+      "path": "txvideo-independent-v2.7-rollback.plugin",
+      "uid": "7fd3ba057b75c7807cb6f47578cd2dd84febb4b1",
+      "bytes": 2224
+    },
+    {
+      "path": "txvideo-independent-v2.7.js",
+      "uid": "bf44b2e1640ba5426e07149a121848dc8996316a",
+      "bytes": 13295
+    },
+    {
+      "path": "txvideo-independent-v2.8.js",
+      "uid": "b3d591c28309f8d8a2a58fe940dad198e39220c9",
+      "bytes": 13569
+    },
+    {
+      "path": "txvideo-independent-v2.9-request.js",
+      "uid": "c8a2fda6f52db0600ab333ae2b96adf2f8bb9eac",
+      "bytes": 1431
+    },
+    {
+      "path": "txvideo-independent-v2.9.js",
+      "uid": "8b57d5639247bd6f9b5aa574750586df201c35e1",
+      "bytes": 14049
+    },
+    {
+      "path": "txvideo-independent-v2.js",
+      "uid": "f5a58ec919254ac6db49e5cf4436fe43ffeebe6a",
+      "bytes": 10661
+    },
+    {
+      "path": "txvideo-independent-v2.plugin",
+      "uid": "0f8206cff370140389c1a86da45ccc336fbbc6b3",
+      "bytes": 3248
+    },
+    {
+      "path": "txvideo-independent-v3.0.js",
+      "uid": "616190a7b3961279bb058eabf0457abcf6637067",
+      "bytes": 14282
+    },
+    {
+      "path": "txvideo-playback-mitm-diagnostic.plugin",
+      "uid": "01d3569b11d3fb9d75f3c7580785011a6ee38ec9",
+      "bytes": 649
+    },
+    {
+      "path": "txvideo-quality-r1.js",
+      "uid": "273303857e123f467ecbf358ab02ac88c2b82f4f",
+      "bytes": 3909
+    },
+    {
+      "path": "txvideo-quality-r1.plugin",
+      "uid": "539460ffac02ddd4ce839334243ab3d011e5fe56",
+      "bytes": 1129
+    },
+    {
+      "path": "txvideo-zen-retest-20261225.js",
+      "uid": "7466b2ab89bb08266dd2c11cd33d2ce9f8adbf13",
+      "bytes": 32441
+    },
+    {
+      "path": "txvideo-zen-retest-20261225.plugin",
+      "uid": "84e60f83d8e2ece636d0f78bfc90c1e63e54de0d",
+      "bytes": 1658
+    },
+    {
+      "path": "wechat-article-ui-v202612242238.js",
+      "uid": "5d6a080200af124ab609950ead002d79140e628c",
+      "bytes": 4996
+    },
+    {
+      "path": "wechat-icon-v1.1.png",
+      "uid": "f83406928b61cdf78d121e50c19ca3bd6dc2baaf",
+      "bytes": 369326
+    },
+    {
+      "path": "wechat-recap-test.plugin",
+      "uid": "9134f5538613845e056d8e479cbccd2786502343",
+      "bytes": 2758
+    },
+    {
+      "path": "wechat-ui-v1.0.js",
+      "uid": "0c9e61534a69b56f8100ce54e2eb7220240b4ed5",
+      "bytes": 3205
+    },
+    {
+      "path": "wechat-ui-v1.2.js",
+      "uid": "dfdc0efd03f8029d25dcdf7baba68762ac98779f",
+      "bytes": 9824
+    },
+    {
+      "path": "wechat.plugin",
+      "uid": "37ead26e68ed98cd0261c3ea0848f30c31c8a70c",
+      "bytes": 1930
+    },
+    {
+      "path": "weibo-comment-iron-fan.js",
+      "uid": "e0066b525a41e83723b88601a01277b7972f5334",
+      "bytes": 2166
+    },
+    {
+      "path": "weibo-comment-iron-fan.plugin",
+      "uid": "97952985b9b3de171e1715bc82c04cd359f8ce19",
+      "bytes": 851
+    },
+    {
+      "path": "weibo-comments-banner.js",
+      "uid": "0b6db6055644d74012c28ab424ec496e40a93beb",
+      "bytes": 2985
+    },
+    {
+      "path": "weibo-comments-compat.js",
+      "uid": "1540b0df490ac27f82d18e38cab4fd04a59fb5f6",
+      "bytes": 3153
+    },
+    {
+      "path": "weibo-comments-purchase-followup-v202612222150.js",
+      "uid": "c5d3784696c4a6ff2dd071613817c364fb86c6e2",
+      "bytes": 6102
+    },
+    {
+      "path": "weibo-comments-purchase-followup-v202612271135.js",
+      "uid": "0c6a2a23848e1e8f5309e43462de47c6b16c2d8a",
+      "bytes": 10313
+    },
+    {
+      "path": "weibo-comments-purchase-followup-v202612292145.js",
+      "uid": "2f9e5e4cb5e3c80ea68cd820d4f131527b24723e",
+      "bytes": 10715
+    },
+    {
+      "path": "weibo-comments-purchase-followup.js",
+      "uid": "c69d63ede884f75e7bf2985121ad156da2aa5461",
+      "bytes": 5110
+    },
+    {
+      "path": "weibo-comments-purchase.js",
+      "uid": "3292463279cff2291072d84742d98da9e37234be",
+      "bytes": 4350
+    },
+    {
+      "path": "weibo-comments-summary.js",
+      "uid": "4c5960f83678433ffa06a8f18e2bc4d0903b96b1",
+      "bytes": 3634
+    },
+    {
+      "path": "weibo-detail-ad.js",
+      "uid": "fbd084dcc1d5c92efcaa128761c5b521de502653",
+      "bytes": 2942
+    },
+    {
+      "path": "weibo-detail-ad.plugin",
+      "uid": "f955ab383c551f73936a83bcdbb9b2f2d8e57fef",
+      "bytes": 2486
+    },
+    {
+      "path": "weibo-profile-compat-v202612242206.js",
+      "uid": "5a484de85e4e4dab21ac33078862b1bd4e0e0675",
+      "bytes": 7785
+    },
+    {
+      "path": "weibo-profile-compat-v202612270937.js",
+      "uid": "1452a1c9ba1b60165526243721dd3e555beb743a",
+      "bytes": 9840
+    },
+    {
+      "path": "weibo-profile-compat-v202612271002.js",
+      "uid": "c22af87dcbd177f9790853b66a8a6615caf2d8fe",
+      "bytes": 10582
+    },
+    {
+      "path": "weibo-profile-compat-v202612271135.js",
+      "uid": "68444e4288c2eedb6d573c2b8bf2261959ad6f4e",
+      "bytes": 14796
+    },
+    {
+      "path": "weibo-profile-compat-v202612291243.js",
+      "uid": "259839c490b5688acc141a8cd3067f63d80ded07",
+      "bytes": 15412
+    },
+    {
+      "path": "weibo-profile-compat.js",
+      "uid": "f7c77975d4946fafd7b6e2d2adc296a20c7d9162",
+      "bytes": 7176
+    },
+    {
+      "path": "weibo-profile-compat.plugin",
+      "uid": "cbf8b277500c0c94fb828ad3af2686a75ec2b221",
+      "bytes": 75753
+    },
+    {
+      "path": "yinxiang-icon.png",
+      "uid": "9790399358aef20b0f3fe680cc844a5886351690",
+      "bytes": 1314
+    },
+    {
+      "path": "yinxiang.plugin",
+      "uid": "ce746d50b9e1533b733e560045243db55fecb9e4",
+      "bytes": 1922
+    },
+    {
+      "path": "yinxiang_promo.js",
+      "uid": "53bedb5e3e60a73d6452e58ba0790dc743ec3adf",
+      "bytes": 1857
+    },
+    {
+      "path": "zhibo8.plugin",
+      "uid": "658a32d9faff404c26361c37dacce58fcae92330",
+      "bytes": 55139
+    },
+    {
+      "path": "zhibo8_compact.js",
+      "uid": "37f575dfd3f85471ac26799971b48fd08a0ee843",
+      "bytes": 575
+    }
+  ]
+}

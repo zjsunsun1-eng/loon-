@@ -719,3 +719,7 @@ Vercel dpl_4oZ8XJXy335cHzdFfYim5EBpRncL READY，https://loon-sunsun.vercel.app/h
 - 3个默认ON独立开关；原5开关、7规则、MitM及图标保持不变；候选8开关、10 Rewrite、无JS。完整87请求遍历，5原始响应改变（5广告组+3促销模块+2工具=10模块），82不命中；门禁11回放（5正例+6同主机跨接口实际保护），另9合成负例；纯广告门禁新增适配器25单元通过，旧微博34真实回放通过。真机未验。
 - 原订阅 https://loon-sunsun.vercel.app/qiyou.plugin 不变。源码 `1bff875a511b02742a0bc3aa6ab4476efb706802`、Vercel `dpl_EPGXx8n4gdUdFVAYT9FPtXi61nmW` READY，72/72稳定URL HTTP/字节SHA匹配，71非目标资源不变；本次 SHA256 `5fe6e8ec057075a3684dd6858e5cd609b0353ea5034a414ff44de251245afbcb`。原版本保留，关闭新增对应开关可恢复。
 - [本轮证据与回滚](snapshots/2027-01-02/qiyou-module-0532/README.md)，公开档不含HAR、用户数据、图片或私人链接。
+
+
+## 2027-01-02 08:15 北京｜直播吧完赛赛况净化
+08:09:10上传HAR1564，318请求、6个目标原始响应；整块去除赛况战报/集锦列表及入口、分节比分、双方最佳；实际 finish.list 重排集锦至赛况后并移除评论，真实评论资源指针去除，底部原生控件待真机。保留球队统计、主比分、评分与正常业务。4开关默认ON；5条原生改写、一个实证必要字面MitM；10项门禁/6个完整链回放、72项线上HTTP/SHA1、71非目标资源不变。原订阅不变。源码0fb7cd02b1953d2ec12a184d202b892e4e46dd04，部署dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV。证据见 development/snapshots/2027-01-02/zhibo8-match-overview-0815，关闭独立开关回退。
