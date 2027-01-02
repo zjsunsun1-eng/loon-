@@ -1,0 +1,51 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_E4qZve2FSQ81ZnYUJgiECdARxjjE",
+  "rollback": "dpl_6nb22geUx7YyQacCLBAq33XvJLk4",
+  "device_status": "pending",
+  "prior_device_evidence": "09:02 user asked to proceed with team statistics; hot-topic result not explicitly described",
+  "archive": "development/snapshots/2027-01-02/zhibo8-team-stats-v2-isolate-0903",
+  "gate": "PASS",
+  "real_replays": 3,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "ac83cfd9d5667df575225d7555c3a2cc43caa352a419b49389fa6586873868be",
+  "scope": "One variable: v2_stats_team only; V1 and legacy team stats, tabs, ordinary comments intact.",
+  "manifest_sha256": "bd9df5f5b46587dbdc71ecee42f138040c82719a94a14ef866a3468db1d27575",
+  "cases": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 189,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144188.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 251,
+      "kind": "original",
+      "removed": 0,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2119500.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 84,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144191.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    }
+  ],
+  "public_http_body_verified": true,
+  "raw_har_private": true,
+  "capture": "1565 & 1564"
+}

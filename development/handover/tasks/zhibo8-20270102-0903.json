@@ -1,0 +1,15 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_E4qZve2FSQ81ZnYUJgiECdARxjjE",
+  "rollback": "dpl_6nb22geUx7YyQacCLBAq33XvJLk4",
+  "device_status": "pending",
+  "prior_device_evidence": "09:02 user asked to proceed with team statistics; hot-topic result not explicitly described",
+  "archive": "development/snapshots/2027-01-02/zhibo8-team-stats-v2-isolate-0903",
+  "gate": "PASS",
+  "real_replays": 3,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "ac83cfd9d5667df575225d7555c3a2cc43caa352a419b49389fa6586873868be",
+  "scope": "One variable: v2_stats_team only; V1 and legacy team stats, tabs, ordinary comments intact."
+}
