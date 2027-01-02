@@ -1,0 +1,15 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_Dfm8EPZMydjoDYseskwawVCcrfhU",
+  "rollback": "dpl_AAKmJb374pZtgqZnDgZ8rZjWqVYu",
+  "device_status": "pending",
+  "prior_device_evidence": "09:15 screenshot opened normally; comment first, highlights second, overview third selected; topic/stat cards absent",
+  "archive": "development/snapshots/2027-01-02/zhibo8-finish-default-comment-0916",
+  "gate": "PASS",
+  "real_replays": 6,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "beb857d3feb03d847a55c7ff57fa45254aba4051ac8b7fd60808a31a8343dd8c",
+  "scope": "One actual default scalar finish.default_tab=comment; keep saikuang visible plus all pointers and other prior successful changes."
+}
