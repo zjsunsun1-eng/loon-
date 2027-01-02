@@ -1,0 +1,14 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_AAKmJb374pZtgqZnDgZ8rZjWqVYu",
+  "rollback": "dpl_E4qZve2FSQ81ZnYUJgiECdARxjjE",
+  "device_status": "pending",
+  "archive": "development/snapshots/2027-01-02/zhibo8-comment-first-retain-overview-0905",
+  "gate": "PASS",
+  "real_replays": 9,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "35a5961a0f4c4690afb1629aee301cf70775cf3c1476ce3a69b3abad5fc7bc6e",
+  "scope": "Only finished list order comment/jijin/saikuang and restore comment resource; no change of all default pointers or deletion of overview; preserve report/live; live original behavior retained."
+}
