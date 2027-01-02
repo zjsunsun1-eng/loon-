@@ -1,0 +1,59 @@
+{
+  "status": "formal_online_verified_device_pending",
+  "capture_uploaded": "2027-01-02 20:04:41 Beijing",
+  "capture_sha256": "b9a567f509df685feeaef0a289f7d97e2ecd1e5be2b1aee5e27e2578aeab7064",
+  "total_capture_entries": 799,
+  "new_capture_entries": 190,
+  "proof": [
+    {
+      "capture": "1571",
+      "entry": 141,
+      "objects": 940,
+      "known_wanted": 587,
+      "unclassified": 36,
+      "removed_non_target": 317,
+      "default_retained": 623,
+      "strict_retained": 587,
+      "original_and_post_existing_replay": true
+    }
+  ],
+  "gate": "PASS",
+  "gate_manifest_sha256": "b84b73ffdbe1013ed77402200bfab04befd99f5dcba421bca2185f71fd48adfc",
+  "gate_replays": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1571",
+      "entry": 141,
+      "kind": "original",
+      "removed": 317,
+      "route": "s.qiumibao.com/json/news/gather/2027/01/02_news_v3.htm",
+      "rule": "a2f4c18da309722329f9a47c03dee93f5315631725e7dab3610a361b1ad3a3c2",
+      "switch": "news_latest_focus"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1571",
+      "entry": 141,
+      "kind": "original",
+      "removed": 36,
+      "route": "s.qiumibao.com/json/news/gather/2027/01/02_news_v3.htm",
+      "rule": "2ee0daa729256cc7345accaddb46cc6f5fe88f16ef3969a9422359116f0b85e2",
+      "switch": "news_latest_hide_unclassified"
+    }
+  ],
+  "plugin": {
+    "file": "zhibo8.plugin",
+    "previous_sha": "e431a6995471b1b2348491f819048604be6814c8",
+    "sha": "967d18450ae12e1cebc6773eb1b313b29ca7aeab",
+    "sha256": "26ca0b42e2d8ff14b0bc7b7ae1b56031b8d0e7b3e5b582464c42a2b248fa5144",
+    "size": 59750
+  },
+  "deployment": "dpl_8GGd8HtMCL8BPV4Xyfubxv7Fvvck",
+  "previous_deployment": "dpl_55CYuBT2r3zUA2H4JEfvge8BAGac",
+  "source_base": "76b4e05e0865ee263293fbfb77281d7c1f08ea28",
+  "stable_url": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+  "all72_verified": true,
+  "non_target_count": 71,
+  "device_status": "pending",
+  "scope": "仅资讯-最新（真实_section=news、label=最新），其他资讯频道、推荐完赛赛事、原小图脚本及业务正文保持。实际缺label_ids的36项未知，其中含用户关注球队文章；默认保留，严格开关默认OFF，开启可全部隐藏。"
+}
