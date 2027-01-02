@@ -164,3 +164,7 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 09:56 北京｜从原旧版重新净化两块及集锦排序
 用户09:53圈出赛况战报卡片与热议话题、09:54要求集锦在赛况后；仅新增三个独立默认开启开关。HAR1564/1565/1566完整原始证据实读，12门禁/10完整链回放通过，原评论、战报栏目、直播、数据评分、比分、默认赛况、双方最佳均保留。精准增加cache.qiumibao.com MitM（实包明确解密主机）；未修改旧matchlive开关。72源UID一致、71非目标不变，原订阅线上正文核对一致，真机待验。备用09:24保留、回滚至旧版 dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x。正式部署 dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS，源码 07c4a2cfb66dbfe3a1f547f862a312e4c286e6e6。[脱敏凭证](../snapshots/2027-01-02/zhibo8-overview-two-blocks-highlight-0956/receipt.json)。
+
+
+## 2027-01-02 10:02 北京｜去赛况球队统计、集锦区
+用户截图明确删除球队统计及赛况集锦卡片。真实完整HAR1564/1565/1566复验；仅删除data.v2_stats_team（09:03曾真机确认）、jijin_channel、video_channel及实证孤立标题；保留V1、原统计数据、独立顶部集锦和数据、直播、评论、比分及其他栏目。新增两个独立开关默认ON、实际解密字面MitM dc.qiumibao.com，11门禁回放/13完整链，含6个正常匹配对照。72部署资源UID一致、71非目标不变，线上原订阅正文一致，真机待验；回滚 dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS，09:24备用不改。正式部署 dpl_6oxB5sYd9KiYk4zkb684P33W4ME3；源码 f87bf1e1280624c3add91ea83870668a69f23b9c。[脱敏凭证](../snapshots/2027-01-02/zhibo8-overview-stats-highlight-1002/receipt.json)。

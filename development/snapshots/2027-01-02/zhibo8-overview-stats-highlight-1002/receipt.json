@@ -1,0 +1,132 @@
+{
+  "version": "2027-01-02 10:02 北京",
+  "captures": [
+    "1564@08:09:10",
+    "1565@08:41:40",
+    "1566@09:38:59"
+  ],
+  "rules": 3,
+  "real_replay": 11,
+  "full_chain": 13,
+  "scope": "仅删除赛况data.v2_stats_team、jijin_channel、video_channel及孤立video_channel_title；V1/legacy统计、评论、顶部集锦栏目、战报、直播、默认赛况、比分及双方最佳保留",
+  "source": "f87bf1e1280624c3add91ea83870668a69f23b9c",
+  "blob": "85ea96bfbd764587b660722b727411e3b5b231ec",
+  "deployment": "dpl_6oxB5sYd9KiYk4zkb684P33W4ME3",
+  "rollback": "dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS",
+  "backup0924": "dpl_8unJJtaVZEnoR7fNFnsTKNEVyG9Z",
+  "sha256": "e22dbcd3b0b3b8ebeec5f514745ffe9fbc6dd4da3d51c855c358f0070023edbc",
+  "non_target_unchanged": 71,
+  "device": "pending",
+  "scope_proof": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 189,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144188.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 251,
+      "kind": "original",
+      "removed": 0,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2119500.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 84,
+      "kind": "original",
+      "removed": 1,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144191.htm",
+      "rule": "2a27b4936a06ce2c5912dafdae68a0239bc8a2ddc382c49a879f5d8c662f98ca",
+      "switch": "clean_team_stats_v2_isolate"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 196,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144188.htm",
+      "rule": "0416f94a8b665ce5fef8f30492570a611f972ab9972a917d8190f53f49929698",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 260,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/zuqiu/2026/2119500.htm",
+      "rule": "0416f94a8b665ce5fef8f30492570a611f972ab9972a917d8190f53f49929698",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 93,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "0416f94a8b665ce5fef8f30492570a611f972ab9972a917d8190f53f49929698",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 70,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "0416f94a8b665ce5fef8f30492570a611f972ab9972a917d8190f53f49929698",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 196,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144188.htm",
+      "rule": "da229df9e1b6e7139fe8028d8782c4ef56ffbc69f7fb1ad2987a972da4fe37b8",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 260,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/zuqiu/2026/2119500.htm",
+      "rule": "da229df9e1b6e7139fe8028d8782c4ef56ffbc69f7fb1ad2987a972da4fe37b8",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 93,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "da229df9e1b6e7139fe8028d8782c4ef56ffbc69f7fb1ad2987a972da4fe37b8",
+      "switch": "clean_overview_highlight_cards"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1566",
+      "entry": 70,
+      "kind": "original",
+      "removed": 1,
+      "route": "s.qiumibao.com/m/ios/json/saikuang/nba/2027/2144191.htm",
+      "rule": "da229df9e1b6e7139fe8028d8782c4ef56ffbc69f7fb1ad2987a972da4fe37b8",
+      "switch": "clean_overview_highlight_cards"
+    }
+  ]
+}
