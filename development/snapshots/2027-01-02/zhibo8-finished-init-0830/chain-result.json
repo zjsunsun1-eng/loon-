@@ -1,0 +1,88 @@
+{
+  "entries": 524,
+  "checked": [
+    {
+      "capture": "1564",
+      "entry": 189,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": null
+    },
+    {
+      "capture": "1564",
+      "entry": 195,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": [
+        "comment",
+        "jijin",
+        "rating",
+        "data"
+      ]
+    },
+    {
+      "capture": "1564",
+      "entry": 196,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": null
+    },
+    {
+      "capture": "1564",
+      "entry": 251,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": null
+    },
+    {
+      "capture": "1564",
+      "entry": 259,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": [
+        "comment",
+        "jijin",
+        "rating",
+        "data"
+      ]
+    },
+    {
+      "capture": "1564",
+      "entry": 260,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": false,
+      "finish_channels": null
+    },
+    {
+      "capture": "1519",
+      "entry": 58,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": true,
+      "finish_channels": null
+    },
+    {
+      "capture": "1520",
+      "entry": 59,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": true,
+      "finish_channels": null
+    },
+    {
+      "capture": "1521",
+      "entry": 48,
+      "source_equals_capture": true,
+      "full_response_exact": true,
+      "live_unchanged": true,
+      "finish_channels": null
+    }
+  ],
+  "excluded": 515
+}

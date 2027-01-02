@@ -1,0 +1,47 @@
+{
+  "version": "2027-01-02 08:30 北京时间",
+  "capture": [
+    {
+      "id": "1564",
+      "sha256": "421b402ec81b4e11d2a36a08585e975a593092eaec21e88d420d07309e1705a4",
+      "upload_time": "2027-01-02T08:09:10+08:00"
+    },
+    {
+      "id": "1519",
+      "sha256": "67f1d9e716fbdfc5d624349216d0c661c31f2f440751b3ccd330a166dc4acf3a",
+      "upload_time": "2026-12-29T11:08:38+08:00"
+    },
+    {
+      "id": "1520",
+      "sha256": "0d9def27dbfc135f4989f492cf5661b7e8dd455f37a132f6c564194a59112abb",
+      "upload_time": "2026-12-29T11:16:10+08:00"
+    },
+    {
+      "id": "1521",
+      "sha256": "3ae22c50bf8a5585254fe99fbdf4c286db26617e6ecd2e2b133b0e77a77355e9",
+      "upload_time": "2026-12-29T11:21:24+08:00"
+    }
+  ],
+  "raw_har_in_repo": false,
+  "entries": 524,
+  "user_report": "08:25 完赛页面闪退；08:27确定点进完赛才闪退，非APP启动。08:23失败版已经回滚，禁止复用。",
+  "actual_difference": "完赛原始v1及v2 rec.default_tab=saikuang、finish.default_tab为空，战报/集锦链接非空；3份直播原始default=live、战报/集锦为空。两份完成态配置同步默认评论及rec备用列表含实际comment，保留备用赛况与finish.default_tab原空。完赛可见列表只保留四项。进行中比赛全部保持与实际旧原始链一致。",
+  "gate": {
+    "new_rule_replays": 5,
+    "restore_priors": 2,
+    "chain": 9,
+    "excluded": 515,
+    "unit_cases": 33,
+    "alias_rollback_guard_tests": 5,
+    "gated_promotion_tests": 3
+  },
+  "source_commit": "cb50bbd55dcccfe29b04469bb6370cafa15cd00c",
+  "source_blob": "7a5a3c442e3a3b10bbe89c55ccfa442a8974e3cc",
+  "source_sha256": "ad8312d5a5ab7e167c5e02ee91dbdce4c1665193c1a6a2612374cda3a32b9ef8",
+  "deployment": "dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE",
+  "rollback": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
+  "online_verified": 72,
+  "other_unchanged": 71,
+  "device_status": "pending",
+  "caution": "闪退根因未被真机证明，若仍失败立即回滚到08:15并停止反复发布。"
+}

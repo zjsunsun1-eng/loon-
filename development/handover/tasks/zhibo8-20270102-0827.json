@@ -1,8 +1,12 @@
 {
-  "status": "in_progress",
+  "status": "production_device_pending",
   "target": "zhibo8.plugin",
-  "scope": "完赛初始化闪退；同步真实默认配置并保留备用赛况，不动直播",
-  "capture": "1564+1519/1520/1521",
+  "source": "cb50bbd55dcccfe29b04469bb6370cafa15cd00c",
+  "deployment": "dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE",
   "rollback": "dpl_5k7PDkQJYu4zyKCxK6SJSKAZPhpV",
-  "failed_candidate": "1a46e04bdb44ed6bc92268b9179867839111b455"
+  "archive": "development/snapshots/2027-01-02/zhibo8-finished-init-0830",
+  "gate": "PASS",
+  "real_replays": 7,
+  "online_readback": 72,
+  "device_status": "pending"
 }

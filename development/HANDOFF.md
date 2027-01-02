@@ -727,3 +727,7 @@ Vercel dpl_4oZ8XJXy335cHzdFfYim5EBpRncL READY，https://loon-sunsun.vercel.app/h
 
 ## 2027-01-02 08:23 北京｜直播吧完赛四栏
 08:19–08:20 用户修订：评论第一（默认）、集锦第二，仅保留评分、数据；去赛况、精选、战报、直播。沿用08:09:10完整HAR1564（318请求）两种实际完赛频道；保留原始评论资源指针 pinglun，取消上一版屏蔽评论专属规则与开关。原 rec/all 与其他既有功能不动；4项真实门禁、6组合链回归、72资源全回读、71非目标不变。原订阅不变，真机待验。源码1a46e04bdb44ed6bc92268b9179867839111b455；部署dpl_hLAwvxmKem8DwoHV5pkWvGs5Wh2s；[证据](snapshots/2027-01-02/zhibo8-finished-four-tabs-0823/README.md)。
+
+
+## 2027-01-02 08:30 北京｜完赛初始化闪退修正版
+08:23用户确认点入完赛闪退，08:15已实际回滚。08:30不同候选：真实完整原始HAR1564及3份旧直播HAR1519/1520/1521，完成态两份根默认均saikuang且战报/集锦非空、直播三份live且战报/集锦空。同步真实默认及备用表，保留备用赛况、原空finish默认；仅完赛可见四栏，直播不变，恢复评论指针。7门禁、9完整链、524请求、515不命中、72回读、71非目标不变；真机待验，失败立即回滚08:15且停止试错。源码cb50bbd55dcccfe29b04469bb6370cafa15cd00c；部署dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE；[证据](snapshots/2027-01-02/zhibo8-finished-init-0830/README.md)。
