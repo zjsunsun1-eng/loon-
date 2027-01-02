@@ -595,3 +595,6 @@ Vercel dpl_4oZ8XJXy335cHzdFfYim5EBpRncL READY，https://loon-sunsun.vercel.app/h
 
 ## 2027-01-02 08:30 北京｜完赛初始化闪退修正版
 08:23用户确认点入完赛闪退，08:15已实际回滚。08:30不同候选：真实完整原始HAR1564及3份旧直播HAR1519/1520/1521，完成态两份根默认均saikuang且战报/集锦非空、直播三份live且战报/集锦空。同步真实默认及备用表，保留备用赛况、原空finish默认；仅完赛可见四栏，直播不变，恢复评论指针。7门禁、9完整链、524请求、515不命中、72回读、71非目标不变；真机待验，失败立即回滚08:15且停止试错。源码cb50bbd55dcccfe29b04469bb6370cafa15cd00c；部署dpl_G3uutfCsAK6MDXvP6TV4AXaBBkdE；[证据](snapshots/2027-01-02/zhibo8-finished-init-0830/README.md)。
+
+## 2027-01-02 18:52 北京｜直播吧新版本提醒净化
+2027-01-02 18:52 北京：直播吧隐藏新版本提醒。18:47:24上传HAR1569完整105条，另对照08:09:10 HAR1564（318）、09:38:59 HAR1566（134），共557条，/ios/ 独立版本检查4个原始200正例均返回7.0.6与截图弹窗一致，客户端7.0.0；实际无更新状态对照 version_code=7.0.6 返回 update=stop、tip=false，非猜测。仅新增 hide_update_popup 默认ON，将可选提示的两个状态值改为服务器已实证的 stop/false；保留真实版本、说明、App Store链接及其他字段；整删扁平专用响应会损害手动更新和解析，故字段级例外。4/4原始门禁回放、22个同主机真实业务响应路由排除、真实无更新响应幂等；98→99开关、110→111 Rewrite，1 Script、13 MitM不变。正式 dpl_Hvs7fUkQ9M1u9hWKXzUuYQ5Mq4bo READY，原订阅不变，72/72线上HTTP200及UID一致，71非目标不变；真机待验。旧部署 dpl_5BArhKGR3GskNJjFjvajrzZ2qdtC，关闭新开关或仅恢复原插件；原始HAR不上传。 [脱敏凭证](snapshots/2027-01-02/zhibo8-update-popup-1852/receipt.json)

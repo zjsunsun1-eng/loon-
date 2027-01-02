@@ -361,3 +361,4 @@ c8f047cc3b164bcb02330c64742d96865e321137	weibo-profile-compat.plugin	2027-01-01 
 1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_ads	true	去除联机宝全部结构化广告组
 1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_notice_promo	true	去除游戏内促销弹窗
 1bff875a511b02742a0bc3aa6ab4476efb706802	qiyou.plugin	2027-01-02 05:32	3.5.4(1028)	ljb_tool_promo	true	去除联机宝推广工具卡
+78cc425544525cd11e9b62797f5d8c820c13d175	zhibo8.plugin	2027-01-02 18:52	3.5.4(1028)	hide_update_popup	true	隐藏新版本提醒弹窗

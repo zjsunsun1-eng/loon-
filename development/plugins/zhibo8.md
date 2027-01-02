@@ -1,19 +1,27 @@
 # 直播吧净化 · 独立开发记录
 
-初建 2026-12-12。证据等级见 ../AGENTS.md 与 ../MEMORY.md。A=直接源码/脱敏结构/提交；B=真机反馈；C=历史摘要；缺失明确标记。当前 GitHub 基线：7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e。
+初建 2026-12-12。证据等级见 ../AGENTS.md 与 ../MEMORY.md。A=直接源码/脱敏结构/提交；B=真机反馈；C=历史摘要；缺失明确标记。上一正式源码基线：78cc425544525cd11e9b62797f5d8c820c13d175；当前源见仓库根目录。
 
 ## 源码与版本（A）
-- [zhibo8.plugin](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8.plugin) · blob `fc844fca1011e7829d2358cf764ff540522d5317`
+- [zhibo8.plugin](../../zhibo8.plugin) · blob `a589300f5516101d16ad3eabf02b27e11234206d`
 - [zhibo8_compact.js](https://github.com/zjsunsun1-eng/loon-/blob/7ac5f79dcf25b7fb2ac078b0c92daf9e0fd6a17e/zhibo8_compact.js)
 - 生产订阅：https://loon-sunsun.vercel.app/zhibo8.plugin
 - #!name=直播吧净化
-- #!date=2026-12-11 19:29
+- #!date=2027-01-02 18:52 北京时间
 - #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 - #!loon_version=3.5.4(1028)
 
-## 当前仓库开关（A，91个）
+## 当前仓库开关（A，99个）
 | 键 | 默认 | 说明 |
 |---|---|---|
+| hide_update_popup | true | 隐藏新版本提醒弹窗 |
+| clean_team_stats_v2_isolate | true | 隐藏赛况球队统计 |
+| clean_overview_highlight_cards | true | 隐藏赛况集锦卡片 |
+| clean_finished_report_card | true | 隐藏赛况顶部战报卡片 |
+| clean_finished_hot_topic | true | 隐藏赛况热议话题 |
+| finished_move_highlights | true | 完赛集锦紧跟赛况 |
+| fangroup | true | 去除直播间球迷群推广（测试） |
+| livequiz | true | 去除直播间趣味竞猜（测试） |
 | compact_news_image | true | 资讯大图改为普通小图（测试） |
 | follow_icons | true | 隐藏关注页球队人物栏 |
 | follow_feed | true | 隐藏关注页资讯列表 |
@@ -168,3 +176,6 @@ newsapi.../application/app/ 资讯数组 jq；s.../json/match/{id}.htm show_rewa
 
 ## 2027-01-02 10:02 北京｜去赛况球队统计、集锦区
 用户截图明确删除球队统计及赛况集锦卡片。真实完整HAR1564/1565/1566复验；仅删除data.v2_stats_team（09:03曾真机确认）、jijin_channel、video_channel及实证孤立标题；保留V1、原统计数据、独立顶部集锦和数据、直播、评论、比分及其他栏目。新增两个独立开关默认ON、实际解密字面MitM dc.qiumibao.com，11门禁回放/13完整链，含6个正常匹配对照。72部署资源UID一致、71非目标不变，线上原订阅正文一致，真机待验；回滚 dpl_G8Ep3GeDJTcWysoLz4iCDstFXsXS，09:24备用不改。正式部署 dpl_6oxB5sYd9KiYk4zkb684P33W4ME3；源码 f87bf1e1280624c3add91ea83870668a69f23b9c。[脱敏凭证](../snapshots/2027-01-02/zhibo8-overview-stats-highlight-1002/receipt.json)。
+
+## 2027-01-02 18:52 北京｜隐藏新版本提醒
+2027-01-02 18:52 北京：直播吧隐藏新版本提醒。18:47:24上传HAR1569完整105条，另对照08:09:10 HAR1564（318）、09:38:59 HAR1566（134），共557条，/ios/ 独立版本检查4个原始200正例均返回7.0.6与截图弹窗一致，客户端7.0.0；实际无更新状态对照 version_code=7.0.6 返回 update=stop、tip=false，非猜测。仅新增 hide_update_popup 默认ON，将可选提示的两个状态值改为服务器已实证的 stop/false；保留真实版本、说明、App Store链接及其他字段；整删扁平专用响应会损害手动更新和解析，故字段级例外。4/4原始门禁回放、22个同主机真实业务响应路由排除、真实无更新响应幂等；98→99开关、110→111 Rewrite，1 Script、13 MitM不变。正式 dpl_Hvs7fUkQ9M1u9hWKXzUuYQ5Mq4bo READY，原订阅不变，72/72线上HTTP200及UID一致，71非目标不变；真机待验。旧部署 dpl_5BArhKGR3GskNJjFjvajrzZ2qdtC，关闭新开关或仅恢复原插件；原始HAR不上传。 [脱敏凭证](../snapshots/2027-01-02/zhibo8-update-popup-1852/receipt.json)

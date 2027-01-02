@@ -1,11 +1,12 @@
 #!name=直播吧净化
-#!date=2027-01-02 10:02 北京时间
+#!date=2027-01-02 18:52 北京时间
 #!author=The Last of Us
 #!desc=先自定义频道排序再隐藏。需要重新排序时，先关闭频道隐藏开关。合并广告、页面、赛事与顶部频道净化。
 #!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Zhibo8.png
 #!loon_version=3.5.4(1028)
 
 [Argument]
+hide_update_popup = switch,true,tag=隐藏新版本提醒弹窗
 clean_team_stats_v2_isolate = switch,true,tag=隐藏赛况球队统计
 clean_overview_highlight_cards = switch,true,tag=隐藏赛况集锦卡片
 clean_finished_report_card = switch,true,tag=隐藏赛况顶部战报卡片
@@ -110,6 +111,7 @@ DOMAIN,ggck.qiumibao.com,REJECT
 DOMAIN,impress.qiumibao.com,REJECT
 
 [Rewrite]
+response if ${hide_update_popup} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/a\.qiumibao\.com\/ios\/(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.version|type)==\"string\" and (.info|type)==\"string\" and (.url|type)==\"string\" and .update==\"start\" and .tip==\"true\" and .noPrompt==\"true\" then .update=\"stop\" | .tip=\"false\" else . end")
 response if ${clean_team_stats_v2_isolate} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/dc\.qiumibao\.com\/dc\/matchs\/data\/outs\/outs_\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if (.data|type)==\"object\" and (.data.v2_stats_team|type)==\"object\" and .data.v2_stats_team.name==\"球队统计\" and (.data.v2_stats_team.data.stats|type)==\"array\" then del(.data.v2_stats_team) else . end")
 response if ${clean_overview_highlight_cards} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" then (if (.jijin_channel|type)==\"object\" then del(.jijin_channel) else . end) | (if (.video_channel|type)==\"array\" then del(.video_channel) else . end) else . end")
 response if ${clean_overview_highlight_cards} == true && ${request.method} == "GET" && ${url} ~= /^https?:\/\/s\.qiumibao\.com\/m\/ios\/json\/saikuang\/(?:nba|zuqiu)\/\d{4}\/\d+\.htm(?:\?|$)/ && ${response.status} == 200 then response.json.jq("if type==\"object\" and (.video_channel_title==\"集锦\" or .video_channel_title==\"集锦/录像\") then del(.video_channel_title) else . end")

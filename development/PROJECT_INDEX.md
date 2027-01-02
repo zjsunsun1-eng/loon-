@@ -7,7 +7,7 @@
 | 项目 | 正式源码或入口 | 技术记录 |
 |---|---|---|
 | 虎扑 | hupu.plugin、hupu_nav_request.js | [虎扑](plugins/hupu.md)，会员七轮、导航、图片的历史源码 |
-| 直播吧 | zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md) |
+| 直播吧（2027-01-02 18:52） | [正式订阅](https://loon-sunsun.vercel.app/zhibo8.plugin)、zhibo8.plugin、zhibo8_compact.js | [直播吧](plugins/zhibo8.md)，版本提醒新规则待真机 |
 | 游民星空 | gamersky.plugin、gamersky.js | [游民星空](plugins/gamersky.md) |
 | 小黑盒 | heybox.plugin、heybox_store.js | [小黑盒 Loon](plugins/heybox.md)，[外屏布局](OTHER_PROJECTS.md) |
 | IT之家 | ithome.plugin | [IT之家](plugins/ithome.md) |

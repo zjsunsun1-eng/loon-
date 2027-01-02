@@ -1,0 +1,235 @@
+{
+  "capture_entries": 557,
+  "positive_samples": [
+    [
+      "1569",
+      28
+    ],
+    [
+      "1569",
+      83
+    ],
+    [
+      "1566",
+      103
+    ],
+    [
+      "1564",
+      294
+    ]
+  ],
+  "excluded_business": [
+    {
+      "capture": "1569",
+      "entry": 29,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "5b829bf1dcbd94e939b735a1f2f8afffbd01253eea08e91101ea9c3cdbf7e8cd",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 30,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "6531153ca7a45d6775d6743ebeb4fb36465c12b1168b48bbbc0105a0e8fcd0c3",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 45,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 48,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "5b829bf1dcbd94e939b735a1f2f8afffbd01253eea08e91101ea9c3cdbf7e8cd",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 50,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "5b829bf1dcbd94e939b735a1f2f8afffbd01253eea08e91101ea9c3cdbf7e8cd",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 84,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "94c7b973681cf6975545a8f2b77af71d60a3a2cfffb039a7f7d24c533a6e16fd",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 85,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "d095856be11847b2a0f0457a4a15466cd4ba3cdfbbe4ad31b3b52ca13613ba4d",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 97,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 101,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "aeaded0530f54ca700decfc43e79815a4057f7164ea34facde54e75ab55479e0",
+      "route_matched": false
+    },
+    {
+      "capture": "1569",
+      "entry": 102,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "aeaded0530f54ca700decfc43e79815a4057f7164ea34facde54e75ab55479e0",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 100,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "968bdf28ca64bd749e933a4c9ccde471bd55127a89146690d39f73729095aaf1",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 101,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "d28de8b27b2495c102ad24b2dca11a9b42c86ddd50903e0b2b3b90e9ac976dd3",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 114,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 118,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "968bdf28ca64bd749e933a4c9ccde471bd55127a89146690d39f73729095aaf1",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 119,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "968bdf28ca64bd749e933a4c9ccde471bd55127a89146690d39f73729095aaf1",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 129,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "route_matched": false
+    },
+    {
+      "capture": "1566",
+      "entry": 133,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "163e4c78f11077daa281e2e867130a01be10826ced684fad87d7abcdf35cef53",
+      "route_matched": false
+    },
+    {
+      "capture": "1564",
+      "entry": 291,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "4f991cd6041e801ec0d7af5f796a22bf10c29bba3cf6346c769a793eda407d97",
+      "route_matched": false
+    },
+    {
+      "capture": "1564",
+      "entry": 292,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "bef05d09694f087d8e365572e8b2b353a876d2990a1f6b289147109679222978",
+      "route_matched": false
+    },
+    {
+      "capture": "1564",
+      "entry": 308,
+      "route": "a.qiumibao.com/ios/config/",
+      "original_sha256": "e9eafc8bd52d8ff32321343fb8746f1e90b623f2536817d81eb1736ed3d6db66",
+      "route_matched": false
+    },
+    {
+      "capture": "1564",
+      "entry": 311,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "4f991cd6041e801ec0d7af5f796a22bf10c29bba3cf6346c769a793eda407d97",
+      "route_matched": false
+    },
+    {
+      "capture": "1564",
+      "entry": 312,
+      "route": "a.qiumibao.com/clock/",
+      "original_sha256": "4f991cd6041e801ec0d7af5f796a22bf10c29bba3cf6346c769a793eda407d97",
+      "route_matched": false
+    }
+  ],
+  "official_no_update_control": {
+    "url": "https://a.qiumibao.com/ios/?version_code=7.0.6",
+    "response_sha256": "03373325aa51cb1f3e8216f014ffe09c7d51348cf1abdb40e4d31f147955fe7d",
+    "update": "stop",
+    "tip": "false"
+  },
+  "original_update_control": {
+    "url": "https://a.qiumibao.com/ios/?version_code=7.0.0",
+    "response_sha256": "91742908ed9c734ab8f9ff06a52569748f31b2dc9b54c2bbefd29af28c703fd9",
+    "update": "start",
+    "tip": "true"
+  },
+  "rule_sha256": "b9c16b9c9568ee637e7807a2b7ebf2aec6b97852b3162f8fc32068f99bd7f51c",
+  "device_status": "pending",
+  "date_beijing": "2027-01-02 18:52",
+  "source_baseline": "78cc425544525cd11e9b62797f5d8c820c13d175",
+  "capture_receipts": [
+    {
+      "id": "1569",
+      "sha256": "70db550ca8bf3c7676b86bbb9e6b55cfbeaeb43012463523914b7f8dc59946c0",
+      "upload_time": "2027-01-02 18:47:24 北京"
+    },
+    {
+      "id": "1566",
+      "sha256": "3c707a4a6c080c94b97f29294427f0e8155df4b3d6c01a1d52f8cac6ee9cc82d",
+      "upload_time": "2027-01-02 09:38:59 北京"
+    },
+    {
+      "id": "1564",
+      "sha256": "421b402ec81b4e11d2a36a08585e975a593092eaec21e88d420d07309e1705a4",
+      "upload_time": "2027-01-02 08:09:10 北京"
+    }
+  ],
+  "preflight": "READY_FOR_ANALYSIS",
+  "gate": "PASS",
+  "gate_replays": 4,
+  "gate_protected_fields": 32,
+  "original_requests": 557,
+  "candidate_matching_requests": 4,
+  "old_switches": 98,
+  "new_switches": 99,
+  "old_rewrites": 110,
+  "new_rewrites": 111,
+  "script_count": 1,
+  "mitm_hosts": 13,
+  "deployment": "dpl_Hvs7fUkQ9M1u9hWKXzUuYQ5Mq4bo",
+  "prior_deployment": "dpl_5BArhKGR3GskNJjFjvajrzZ2qdtC",
+  "stable_url": "https://loon-sunsun.vercel.app/zhibo8.plugin",
+  "sha1": "9114eb4a188dd099524d44d33889d62197f08716",
+  "sha256": "d15e804fdcc8442f24d4be9d7f64a1090a260fef3be57534b5167016ab854ba7",
+  "github_blob": "a589300f5516101d16ad3eabf02b27e11234206d",
+  "online_readback": {
+    "total": 72,
+    "matched": 72,
+    "unchanged_non_target": 71
+  },
+  "source_method": "独立专用版本检查接口字段级例外：真实原始响应扁平标量，没有独立子容器；保留版本、说明及手动更新链接，仅可选弹窗 update=start、tip=true、noPrompt=true 时改为实际服务器无更新值 stop/false。",
+  "rollback": "关闭 hide_update_popup 或以旧提交原字节单文件恢复；不得回滚之后的其他项目。"
+}
