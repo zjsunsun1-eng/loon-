@@ -1,0 +1,114 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6nhFiUCfpZpfUJuxysa398EMhNzw",
+  "rollback": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "user_capture": "1565_1798850373498.har, 2027-01-02 08:41:40 Beijing; 145 entries",
+  "device_status": "pending",
+  "archive": "development/snapshots/2027-01-02/zhibo8-overview-cards-0844",
+  "gate": "PASS",
+  "real_replays": 9,
+  "chain_current": 2,
+  "live_negative": 3,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "6b12c5cc7787952337a694875705ad6a480701b26a6db342e8160bf6c8f9d953",
+  "scope": "Keep saikuang and all underlying default pointers; remove only finished zhanbao/live/choiceness UI list and v1/v2 team statistics and rating cards; keep legacy stats_team and separate data/rating tabs; previous crash archived",
+  "har_sha256": "97091daac1d25c2ed1fdd70a0f9ca169eeb4f5218d9da458a4aa52b4988cd511",
+  "prior_evidence": "HAR1564 with 318 requests and 3 historical live HARs",
+  "manifest_sha256": "0e5f0f66de56ea5afe2908a1cedaacda732aeee527f6c8dfc0d0fd2ac571f655",
+  "public_http_body_verified": true,
+  "raw_har_private": true,
+  "cases": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 189,
+      "kind": "original",
+      "removed": 5,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144188.htm",
+      "rule": "2163d7ccfaa687eb75935a47966a35434d452579518f0203bc3d5efd7bf8e341",
+      "switch": "clean_match_stats"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 251,
+      "kind": "original",
+      "removed": 2,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2119500.htm",
+      "rule": "2163d7ccfaa687eb75935a47966a35434d452579518f0203bc3d5efd7bf8e341",
+      "switch": "clean_match_stats"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 84,
+      "kind": "original",
+      "removed": 5,
+      "route": "dc.qiumibao.com/dc/matchs/data/outs/outs_2144191.htm",
+      "rule": "2163d7ccfaa687eb75935a47966a35434d452579518f0203bc3d5efd7bf8e341",
+      "switch": "clean_match_stats"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 195,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2144188.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1564",
+      "entry": 259,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2119500.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 92,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2144191.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1519",
+      "entry": 58,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1520",
+      "entry": 59,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1521",
+      "entry": 48,
+      "kind": "original",
+      "removed": 2,
+      "route": "s.qiumibao.com/json/match/2144164.htm",
+      "rule": "db6eae3a9989e3145c8c31991f73cf1ec68f4c8f80da5ca9a004724e0ecb17a6",
+      "switch": "clean_match_tabs"
+    }
+  ]
+}

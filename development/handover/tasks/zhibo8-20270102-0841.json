@@ -1,0 +1,17 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6nhFiUCfpZpfUJuxysa398EMhNzw",
+  "rollback": "dpl_8TMouWH2pxDmdYvBsYYKLVPswNBG",
+  "user_capture": "1565_1798850373498.har, 2027-01-02 08:41:40 Beijing; 145 entries",
+  "device_status": "pending",
+  "archive": "development/snapshots/2027-01-02/zhibo8-overview-cards-0844",
+  "gate": "PASS",
+  "real_replays": 9,
+  "chain_current": 2,
+  "live_negative": 3,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "6b12c5cc7787952337a694875705ad6a480701b26a6db342e8160bf6c8f9d953",
+  "scope": "Keep saikuang and all underlying default pointers; remove only finished zhanbao/live/choiceness UI list and v1/v2 team statistics and rating cards; keep legacy stats_team and separate data/rating tabs; previous crash archived"
+}
