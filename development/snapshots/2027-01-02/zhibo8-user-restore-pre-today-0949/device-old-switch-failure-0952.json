@@ -1,0 +1,9 @@
+{
+  "time_beijing": "2027-01-02 09:52:01",
+  "test": "用户确认恢复到12月29日22:30原版后，开启旧版隐藏直播也会闪退",
+  "old_formal": "2c6dd11092f7ae9f7b8ce4247f8ccc6c1323b864",
+  "restore_deployment": "dpl_EpiHi44ct6yZAZZ73PvMXfiVSD1x",
+  "http_readback": "72/72 exact bytes",
+  "conclusion": "并非今日改动独有；旧直播隐藏开关也失败；不确定原生因果；保持默认关闭。",
+  "backup": "09:24 true-device stable with live retained"
+}
