@@ -1,0 +1,16 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6nb22geUx7YyQacCLBAq33XvJLk4",
+  "rollback": "dpl_6HrHpExBY3VUnDnXQx1qEWVNnkeD",
+  "device_status": "pending",
+  "prior_device_evidence": "08:57 screenshot shows page opened, topic player absent, statistics and report/live intact",
+  "archive": "development/snapshots/2027-01-02/zhibo8-hot-topic-isolate-0900",
+  "gate": "PASS",
+  "real_replays": 3,
+  "scope_excluded": 2,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "a06cbefbdbfcbbf0e374227d548f2c639a89566f48ceff684e34daf175238a0d",
+  "scope": "Only dedicated match_topic endpoint two whole objects; preserve match statistics, all tabs and normal comments, completed 404 unaffected."
+}

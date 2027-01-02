@@ -1,0 +1,52 @@
+{
+  "status": "production_device_pending",
+  "target": "zhibo8.plugin",
+  "deployment": "dpl_6nb22geUx7YyQacCLBAq33XvJLk4",
+  "rollback": "dpl_6HrHpExBY3VUnDnXQx1qEWVNnkeD",
+  "device_status": "pending",
+  "prior_device_evidence": "08:57 screenshot shows page opened, topic player absent, statistics and report/live intact",
+  "archive": "development/snapshots/2027-01-02/zhibo8-hot-topic-isolate-0900",
+  "gate": "PASS",
+  "real_replays": 3,
+  "scope_excluded": 2,
+  "inventory": 72,
+  "non_target_unchanged": 71,
+  "sha256": "a06cbefbdbfcbbf0e374227d548f2c639a89566f48ceff684e34daf175238a0d",
+  "scope": "Only dedicated match_topic endpoint two whole objects; preserve match statistics, all tabs and normal comments, completed 404 unaffected.",
+  "manifest_sha256": "7fd048a9e6faa49c7f7957d5d1995095505207465898ffe90c122d6933b81189",
+  "cases": [
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 86,
+      "kind": "original",
+      "removed": 2,
+      "route": "cache.qiumibao.com/json/match_topic/2144191.htm",
+      "rule": "e46d50616f3a2f71990328f477fafb1c27c661fd8ce422e0988c3160ae9f12ff",
+      "switch": "clean_match_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 75,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "cache.qiumibao.com/json/2027_01_02/news/nba/match2144191date2027vnative_0.json",
+      "rule": "e46d50616f3a2f71990328f477fafb1c27c661fd8ce422e0988c3160ae9f12ff",
+      "switch": "clean_match_hot_topic"
+    },
+    {
+      "asset": "zhibo8.plugin",
+      "capture": "1565",
+      "entry": 81,
+      "kind": "original_scope_excluded",
+      "removed": 0,
+      "route": "cache.qiumibao.com/json/2027_01_02/news/nba/match2144191date2027vnative_count.json",
+      "rule": "e46d50616f3a2f71990328f477fafb1c27c661fd8ce422e0988c3160ae9f12ff",
+      "switch": "clean_match_hot_topic"
+    }
+  ],
+  "public_http_body_verified": true,
+  "raw_har_private": true,
+  "capture": "1565 uploaded 08:41:40 and 1564 uploaded08:09:10, complete HAR"
+}
